@@ -1,0 +1,213 @@
+{
+ "stage": "3b",
+ "kind": "noisy_subcritical",
+ "mu": -4.0,
+ "alpha": 1,
+ "beta_over_H": 0.5,
+ "beta": 6.413985627944775,
+ "ell": 0.6,
+ "G": 427.93305437402654,
+ "ic": null,
+ "seed": 4201,
+ "dt": 0.00025,
+ "T": 2400.0,
+ "I": 335.609959226206,
+ "m": 0.47057436051246876,
+ "m_provenance": "T05 equilibrium rate (mu = -4)",
+ "windows": [
+  [
+   400.0,
+   1400.0
+  ],
+  [
+   1400.0,
+   2400.0
+  ]
+ ],
+ "norm": [
+  400.0,
+  2400.0
+ ],
+ "setting": "s2_mu-4_a1_b0.5_ell0.6",
+ "setting_npz_sha256": "de187385e8df16bd6a75b24532ad5748c4d86d9333ae7a6568b34628b895e85e",
+ "damping": 2.8126773514928467,
+ "eig_residual_max": 3.414814992618577e-18,
+ "I_phys_min": -22.442025214332887,
+ "I_phys_max": 307.3692226124351,
+ "I_phys_negative_nodes": 3,
+ "noise": {
+  "c": 100,
+  "sigma_input": 2.572448200177358,
+  "sigma0": 0.0286458157512,
+  "k": 1.2400212043695926,
+  "seed": 4201,
+  "increments": "dW ~ N(0, dt) per region and step, PCG64(seed), sequential rows",
+  "scheme": "w = sigma dW/dt added to the input port at all four RK4 stages; the same w filtered (5 Hz) into the direct-drive observation; fixed-step model"
+ },
+ "id": "s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms",
+ "x0_sha": "0dcdf0eafdd6efe68adbdec34fd3c4180bce76af0f3975eaec3da6a1db6083f3",
+ "p_sha": "abe706bf89437b3e51a46f2d7d32133e15232a354c3b4b19688628f749675ef4",
+ "release": "f39e173",
+ "status": "ok",
+ "u_range": [
+  315.05892845998125,
+  346.199242741116
+ ],
+ "r_range": [
+  0.441697047918049,
+  0.48540340659043013
+ ],
+ "leading_freq_hz": 33.83675487736621,
+ "variant": "q2shpnoise",
+ "id_prefix": "q2s",
+ "block": "fit_noisespectrum",
+ "spec": "f4a0fe8",
+ "spec_notes": [
+  "notes/2026-10-23_kaiti_synthesis/noise_spectrum_handoff.md"
+ ],
+ "task": "external-noise spectrum test at the current PING- point: the accepted native record's latent noise path passed through a 1-Hz fourth-order Butterworth high-pass (ISO-depleted input)",
+ "block4_source": {
+  "id": "s3b_noisy_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms",
+  "archive": "notes/2026-10-18_klaus_fit/block4/records/s3b_noisy_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms.npz",
+  "npz_sha256": "86429d4a1246f356886d60fe21212869ad66745c9b1070a583345d89b348537f"
+ },
+ "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+ "filter": {
+  "arm": "native",
+  "kind": 0,
+  "n_states": 0,
+  "pole_hz": 5.0,
+  "wc_rad_s": 31.41592653589793,
+  "sections": "r1_q2fast kinds: 0 exact bypass; 1 four low-pass sections dq/dt = wc (v - q), output q4; 3 complement d - q4 + (b - m)",
+  "initialization": "every state at d(0)",
+  "clocks": "physical seconds",
+  "integration": "joint RK4 with the neural states at all four stages"
+ },
+ "onset": {
+  "shadow_end": 400.0,
+  "ramp_end": 600.0,
+  "t_total": 3000.0,
+  "t_retain0": 600.0,
+  "ramp": "a(t) = (1 - cos(pi (t - shadow_end)/(ramp_end - shadow_end)))/2 at every RK4 stage; 0 before, 1 after",
+  "delivered": "(1 - a) d + a F[d], d = r - m; native: d exactly",
+  "windows_abs": [
+   [
+    1000.0,
+    2000.0
+   ],
+   [
+    2000.0,
+    3000.0
+   ]
+  ],
+  "norm_abs": [
+   1000.0,
+   3000.0
+  ],
+  "time_convention": "T, windows and norm in this case are relative to t_retain0; absolute time = relative + t_retain0; the noise generator runs from absolute t = 0"
+ },
+ "fast_measurement": {
+  "record": "float64 post-step delivered deviation y over the retained interval",
+  "welch_s": 4.0,
+  "bands_hz": [
+   [
+    1.0,
+    10.0
+   ],
+   [
+    10.0,
+    25.0
+   ],
+   [
+    25.0,
+    60.0
+   ],
+   [
+    60.0,
+    120.0
+   ],
+   [
+    120.0,
+    200.0
+   ]
+  ],
+  "signals": [
+   "rate (raw P2 sender rate)",
+   "y",
+   "C = G W y"
+  ]
+ },
+ "observation": "X = 270 r_f + p + C_f + xi_f; the external noise w entering the port and xi is the filtered sequence of noise_filter",
+ "frozen_from": {
+  "model": "ping",
+  "case": "s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms",
+  "case_sha256": "5afa2367d0929b5ee11495f5044b5e19a97fcbfe20844788ff6341e6d8f19ccd",
+  "archive": "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.npz",
+  "npz_sha256": "d6251774a0b8b7534f8cd5764667bade5e5ef661f20e8f20e6091fed12567ad3",
+  "release": "496fdb6",
+  "block": "fit_noiseens",
+  "acceptance": "notes/2026-10-23_kaiti_synthesis/noise_results_review.md"
+ },
+ "independent_factor": "external-noise spectrum only: the latent PCG64(seed) unit-normal sequence of the accepted native record is drawn unchanged from absolute t = 0 and passed through the declared causal digital filter before the kernel; equilibrium x0, parameters, coupling, onset, windows and normalization interval are the accepted native case",
+ "model": "ping",
+ "noise_filter": {
+  "kind": "hpnoise",
+  "family": "Butterworth",
+  "order": 4,
+  "cutoff_hz": 1.0,
+  "fs_hz": 4000.0,
+  "design": "scipy.signal.butter(order, cutoff_hz, 'highpass' | 'lowpass', fs=1/dt, output='sos'): bilinear transform; kind none: exact bypass (no filter object)",
+  "sos": [
+   [
+    0.9979497600658812,
+    -1.9958995201317624,
+    0.9979497600658812,
+    1.0,
+    -1.9970992902262357,
+    0.9971017540512617
+   ],
+   [
+    1.0,
+    -2.0,
+    1.0,
+    1.0,
+    -1.998796021366643,
+    0.9987984872849293
+   ]
+  ],
+  "n_sections": 2,
+  "initial_state": "zero (quiescent filter at absolute t = 0; no ramp)",
+  "feedthrough_b0": 0.9979497600658812,
+  "applied_to": "the unit latent normal sequence z_k of PCG64(seed) (dW_k = sqrt(dt) z_k), in time order, state carried across chunks and segments; the latent draws are unchanged",
+  "delivered": "w_k = sigma dW_k/dt, piecewise constant per step, at all four RK4 stages of the input port and through the 5-Hz anti-alias filter into the direct observation xi_f, as in the native kernel; incoming transmission native; no rescaling",
+  "gain2_at_hz": {
+   "0.01": 9.999991296552669e-17,
+   "0.0316": 9.94250727702945e-13,
+   "0.1": 9.99998382612328e-09,
+   "0.316": 9.941521137951029e-05,
+   "1": 0.5000000000431228,
+   "3.16": 0.9998994335213734,
+   "10": 0.9999999900010188,
+   "30": 0.9999999999980429,
+   "40": 0.9999999999999811,
+   "60": 0.9999999999999862,
+   "100": 1.0000000000000204,
+   "1000": 1.0000000000000004
+  },
+  "analytic_gain2_at_hz": {
+   "0.01": 1e-16,
+   "0.0316": 9.942524296593756e-13,
+   "0.1": 9.9999999e-09,
+   "0.316": 9.941535856985601e-05,
+   "1": 0.5,
+   "3.16": 0.9998994320353457,
+   "10": 0.9999999900000002,
+   "30": 0.9999999999984759,
+   "40": 0.9999999999998475,
+   "60": 0.999999999999994,
+   "100": 1.0,
+   "1000": 1.0
+  },
+  "retained_input": "unit filtered sequence y_k at native cadence in the scratch file w (N x n_total) for the input spectra and the observation witness; retired with the scratch"
+ }
+}

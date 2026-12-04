@@ -1,0 +1,305 @@
+{
+ "generated": "2026-12-02 10:01:22 CET",
+ "script_sha256": "4fcedb0ded2879ef88b9d64b74d2edf0153ad4f327b051e90da7e7a9db3721e4",
+ "state_page_script_sha256": "1725c32d8adc219503fae74589ac4a8e755a68ed58d53cadf0a7c8ad6ec8af5d",
+ "sources": {
+  "keys": [
+   1405,
+   1406,
+   1407,
+   1408,
+   1409,
+   1410,
+   1411,
+   1412
+  ],
+  "extension_report": {
+   "file": "notes/2026-12-01_klaus_low_tonic/extension_report.json",
+   "sha256": "b356606a8fb7832e96777db56b733bf2dc75b1f921d468ae56a07ae32e269dd6",
+   "created": "2026-12-02 07:13:51 CET"
+  },
+  "completed_report": {
+   "file": "notes/2026-11-28_klaus_tdcslong/confirmation_report.json",
+   "sha256": "45c9b631aa38ee046687b519db4f3e0f92309e35c6735bd71fa9526fa368140a"
+  },
+  "recompute": {
+   "file": "notes/2026-12-01_klaus_low_tonic/extension_recompute.json",
+   "largest": 5.773159728050814e-15,
+   "pass_all": true
+  },
+  "original_operands_equal_T0_of_the_completed_report": {
+   "bold_power": 0.0,
+   "fc_row_mean": 0.0,
+   "negative_log_power": 0.0
+  },
+  "archives_read": 104,
+  "largest_difference_archive_against_report_at_T0": 0.0,
+  "mean_drive_of_the_zero_field_record_per_s": {
+   "Tm1": 453.8256108517787,
+   "T0": 497.94079880216253,
+   "T1": 544.5306859974929,
+   "T2": 591.9264570082286
+  },
+  "bold_power_times_squared_mean_drive_over_drive_power": {
+   "Tm1": 0.02291179197433889,
+   "T0": 0.022943823312750935,
+   "T1": 0.022940173744965934,
+   "T2": 0.02280353401018815
+  },
+  "its_largest_relative_spread_across_tonic_inputs": 0.006152086010006386,
+  "releases": {
+   "base": "723d989",
+   "arm": "f91b3d5"
+  },
+  "resamples": 20000
+ },
+ "sweep": {
+  "report_sha256": "37b6e344b8d0499dd86a09b517500df149fd424783ad9211299392d24c541240",
+  "upper_edge_mv": 105.67749391135831,
+  "windows": 40,
+  "levels": [
+   -5.0,
+   -2.0,
+   5.0,
+   10.0,
+   20.0,
+   35.0,
+   50.0,
+   65.0,
+   80.0,
+   95.0
+  ]
+ },
+ "positions_and_fast_power": {
+  "g_per_mv": 30.76923076923077,
+  "lower_hopf_input_per_s": 354.27527336615657,
+  "archives_read": 72,
+  "largest_difference_archive_against_report_at_the_original_input": {
+   "position": 0.0,
+   "fast": 0.0
+  }
+ },
+ "components": {
+  "records": 96,
+  "largest_relative_closure_error": 2.2824217010274205e-13,
+  "window_power_over_sum_of_squared_coefficients": [
+   1.3333333333333332e-12,
+   1.3333333333333336e-12
+  ],
+  "incoming_level_over_cells": [
+   0.12577098611589013,
+   0.1486683975902999
+  ],
+  "incoming_level_over_records": [
+   0.10482335615512027,
+   0.15892929637721662
+  ]
+ },
+ "figcheck": {
+  "paper_fig1_cycle": [],
+  "paper_fig2_response": [],
+  "paper_fig3_fc": []
+ },
+ "titles": [
+  "Across its gamma cycle the fast fluctuation of the target is an inverted U; its slow power is largest when its input is 1.2 mV-equivalent above the onset of its own oscillation, and below a tenth of the original value at \u22120.8 and at 5.3",
+  "The polarization's effect on slow BOLD power changes sign between tonic inputs while its effects on the mean rate and the fast power keep theirs; at the lowered input \u22120.5 mV lowers the slow power by 11%",
+  "The polarization changes the target's FC more at the lowered tonic input: \u22120.073 against \u22120.052 in the mean over 81 connections"
+ ],
+ "fc_edges": {
+  "edges": 81,
+  "excluding_zero": 38,
+  "negative": 30,
+  "positive": 8,
+  "below_identity": 55
+ },
+ "cells": [
+  {
+   "state": "Tm1",
+   "arm": "neg050",
+   "position_mv": -1.3283885698081472,
+   "rate_sd_per_s": 0.04507297348825475,
+   "slow_rate_power_to_unshifted": 0.041867713233722785,
+   "mean_rate_ratio": 0.951651812818287,
+   "fast_power_ratio": 0.47532198159479794,
+   "slow_bold_ratio": [
+    0.8936794490744077,
+    0.8533445805723263,
+    0.9343736660657177
+   ],
+   "own_term": 0.030158358071002204,
+   "network_input": 0.12750925957958928,
+   "total": 0.24411102949085312
+  },
+  {
+   "state": "Tm1",
+   "arm": "native",
+   "position_mv": -0.8190246578554776,
+   "rate_sd_per_s": 0.06543821388884549,
+   "slow_rate_power_to_unshifted": 0.08576222480029291,
+   "mean_rate_ratio": null,
+   "fast_power_ratio": null,
+   "slow_bold_ratio": null,
+   "own_term": 0.061756137886668325,
+   "network_input": 0.1282012624363178,
+   "total": 0.27315278396933174
+  },
+  {
+   "state": "Tm1",
+   "arm": "pol050",
+   "position_mv": -0.3093990623545669,
+   "rate_sd_per_s": 0.10456735658671121,
+   "slow_rate_power_to_unshifted": 0.2926633742722067,
+   "mean_rate_ratio": 1.0493624052882773,
+   "fast_power_ratio": 2.545009050410682,
+   "slow_bold_ratio": [
+    1.6000371295253937,
+    1.5247024604226038,
+    1.6739369964125148
+   ],
+   "own_term": 0.21059705484757948,
+   "network_input": 0.13258655962437907,
+   "total": 0.4370545963841594
+  },
+  {
+   "state": "T0",
+   "arm": "neg050",
+   "position_mv": -0.30938310938122315,
+   "rate_sd_per_s": 0.10454253721996548,
+   "slow_rate_power_to_unshifted": 0.29524463153987246,
+   "mean_rate_ratio": 0.9522206030467296,
+   "fast_power_ratio": 0.35191956848671896,
+   "slow_bold_ratio": [
+    0.42254670002441613,
+    0.40782951005306123,
+    0.4381041199189196
+   ],
+   "own_term": 0.21269700339774722,
+   "network_input": 0.12577098611589013,
+   "total": 0.4225467000244157
+  },
+  {
+   "state": "T0",
+   "arm": "native",
+   "position_mv": 0.20110460443057762,
+   "rate_sd_per_s": 0.17694043035486842,
+   "slow_rate_power_to_unshifted": 1.0,
+   "mean_rate_ratio": null,
+   "fast_power_ratio": null,
+   "slow_bold_ratio": null,
+   "own_term": 0.7192702481064552,
+   "network_input": 0.13702649220499982,
+   "total": 1.0
+  },
+  {
+   "state": "T0",
+   "arm": "pol050",
+   "position_mv": 0.713084249197494,
+   "rate_sd_per_s": 0.2761063679125513,
+   "slow_rate_power_to_unshifted": 1.8682696267631635,
+   "mean_rate_ratio": 1.0528592748001586,
+   "fast_power_ratio": 2.399446403837196,
+   "slow_bold_ratio": [
+    1.725289025066333,
+    1.6223260650170053,
+    1.831308484394703
+   ],
+   "own_term": 1.3443281556913136,
+   "network_input": 0.14093028688008982,
+   "total": 1.7252890250663315
+  },
+  {
+   "state": "T1",
+   "arm": "neg050",
+   "position_mv": 0.7130612277309638,
+   "rate_sd_per_s": 0.2765336335097629,
+   "slow_rate_power_to_unshifted": 1.8755636116183794,
+   "mean_rate_ratio": 0.9488798068957722,
+   "fast_power_ratio": 0.5464992049426473,
+   "slow_bold_ratio": [
+    0.8278009129976969,
+    0.7951419749419755,
+    0.8722077411269105
+   ],
+   "own_term": 1.345664107757054,
+   "network_input": 0.13794750138433842,
+   "total": 1.7242959630054897
+  },
+  {
+   "state": "T1",
+   "arm": "native",
+   "position_mv": 1.2254043335786928,
+   "rate_sd_per_s": 0.3775916927460353,
+   "slow_rate_power_to_unshifted": 2.331170808554524,
+   "mean_rate_ratio": null,
+   "fast_power_ratio": null,
+   "slow_bold_ratio": null,
+   "own_term": 1.6772571200222548,
+   "network_input": 0.13527549304627615,
+   "total": 2.0829838865015695
+  },
+  {
+   "state": "T1",
+   "arm": "pol050",
+   "position_mv": 1.737256482433453,
+   "rate_sd_per_s": 0.46688008022536387,
+   "slow_rate_power_to_unshifted": 1.9505515473380584,
+   "mean_rate_ratio": 1.0520748994500986,
+   "fast_power_ratio": 1.4975976582731454,
+   "slow_bold_ratio": [
+    0.8040337631223397,
+    0.7818038861657776,
+    0.8291490760512266
+   ],
+   "own_term": 1.4179802745397374,
+   "network_input": 0.12857996222393617,
+   "total": 1.674789372787053
+  },
+  {
+   "state": "T2",
+   "arm": "neg050",
+   "position_mv": 1.7372396329602253,
+   "rate_sd_per_s": 0.46711712269045014,
+   "slow_rate_power_to_unshifted": 1.8909355220907944,
+   "mean_rate_ratio": 0.9529418547734132,
+   "fast_power_ratio": 0.7480993194521679,
+   "slow_bold_ratio": [
+    1.3294605799349293,
+    1.2782364075705774,
+    1.3686420628904126
+   ],
+   "own_term": 1.373510809284614,
+   "network_input": 0.12889838104352486,
+   "total": 1.6150621558167233
+  },
+  {
+   "state": "T2",
+   "arm": "native",
+   "position_mv": 2.2497446118300415,
+   "rate_sd_per_s": 0.5457210900051863,
+   "slow_rate_power_to_unshifted": 1.6209654978642902,
+   "mean_rate_ratio": null,
+   "fast_power_ratio": null,
+   "slow_bold_ratio": null,
+   "own_term": 1.164532339432231,
+   "network_input": 0.1486683975902999,
+   "total": 1.2148251555497591
+  },
+  {
+   "state": "T2",
+   "arm": "pol050",
+   "position_mv": 2.761817704664045,
+   "rate_sd_per_s": 0.6117152997490816,
+   "slow_rate_power_to_unshifted": 0.9662342734281947,
+   "mean_rate_ratio": 1.045300187563101,
+   "fast_power_ratio": 1.2341961258355127,
+   "slow_bold_ratio": [
+    0.5939204137232282,
+    0.5791698347241211,
+    0.6122723843435571
+   ],
+   "own_term": 0.6758593192620578,
+   "network_input": 0.13911426976031013,
+   "total": 0.7215094589854987
+  }
+ ]
+}

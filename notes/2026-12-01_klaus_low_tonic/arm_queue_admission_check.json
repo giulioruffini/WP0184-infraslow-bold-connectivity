@@ -1,0 +1,47 @@
+{
+ "created": "2026-12-02 01:04:54 CET",
+ "script_sha256": "479e09ecbafcfc0b254f629c40fed1adc04f9077557a9552cb5ac8a33ece75f2",
+ "report_sha256": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1",
+ "function": "r1_tdcslong_report.admit_phase",
+ "block": "fit_tdcslow",
+ "phase": "arm",
+ "source_lines": [
+  240,
+  261
+ ],
+ "statements": 21,
+ "omitted": "the assignment of the ledger rows; an empty list is passed",
+ "queue_sha256": "21221e4ba33f4a72e2fb8a68996d3f07277b9234603928ae7bbf49a693d38b24",
+ "manifest_sha256": "a8bc756aa59a3db5254b0963f9d72ea0490648f2be3c6df17575b6f5b64b9a47",
+ "base_queue_sha256": "b4b8a8630b2e55d47997ae8b8478fc3d24ed032b259bd08ec0b13b245e09f75d",
+ "configuration_sha256": "d6baa14df2cd93eddc60375a8274e08d2d738805f8fc0c1e521232677da56bdc",
+ "declared_records": 16,
+ "queue_records": 16,
+ "live": {
+  "admitted": true,
+  "refusal": null
+ },
+ "controls": [
+  {
+   "control": "two records of the queue exchanged",
+   "must_refuse_with": "in its order",
+   "refusal": "Phase arm: the queue does not hold exactly the cases that the configuration declares, in its order",
+   "pass_": true
+  },
+  {
+   "control": "a record with another field value",
+   "must_refuse_with": "declared arm and polarization",
+   "refusal": "Phase arm: case s3b_tdcslowTm1pol050_a1_b-1.5_ell0.45_ic1405_dt0.25ms does not carry the declared arm and polarization",
+   "pass_": true
+  },
+  {
+   "control": "a record with another key outside the arm",
+   "must_refuse_with": "outside the arm",
+   "refusal": "Phase arm: case s3b_tdcslowTm1pol050_a1_b-1.5_ell0.45_ic1405_dt0.25ms differs from the baseline of its state and key outside the arm",
+   "pass_": true
+  }
+ ],
+ "phase_folder_unchanged": true,
+ "pass_all": true,
+ "scope": "the rules of admit_phase on the manifest and the queue; its rules on the ledger and on the records are evaluated at the closure"
+}

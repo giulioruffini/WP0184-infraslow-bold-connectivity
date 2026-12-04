@@ -1,0 +1,125 @@
+{
+ "created": "2026-11-29 14:11:24 CET",
+ "phase": "base",
+ "release": "unreleased",
+ "release_note": "no release exists; the placeholder enters only the reading of the ledger and of its budget, and the phase has no ledger",
+ "git_head": "50192f4f1302a49f2dccd31fa7248fe3ec269f61",
+ "launcher_sha256": "4b5d5d41f6daefffcd0f509a02af1e4c19e6ea478940a2e49c4de49db9392afc",
+ "sources": {
+  "manuscript/code/ping/r1_tdcslong.py": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+  "manuscript/code/ping/r1_tdcslong_check.py": "12b4bfc4bcde397bd0356d71f0d33aac1c1db90acc6e50a5ce2e893f8cfbb8d6",
+  "manuscript/code/ping/r1_tdcslong_run.py": "4b5d5d41f6daefffcd0f509a02af1e4c19e6ea478940a2e49c4de49db9392afc",
+  "manuscript/code/ping/r1_tdcslong_report.py": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1"
+ },
+ "gate": {
+  "function": "r1_tdcslong_run.run_main",
+  "source_lines": [
+   510,
+   521
+  ],
+  "statements": 16,
+  "calls": [
+   "append",
+   "attempt_budget",
+   "cases_fn",
+   "join",
+   "launch_problems",
+   "ledger_state",
+   "load",
+   "open",
+   "other_workers",
+   "phase_cases",
+   "sha"
+  ],
+  "forbidden_calls": [],
+  "extracted": "the statements of run_main before its refusal, executed in the launcher's namespace; nothing else of run_main runs"
+ },
+ "manifest_sha256": "a3e42dc0f01483462a67f26c115d1dbc3087c32704a96f0958e71815860c7fa3",
+ "queue_sha256": "dd2d6300d2001d60364046b41e47af50e482ed6470621ca6cf3fc1380b3bb1ab",
+ "manifest_queue_sha256": "dd2d6300d2001d60364046b41e47af50e482ed6470621ca6cf3fc1380b3bb1ab",
+ "queue_records": 24,
+ "queue_equals_the_rebuilt_cases": true,
+ "launch_problems": [],
+ "other_workers": [],
+ "ledger": {
+  "exists": false,
+  "attempts_of_this_release": 0,
+  "problems": [],
+  "accepted": []
+ },
+ "budget": {
+  "budget_s": 45228.901260852814,
+  "spent_s": 0.0,
+  "problems": [],
+  "record_estimate_s": 3744.075105071068
+ },
+ "gates": {
+  "problems": [],
+  "sha256": "ec12ef6369168cdfdb4e4d127f179fc6a72bb12c8d7a3e908eca0dc3a670ed74",
+  "manifest_gates_sha256": "ec12ef6369168cdfdb4e4d127f179fc6a72bb12c8d7a3e908eca0dc3a670ed74",
+  "provenance": {
+   "evidence": {
+    "file": "notes/2026-11-28_klaus_tdcslong/bench/benchmark.json",
+    "sha256": "8929d6462a299ca973081f768b3469efd1fd0c547052b835a139a8c7b9556a91"
+   },
+   "evidence_kind": "benchmark",
+   "benchmark_release": "ef92f93",
+   "benchmark_records": [
+    "s3b_tdcslongBUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "s3b_tdcslongBRnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms"
+   ],
+   "benchmark_sources": {
+    "manuscript/code/ping/r1_tdcslong.py": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+    "manuscript/code/ping/r1_tdcslong_check.py": "12b4bfc4bcde397bd0356d71f0d33aac1c1db90acc6e50a5ce2e893f8cfbb8d6",
+    "manuscript/code/ping/r1_tdcslong_run.py": "35ebd0abfb331f82b1bf9ff05f950ff5475f6292b08ff596a6dc8cd6fc5cc7a6",
+    "manuscript/code/ping/r1_tdcslong_report.py": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1"
+   },
+   "benchmark_pins_sha256": "2da230602d86abc971b83e76b00c8d9cdf3a5aeb6b50650571eafe5b5d5da0b3",
+   "current_sources": {
+    "manuscript/code/ping/r1_tdcslong.py": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+    "manuscript/code/ping/r1_tdcslong_check.py": "12b4bfc4bcde397bd0356d71f0d33aac1c1db90acc6e50a5ce2e893f8cfbb8d6",
+    "manuscript/code/ping/r1_tdcslong_run.py": "4b5d5d41f6daefffcd0f509a02af1e4c19e6ea478940a2e49c4de49db9392afc",
+    "manuscript/code/ping/r1_tdcslong_report.py": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1"
+   },
+   "current_pins_sha256": "2da230602d86abc971b83e76b00c8d9cdf3a5aeb6b50650571eafe5b5d5da0b3",
+   "worker_pins_equal": true,
+   "sources_changed_since_the_benchmark": [
+    "manuscript/code/ping/r1_tdcslong_run.py"
+   ],
+   "carried_forward": true,
+   "statement": "the gates are measurements of the benchmark block of the release and sources named here; they are carried forward to the current sources, which differ from the sources of that benchmark in the files listed, and no benchmark has run under the current sources"
+  }
+ },
+ "evidence": [],
+ "pass_gate": true,
+ "machine": {
+  "note": "state at the time of this evaluation; no part of the launcher's gate before the block opens, and no verdict on a later launch",
+  "free_gb": 544.585617408,
+  "free_gb_required_per_running_record": 60.0,
+  "free_gb_required_for_two_workers": 120.0,
+  "disk_enough_for_two_workers": true,
+  "memory_level": 53,
+  "memory_level_second_start": 35,
+  "memory_level_runtime": 15,
+  "power": "Now drawing from 'AC Power'",
+  "fixture_permission_present": true,
+  "production_scratch_root": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong",
+  "production_scratch_entries": [
+   "s3b_tdcslongBRnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+   "s3b_tdcslongBUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms"
+  ],
+  "production_scratch_entries_of_this_queue": []
+ },
+ "block_folder": {
+  "entries": [
+   "manifest.json",
+   "queue.json"
+  ],
+  "files_unchanged_by_this_evaluation": true,
+  "entries_unchanged": true,
+  "ledger_absent": true,
+  "cases_folder_absent": true
+ },
+ "launch_command": "cd manuscript/code/ping && caffeinate -i ../.venv/bin/python r1_tdcslong_run.py run base <release-commit> dd2d6300d2001d60364046b41e47af50e482ed6470621ca6cf3fc1380b3bb1ab",
+ "launch_command_note": "<release-commit> is the commit of Kaiti's release; this evaluation releases nothing"
+}

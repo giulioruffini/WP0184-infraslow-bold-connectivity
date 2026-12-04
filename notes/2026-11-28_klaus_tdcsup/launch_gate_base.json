@@ -1,0 +1,109 @@
+{
+ "phase": "base",
+ "release": "fa2a9b4",
+ "release_commit": "fa2a9b44f6c2d8eb81911a691bec441f31c208be",
+ "git_head": "fa2a9b44f6c2d8eb81911a691bec441f31c208be",
+ "time": "2026-11-28 18:41:12 CET",
+ "t": 1795887672.109962,
+ "audit": {
+  "path": "notes/2026-11-28_kaiti_tdcsup_review/release_audit.json",
+  "sha256": "028345a7d207acf0811bdadba454c6074fd704c1b1edfefea192003f2cf0a40a",
+  "pass_all": true,
+  "phase": "base",
+  "queue_sha256": "1f2329ad5f9d7a9395ff88363e1c295aded6ba6b4b046fc78a0bd19781f138b9"
+ },
+ "release_pins": {
+  "n": 28,
+  "mismatches": {}
+ },
+ "pinned_changed_since_release": [],
+ "pinned_uncommitted": [],
+ "files_changed_since_release": [],
+ "queue_sha256": "1f2329ad5f9d7a9395ff88363e1c295aded6ba6b4b046fc78a0bd19781f138b9",
+ "manifest_sha256": "a7ec3a2860ba51c5f06c49cb280bccac97d7a296810f26233b9f693a02788efb",
+ "queue_ids": [
+  "s3b_tdcsupUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+  "s3b_tdcsupUnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms"
+ ],
+ "worker_pins": 118,
+ "driver_sha256": "b8e694632f6a661c57cfe08b6be8bda82ee18cb3b62cf21ecfd2eda47974a4dd",
+ "launcher_sha256": "79b3ccc06f3a300fe93969b5c9d87541c2b4edfdf296a8bf2197b287801adaa6",
+ "report_pins": {
+  "manuscript/code/ping/r1_tdcsup_report.py": "1fa94cc15bb519756994dffb54b688d69474c54099cd6b6c3c915ce2f9c14442",
+  "manuscript/code/ping/r1_tdcsdose_report.py": "0ad6efe834a101885caa246a34a74116a194ce15ad1364051b4a00b2ed96c9c1",
+  "manuscript/code/ping/r1_tdcs_report.py": "7c5efece4a5b44bf1e604210242c18e43d220f50dc9c37f16726bbfb725ea51a"
+ },
+ "launch_problems": [],
+ "other_workers": [],
+ "tdcs_processes": [],
+ "ledger_exists": false,
+ "production_scratch_exists": false,
+ "production_scratch": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcsup",
+ "fixture_flags": {
+  "notes/2026-11-28_klaus_tdcsup/FIXTURES_ALLOWED": false,
+  "notes/2026-11-28_klaus_tdcslong/FIXTURES_ALLOWED": false
+ },
+ "memory_level": 57,
+ "free_gb": 699.3,
+ "free_gb_required_per_record": 60.0,
+ "power": "Now drawing from 'AC Power'",
+ "guards": {
+  "stagger_s": 300.0,
+  "rss_ceiling_gb": 45.0,
+  "rss_sum_ceiling_gb": 70.0,
+  "memory_level_second_start": 35,
+  "memory_level_runtime": 15,
+  "min_free_gb": 60.0,
+  "block_ceiling_s": 3600.0
+ },
+ "tonic": {
+  "target": 25,
+  "label": "L_rostralmiddlefrontal",
+  "state": "U",
+  "p_u_per_s": 3542.3210258327504,
+  "dp_per_s": 3177.732036491534,
+  "mv_equivalent": 103.27629118597486,
+  "distance_mv": 2.2,
+  "rule": "p_U = I_H,upper - g x 2.2 mV - C_ref, with g = a3 / (A3 J3) from the kernel constants a3 = sampler_nb._a1[2], A3 = sampler_nb._A1[2], J3 = sampler_nb._C1[2] and with I_H,upper and C_ref from the pinned isolated-parcel reference; dp = p_U - p_native is the increment over the native tonic input of the target and mv_equivalent = dp / g; the worker computes the three values and refuses another declared value",
+  "reference": {
+   "file": "notes/2026-11-28_klaus_tdcs_state/local_cycles.json",
+   "sha256": "3f75a4da2bdf6b2eec22e9b4e0f46696d1f7e6a2c72709279ef83d97196853d9",
+   "keys": {
+    "I_H_upper_per_s": "hopf_inputs_per_s[1]",
+    "C_ref_per_s": "native_target.mean_incoming_per_s",
+    "p_native_per_s": "native_target.tonic_input_per_s"
+   },
+   "I_H_upper_per_s": 3605.8904706387198,
+   "C_ref_per_s": -4.1228628863382255,
+   "p_native_per_s": 364.5889893412162,
+   "g_per_mv": 30.76923076923077
+  },
+  "constants": {
+   "a3": 100.0,
+   "A3": 3.25,
+   "J3": 1.0
+  },
+  "meaning": "a high-drive model operating point of the target, one value for both initial conditions; mv_equivalent is the offset that the increment equals in the neural plateau identity, not a stimulation dose and not an empirical fit; the nominal distance refers to the isolated target under the frozen native mean input and does not locate a bifurcation of the coupled network",
+  "site": "added to the target's entry of the tonic input vector; every other parcel input and the coupling compensation mean are unchanged",
+  "start": "present from initialization (t = 0); the accepted full neural initial vector of the initial condition is used unchanged, with no translated start",
+  "observation": "the tonic vector enters the BOLD drive X = 270 r_f + p + C_f, so the mean drive of the target contains the increment",
+  "chart": "the modal projection and its diagnostics keep the chart of the native input (labeled diagnostic of the unpolarized, unshifted chart)",
+  "case_hashes": "x0_sha, chart_sha and p_sha remain those of the accepted native case: the worker verifies the native input against p_sha and then adds the increment"
+ },
+ "conditions": {
+  "audit_passes": true,
+  "pins_match": true,
+  "pinned_unchanged": true,
+  "queue_is_released": true,
+  "manifest_pinned": true,
+  "file_gate_clean": true,
+  "no_other_worker": true,
+  "no_ledger": true,
+  "no_production_scratch": true,
+  "fixture_permissions_withdrawn": true,
+  "memory": true,
+  "disk": true,
+  "mains": true
+ },
+ "pass_all": true
+}

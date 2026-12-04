@@ -1,0 +1,60 @@
+{
+ "created": "2026-10-22 11:31:19 CEST",
+ "case": "s3b_q2isominusmean_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms_fixture60s",
+ "status": "ok",
+ "error": null,
+ "wall_s": 10.081969022750854,
+ "run_s": 3.2238597869873047,
+ "analysis_s": 4.5574400424957275,
+ "rss_monitor_max_gb": null,
+ "worker_peak_rss_gb": 1.357873152,
+ "fixture_root": "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_q2isominus_mj4vsecz",
+ "isolation": {
+  "input_mean_max_rel_err": 1.0508433436138202e-12,
+  "accumulator_rms_max": 0.0005111551994505454,
+  "note": "the accumulator holds p + G W (r - m) without the noise; at G = 0 it is u; the rms is cancellation in sum(u^2)/n - mean^2 (physical value 0)"
+ },
+ "component_bold_closure": {
+  "waveform_max_rel": 1.7963339383197412e-14,
+  "windows": [
+   {
+    "window": [
+     10.0,
+     35.0
+    ],
+    "cov_rel_frobenius": 8.004355868703553e-15,
+    "coef_max_abs_rel": 6.013721481386163e-15
+   },
+   {
+    "window": [
+     35.0,
+     60.0
+    ],
+    "cov_rel_frobenius": 8.284179010979502e-15,
+    "coef_max_abs_rel": 7.925964159912023e-15
+   }
+  ]
+ },
+ "physical_ok_nodes": 82,
+ "bold_unassessed_nodes": 0,
+ "forecast": {
+  "basis": "block-4 native records of this point (same kernel, step and length); component BOLD adds three linear BOLD integrations per node",
+  "native_wall_s": [
+   470.68435502052307,
+   475.69918608665466
+  ],
+  "native_run_s": [
+   212.71804690361023,
+   212.59684705734253
+  ],
+  "native_analysis_s": [
+   228.19895029067993,
+   234.96676421165466
+  ],
+  "native_peak_rss_gb": [
+   29.810409472,
+   24.769429504
+  ],
+  "fixture_analysis_over_native_analysis_per_sim_s": 0.6887832863826817
+ }
+}

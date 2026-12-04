@@ -1,0 +1,460 @@
+{
+ "status": "ok",
+ "id": "s3b_tdcslowTm1pol050_a1_b-1.5_ell0.45_ic1410_dt0.25ms",
+ "arm": "pol050",
+ "branch": "plus",
+ "witnesses": {
+  "archive_identity": true,
+  "component_closure": true,
+  "fixed_normalization": true,
+  "bypass": true,
+  "delivery": true,
+  "observer_identity": true,
+  "continuation": true,
+  "diagnostic_export": true,
+  "target_traces": true
+ },
+ "retention": {
+  "retired": true,
+  "chain_kept": false
+ },
+ "timings_s": {
+  "integration": 1254.1200881004333,
+  "commit": 85.72821068763733,
+  "windows": 503.51267552375793,
+  "verify_final": 16.769102096557617,
+  "carrier": 8.960222959518433,
+  "analysis": 642.5744729042053,
+  "archive": 0.09057211875915527
+ },
+ "final_stage_s": 670.0123817920685,
+ "archive_bytes": 33562636,
+ "scratch_bytes": 30325881087,
+ "peak_rss_bytes": 11947900928,
+ "n_steps": 44000000,
+ "npz_sha256": "9457c5cf6df010bb022b610e37e9300999942bc9510a284e36ff0b3d9618d4a8",
+ "c_witness": {
+  "n_samples": 1040,
+  "kernel_order_mismatches": 0,
+  "blas_max_abs_err": 4.618527782440651e-14,
+  "max_abs_C": 58.03751892465825,
+  "within_bound": true,
+  "note": "the incoming input rebuilt from the stored delivered deviation at the last step of every retained segment: bitwise equal to the kernel's in the kernel's row order; the BLAS product of the accepted witness within rounding"
+ },
+ "bypass_witness": {
+  "samples": 41600000,
+  "nontarget_mismatch": 0,
+  "target_mismatch": 0,
+  "target_delivered_min": 0.20592370093128642,
+  "filtered": false,
+  "pass_": true
+ },
+ "component_bold_closure": {
+  "waveform_max_rel": 1.1046820715089616e-13,
+  "windows": [
+   {
+    "window": [
+     400.0,
+     1400.0
+    ],
+    "cov_rel_frobenius": 1.647981714736819e-14,
+    "coef_max_abs_rel": 3.6733126067068926e-14
+   },
+   {
+    "window": [
+     1400.0,
+     2400.0
+    ],
+    "cov_rel_frobenius": 1.478906032381192e-14,
+    "coef_max_abs_rel": 3.518778266348765e-14
+   },
+   {
+    "window": [
+     2400.0,
+     3400.0
+    ],
+    "cov_rel_frobenius": 1.155721901416266e-14,
+    "coef_max_abs_rel": 3.699332342618205e-14
+   },
+   {
+    "window": [
+     3400.0,
+     4400.0
+    ],
+    "cov_rel_frobenius": 1.443068799694989e-14,
+    "coef_max_abs_rel": 3.888123784087561e-14
+   },
+   {
+    "window": [
+     4400.0,
+     5400.0
+    ],
+    "cov_rel_frobenius": 1.4254843343865868e-14,
+    "coef_max_abs_rel": 3.4582173724117e-14
+   },
+   {
+    "window": [
+     5400.0,
+     6400.0
+    ],
+    "cov_rel_frobenius": 1.4810953128424493e-14,
+    "coef_max_abs_rel": 3.10988548305252e-14
+   },
+   {
+    "window": [
+     6400.0,
+     7400.0
+    ],
+    "cov_rel_frobenius": 1.41971352218571e-14,
+    "coef_max_abs_rel": 3.177827831300056e-14
+   },
+   {
+    "window": [
+     7400.0,
+     8400.0
+    ],
+    "cov_rel_frobenius": 1.5718661703128953e-14,
+    "coef_max_abs_rel": 3.124604460170192e-14
+   },
+   {
+    "window": [
+     8400.0,
+     9400.0
+    ],
+    "cov_rel_frobenius": 1.656810217336475e-14,
+    "coef_max_abs_rel": 4.0318467654682503e-14
+   },
+   {
+    "window": [
+     9400.0,
+     10400.0
+    ],
+    "cov_rel_frobenius": 1.4700598279450198e-14,
+    "coef_max_abs_rel": 4.388027338944434e-14
+   }
+  ],
+  "nodes": 82,
+  "tol": 1e-09,
+  "pass_": true,
+  "pass": true
+ },
+ "component_bold_closure_reference": {
+  "waveform_max_rel": 6.157674286421999e-14,
+  "windows": [
+   {
+    "window": [
+     400.0,
+     1400.0
+    ],
+    "cov_rel_frobenius": 1.7190637734393035e-14,
+    "coef_max_abs_rel": 7.822320127246469e-14
+   },
+   {
+    "window": [
+     1400.0,
+     2400.0
+    ],
+    "cov_rel_frobenius": 1.7940192511497796e-14,
+    "coef_max_abs_rel": 5.3454025646535375e-14
+   },
+   {
+    "window": [
+     2400.0,
+     3400.0
+    ],
+    "cov_rel_frobenius": 1.5229379301915455e-14,
+    "coef_max_abs_rel": 8.996149386175594e-14
+   },
+   {
+    "window": [
+     3400.0,
+     4400.0
+    ],
+    "cov_rel_frobenius": 1.777916061812823e-14,
+    "coef_max_abs_rel": 6.002461527981269e-14
+   },
+   {
+    "window": [
+     4400.0,
+     5400.0
+    ],
+    "cov_rel_frobenius": 1.7630342396702288e-14,
+    "coef_max_abs_rel": 7.179881605669145e-14
+   },
+   {
+    "window": [
+     5400.0,
+     6400.0
+    ],
+    "cov_rel_frobenius": 1.8735314574876256e-14,
+    "coef_max_abs_rel": 7.237968669401233e-14
+   },
+   {
+    "window": [
+     6400.0,
+     7400.0
+    ],
+    "cov_rel_frobenius": 1.7423484386246255e-14,
+    "coef_max_abs_rel": 5.3505156532967326e-14
+   },
+   {
+    "window": [
+     7400.0,
+     8400.0
+    ],
+    "cov_rel_frobenius": 1.9616181114509123e-14,
+    "coef_max_abs_rel": 6.227543200781936e-14
+   },
+   {
+    "window": [
+     8400.0,
+     9400.0
+    ],
+    "cov_rel_frobenius": 2.0319189054341567e-14,
+    "coef_max_abs_rel": 9.036503635277426e-14
+   },
+   {
+    "window": [
+     9400.0,
+     10400.0
+    ],
+    "cov_rel_frobenius": 1.766414697223496e-14,
+    "coef_max_abs_rel": 7.328569405799341e-14
+   }
+  ],
+  "nodes": 82,
+  "tol": 1e-09,
+  "pass_": true,
+  "pass": true
+ },
+ "affine_check": {
+  "nodes": 82,
+  "a_minus_1_max": 0.01420831301825154,
+  "affine_max_rel": 4.7983714657389134e-14,
+  "plain_rescaling_max_rel": 4.7983714657389134e-14,
+  "note": "max |difference| of band coefficients over windows, parcels and bins, relative to the largest reference coefficient; plain rescaling omits the unit-constant response"
+ },
+ "observer_identity": {
+  "nodes": 82,
+  "mean_equal": 82,
+  "total": 82,
+  "local": 82,
+  "incoming": 82,
+  "reference_total": 82,
+  "checked": true,
+  "unit_step_equal": true,
+  "observe_s": 119.46181988716125,
+  "accepted_s": 81.64016103744507,
+  "pass_": true
+ },
+ "native_reference": {
+  "self": false,
+  "id": "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1410_dt0.25ms",
+  "means": "notes/2026-12-01_klaus_low_tonic/base/norm/s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1410_dt0.25ms.json",
+  "means_sha256": "0994feb9dfa45b0b257ba8d5ae25753818797687a39ed018f0a4e62b134725b5",
+  "npz_sha256": "4b9120dbc8c68c515c3af3e9c86bb2285235c88833723ae966917ea6703e51b6",
+  "assessed_nodes": 82,
+  "shadow": {
+   "chain_sha256": "9cdb60bbb7164255f89b5a6169942ec5db85125ea12fb8d0b50a639a953f7a88",
+   "field_mv": 0.0,
+   "links": 41,
+   "state_sha256": "d0c8fb2a47dfbacacca734b12d72c8d68254b0941860dee81dc2d2941c8a0c1f",
+   "step": 1600000,
+   "t": 400.0
+  }
+ },
+ "negative_delivered_rate_samples": {
+  "total": 0,
+  "onset_phase": 0,
+  "retained": 0,
+  "per_window": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "stage_onset": 0,
+  "stage_retained": 0
+ },
+ "delivered_min": {
+  "min": 0.07629765629609797,
+  "target": 0.20592370093128642,
+  "n_negative_nodes": 0
+ },
+ "onset_delivered_min": 0.07574809216237899,
+ "stage_delivered_min": {
+  "onset": 0.07567573150437384,
+  "retained": 0.07624207181192816
+ },
+ "bold_unassessed_nodes": 0,
+ "physical_ok_nodes": 82,
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMBA_NUM_THREADS": "1",
+  "numba_get_num_threads": 1
+ },
+ "tonic": {
+  "target": 25,
+  "state": "Tm1",
+  "mv_equivalent": -1.0,
+  "p_target_native": 364.5889893412162,
+  "dp_per_s": -30.76923076923077,
+  "p_target": 333.8197585719854,
+  "others_unchanged": true,
+  "native_p_sha": "934bebf502c8143251dd3b3066123ffcce4c9b2cdc8640b03178cacbc6656c61",
+  "case_p_sha": "934bebf502c8143251dd3b3066123ffcce4c9b2cdc8640b03178cacbc6656c61"
+ },
+ "kernel_boundary": {
+  "par_target": 333.8197585719854,
+  "field_target_mv": 0.5,
+  "x0_sha": "efc0f726d453335ac5aac100cf3ec6f5250d504c2b90ae4904fb7819c81885c9",
+  "initial": {
+   "x0_sha": "efc0f726d453335ac5aac100cf3ec6f5250d504c2b90ae4904fb7819c81885c9",
+   "finite": true,
+   "pyramidal_rate": [
+    0.14998271561830984,
+    1.2557652205397811
+   ],
+   "pv_rate": [
+    0.1751787813452443,
+    0.3244397863566195
+   ],
+   "sigmoid_range": [
+    0.0,
+    5.0
+   ],
+   "rates_strictly_inside": true
+  }
+ },
+ "shadow_state": {
+  "t": 400.0,
+  "step": 1600000,
+  "chain_sha256": "9cdb60bbb7164255f89b5a6169942ec5db85125ea12fb8d0b50a639a953f7a88",
+  "links": 41,
+  "state_sha256": "d0c8fb2a47dfbacacca734b12d72c8d68254b0941860dee81dc2d2941c8a0c1f",
+  "field_mv": 0.0
+ },
+ "continuation": {
+  "head": {
+   "name": "0043600000_0044000000",
+   "manifest_sha256": "352189a62b1d8618791714d781c1c0839fcd0f3391b4102a96f499cac23305d5"
+  },
+  "content_sha256": "4d4a73f8d1024b059342ac230192959f4126c8ddb81281d4518995e467537ec4",
+  "numeric_sha256": "9e58e9d58b2516f5e398734104a14cd210a6ecde656efabec611aba5a7449ea5",
+  "file": "continuation/s3b_tdcslowTm1pol050_a1_b-1.5_ell0.45_ic1410_dt0.25ms.json",
+  "sha256": "28e3dab00a298b9915bf06512f50ba925b9eea11775db5dc4c7245dc841d67a5",
+  "segments": 110,
+  "attempts": 1,
+  "quarantined": 0,
+  "repairs": 0,
+  "attempt_head_steps": [
+   0
+  ],
+  "attempt_times": [
+   "2026-12-02 04:58:57 CET"
+  ],
+  "window_verification": [
+   {
+    "rate_extrema_equal": true,
+    "rate_mean": 4.440892098500626e-16,
+    "rate_rms": 3.686545124112667e-15,
+    "target_periodogram_25_60": 0.0,
+    "target_welch_25_60": 4.440892098500626e-16
+   },
+   {
+    "rate_extrema_equal": true,
+    "rate_mean": 4.440892098500626e-16,
+    "rate_rms": 3.8047134837244115e-15,
+    "target_periodogram_25_60": 0.0,
+    "target_welch_25_60": 9.992007221626409e-16
+   },
+   {
+    "rate_extrema_equal": true,
+    "rate_mean": 4.440892098500626e-16,
+    "rate_rms": 6.596327330346317e-15,
+    "target_periodogram_25_60": 0.0,
+    "target_welch_25_60": 0.0
+   },
+   {
+    "rate_extrema_equal": true,
+    "rate_mean": 4.440892098500626e-16,
+    "rate_rms": 5.377326566433984e-15,
+    "target_periodogram_25_60": 0.0,
+    "target_welch_25_60": 8.881784197001252e-16
+   },
+   {
+    "rate_extrema_equal": true,
+    "rate_mean": 2.220446049250313e-16,
+    "rate_rms": 3.674161959512173e-15,
+    "target_periodogram_25_60": 0.0,
+    "target_welch_25_60": 3.3306690738754696e-16
+   },
+   {
+    "rate_extrema_equal": true,
+    "rate_mean": 4.440892098500626e-16,
+    "rate_rms": 2.346197543694131e-15,
+    "target_periodogram_25_60": 0.0,
+    "target_welch_25_60": 1.1102230246251565e-15
+   },
+   {
+    "rate_extrema_equal": true,
+    "rate_mean": 4.440892098500626e-16,
+    "rate_rms": 2.401598135078102e-15,
+    "target_periodogram_25_60": 0.0,
+    "target_welch_25_60": 2.220446049250313e-16
+   },
+   {
+    "rate_extrema_equal": true,
+    "rate_mean": 4.440892098500626e-16,
+    "rate_rms": 2.7850773948418412e-15,
+    "target_periodogram_25_60": 0.0,
+    "target_welch_25_60": 2.220446049250313e-16
+   },
+   {
+    "rate_extrema_equal": true,
+    "rate_mean": 4.440892098500626e-16,
+    "rate_rms": 2.289345350678141e-15,
+    "target_periodogram_25_60": 0.0,
+    "target_welch_25_60": 3.3306690738754696e-16
+   },
+   {
+    "rate_extrema_equal": true,
+    "rate_mean": 6.661338147750939e-16,
+    "rate_rms": 4.088387364464807e-15,
+    "target_periodogram_25_60": 0.0,
+    "target_welch_25_60": 1.1102230246251565e-16
+   }
+  ]
+ },
+ "mean_exact_max_rel": 2.220446049250313e-16,
+ "primary_design": true,
+ "absent": {
+  "e_const": "constant-rate control (e_const, e_const_status of r1_delay.analyze_record_fit_delay): not computed for long records; it needs the constant-rate series of all parcels at once",
+  "cf": "observation with the incoming input rebuilt from the filtered rates of the senders (cf_coef, cf_power, cf_flag, cf_mu, cf_status, drive_cf_power of r1_q2.counterfactual): not computed for long records; no identity with the production observation is asserted",
+  "crossing_times": "crossing times of the parcels other than the target: not stored; status, reason, frequency, residuals, endpoints and counts are stored for every parcel",
+  "plv": "phase-locking matrix, Kuramoto order and phase validity of the modal projection (r1_observe.phase_stats): computed only when continuation.options.modal_plv is set"
+ },
+ "incoming_blas_max_abs_diff": 4.618527782440651e-14,
+ "normalization": null,
+ "diagnostic_export": {
+  "file": "demod/s3b_tdcslowTm1pol050_a1_b-1.5_ell0.45_ic1410_dt0.25ms.npz",
+  "sha256": "0d86118f0f8d6c1f8a51870748ae0c149cb4c2362de4e394b641fdd778af663e",
+  "bytes": 820164298,
+  "record_npz_sha256": "9457c5cf6df010bb022b610e37e9300999942bc9510a284e36ff0b3d9618d4a8",
+  "read_back": true,
+  "target_traces_bitwise": true,
+  "samples": 207950
+ },
+ "target_traces": null,
+ "wall_s": 2521.0515580177307
+}

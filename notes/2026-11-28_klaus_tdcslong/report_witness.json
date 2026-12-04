@@ -1,0 +1,1075 @@
+{
+ "created": "2026-11-29 13:53:51 CET",
+ "script_sha256": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1",
+ "sources": {
+  "manuscript/code/ping/r1_tdcslong.py": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+  "manuscript/code/ping/r1_tdcslong_check.py": "12b4bfc4bcde397bd0356d71f0d33aac1c1db90acc6e50a5ce2e893f8cfbb8d6",
+  "manuscript/code/ping/r1_tdcslong_run.py": "4b5d5d41f6daefffcd0f509a02af1e4c19e6ea478940a2e49c4de49db9392afc",
+  "manuscript/code/ping/r1_tdcslong_report.py": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1"
+ },
+ "reference": {
+  "file": "notes/2026-11-28_kaiti_tdcs_state/confirmation_estimands.py",
+  "sha256": "3458a8ca8e1bbfd6584213b9ddac4549f28ea0c0d21c3b9e5a7968e9cd17bdb0",
+  "role": "independent calculator, called for comparison only"
+ },
+ "configuration_sha256": "e6321338b5154f01998bfb1b1298afb6d76e0fbf36a1cbf9a713084a780a5b05",
+ "agreement_tolerance": 1e-12,
+ "checks": {
+  "reference_full_design": {
+   "endpoints": {
+    "power_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_by_state": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 2.5673907444456745e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_contrast_by_state": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 5.551115123125783e-17,
+     "standard_error": 1.7694179454963432e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 2.0816681711721685e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "secondary_own_power_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    }
+   },
+   "aggregation": {
+    "trajectory_fc": 0.0,
+    "mean_window_fc": 0.0,
+    "log_effect": 0.0,
+    "bootstrap_indices_equal": true,
+    "rms_edge_standard_error": 1.0408340855860843e-17
+   },
+   "largest_abs_difference": 2.5673907444456745e-16,
+   "pass_": true,
+   "dimensions": [
+    8,
+    3,
+    3,
+    10,
+    82,
+    82
+   ],
+   "power_interaction": {
+    "mean": 0.1589406522519199,
+    "ci95": [
+     0.0684808020685006,
+     0.24013816997955528
+    ]
+   },
+   "fc_row_mean_interaction": {
+    "mean": 0.022274801868316128,
+    "ci95": [
+     0.01878976407022723,
+     0.025466406411140504
+    ]
+   },
+   "rms_edge_standard_error": 0.019541189546955304
+  },
+  "reference_unresolved_edge": {
+   "endpoints": {
+    "power_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_by_state": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 2.5673907444456745e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_contrast_by_state": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 5.551115123125783e-17,
+     "standard_error": 1.7694179454963432e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 2.0816681711721685e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "secondary_own_power_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    }
+   },
+   "aggregation": {
+    "trajectory_fc": 0.0,
+    "mean_window_fc": 0.0,
+    "log_effect": 0.0,
+    "bootstrap_indices_equal": true,
+    "rms_edge_standard_error": 0.0
+   },
+   "largest_abs_difference": 2.5673907444456745e-16,
+   "pass_": true,
+   "unresolved": {
+    "parcels": 1,
+    "trajectories_with_unresolved_target": 0,
+    "zero_variance": 0,
+    "fc_edges_unassessed_keys": {
+     "edges_with_an_unassessed_key": 1,
+     "largest_number_of_unassessed_keys": 1
+    }
+   },
+   "power_interaction_assessed": true,
+   "row_mean_unassessed": true,
+   "edges_assessed": 80,
+   "edges_unassessed": 1,
+   "unassessed_keys_of_that_edge": 1,
+   "rms_edge_standard_error_unassessed": true
+  },
+  "reference_unresolved_baseline_power": {
+   "endpoints": {
+    "power_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_by_state": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 9.71445146547012e-17,
+     "unassessed_keys_equal": true
+    },
+    "fc_contrast_by_state": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 5.551115123125783e-17,
+     "standard_error": 1.7694179454963432e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 2.0816681711721685e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "secondary_own_power_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    }
+   },
+   "aggregation": {
+    "trajectory_fc": 0.0,
+    "mean_window_fc": 0.0,
+    "log_effect": 0.0,
+    "bootstrap_indices_equal": true,
+    "rms_edge_standard_error": 1.0408340855860843e-17
+   },
+   "largest_abs_difference": 2.0816681711721685e-16,
+   "pass_": true,
+   "unresolved": {
+    "parcels": 1,
+    "trajectories_with_unresolved_target": 1,
+    "zero_variance": 0,
+    "fc_edges_unassessed_keys": {
+     "edges_with_an_unassessed_key": 0,
+     "largest_number_of_unassessed_keys": 0
+    }
+   },
+   "power_interaction_unassessed": true,
+   "unassessed_keys": 1,
+   "per_key_value_of_that_key_is_nan": true,
+   "other_keys_kept": 7,
+   "absolute_powers_kept": true,
+   "fc_edges_assessed": 81,
+   "own_power_follows": true
+  },
+  "reference_secondary_powers": {
+   "rate": {
+    "per_key": 0.0,
+    "mean": 0.0,
+    "ci95": 0.0,
+    "standard_error": 0.0,
+    "by_state_mean": 0.0,
+    "by_state_ci95": 0.0,
+    "trajectory_power": 0.0,
+    "log_effect": 0.0,
+    "unassessed_keys_equal": true,
+    "pass_": true
+   },
+   "drive": {
+    "per_key": 0.0,
+    "mean": 0.0,
+    "ci95": 0.0,
+    "standard_error": 0.0,
+    "by_state_mean": 0.0,
+    "by_state_ci95": 0.0,
+    "trajectory_power": 0.0,
+    "log_effect": 0.0,
+    "unassessed_keys_equal": true,
+    "pass_": true
+   },
+   "rate_interaction_unassessed": true,
+   "rate_unassessed_keys": 1,
+   "rate_other_keys_kept": 7,
+   "drive_interaction_assessed": true,
+   "primary_interaction_unchanged": true,
+   "primary_endpoints_unchanged": true,
+   "endpoints": [
+    "secondary_drive_negative_log_power_by_state",
+    "secondary_drive_positive_log_power_by_state",
+    "secondary_drive_power_interaction",
+    "secondary_drive_power_interaction_intermediate",
+    "secondary_rate_negative_log_power_by_state",
+    "secondary_rate_positive_log_power_by_state",
+    "secondary_rate_power_interaction",
+    "secondary_rate_power_interaction_intermediate"
+   ],
+   "drive_interaction": {
+    "mean": 0.15518895075725903,
+    "ci95": [
+     0.055094631137656336,
+     0.23127333230374233
+    ]
+   },
+   "masks": {
+    "primary": "reference normalization assessed and no window with the low-band flag of the reference-normalized BOLD",
+    "own": "own normalization assessed and no window with the low-band flag of the own-normalized BOLD",
+    "rate": "no window with the low-band flag of the filtered rate",
+    "drive": "no window with the low-band flag of the drive"
+   },
+   "pass_": true
+  },
+  "definitions": {
+   "covariance_average_minus_mean_window_fc_max": 0.022139651843298934,
+   "log_of_means_minus_mean_of_logs_max": 0.04208400733960125,
+   "fc_diagonal_is_one": true,
+   "pass_": true
+  },
+  "refusals": {
+   "seven_keys": {
+    "refused": true,
+    "reason": "All 8 complete keys are required; 7 supplied"
+   },
+   "nonfinite_covariance": {
+    "refused": true,
+    "reason": "Nonfinite covariance or negative power: an undefined value is never replaced"
+   },
+   "power_of_other_shape": {
+    "refused": true,
+    "reason": "Powers or resolution mask do not match the covariances"
+   },
+   "two_records_of_one_cell": {
+    "refused": true,
+    "reason": "More than one record for key 1405, state T0, arm native: attempts are not replicates"
+   },
+   "incomplete_design": {
+    "refused": true,
+    "reason": "Incomplete design: 1 of 72 cells have no admitted record, first [(1412, 'T2', 'neg050')]"
+   },
+   "arm_of_another_baseline": {
+    "refused": true,
+    "reason": "Record k1405T0pol050 is not referenced to the baseline of its state and key"
+   },
+   "shadow_chain_of_an_arm_differs": {
+    "refused": true,
+    "reason": "Shadow chain of k1405T0neg050 differs from its baseline"
+   },
+   "record_outside_the_declared_design": {
+    "refused": true,
+    "reason": "Records outside the declared design: 1, first [(9999, 'T0', 'native')]"
+   },
+   "record_of_an_undeclared_state": {
+    "refused": true,
+    "reason": "Records outside the declared design: 1, first [(1405, 'T9', 'native')]"
+   },
+   "tonic_increment_differs_from_the_configuration": {
+    "refused": true,
+    "reason": "Record k1405T1pol050 does not carry the tonic state, polarization and initial vector that the configuration declares for its cell"
+   },
+   "tonic_offset_differs_from_the_configuration": {
+    "refused": true,
+    "reason": "Record k1405T1pol050 does not carry the tonic state, polarization and initial vector that the configuration declares for its cell"
+   },
+   "polarization_differs_from_the_configuration": {
+    "refused": true,
+    "reason": "Record k1405T0pol050 does not carry the tonic state, polarization and initial vector that the configuration declares for its cell"
+   },
+   "initial_vector_differs_from_the_configuration": {
+    "refused": true,
+    "reason": "Record k1405T0native does not carry the tonic state, polarization and initial vector that the configuration declares for its cell"
+   },
+   "arm_on_the_means_of_another_record": {
+    "refused": true,
+    "reason": "Record k1405T0pol050 is referenced to another archive or to other means than the admitted baseline of its state and key"
+   },
+   "arm_on_another_archive": {
+    "refused": true,
+    "reason": "Record k1405T0neg050 is referenced to another archive or to other means than the admitted baseline of its state and key"
+   },
+   "complete_design_shape": [
+    8,
+    3,
+    3,
+    10,
+    82,
+    82
+   ],
+   "pass_": true
+  },
+  "records": {
+   "baseline": {
+    "id": "s3b_tdcslongWnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "admitted": true,
+    "state": "W",
+    "arm": "native",
+    "reference": null,
+    "lineage": {
+     "attempts": 1,
+     "attempt_head_steps": [
+      0
+     ],
+     "intervals": 26,
+     "numeric_sha256": "87b19afe2345377a8261f7f45efdbcb55f9728adcd7b17049d8ea999c9210e1a",
+     "quarantined": 0,
+     "repairs": []
+    },
+    "resolved_parcels": 82,
+    "deviations": {
+     "trajectory_covariance": 0.0,
+     "trajectory_fc": 2.220446049250313e-16,
+     "trajectory_power": 0.0,
+     "mean_window_fc": 2.220446049250313e-16,
+     "reference_fc": 0.0,
+     "reference_mean_window_fc": 0.0,
+     "reference_mean_power": 0.0,
+     "covariance_diagonal_against_window_power": 6.661338147750939e-16
+    },
+    "altered": {
+     "result_not_ok": {
+      "refused": true,
+      "reason": "Result is not an accepted record of s3b_tdcslongWnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms"
+     },
+     "failed_witness": {
+      "refused": true,
+      "reason": "A witness of the record is absent or failed"
+     },
+     "other_case": {
+      "refused": true,
+      "reason": "Archived case differs from the submitted case"
+     },
+     "continuation_truncated": {
+      "refused": true,
+      "reason": "Continuation record missing or differs from the result"
+     },
+     "continuation_stream_hash_changed": {
+      "refused": true,
+      "reason": "Continuation record missing or differs from the result"
+     },
+     "archive_byte_changed": {
+      "refused": true,
+      "reason": "Archive hash differs between file, result and sidecar"
+     },
+     "other_tonic_increment": {
+      "refused": true,
+      "reason": "Tonic increment differs from the declared state"
+     },
+     "attempts_miscounted": {
+      "refused": true,
+      "reason": "Attempt lineage differs between result and record"
+     },
+     "sidecar_worker_pin_zeroed": {
+      "refused": true,
+      "reason": "The record was produced by sources that differ from the files on disk in 1 pins, first ['manuscript/code/ping/r1_tdcslong.py']"
+     },
+     "genesis_of_other_worker_pins": {
+      "refused": true,
+      "reason": "The worker pins of the record's genesis differ from those of its archive"
+     },
+     "manifest_of_another_worker": {
+      "refused": true,
+      "reason": "The worker pins of the archive differ from those of the phase manifest"
+     }
+    },
+    "windows": 10,
+    "pass_": true
+   },
+   "arm": {
+    "id": "s3b_tdcslongWpol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "admitted": true,
+    "state": "W",
+    "arm": "pol050",
+    "reference": "s3b_tdcslongWnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "lineage": {
+     "attempts": 10,
+     "attempt_head_steps": [
+      0,
+      120000,
+      240000,
+      360000,
+      480000,
+      600000,
+      720000,
+      840000,
+      960000,
+      1040000
+     ],
+     "intervals": 26,
+     "numeric_sha256": "ffb71795d3e01b26ff58c72b5ed1a08129fc73c512d392047b2e7d0348cd1131",
+     "quarantined": 0,
+     "repairs": []
+    },
+    "resolved_parcels": 82,
+    "deviations": {
+     "trajectory_covariance": 0.0,
+     "trajectory_fc": 2.220446049250313e-16,
+     "trajectory_power": 0.0,
+     "mean_window_fc": 2.220446049250313e-16,
+     "reference_fc": 0.0,
+     "reference_mean_window_fc": 0.0,
+     "reference_mean_power": 0.0,
+     "covariance_diagonal_against_window_power": 5.551115123125783e-16
+    },
+    "altered": {
+     "result_not_ok": {
+      "refused": true,
+      "reason": "Result is not an accepted record of s3b_tdcslongWpol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms"
+     },
+     "failed_witness": {
+      "refused": true,
+      "reason": "A witness of the record is absent or failed"
+     },
+     "other_case": {
+      "refused": true,
+      "reason": "Archived case differs from the submitted case"
+     },
+     "continuation_truncated": {
+      "refused": true,
+      "reason": "Continuation record missing or differs from the result"
+     },
+     "continuation_stream_hash_changed": {
+      "refused": true,
+      "reason": "Continuation record missing or differs from the result"
+     },
+     "archive_byte_changed": {
+      "refused": true,
+      "reason": "Archive hash differs between file, result and sidecar"
+     },
+     "other_tonic_increment": {
+      "refused": true,
+      "reason": "Tonic increment differs from the declared state"
+     },
+     "attempts_miscounted": {
+      "refused": true,
+      "reason": "Attempt lineage differs between result and record"
+     },
+     "sidecar_worker_pin_zeroed": {
+      "refused": true,
+      "reason": "The record was produced by sources that differ from the files on disk in 1 pins, first ['manuscript/code/ping/r1_tdcslong.py']"
+     },
+     "genesis_of_other_worker_pins": {
+      "refused": true,
+      "reason": "The worker pins of the record's genesis differ from those of its archive"
+     },
+     "manifest_of_another_worker": {
+      "refused": true,
+      "reason": "The worker pins of the archive differ from those of the phase manifest"
+     }
+    },
+    "windows": 10,
+    "pass_": true
+   },
+   "pass_": true
+  },
+  "phases": {
+   "admitted": {
+    "records": 6,
+    "keys": [
+     1401,
+     1402
+    ],
+    "states": [
+     "F"
+    ],
+    "arms": [
+     "native",
+     "pol050",
+     "neg050"
+    ],
+    "releases": [
+     "fixture",
+     "fixture"
+    ],
+    "attempts": [
+     1,
+     1
+    ],
+    "manifests_bound": true,
+    "negative_log_power_by_key": [
+     0.1826395783780015,
+     0.07873727623521987
+    ],
+    "state_interaction_is_zero": true,
+    "secondary_endpoints": [
+     "secondary_drive_negative_log_power_by_state",
+     "secondary_drive_positive_log_power_by_state",
+     "secondary_drive_power_interaction",
+     "secondary_drive_power_interaction_intermediate",
+     "secondary_rate_negative_log_power_by_state",
+     "secondary_rate_positive_log_power_by_state",
+     "secondary_rate_power_interaction",
+     "secondary_rate_power_interaction_intermediate"
+    ],
+    "rate_effect_by_key": [
+     0.4362715222623308,
+     -0.12493251495211233
+    ],
+    "drive_effect_by_key": [
+     0.6375739287266713,
+     0.19616744043649792
+    ],
+    "trajectories_with_an_unresolved_parcel": 0,
+    "report_written": true,
+    "ok": true
+   },
+   "altered": {
+    "manifest_of_another_configuration": {
+     "refused": true,
+     "reason": "ValueError: Phase base: the manifest was planned under another configuration",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "manifest_absent": {
+     "refused": true,
+     "reason": "ValueError: Phase arm: manifest absent or unreadable: /var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_tdcslong_ph_tp1l7y94/alt_manifest_absent/arm/manifest.json (FileNotFoundError)",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "manifest_of_another_kind": {
+     "refused": true,
+     "reason": "ValueError: Phase base: the manifest belongs to another kind, block or phase",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "report_script_not_the_pinned_one": {
+     "refused": true,
+     "reason": "ValueError: Phase base: the report script is not the one that the manifest pins",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "manifest_without_worker_binding": {
+     "refused": true,
+     "reason": "ValueError: Phase arm: the manifest does not bind its worker",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "queue_file_changed_after_the_manifest": {
+     "refused": true,
+     "reason": "ValueError: Phase base: the queue file differs from the manifest",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "baseline_case_not_the_declared_one": {
+     "refused": true,
+     "reason": "ValueError: Phase base: case s3b_tdcslongFnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms is not the baseline case that the configuration declares by hash",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "baseline_with_another_tonic_increment": {
+     "refused": true,
+     "reason": "ValueError: Phase base: case s3b_tdcslongFnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms does not carry the key, tonic state and initial vector that the configuration declares",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "arm_with_another_polarization": {
+     "refused": true,
+     "reason": "ValueError: Phase arm: case s3b_tdcslongFpol050_a1_b-1.5_ell0.45_ic1401_dt0.25ms does not carry the declared arm and polarization",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "arm_differing_from_its_baseline_outside_the_arm": {
+     "refused": true,
+     "reason": "ValueError: Phase arm: case s3b_tdcslongFpol050_a1_b-1.5_ell0.45_ic1401_dt0.25ms differs from the baseline of its state and key outside the arm",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "queue_with_an_undeclared_case": {
+     "refused": true,
+     "reason": "ValueError: Phase base: the queue does not hold exactly the cases that the configuration declares, in its order",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "queue_without_a_declared_case": {
+     "refused": true,
+     "reason": "ValueError: Phase arm: the queue does not hold exactly the cases that the configuration declares, in its order",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "submitted_case_of_another_release": {
+     "refused": true,
+     "reason": "ValueError: Phase base: the submitted case of s3b_tdcslongFnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms is not its queue case under release 'fixture'",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "ledger_block_not_closed": {
+     "refused": true,
+     "reason": "ValueError: Phase arm: a block of the ledger is not closed",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "ledger_of_two_releases": {
+     "refused": true,
+     "reason": "ValueError: Phase base: the ledger holds blocks of more than one release",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "last_block_stopped": {
+     "refused": true,
+     "reason": "ValueError: Phase arm: the last block was stopped",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "block_opened_under_other_pins": {
+     "refused": true,
+     "reason": "ValueError: Phase base: a block was opened under another manifest, queue, pin set or source set",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "record_not_accepted_in_the_ledger": {
+     "refused": true,
+     "reason": "ValueError: Phase arm: records not accepted in the ledger: ['s3b_tdcslongFpol050_a1_b-1.5_ell0.45_ic1401_dt0.25ms']",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "ledger_row_of_another_archive": {
+     "refused": true,
+     "reason": "ValueError: Ledger row does not accept this archive",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "ledger_row_with_exit_code": {
+     "refused": true,
+     "reason": "ValueError: Ledger row carries a nonzero exit code, a breach or problems",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "ledger_row_of_another_continuation": {
+     "refused": true,
+     "reason": "ValueError: Ledger row and result differ in the continuation record",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "sidecar_worker_pin_zeroed": {
+     "refused": true,
+     "reason": "ValueError: The worker pins of the archive differ from those of the phase manifest",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "result_not_ok": {
+     "refused": true,
+     "reason": "ValueError: Result is not an accepted record of s3b_tdcslongFpol050_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "configuration_of_another_hash": {
+     "refused": true,
+     "reason": "ValueError: Phase base: the manifest was planned under another configuration",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "ok": true
+   },
+   "attempt_binding": {
+    "job_done_after_the_close_of_its_attempt": {
+     "refused": true,
+     "reason": "ValueError: Phase base: the job_done row of s3b_tdcslongFnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms lies outside every attempt of the ledger",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "job_done_naming_another_attempt": {
+     "refused": true,
+     "reason": "ValueError: Phase arm: the job_done row of s3b_tdcslongFpol050_a1_b-1.5_ell0.45_ic1401_dt0.25ms names attempt 99 inside attempt 1",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "job_start_naming_another_attempt": {
+     "refused": true,
+     "reason": "ValueError: Phase base: the job_start row of s3b_tdcslongFnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms names attempt 99 inside attempt 1; the job_done row of s3b_tdcslongFnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms has no job_start row of ",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "job_start_after_the_close_of_its_attempt": {
+     "refused": true,
+     "reason": "ValueError: Phase arm: the job_done row of s3b_tdcslongFpol050_a1_b-1.5_ell0.45_ic1401_dt0.25ms has no job_start row of attempt 1 before it; the job_start row of s3b_tdcslongFpol050_a1_b-1.5_ell0.45_ic1401_dt0.25ms lies outside ev",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "job_done_without_its_job_start": {
+     "refused": true,
+     "reason": "ValueError: Phase arm: the job_done row of s3b_tdcslongFpol050_a1_b-1.5_ell0.45_ic1401_dt0.25ms has no job_start row of attempt 1 before it",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "job_start_of_another_case": {
+     "refused": true,
+     "reason": "ValueError: Phase base: the job_start row of s3b_tdcslongFnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms in attempt 1 does not carry the hash of its submitted case",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "ok": true
+   },
+   "resumed": {
+    "admitted": {
+     "error": null,
+     "records": 6,
+     "attempts_of_the_arm_phase": 2,
+     "report_written": true,
+     "ok": true
+    },
+    "records_bound_to_their_attempt": {
+     "accepted_in_attempt": {
+      "s3b_tdcslongFpol050_a1_b-1.5_ell0.45_ic1401_dt0.25ms": 1,
+      "s3b_tdcslongFneg050_a1_b-1.5_ell0.45_ic1401_dt0.25ms": 1,
+      "s3b_tdcslongFpol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms": 2,
+      "s3b_tdcslongFneg050_a1_b-1.5_ell0.45_ic1402_dt0.25ms": 2
+     },
+     "expected": {
+      "s3b_tdcslongFpol050_a1_b-1.5_ell0.45_ic1401_dt0.25ms": 1,
+      "s3b_tdcslongFneg050_a1_b-1.5_ell0.45_ic1401_dt0.25ms": 1,
+      "s3b_tdcslongFpol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms": 2,
+      "s3b_tdcslongFneg050_a1_b-1.5_ell0.45_ic1402_dt0.25ms": 2
+     },
+     "ok": true
+    },
+    "altered": {
+     "completion_of_the_first_attempt_moved_into_the_second": {
+      "refused": true,
+      "reason": "ValueError: Phase arm: the job_done row of s3b_tdcslongFpol050_a1_b-1.5_ell0.45_ic1401_dt0.25ms names attempt 1 inside attempt 2",
+      "reason_as_expected": true,
+      "ok": true
+     },
+     "completion_inside_the_first_attempt_naming_the_second": {
+      "refused": true,
+      "reason": "ValueError: Phase arm: the job_done row of s3b_tdcslongFpol050_a1_b-1.5_ell0.45_ic1401_dt0.25ms names attempt 2 inside attempt 1",
+      "reason_as_expected": true,
+      "ok": true
+     },
+     "completion_of_the_second_attempt_without_its_start": {
+      "refused": true,
+      "reason": "ValueError: Phase arm: the job_done row of s3b_tdcslongFpol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms has no job_start row of attempt 2 before it",
+      "reason_as_expected": true,
+      "ok": true
+     },
+     "completion_between_the_two_attempts": {
+      "refused": true,
+      "reason": "ValueError: Phase arm: the job_done row of s3b_tdcslongFneg050_a1_b-1.5_ell0.45_ic1401_dt0.25ms lies outside every attempt of the ledger",
+      "reason_as_expected": true,
+      "ok": true
+     },
+     "ok": true
+    },
+    "ok": true
+   },
+   "pass_": true,
+   "configuration": "witness configuration of two keys, one state and three arms; no confirmation record"
+  },
+  "attempt_lineage": {
+   "valid_histories_admitted": {
+    "one attempt": {
+     "admitted": true,
+     "reason": "",
+     "attempts": 1,
+     "ok": true
+    },
+    "a stopped attempt, then a resume that accepts the other records": {
+     "admitted": true,
+     "reason": "",
+     "attempts": 2,
+     "ok": true
+    },
+    "three attempts, one record failed twice, once in a row that the coordinator wrote without attempt number": {
+     "admitted": true,
+     "reason": "",
+     "attempts": 3,
+     "ok": true
+    },
+    "a record started in a stopped attempt without a completion row, started again and accepted in the next": {
+     "admitted": true,
+     "reason": "",
+     "attempts": 2,
+     "ok": true
+    },
+    "ok": true
+   },
+   "records_bound_to_their_attempt": {
+    "one attempt": {
+     "accepted_in_attempt": {
+      "rec_a": 1,
+      "rec_b": 1,
+      "rec_c": 1
+     },
+     "expected": {
+      "rec_a": 1,
+      "rec_b": 1,
+      "rec_c": 1
+     },
+     "ok": true
+    },
+    "a stopped attempt, then a resume that accepts the other records": {
+     "accepted_in_attempt": {
+      "rec_a": 1,
+      "rec_b": 2,
+      "rec_c": 2
+     },
+     "expected": {
+      "rec_a": 1,
+      "rec_b": 2,
+      "rec_c": 2
+     },
+     "ok": true
+    },
+    "three attempts, one record failed twice, once in a row that the coordinator wrote without attempt number": {
+     "accepted_in_attempt": {
+      "rec_a": 1,
+      "rec_b": 3,
+      "rec_c": 3
+     },
+     "expected": {
+      "rec_a": 1,
+      "rec_b": 3,
+      "rec_c": 3
+     },
+     "ok": true
+    },
+    "a record started in a stopped attempt without a completion row, started again and accepted in the next": {
+     "accepted_in_attempt": {
+      "rec_a": 1,
+      "rec_b": 2,
+      "rec_c": 2
+     },
+     "expected": {
+      "rec_a": 1,
+      "rec_b": 2,
+      "rec_c": 2
+     },
+     "ok": true
+    },
+    "ok": true
+   },
+   "refused": {
+    "completion after the close of its attempt": {
+     "refused": true,
+     "reason": "Phase base: the job_done row of rec_c lies outside every attempt of the ledger",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "completion before the first attempt opens": {
+     "refused": true,
+     "reason": "Phase base: the job_done row of rec_a lies outside every attempt of the ledger",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "completion between two attempts": {
+     "refused": true,
+     "reason": "Phase base: the job_done row of rec_a lies outside every attempt of the ledger",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "completion of the first attempt moved into the second": {
+     "refused": true,
+     "reason": "Phase base: the job_done row of rec_a names attempt 1 inside attempt 2",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "completion that names attempt 99": {
+     "refused": true,
+     "reason": "Phase base: the job_done row of rec_a names attempt 99 inside attempt 1",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "completion inside the first attempt that names the second": {
+     "refused": true,
+     "reason": "Phase base: the job_done row of rec_a names attempt 2 inside attempt 1",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "completion whose attempt number is a truth value": {
+     "refused": true,
+     "reason": "Phase base: the job_done row of rec_a names attempt True inside attempt 1",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "start that names attempt 99": {
+     "refused": true,
+     "reason": "Phase base: the job_start row of rec_a names attempt 99 inside attempt 1; the job_done row of rec_a has no job_start row of attempt 1 before it",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "start inside the second attempt that names the first": {
+     "refused": true,
+     "reason": "Phase base: the job_start row of rec_c names attempt 1 inside attempt 2; the job_done row of rec_c has no job_start row of attempt 2 before it",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "start after the close of its attempt": {
+     "refused": true,
+     "reason": "Phase base: the job_done row of rec_c has no job_start row of attempt 1 before it; the job_start row of rec_c lies outside every attempt of the ledger",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "completion without a start": {
+     "refused": true,
+     "reason": "Phase base: the job_done row of rec_b has no job_start row of attempt 1 before it",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "completion whose only start lies in the earlier attempt": {
+     "refused": true,
+     "reason": "Phase base: the job_done row of rec_b has no job_start row of attempt 2 before it",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "completion before its start": {
+     "refused": true,
+     "reason": "Phase base: the job_done row of rec_c has no job_start row of attempt 1 before it",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "start with the hash of another case": {
+     "refused": true,
+     "reason": "Phase base: the job_start row of rec_a in attempt 1 does not carry the hash of its submitted case",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "start without a case hash": {
+     "refused": true,
+     "reason": "Phase base: the job_start row of rec_a in attempt 1 does not carry the hash of its submitted case",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "record started twice in one attempt": {
+     "refused": true,
+     "reason": "Phase base: rec_a is started twice in attempt 1",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "record started again after its acceptance": {
+     "refused": true,
+     "reason": "Phase base: rec_a is started in attempt 2 after its acceptance",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "start of a record outside the queue": {
+     "refused": true,
+     "reason": "Phase base: the job_start row of rec_x belongs to no record of the queue",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "failure row that names another attempt": {
+     "refused": true,
+     "reason": "Phase base: the job_failed row of rec_b names attempt 2 inside attempt 1",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "skip row after the close of its attempt": {
+     "refused": true,
+     "reason": "Phase base: the job_skipped row of rec_c lies outside every attempt of the ledger",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "completion after a failure of the same record in one attempt": {
+     "refused": true,
+     "reason": "Phase base: the job_done row of rec_b follows a job_failed row of rec_b in attempt 1",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "failure row after the acceptance of the same record": {
+     "refused": true,
+     "reason": "Phase base: the job_failed row of rec_a follows its acceptance",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "skip row of an accepted record in a later attempt": {
+     "refused": true,
+     "reason": "Phase base: the job_skipped row of rec_a follows its acceptance",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "completion repeated in a later attempt": {
+     "refused": true,
+     "reason": "Phase base: the job_done row of rec_a is repeated or belongs to no record of the queue",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "completion of a record outside the queue": {
+     "refused": true,
+     "reason": "Phase base: the job_done row of rec_x is repeated or belongs to no record of the queue",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "second attempt opened before the first is closed": {
+     "refused": true,
+     "reason": "Phase base: a block of the ledger is not closed",
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "ok": true
+   },
+   "scope": "admit_phase on stand-in phase folders with admit_record replaced by a stand-in that accepts; no record, no trajectory",
+   "pass_": true
+  }
+ },
+ "wall_s": 4.78618311882019,
+ "pass_all": true,
+ "process_peak_rss_gb": 1.021100032
+}

@@ -1,0 +1,75 @@
+{
+ "rows": [
+  {
+   "kind": "block_open",
+   "block": "fit_slcal_continuation",
+   "release": "b411f58",
+   "original_release": "c8cf0b4",
+   "t0": 1792695315.0192199,
+   "t_end": 1792701037.5453093,
+   "pins": {
+    "calibration": "ed9d434ad807e3af3c5411165045a099e0d7df014010d879049887a86e5ee1e8",
+    "queue": "e87e82f8d2d56d170a12467b6b17976c4bb8974b10769744d71f8ef5be06be5a",
+    "lam_plus": "5dc2fda6ca5637b9dfe97e056ac736b642820a0504e123be1272a819c5809876",
+    "lam_minus": "49ba6a36516741a62fc6b89450ecb6b18b9078d467defda13518ff559026a058"
+   },
+   "driver_sha256": "bb885bfcadbd67446249da6589302a7dfbae286cd6a08d5268f609013f2234ed",
+   "rss_ceiling_gb": 40.0,
+   "time": 1792695315.01933
+  },
+  {
+   "kind": "job_start",
+   "job": "slcal_plus_ic1402",
+   "t0": 1792695315.01981,
+   "free_gb": 102.771040256,
+   "resumed": true,
+   "time": 1792695315.019815
+  },
+  {
+   "kind": "job_failed",
+   "job": "slcal_plus_ic1402",
+   "wall_s": 351.2188491821289,
+   "exit_code": -15,
+   "rss_monitor_max_gb": 44.8442368,
+   "error": "rss 44.8 GB above the ceiling",
+   "acceptance": null,
+   "source_validation": null,
+   "io_reference": null,
+   "scratch_kept": null,
+   "time": 1792695666.238681
+  },
+  {
+   "kind": "submissions_stopped",
+   "reason": "stopped after slcal_plus_ic1402",
+   "time": 1792695666.239933
+  },
+  {
+   "kind": "job_skipped",
+   "job": "slcal_plus_ic1401",
+   "reason": "stopped after slcal_plus_ic1402",
+   "time": 1792695666.240792
+  },
+  {
+   "kind": "job_skipped",
+   "job": "slcal_minus_seed4101",
+   "reason": "stopped after slcal_plus_ic1402",
+   "time": 1792695666.2414742
+  },
+  {
+   "kind": "job_skipped",
+   "job": "slcal_minus_seed4102",
+   "reason": "stopped after slcal_plus_ic1402",
+   "time": 1792695666.24196
+  },
+  {
+   "kind": "block_done",
+   "block": "fit_slcal_continuation",
+   "release": "b411f58",
+   "t1": 1792695666.242215,
+   "wall_s": 351.2229950428009,
+   "stopped": "stopped after slcal_plus_ic1402",
+   "deadline_met": true,
+   "time": 1792695666.242219
+  }
+ ]
+}

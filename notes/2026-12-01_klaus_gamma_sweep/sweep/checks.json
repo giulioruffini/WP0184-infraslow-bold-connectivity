@@ -1,0 +1,4467 @@
+{
+ "created": "2026-12-01 12:53:02 CET",
+ "spec": "d586ec4",
+ "spec_notes": [
+  "notes/2026-12-01_kaiti_gamma_sweep/SPEC.md",
+  "notes/2026-11-28_kaiti_tdcs_state/REPLAY_PROTOCOL.md",
+  "notes/2026-11-28_kaiti_tdcsdeep_review/production_release.md"
+ ],
+ "phase": "sweep",
+ "checks": {
+  "frozen_sources": {
+   "frozen": {
+    "manuscript/code/ping/r1_tdcs.py": "89b53322263f29fd329474bda9824aec318a22c06568f9a00f16e272d4181c3b",
+    "manuscript/code/ping/r1_tdcsdose.py": "15759e4f763347b368ebae69c429ffaa7f615189f93f5f4064dfac13f0fcc593",
+    "manuscript/code/ping/r1_tdcsdose_run.py": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff",
+    "manuscript/code/ping/r1_tdcsdose_report.py": "0ad6efe834a101885caa246a34a74116a194ce15ad1364051b4a00b2ed96c9c1",
+    "manuscript/code/ping/r1_tdcs_report.py": "7c5efece4a5b44bf1e604210242c18e43d220f50dc9c37f16726bbfb725ea51a",
+    "manuscript/code/ping/r1_tdcsext.py": "5610db5a2893de1598927af748eb31468e58305aad21a22a2669ee4ba57a7b16",
+    "manuscript/code/ping/r1_tdcsext_run.py": "2e6fdf933a806ce8c541a876ecab68820ee8af9ce340234170d115f28bf252e5",
+    "manuscript/code/ping/r1_tdcsext_report.py": "635fe24e36968b9923a580406b4c9164fef0d7b5b2c841fa5c31ab48e9c14330",
+    "manuscript/code/ping/r1_tdcsbrk.py": "0da9a4cd44efe526598f3de8454d33eb93dc66ad155acad214047122f92fcb77",
+    "manuscript/code/ping/r1_tdcsbrk_run.py": "17321efbe7d11942958677368564a61ec9858ebcaf15764dede0b3af6da40456",
+    "manuscript/code/ping/r1_tdcsbrk_report.py": "c6cf569eb70b65ec0ad3f1b9c5754ba73dd8efecc5f203aa4a55a4f8c7191cb0",
+    "manuscript/code/ping/r1_tdcsdeep.py": "4504818f23a9ca427dae732bc7a32d443cc540b09235897b41dd8fbc7b0a00e4",
+    "manuscript/code/ping/r1_tdcsdeep_run.py": "6f7198b3a96541cd009d4a585ba141e6c9745931a18f04622bebf308eafe420a",
+    "manuscript/code/ping/r1_tdcsdeep_report.py": "c321532dda29fbb96b5bf2628ae73f02147afeec68e80bbee2182a1755452f87",
+    "manuscript/code/ping/r1_tdcsup.py": "b8e694632f6a661c57cfe08b6be8bda82ee18cb3b62cf21ecfd2eda47974a4dd",
+    "manuscript/code/ping/r1_tdcsup_run.py": "79b3ccc06f3a300fe93969b5c9d87541c2b4edfdf296a8bf2197b287801adaa6",
+    "manuscript/code/ping/r1_tdcsup_report.py": "1fa94cc15bb519756994dffb54b688d69474c54099cd6b6c3c915ce2f9c14442"
+   },
+   "expected": {
+    "manuscript/code/ping/r1_tdcs.py": "89b53322263f29fd329474bda9824aec318a22c06568f9a00f16e272d4181c3b",
+    "manuscript/code/ping/r1_tdcsdose.py": "15759e4f763347b368ebae69c429ffaa7f615189f93f5f4064dfac13f0fcc593",
+    "manuscript/code/ping/r1_tdcsdose_run.py": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff",
+    "manuscript/code/ping/r1_tdcsdose_report.py": "0ad6efe834a101885caa246a34a74116a194ce15ad1364051b4a00b2ed96c9c1",
+    "manuscript/code/ping/r1_tdcs_report.py": "7c5efece4a5b44bf1e604210242c18e43d220f50dc9c37f16726bbfb725ea51a",
+    "manuscript/code/ping/r1_tdcsext.py": "5610db5a2893de1598927af748eb31468e58305aad21a22a2669ee4ba57a7b16",
+    "manuscript/code/ping/r1_tdcsext_run.py": "2e6fdf933a806ce8c541a876ecab68820ee8af9ce340234170d115f28bf252e5",
+    "manuscript/code/ping/r1_tdcsext_report.py": "635fe24e36968b9923a580406b4c9164fef0d7b5b2c841fa5c31ab48e9c14330",
+    "manuscript/code/ping/r1_tdcsbrk.py": "0da9a4cd44efe526598f3de8454d33eb93dc66ad155acad214047122f92fcb77",
+    "manuscript/code/ping/r1_tdcsbrk_run.py": "17321efbe7d11942958677368564a61ec9858ebcaf15764dede0b3af6da40456",
+    "manuscript/code/ping/r1_tdcsbrk_report.py": "c6cf569eb70b65ec0ad3f1b9c5754ba73dd8efecc5f203aa4a55a4f8c7191cb0",
+    "manuscript/code/ping/r1_tdcsdeep.py": "4504818f23a9ca427dae732bc7a32d443cc540b09235897b41dd8fbc7b0a00e4",
+    "manuscript/code/ping/r1_tdcsdeep_run.py": "6f7198b3a96541cd009d4a585ba141e6c9745931a18f04622bebf308eafe420a",
+    "manuscript/code/ping/r1_tdcsdeep_report.py": "c321532dda29fbb96b5bf2628ae73f02147afeec68e80bbee2182a1755452f87",
+    "manuscript/code/ping/r1_tdcsup.py": "b8e694632f6a661c57cfe08b6be8bda82ee18cb3b62cf21ecfd2eda47974a4dd",
+    "manuscript/code/ping/r1_tdcsup_run.py": "79b3ccc06f3a300fe93969b5c9d87541c2b4edfdf296a8bf2197b287801adaa6",
+    "manuscript/code/ping/r1_tdcsup_report.py": "1fa94cc15bb519756994dffb54b688d69474c54099cd6b6c3c915ce2f9c14442"
+   },
+   "pins_bc0c9ba": 115,
+   "changed_vs_bc0c9ba": [],
+   "pins_3b3cfe4": 116,
+   "changed_vs_3b3cfe4": [],
+   "added_pins": [
+    "manuscript/code/ping/r1_tdcssweep.py",
+    "notes/2026-11-28_klaus_tdcs_state/local_cycles.json"
+   ],
+   "earlier_arms_unchanged": true,
+   "arms": [
+    "native",
+    "neg010",
+    "neg025",
+    "neg050",
+    "pol005",
+    "pol010",
+    "pol025",
+    "pol050",
+    "pol100",
+    "thp"
+   ],
+   "target": 25,
+   "target_label": "L_rostralmiddlefrontal",
+   "other_drivers_absent": true,
+   "kernel_functions_are_the_frozen_ones": true,
+   "block_names": {
+    "BLOCK": "tdcssweep",
+    "PREFIX": "tdcssweepV",
+    "OUT": "notes/2026-12-01_klaus_gamma_sweep/sweep",
+    "SCRATCH": "fit_tdcssweep",
+    "FIX_DIR": "fixture_tdcssweep",
+    "FIX_SCRATCH": "fit_tdcssweep_fixture",
+    "FORCED_SCRATCH": "fit_tdcssweep_forced"
+   },
+   "pass_": true
+  },
+  "kernel_identity_reused": {
+   "file": "notes/2026-11-27_klaus_tdcsdose/checks.json",
+   "sha256": "2940c267d6377646e32d086add44283932c03372065ad0073052613f27b3270e",
+   "release": "3b3cfe4",
+   "its_pins_equal_current_frozen_worker_pins": true,
+   "native_bitwise_accepted_kernels": true,
+   "pass_": true
+  },
+  "export_adapter_unchanged": {
+   "source": "manuscript/code/ping/r1_tdcsbrk.py",
+   "sha256": "0da9a4cd44efe526598f3de8454d33eb93dc66ad155acad214047122f92fcb77",
+   "functions": {
+    "export_paths": true,
+    "recompute_compact": true,
+    "export_problems": true,
+    "write_export": true,
+    "install_capture": true
+   },
+   "pass_": true
+  },
+  "tonic_levels": {
+   "a3": 100.0,
+   "A3": 3.25,
+   "J3": 1.0,
+   "nodes_constants": [
+    100.0,
+    3.25,
+    1.0
+   ],
+   "gain_per_mv": 30.76923076923077,
+   "gain_repr": "30.76923076923077",
+   "gain_equals_400_over_13": true,
+   "reference": {
+    "file": "notes/2026-11-28_klaus_tdcs_state/local_cycles.json",
+    "sha256": "3f75a4da2bdf6b2eec22e9b4e0f46696d1f7e6a2c72709279ef83d97196853d9",
+    "pinned_sha256": "3f75a4da2bdf6b2eec22e9b4e0f46696d1f7e6a2c72709279ef83d97196853d9",
+    "keys": {
+     "I_H_lower_per_s": "hopf_inputs_per_s[0]",
+     "I_H_upper_per_s": "hopf_inputs_per_s[1]",
+     "C_ref_per_s": "native_target.mean_incoming_per_s",
+     "p_native_per_s": "native_target.tonic_input_per_s"
+    },
+    "gain_per_mv_in_file": 30.769230769230766,
+    "gain_in_file_repr": "30.769230769230766",
+    "gain_difference": -3.552713678800501e-15,
+    "note": "the gain stored in the file differs from a3 / (A3 J3) in the last place; the worker uses the kernel constants, as the specification states"
+   },
+   "p_native_per_s": 364.5889893412162,
+   "p_target_native": 364.5889893412162,
+   "native_input_equals_reference": true,
+   "I_H_lower_per_s": 354.27527336615657,
+   "I_H_upper_per_s": 3605.8904706387198,
+   "C_ref_per_s": -4.1228628863382255,
+   "upper_reference_mv": 105.67749391135831,
+   "port_gain": 325.0,
+   "levels": {
+    "m05": {
+     "v_mv": -5.0,
+     "production": true,
+     "dp_per_s": -153.84615384615384,
+     "dp_repr": "-153.84615384615384",
+     "p_target_per_s": 210.74283549506234,
+     "p_target_repr": "210.74283549506234",
+     "nominal_d_mv": -4.798797274616555,
+     "native_plus_increment_is_p_target": true,
+     "others_bitwise_native": true,
+     "vector_bitwise_native": false,
+     "port_term": -50000.0,
+     "translation_term": -50000.0,
+     "port_minus_translation_rel": 0.0,
+     "increment_with_v_multiplied_first": -153.84615384615384,
+     "increment_orders_bitwise_equal": true,
+     "with_the_gain_of_the_file": {
+      "dp_repr": "-153.84615384615384",
+      "p_target_repr": "210.74283549506234",
+      "p_target_bitwise_equal": true
+     },
+     "brief": {
+      "dp": "-153.84615384615384",
+      "p_target": "210.74283549506234",
+      "nominal_d_mv": -4.799,
+      "dp_bitwise": true,
+      "p_target_bitwise": true,
+      "p_target_minus_brief": 0.0,
+      "brief_equals_the_gain_of_the_file": true,
+      "nominal_d_agrees": true
+     },
+     "ok": true
+    },
+    "m02": {
+     "v_mv": -2.0,
+     "production": true,
+     "dp_per_s": -61.53846153846154,
+     "dp_repr": "-61.53846153846154",
+     "p_target_per_s": 303.05052780275463,
+     "p_target_repr": "303.05052780275463",
+     "nominal_d_mv": -1.7987972746165553,
+     "native_plus_increment_is_p_target": true,
+     "others_bitwise_native": true,
+     "vector_bitwise_native": false,
+     "port_term": -20000.0,
+     "translation_term": -20000.0,
+     "port_minus_translation_rel": 0.0,
+     "increment_with_v_multiplied_first": -61.53846153846154,
+     "increment_orders_bitwise_equal": true,
+     "with_the_gain_of_the_file": {
+      "dp_repr": "-61.53846153846153",
+      "p_target_repr": "303.05052780275463",
+      "p_target_bitwise_equal": true
+     },
+     "brief": {
+      "dp": "-61.53846153846153",
+      "p_target": "303.05052780275463",
+      "nominal_d_mv": -1.799,
+      "dp_bitwise": false,
+      "p_target_bitwise": true,
+      "p_target_minus_brief": 0.0,
+      "brief_equals_the_gain_of_the_file": true,
+      "nominal_d_agrees": true
+     },
+     "ok": true
+    },
+    "p00": {
+     "v_mv": 0.0,
+     "production": false,
+     "dp_per_s": 0.0,
+     "dp_repr": "0.0",
+     "p_target_per_s": 364.5889893412162,
+     "p_target_repr": "364.5889893412162",
+     "nominal_d_mv": 0.20120272538344494,
+     "native_plus_increment_is_p_target": true,
+     "others_bitwise_native": true,
+     "vector_bitwise_native": true,
+     "port_term": 0.0,
+     "translation_term": 0.0,
+     "port_minus_translation_rel": 0.0,
+     "increment_with_v_multiplied_first": 0.0,
+     "increment_orders_bitwise_equal": true,
+     "with_the_gain_of_the_file": {
+      "dp_repr": "0.0",
+      "p_target_repr": "364.5889893412162",
+      "p_target_bitwise_equal": true
+     },
+     "brief": null,
+     "ok": true
+    },
+    "p05": {
+     "v_mv": 5.0,
+     "production": true,
+     "dp_per_s": 153.84615384615384,
+     "dp_repr": "153.84615384615384",
+     "p_target_per_s": 518.43514318737,
+     "p_target_repr": "518.43514318737",
+     "nominal_d_mv": 5.201202725383445,
+     "native_plus_increment_is_p_target": true,
+     "others_bitwise_native": true,
+     "vector_bitwise_native": false,
+     "port_term": 50000.0,
+     "translation_term": 50000.0,
+     "port_minus_translation_rel": 0.0,
+     "increment_with_v_multiplied_first": 153.84615384615384,
+     "increment_orders_bitwise_equal": true,
+     "with_the_gain_of_the_file": {
+      "dp_repr": "153.84615384615384",
+      "p_target_repr": "518.43514318737",
+      "p_target_bitwise_equal": true
+     },
+     "brief": {
+      "dp": "153.84615384615384",
+      "p_target": "518.43514318737",
+      "nominal_d_mv": 5.201,
+      "dp_bitwise": true,
+      "p_target_bitwise": true,
+      "p_target_minus_brief": 0.0,
+      "brief_equals_the_gain_of_the_file": true,
+      "nominal_d_agrees": true
+     },
+     "ok": true
+    },
+    "p10": {
+     "v_mv": 10.0,
+     "production": true,
+     "dp_per_s": 307.6923076923077,
+     "dp_repr": "307.6923076923077",
+     "p_target_per_s": 672.2812970335239,
+     "p_target_repr": "672.2812970335239",
+     "nominal_d_mv": 10.201202725383444,
+     "native_plus_increment_is_p_target": true,
+     "others_bitwise_native": true,
+     "vector_bitwise_native": false,
+     "port_term": 100000.0,
+     "translation_term": 100000.0,
+     "port_minus_translation_rel": 0.0,
+     "increment_with_v_multiplied_first": 307.6923076923077,
+     "increment_orders_bitwise_equal": true,
+     "with_the_gain_of_the_file": {
+      "dp_repr": "307.6923076923077",
+      "p_target_repr": "672.2812970335239",
+      "p_target_bitwise_equal": true
+     },
+     "brief": {
+      "dp": "307.6923076923077",
+      "p_target": "672.2812970335239",
+      "nominal_d_mv": 10.201,
+      "dp_bitwise": true,
+      "p_target_bitwise": true,
+      "p_target_minus_brief": 0.0,
+      "brief_equals_the_gain_of_the_file": true,
+      "nominal_d_agrees": true
+     },
+     "ok": true
+    },
+    "p20": {
+     "v_mv": 20.0,
+     "production": true,
+     "dp_per_s": 615.3846153846154,
+     "dp_repr": "615.3846153846154",
+     "p_target_per_s": 979.9736047258316,
+     "p_target_repr": "979.9736047258316",
+     "nominal_d_mv": 20.201202725383443,
+     "native_plus_increment_is_p_target": true,
+     "others_bitwise_native": true,
+     "vector_bitwise_native": false,
+     "port_term": 200000.0,
+     "translation_term": 200000.0,
+     "port_minus_translation_rel": 0.0,
+     "increment_with_v_multiplied_first": 615.3846153846154,
+     "increment_orders_bitwise_equal": true,
+     "with_the_gain_of_the_file": {
+      "dp_repr": "615.3846153846154",
+      "p_target_repr": "979.9736047258316",
+      "p_target_bitwise_equal": true
+     },
+     "brief": {
+      "dp": "615.3846153846154",
+      "p_target": "979.9736047258316",
+      "nominal_d_mv": 20.201,
+      "dp_bitwise": true,
+      "p_target_bitwise": true,
+      "p_target_minus_brief": 0.0,
+      "brief_equals_the_gain_of_the_file": true,
+      "nominal_d_agrees": true
+     },
+     "ok": true
+    },
+    "p35": {
+     "v_mv": 35.0,
+     "production": true,
+     "dp_per_s": 1076.923076923077,
+     "dp_repr": "1076.923076923077",
+     "p_target_per_s": 1441.512066264293,
+     "p_target_repr": "1441.512066264293",
+     "nominal_d_mv": 35.20120272538344,
+     "native_plus_increment_is_p_target": true,
+     "others_bitwise_native": true,
+     "vector_bitwise_native": false,
+     "port_term": 350000.0,
+     "translation_term": 350000.0,
+     "port_minus_translation_rel": 0.0,
+     "increment_with_v_multiplied_first": 1076.923076923077,
+     "increment_orders_bitwise_equal": true,
+     "with_the_gain_of_the_file": {
+      "dp_repr": "1076.923076923077",
+      "p_target_repr": "1441.512066264293",
+      "p_target_bitwise_equal": true
+     },
+     "brief": {
+      "dp": "1076.923076923077",
+      "p_target": "1441.512066264293",
+      "nominal_d_mv": 35.201,
+      "dp_bitwise": true,
+      "p_target_bitwise": true,
+      "p_target_minus_brief": 0.0,
+      "brief_equals_the_gain_of_the_file": true,
+      "nominal_d_agrees": true
+     },
+     "ok": true
+    },
+    "p50": {
+     "v_mv": 50.0,
+     "production": true,
+     "dp_per_s": 1538.4615384615386,
+     "dp_repr": "1538.4615384615386",
+     "p_target_per_s": 1903.0505278027547,
+     "p_target_repr": "1903.0505278027547",
+     "nominal_d_mv": 50.201202725383446,
+     "native_plus_increment_is_p_target": true,
+     "others_bitwise_native": true,
+     "vector_bitwise_native": false,
+     "port_term": 500000.00000000006,
+     "translation_term": 500000.0,
+     "port_minus_translation_rel": 2.220446049250313e-16,
+     "increment_with_v_multiplied_first": 1538.4615384615386,
+     "increment_orders_bitwise_equal": true,
+     "with_the_gain_of_the_file": {
+      "dp_repr": "1538.4615384615383",
+      "p_target_repr": "1903.0505278027545",
+      "p_target_bitwise_equal": false
+     },
+     "brief": {
+      "dp": "1538.4615384615383",
+      "p_target": "1903.0505278027545",
+      "nominal_d_mv": 50.201,
+      "dp_bitwise": false,
+      "p_target_bitwise": false,
+      "p_target_minus_brief": 2.2737367544323206e-13,
+      "brief_equals_the_gain_of_the_file": true,
+      "nominal_d_agrees": true
+     },
+     "ok": true
+    },
+    "p65": {
+     "v_mv": 65.0,
+     "production": true,
+     "dp_per_s": 2000.0,
+     "dp_repr": "2000.0",
+     "p_target_per_s": 2364.5889893412163,
+     "p_target_repr": "2364.5889893412163",
+     "nominal_d_mv": 65.20120272538345,
+     "native_plus_increment_is_p_target": true,
+     "others_bitwise_native": true,
+     "vector_bitwise_native": false,
+     "port_term": 650000.0,
+     "translation_term": 650000.0,
+     "port_minus_translation_rel": 0.0,
+     "increment_with_v_multiplied_first": 2000.0,
+     "increment_orders_bitwise_equal": true,
+     "with_the_gain_of_the_file": {
+      "dp_repr": "1999.9999999999998",
+      "p_target_repr": "2364.588989341216",
+      "p_target_bitwise_equal": false
+     },
+     "brief": {
+      "dp": "1999.9999999999998",
+      "p_target": "2364.588989341216",
+      "nominal_d_mv": 65.201,
+      "dp_bitwise": false,
+      "p_target_bitwise": false,
+      "p_target_minus_brief": 4.547473508864641e-13,
+      "brief_equals_the_gain_of_the_file": true,
+      "nominal_d_agrees": true
+     },
+     "ok": true
+    },
+    "p80": {
+     "v_mv": 80.0,
+     "production": true,
+     "dp_per_s": 2461.5384615384614,
+     "dp_repr": "2461.5384615384614",
+     "p_target_per_s": 2826.127450879678,
+     "p_target_repr": "2826.127450879678",
+     "nominal_d_mv": 80.20120272538345,
+     "native_plus_increment_is_p_target": true,
+     "others_bitwise_native": true,
+     "vector_bitwise_native": false,
+     "port_term": 800000.0,
+     "translation_term": 800000.0,
+     "port_minus_translation_rel": 0.0,
+     "increment_with_v_multiplied_first": 2461.5384615384614,
+     "increment_orders_bitwise_equal": true,
+     "with_the_gain_of_the_file": {
+      "dp_repr": "2461.5384615384614",
+      "p_target_repr": "2826.127450879678",
+      "p_target_bitwise_equal": true
+     },
+     "brief": {
+      "dp": "2461.5384615384614",
+      "p_target": "2826.127450879678",
+      "nominal_d_mv": 80.201,
+      "dp_bitwise": true,
+      "p_target_bitwise": true,
+      "p_target_minus_brief": 0.0,
+      "brief_equals_the_gain_of_the_file": true,
+      "nominal_d_agrees": true
+     },
+     "ok": true
+    },
+    "p95": {
+     "v_mv": 95.0,
+     "production": true,
+     "dp_per_s": 2923.0769230769233,
+     "dp_repr": "2923.0769230769233",
+     "p_target_per_s": 3287.6659124181397,
+     "p_target_repr": "3287.6659124181397",
+     "nominal_d_mv": 95.20120272538347,
+     "native_plus_increment_is_p_target": true,
+     "others_bitwise_native": true,
+     "vector_bitwise_native": false,
+     "port_term": 950000.0000000001,
+     "translation_term": 950000.0,
+     "port_minus_translation_rel": 2.220446049250313e-16,
+     "increment_with_v_multiplied_first": 2923.076923076923,
+     "increment_orders_bitwise_equal": false,
+     "with_the_gain_of_the_file": {
+      "dp_repr": "2923.076923076923",
+      "p_target_repr": "3287.665912418139",
+      "p_target_bitwise_equal": false
+     },
+     "brief": {
+      "dp": "2923.076923076923",
+      "p_target": "3287.665912418139",
+      "nominal_d_mv": 95.201,
+      "dp_bitwise": false,
+      "p_target_bitwise": false,
+      "p_target_minus_brief": 4.547473508864641e-13,
+      "brief_equals_the_gain_of_the_file": true,
+      "nominal_d_agrees": true
+     },
+     "ok": true
+    }
+   },
+   "brief": {
+    "file": "notes/2026-12-01_klaus_gamma_sweep/PREP_BRIEF.md",
+    "sha256": "b9f599f6658e9324f40d4ef06c0043bf2dfda22503d4079f4b42f938e0475847",
+    "rows": 10
+   },
+   "brief_levels_are_the_declared_levels": true,
+   "levels_increasing": true,
+   "p_target_bitwise_equal_to_the_brief": [
+    -5.0,
+    -2.0,
+    5.0,
+    10.0,
+    20.0,
+    35.0,
+    80.0
+   ],
+   "p_target_differs_from_the_brief_in_the_last_place": [
+    50.0,
+    65.0,
+    95.0
+   ],
+   "dp_differs_from_the_brief_in_the_last_place": [
+    -2.0,
+    50.0,
+    65.0,
+    95.0
+   ],
+   "brief_reproduced_bitwise_with_the_gain_of_the_file": true,
+   "largest_p_target_difference_from_the_brief": 4.547473508864641e-13,
+   "identity": "the port derivative gains a3 A3 J3 dp, which equals the term v a3^2 that a translation of the input-synapse potential by v removes",
+   "note": "p_target = p_native + g v with g = a3 / (A3 J3) from the kernel constants. The table of the brief is reproduced bitwise where the two gains give the same double; where they do not, the declared value is the one of the kernel constants and differs from the printed one in the last place",
+   "pass_": true
+  },
+  "retention_kernel": {
+   "text": {
+    "frozen_body_lines": 103,
+    "variant_body_lines": 108,
+    "added": [
+     "ret[jstep, 0] = v[tgt]                                                   # retained: row sum of the target at RK4 stage 1",
+     "ret[jstep, 1] = v[tgt]                                                   # retained: row sum of the target at RK4 stage 2",
+     "ret[jstep, 2] = v[tgt]                                                   # retained: row sum of the target at RK4 stage 3",
+     "ret[jstep, 3] = v[tgt]                                                   # retained: row sum of the target at RK4 stage 4",
+     "ret[jstep, 4] = v[tgt]                                                   # retained: row sum of the target after the step"
+    ],
+    "follows": [
+     "_stage_t(X, Q, pn, ts, G, port, gain, m, rp, ci, wv, U, tgt, hp, w, bo_t, a, u, uf, y, v, D1, K1, f, _ramp(t, t0r, t1r), smin, sneg)",
+     "_stage_t(XP, QP, pn, ts, G, port, gain, m, rp, ci, wv, U, tgt, hp, w, bo_t, a, u, uf, y, v, D2, K2, f, _ramp(t + h2, t0r, t1r), smin, sneg)",
+     "_stage_t(XP, QP, pn, ts, G, port, gain, m, rp, ci, wv, U, tgt, hp, w, bo_t, a, u, uf, y, v, D3, K3, f, _ramp(t + h2, t0r, t1r), smin, sneg)",
+     "_stage_t(XP, QP, pn, ts, G, port, gain, m, rp, ci, wv, U, tgt, hp, w, bo_t, a, u, uf, y, v, D4, K4, f, _ramp(t + dt, t0r, t1r), smin, sneg)",
+     "_coupling(y, rp, ci, wv, v)"
+    ],
+    "signature_ok": true,
+    "body_equal_without_added": true,
+    "placement_ok": true,
+    "diff": [
+     "--- r1_tdcs.chunk_tdcs",
+     "+++ r1_tdcssweep.chunk_tdcs_ret",
+     "@@ -2,4 +2,4 @@",
+     "-def chunk_tdcs(X, Q, par, ts, dt, nsteps, kw, tabs0, t0r, t1r, rp, ci, wv, G, m, port, gain, U, tgt, hp, w, bo_t, x0, pr, pim, coef, fst, fc,",
+     "-               er, ez, out_r, out_zp, out_raw, out_c, out_y, out_clast, wlo, whi, usum, usq, umin, umax, rmin, rmax, pvmin, pvmax, nneg, nhigh, nnegdeliv, nnegtot, rmax_bound,",
+     "-               sig, dW, fx, out_x, dmin, smin, sneg, ulast):",
+     "-    \"\"\"r1_q2noisyf.native_chunk_noisyf with the field and the target-only cascade (Q is (1, 4) for thp, (1, 0) otherwise).\"\"\"",
+     "+def chunk_tdcs_ret(X, Q, par, ts, dt, nsteps, kw, tabs0, t0r, t1r, rp, ci, wv, G, m, port, gain, U, tgt, hp, w, bo_t, x0, pr, pim, coef, fst, fc,",
+     "+                   er, ez, out_r, out_zp, out_raw, out_c, out_y, out_clast, wlo, whi, usum, usq, umin, umax, rmin, rmax, pvmin, pvmax, nneg, nhigh, nnegdeliv, nnegtot, rmax_bound,",
+     "+                   sig, dW, fx, out_x, dmin, smin, sneg, ulast, ret):",
+     "+    \"\"\"r1_tdcs.chunk_tdcs with five added statements, marked retained: ret[jstep, 0..3] receive the kernel's row sum v[tgt] after each of the four RK4 stages and ret[jstep, 4] after the post-step coupling. Nothing else differs (variant_diff).\"\"\"",
+     "@@ -17,0 +18 @@",
+     "+        ret[jstep, 0] = v[tgt]                                                   # retained: row sum of the target at RK4 stage 1",
+     "@@ -23,0 +25 @@",
+     "+        ret[jstep, 1] = v[tgt]                                                   # retained: row sum of the target at RK4 stage 2",
+     "@@ -29,0 +32 @@",
+     "+        ret[jstep, 2] = v[tgt]                                                   # retained: row sum of the target at RK4 stage 3",
+     "@@ -35,0 +39 @@",
+     "+        ret[jstep, 3] = v[tgt]                                                   # retained: row sum of the target at RK4 stage 4",
+     "@@ -51,0 +56 @@",
+     "+        ret[jstep, 4] = v[tgt]                                                   # retained: row sum of the target after the step"
+    ],
+    "pass_": true
+   },
+   "runs": {
+    "native_input_from_start": {
+     "retention_on": {
+      "final": true,
+      "filter_final": true,
+      "fc_final": true,
+      "c_last": true,
+      "mem_r": true,
+      "mem_zp": true,
+      "mem_raw": true,
+      "mem_c": true,
+      "mem_y": true,
+      "mem_x": true,
+      "acc_usum": true,
+      "acc_usq": true,
+      "acc_umin": true,
+      "acc_umax": true,
+      "acc_rmin": true,
+      "acc_rmax": true,
+      "acc_pvmin": true,
+      "acc_pvmax": true,
+      "acc_nneg": true,
+      "acc_nhigh": true,
+      "acc_nnegdeliv": true,
+      "acc_nnegtot": true,
+      "pass": true,
+      "acc_dmin": true,
+      "acc_smin": true,
+      "acc_sneg": true,
+      "u_last": true,
+      "filter_init": true
+     },
+     "wrapper_with_frozen_kernel": {
+      "final": true,
+      "filter_final": true,
+      "fc_final": true,
+      "c_last": true,
+      "mem_r": true,
+      "mem_zp": true,
+      "mem_raw": true,
+      "mem_c": true,
+      "mem_y": true,
+      "mem_x": true,
+      "acc_usum": true,
+      "acc_usq": true,
+      "acc_umin": true,
+      "acc_umax": true,
+      "acc_rmin": true,
+      "acc_rmax": true,
+      "acc_pvmin": true,
+      "acc_pvmax": true,
+      "acc_nneg": true,
+      "acc_nhigh": true,
+      "acc_nnegdeliv": true,
+      "acc_nnegtot": true,
+      "pass": true,
+      "acc_dmin": true,
+      "acc_smin": true,
+      "acc_sneg": true,
+      "u_last": true,
+      "filter_init": true
+     },
+     "steps": 4000,
+     "retained_finite": true,
+     "last_row_sum_is_c_last": true,
+     "post_step_differs_from_next_stage1": 0,
+     "captured_rate_equals_memory": true,
+     "shadow_chain_equal_on_off": true,
+     "ok": true
+    },
+    "v_m05_from_start": {
+     "retention_on": {
+      "final": true,
+      "filter_final": true,
+      "fc_final": true,
+      "c_last": true,
+      "mem_r": true,
+      "mem_zp": true,
+      "mem_raw": true,
+      "mem_c": true,
+      "mem_y": true,
+      "mem_x": true,
+      "acc_usum": true,
+      "acc_usq": true,
+      "acc_umin": true,
+      "acc_umax": true,
+      "acc_rmin": true,
+      "acc_rmax": true,
+      "acc_pvmin": true,
+      "acc_pvmax": true,
+      "acc_nneg": true,
+      "acc_nhigh": true,
+      "acc_nnegdeliv": true,
+      "acc_nnegtot": true,
+      "pass": true,
+      "acc_dmin": true,
+      "acc_smin": true,
+      "acc_sneg": true,
+      "u_last": true,
+      "filter_init": true
+     },
+     "wrapper_with_frozen_kernel": {
+      "final": true,
+      "filter_final": true,
+      "fc_final": true,
+      "c_last": true,
+      "mem_r": true,
+      "mem_zp": true,
+      "mem_raw": true,
+      "mem_c": true,
+      "mem_y": true,
+      "mem_x": true,
+      "acc_usum": true,
+      "acc_usq": true,
+      "acc_umin": true,
+      "acc_umax": true,
+      "acc_rmin": true,
+      "acc_rmax": true,
+      "acc_pvmin": true,
+      "acc_pvmax": true,
+      "acc_nneg": true,
+      "acc_nhigh": true,
+      "acc_nnegdeliv": true,
+      "acc_nnegtot": true,
+      "pass": true,
+      "acc_dmin": true,
+      "acc_smin": true,
+      "acc_sneg": true,
+      "u_last": true,
+      "filter_init": true
+     },
+     "steps": 4000,
+     "retained_finite": true,
+     "last_row_sum_is_c_last": true,
+     "post_step_differs_from_next_stage1": 0,
+     "captured_rate_equals_memory": true,
+     "shadow_chain_equal_on_off": true,
+     "ok": true
+    },
+    "v_p95_from_start": {
+     "retention_on": {
+      "final": true,
+      "filter_final": true,
+      "fc_final": true,
+      "c_last": true,
+      "mem_r": true,
+      "mem_zp": true,
+      "mem_raw": true,
+      "mem_c": true,
+      "mem_y": true,
+      "mem_x": true,
+      "acc_usum": true,
+      "acc_usq": true,
+      "acc_umin": true,
+      "acc_umax": true,
+      "acc_rmin": true,
+      "acc_rmax": true,
+      "acc_pvmin": true,
+      "acc_pvmax": true,
+      "acc_nneg": true,
+      "acc_nhigh": true,
+      "acc_nnegdeliv": true,
+      "acc_nnegtot": true,
+      "pass": true,
+      "acc_dmin": true,
+      "acc_smin": true,
+      "acc_sneg": true,
+      "u_last": true,
+      "filter_init": true
+     },
+     "wrapper_with_frozen_kernel": {
+      "final": true,
+      "filter_final": true,
+      "fc_final": true,
+      "c_last": true,
+      "mem_r": true,
+      "mem_zp": true,
+      "mem_raw": true,
+      "mem_c": true,
+      "mem_y": true,
+      "mem_x": true,
+      "acc_usum": true,
+      "acc_usq": true,
+      "acc_umin": true,
+      "acc_umax": true,
+      "acc_rmin": true,
+      "acc_rmax": true,
+      "acc_pvmin": true,
+      "acc_pvmax": true,
+      "acc_nneg": true,
+      "acc_nhigh": true,
+      "acc_nnegdeliv": true,
+      "acc_nnegtot": true,
+      "pass": true,
+      "acc_dmin": true,
+      "acc_smin": true,
+      "acc_sneg": true,
+      "u_last": true,
+      "filter_init": true
+     },
+     "steps": 4000,
+     "retained_finite": true,
+     "last_row_sum_is_c_last": true,
+     "post_step_differs_from_next_stage1": 0,
+     "captured_rate_equals_memory": true,
+     "shadow_chain_equal_on_off": true,
+     "ok": true
+    },
+    "v_p50_at_1000_s": {
+     "retention_on": {
+      "final": true,
+      "filter_final": true,
+      "fc_final": true,
+      "c_last": true,
+      "mem_r": true,
+      "mem_zp": true,
+      "mem_raw": true,
+      "mem_c": true,
+      "mem_y": true,
+      "mem_x": true,
+      "acc_usum": true,
+      "acc_usq": true,
+      "acc_umin": true,
+      "acc_umax": true,
+      "acc_rmin": true,
+      "acc_rmax": true,
+      "acc_pvmin": true,
+      "acc_pvmax": true,
+      "acc_nneg": true,
+      "acc_nhigh": true,
+      "acc_nnegdeliv": true,
+      "acc_nnegtot": true,
+      "pass": true,
+      "acc_dmin": true,
+      "acc_smin": true,
+      "acc_sneg": true,
+      "u_last": true,
+      "filter_init": true
+     },
+     "wrapper_with_frozen_kernel": {
+      "final": true,
+      "filter_final": true,
+      "fc_final": true,
+      "c_last": true,
+      "mem_r": true,
+      "mem_zp": true,
+      "mem_raw": true,
+      "mem_c": true,
+      "mem_y": true,
+      "mem_x": true,
+      "acc_usum": true,
+      "acc_usq": true,
+      "acc_umin": true,
+      "acc_umax": true,
+      "acc_rmin": true,
+      "acc_rmax": true,
+      "acc_pvmin": true,
+      "acc_pvmax": true,
+      "acc_nneg": true,
+      "acc_nhigh": true,
+      "acc_nnegdeliv": true,
+      "acc_nnegtot": true,
+      "pass": true,
+      "acc_dmin": true,
+      "acc_smin": true,
+      "acc_sneg": true,
+      "u_last": true,
+      "filter_init": true
+     },
+     "steps": 4000,
+     "retained_finite": true,
+     "last_row_sum_is_c_last": true,
+     "post_step_differs_from_next_stage1": 0,
+     "captured_rate_equals_memory": true,
+     "shadow_chain_equal_on_off": true,
+     "ok": true
+    }
+   },
+   "note": "post_step_differs_from_next_stage1 counts steps whose post-step row sum differs from the first-stage row sum of the next step; both are formed from the same state, and the target's own rate does not enter its row (zero diagonal)",
+   "diagonal_zero": true,
+   "pass_": true
+  },
+  "stage_oracle_first_step": {
+   "rows": {
+    "native_input_from_start": {
+     "retained": [
+      0.0010711541290823415,
+      0.0009220973297482948,
+      0.0007563208998514846,
+      0.0005617419688236456,
+      0.000562517388991518
+     ],
+     "oracle": [
+      0.0010711541290823415,
+      0.0009220973297482948,
+      0.0007563208998514846,
+      0.0005617419688236456,
+      0.000562517388991518
+     ],
+     "bitwise": true,
+     "max_abs": 0.0,
+     "state_after_step_bitwise": true,
+     "ok": true
+    },
+    "v_m05_from_start": {
+     "retained": [
+      0.0010711541290823415,
+      0.0009220973297482948,
+      0.0007563208998514846,
+      0.0005617419688236456,
+      0.0005625131756870523
+     ],
+     "oracle": [
+      0.0010711541290823415,
+      0.0009220973297482948,
+      0.0007563208998514846,
+      0.0005617419688236456,
+      0.0005625131756870523
+     ],
+     "bitwise": true,
+     "max_abs": 0.0,
+     "state_after_step_bitwise": true,
+     "ok": true
+    },
+    "v_p95_from_start": {
+     "retained": [
+      0.0010711541290823415,
+      0.0009220973297482948,
+      0.0007563208998514846,
+      0.0005617419688236456,
+      0.0005625979009273429
+     ],
+     "oracle": [
+      0.0010711541290823415,
+      0.0009220973297482948,
+      0.0007563208998514846,
+      0.0005617419688236456,
+      0.0005625979009273429
+     ],
+     "bitwise": true,
+     "max_abs": 0.0,
+     "state_after_step_bitwise": true,
+     "ok": true
+    },
+    "v_p50_at_1000_s": {
+     "retained": [
+      0.0010711541290823415,
+      0.0009220973297482948,
+      0.0007563208998514846,
+      0.0005617419688236456,
+      0.0005625596547643909
+     ],
+     "oracle": [
+      0.0010711541290823415,
+      0.0009220973297482948,
+      0.0007563208998514846,
+      0.0005617419688236456,
+      0.0005625596547643909
+     ],
+     "bitwise": true,
+     "max_abs": 0.0,
+     "state_after_step_bitwise": true,
+     "ok": true
+    }
+   },
+   "pass_": true
+  },
+  "self_replay_identity": {
+   "rows": {
+    "v_m05_from_start": {
+     "steps": 12000,
+     "stored": 6000,
+     "chunks": 12,
+     "bitwise": {
+      "raw": true,
+      "r": true,
+      "c": true,
+      "x_end": true,
+      "fst_end": true,
+      "fc_end": true,
+      "network_final": true,
+      "target_final": true
+     },
+     "field_end_mv": 0.0,
+     "relative_change_detected": {
+      "one_ulp": {
+       "stage_input": false,
+       "unchanged_before": true,
+       "tonic_input": false
+      },
+      "1e-12": {
+       "stage_input": true,
+       "unchanged_before": true,
+       "tonic_input": true
+      },
+      "1e-9": {
+       "stage_input": true,
+       "unchanged_before": true,
+       "tonic_input": true
+      },
+      "1e-6": {
+       "stage_input": true,
+       "unchanged_before": true,
+       "tonic_input": true
+      }
+     },
+     "ok": true
+    },
+    "v_p50_from_start": {
+     "steps": 12000,
+     "stored": 6000,
+     "chunks": 12,
+     "bitwise": {
+      "raw": true,
+      "r": true,
+      "c": true,
+      "x_end": true,
+      "fst_end": true,
+      "fc_end": true,
+      "network_final": true,
+      "target_final": true
+     },
+     "field_end_mv": 0.0,
+     "relative_change_detected": {
+      "one_ulp": {
+       "stage_input": false,
+       "unchanged_before": true,
+       "tonic_input": false
+      },
+      "1e-12": {
+       "stage_input": true,
+       "unchanged_before": true,
+       "tonic_input": true
+      },
+      "1e-9": {
+       "stage_input": true,
+       "unchanged_before": true,
+       "tonic_input": true
+      },
+      "1e-6": {
+       "stage_input": true,
+       "unchanged_before": true,
+       "tonic_input": true
+      }
+     },
+     "ok": true
+    },
+    "v_p95_from_start": {
+     "steps": 12000,
+     "stored": 6000,
+     "chunks": 12,
+     "bitwise": {
+      "raw": true,
+      "r": true,
+      "c": true,
+      "x_end": true,
+      "fst_end": true,
+      "fc_end": true,
+      "network_final": true,
+      "target_final": true
+     },
+     "field_end_mv": 0.0,
+     "relative_change_detected": {
+      "one_ulp": {
+       "stage_input": false,
+       "unchanged_before": true,
+       "tonic_input": false
+      },
+      "1e-12": {
+       "stage_input": true,
+       "unchanged_before": true,
+       "tonic_input": true
+      },
+      "1e-9": {
+       "stage_input": true,
+       "unchanged_before": true,
+       "tonic_input": true
+      },
+      "1e-6": {
+       "stage_input": true,
+       "unchanged_before": true,
+       "tonic_input": true
+      }
+     },
+     "ok": true
+    },
+    "v_p95_at_1000_s": {
+     "steps": 12000,
+     "stored": 6000,
+     "chunks": 12,
+     "bitwise": {
+      "raw": true,
+      "r": true,
+      "c": true,
+      "x_end": true,
+      "fst_end": true,
+      "fc_end": true,
+      "network_final": true,
+      "target_final": true
+     },
+     "field_end_mv": 0.0,
+     "relative_change_detected": {
+      "one_ulp": {
+       "stage_input": false,
+       "unchanged_before": true,
+       "tonic_input": false
+      },
+      "1e-12": {
+       "stage_input": true,
+       "unchanged_before": true,
+       "tonic_input": true
+      },
+      "1e-9": {
+       "stage_input": true,
+       "unchanged_before": true,
+       "tonic_input": true
+      },
+      "1e-6": {
+       "stage_input": true,
+       "unchanged_before": true,
+       "tonic_input": true
+      }
+     },
+     "ok": true
+    }
+   },
+   "scope": "identity of the replay with the closed loop under the unchanged target, its recorded initial state and tonic input, without field; it is no bound on a replay under changed conditions. relative_change_detected: one stage input of one step (third stage, mid-run) or the tonic input is changed by one unit in the last place or by the given relative amount; a change too small to alter the trajectory in double precision leaves the replay identical, which is the identity and not a missed detection",
+   "pass_": true
+  },
+  "tonic_fixed_state_witness": {
+   "rows": {
+    "m05": {
+     "v_mv": -5.0,
+     "port_index": 5,
+     "port_derivative_change": -62001.06021847962,
+     "expected": -62001.06021847963,
+     "rel_err": 1.1102230246251565e-16,
+     "every_other_entry_bitwise": true,
+     "rates_bitwise": true,
+     "delivered_bitwise": true,
+     "row_sums_bitwise": true,
+     "ok": true
+    },
+    "m02": {
+     "v_mv": -2.0,
+     "port_index": 5,
+     "port_derivative_change": -24800.42408739187,
+     "expected": -24800.424087391853,
+     "rel_err": 6.661338147750939e-16,
+     "every_other_entry_bitwise": true,
+     "rates_bitwise": true,
+     "delivered_bitwise": true,
+     "row_sums_bitwise": true,
+     "ok": true
+    },
+    "p00": {
+     "v_mv": 0.0,
+     "port_index": 5,
+     "port_derivative_change": 0.0,
+     "expected": 0.0,
+     "rel_err": 0.0,
+     "every_other_entry_bitwise": true,
+     "rates_bitwise": true,
+     "delivered_bitwise": true,
+     "row_sums_bitwise": true,
+     "ok": true
+    },
+    "p05": {
+     "v_mv": 5.0,
+     "port_index": 5,
+     "port_derivative_change": 62001.060218479615,
+     "expected": 62001.06021847963,
+     "rel_err": 2.220446049250313e-16,
+     "every_other_entry_bitwise": true,
+     "rates_bitwise": true,
+     "delivered_bitwise": true,
+     "row_sums_bitwise": true,
+     "ok": true
+    },
+    "p10": {
+     "v_mv": 10.0,
+     "port_index": 5,
+     "port_derivative_change": 124002.12043695923,
+     "expected": 124002.12043695926,
+     "rel_err": 2.220446049250313e-16,
+     "every_other_entry_bitwise": true,
+     "rates_bitwise": true,
+     "delivered_bitwise": true,
+     "row_sums_bitwise": true,
+     "ok": true
+    },
+    "p20": {
+     "v_mv": 20.0,
+     "port_index": 5,
+     "port_derivative_change": 248004.24087391852,
+     "expected": 248004.24087391852,
+     "rel_err": 0.0,
+     "every_other_entry_bitwise": true,
+     "rates_bitwise": true,
+     "delivered_bitwise": true,
+     "row_sums_bitwise": true,
+     "ok": true
+    },
+    "p35": {
+     "v_mv": 35.0,
+     "port_index": 5,
+     "port_derivative_change": 434007.4215293574,
+     "expected": 434007.4215293574,
+     "rel_err": 0.0,
+     "every_other_entry_bitwise": true,
+     "rates_bitwise": true,
+     "delivered_bitwise": true,
+     "row_sums_bitwise": true,
+     "ok": true
+    },
+    "p50": {
+     "v_mv": 50.0,
+     "port_index": 5,
+     "port_derivative_change": 620010.6021847964,
+     "expected": 620010.6021847964,
+     "rel_err": 0.0,
+     "every_other_entry_bitwise": true,
+     "rates_bitwise": true,
+     "delivered_bitwise": true,
+     "row_sums_bitwise": true,
+     "ok": true
+    },
+    "p65": {
+     "v_mv": 65.0,
+     "port_index": 5,
+     "port_derivative_change": 806013.7828402353,
+     "expected": 806013.7828402352,
+     "rel_err": 2.220446049250313e-16,
+     "every_other_entry_bitwise": true,
+     "rates_bitwise": true,
+     "delivered_bitwise": true,
+     "row_sums_bitwise": true,
+     "ok": true
+    },
+    "p80": {
+     "v_mv": 80.0,
+     "port_index": 5,
+     "port_derivative_change": 992016.9634956742,
+     "expected": 992016.9634956741,
+     "rel_err": 2.220446049250313e-16,
+     "every_other_entry_bitwise": true,
+     "rates_bitwise": true,
+     "delivered_bitwise": true,
+     "row_sums_bitwise": true,
+     "ok": true
+    },
+    "p95": {
+     "v_mv": 95.0,
+     "port_index": 5,
+     "port_derivative_change": 1178020.1441511132,
+     "expected": 1178020.144151113,
+     "rel_err": 2.220446049250313e-16,
+     "every_other_entry_bitwise": true,
+     "rates_bitwise": true,
+     "delivered_bitwise": true,
+     "row_sums_bitwise": true,
+     "ok": true
+    }
+   },
+   "note": "rel_err is relative to K a3 A3 J3 dp; at the zero increment it is the absolute change of the port derivative, which must vanish",
+   "max_rel_err": 6.661338147750939e-16,
+   "pass_": true
+  },
+  "conjugacy_witness": {
+   "rows": {
+    "m05": {
+     "v_mv": -5.0,
+     "rhs_max_abs": 0.0,
+     "rhs_scale": 141417.298317469,
+     "rhs_max_rel": 0.0,
+     "rate_max_abs": 0.0,
+     "delivered_max_abs": 0.0,
+     "trajectory_s": 1.0,
+     "state_max_abs": 2.916067387559451e-11,
+     "state_scale": 568.3563644427222,
+     "rate_trajectory_max_abs": 7.416289804496046e-14,
+     "target_rate_trajectory_max_abs": 4.773959005888173e-15,
+     "filtered_incoming_max_abs": 4.202860282020993e-12,
+     "untranslated_start_rate_max_abs": 0.4054167471907279,
+     "ok": true
+    },
+    "p50": {
+     "v_mv": 50.0,
+     "rhs_max_abs": 0.0,
+     "rhs_scale": 365436.7619777778,
+     "rhs_max_rel": 0.0,
+     "rate_max_abs": 0.0,
+     "delivered_max_abs": 0.0,
+     "trajectory_s": 1.0,
+     "state_max_abs": 8.412825991399586e-11,
+     "state_scale": 2368.309106334014,
+     "rate_trajectory_max_abs": 5.804245972740318e-13,
+     "target_rate_trajectory_max_abs": 5.804245972740318e-13,
+     "filtered_incoming_max_abs": 1.575273245180142e-11,
+     "untranslated_start_rate_max_abs": 4.560021400745944,
+     "ok": true
+    },
+    "p95": {
+     "v_mv": 95.0,
+     "rhs_max_abs": 1.4415491023100913e-10,
+     "rhs_scale": 365436.7619807062,
+     "rhs_max_rel": 3.944729300075727e-16,
+     "rate_max_abs": 0.0,
+     "delivered_max_abs": 0.0,
+     "trajectory_s": 1.0,
+     "state_max_abs": 6.882601155666634e-10,
+     "state_scale": 928.5289107131289,
+     "rate_trajectory_max_abs": 1.2492229473082261e-12,
+     "target_rate_trajectory_max_abs": 1.2492229473082261e-12,
+     "filtered_incoming_max_abs": 3.736033704626607e-11,
+     "untranslated_start_rate_max_abs": 4.578814223276104,
+     "ok": true
+    }
+   },
+   "tolerances": {
+    "rhs_rel": 1e-12,
+    "rate_abs": 1e-12,
+    "state_abs": 1e-08,
+    "rate_trajectory_abs": 1e-10,
+    "untranslated_min": 1e-06
+   },
+   "levels": [
+    -5.0,
+    50.0,
+    95.0
+   ],
+   "note": "tolerance witness, not a bitwise identity: the two forms add the same terms in another order. It supports the coordinate: the increment g v equals a steady somatic offset of v mV at the state translated by v. The tolerances of CONJ_TOL were declared after measurement at these levels. The untranslated start is the form of the production records, which are not translated copies of a field history; its difference from the field form shows that the witness can fail. No record of this block carries a field",
+   "pass_": true
+  },
+  "zero_increment_and_levels_in_sequence": {
+   "zero_increment": {
+    "1402": {
+     "p00": {
+      "v_mv": 0.0,
+      "tonic_vector_bitwise_native": true,
+      "every_output_bitwise_native": true,
+      "first_differing_step": null,
+      "target_differs_first": null,
+      "ok": true
+     },
+     "m05": {
+      "v_mv": -5.0,
+      "tonic_vector_bitwise_native": false,
+      "every_output_bitwise_native": false,
+      "first_differing_step": 0,
+      "target_differs_first": true,
+      "ok": true
+     },
+     "p95": {
+      "v_mv": 95.0,
+      "tonic_vector_bitwise_native": false,
+      "every_output_bitwise_native": false,
+      "first_differing_step": 0,
+      "target_differs_first": true,
+      "ok": true
+     },
+     "p50": {
+      "v_mv": 50.0,
+      "tonic_vector_bitwise_native": false,
+      "every_output_bitwise_native": false,
+      "first_differing_step": 0,
+      "target_differs_first": true,
+      "ok": true
+     },
+     "ok": true
+    },
+    "1401": {
+     "p00": {
+      "v_mv": 0.0,
+      "tonic_vector_bitwise_native": true,
+      "every_output_bitwise_native": true,
+      "first_differing_step": null,
+      "target_differs_first": null,
+      "ok": true
+     },
+     "m05": {
+      "v_mv": -5.0,
+      "tonic_vector_bitwise_native": false,
+      "every_output_bitwise_native": false,
+      "first_differing_step": 0,
+      "target_differs_first": true,
+      "ok": true
+     },
+     "p95": {
+      "v_mv": 95.0,
+      "tonic_vector_bitwise_native": false,
+      "every_output_bitwise_native": false,
+      "first_differing_step": 0,
+      "target_differs_first": true,
+      "ok": true
+     },
+     "p50": {
+      "v_mv": 50.0,
+      "tonic_vector_bitwise_native": false,
+      "every_output_bitwise_native": false,
+      "first_differing_step": 0,
+      "target_differs_first": true,
+      "ok": true
+     },
+     "ok": true
+    }
+   },
+   "sequence": [
+    {
+     "step": 0,
+     "ic": 1402,
+     "v_mv": 95.0,
+     "id": "s3b_tdcssweepVp95native_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "p_target": 3287.6659124181397,
+     "expected": 3287.6659124181397,
+     "recorded_level": 95.0,
+     "ok": true
+    },
+    {
+     "step": 1,
+     "ic": 1401,
+     "v_mv": -5.0,
+     "id": "s3b_tdcssweepVm05native_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+     "p_target": 210.74283549506234,
+     "expected": 210.74283549506234,
+     "recorded_level": -5.0,
+     "ok": true
+    },
+    {
+     "step": 2,
+     "ic": 1402,
+     "v_mv": 0.0,
+     "id": "s3b_tdcssweepVp00native_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "p_target": 364.5889893412162,
+     "expected": 364.5889893412162,
+     "recorded_level": 0.0,
+     "ok": true
+    },
+    {
+     "step": 3,
+     "ic": 1401,
+     "v_mv": 50.0,
+     "id": "s3b_tdcssweepVp50native_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+     "p_target": 1903.0505278027547,
+     "expected": 1903.0505278027547,
+     "recorded_level": 50.0,
+     "ok": true
+    },
+    {
+     "step": 4,
+     "ic": 1402,
+     "v_mv": -5.0,
+     "id": "s3b_tdcssweepVm05native_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "p_target": 210.74283549506234,
+     "expected": 210.74283549506234,
+     "recorded_level": -5.0,
+     "ok": true
+    },
+    {
+     "step": 5,
+     "ic": 1401,
+     "v_mv": 95.0,
+     "id": "s3b_tdcssweepVp95native_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+     "p_target": 3287.6659124181397,
+     "expected": 3287.6659124181397,
+     "recorded_level": 95.0,
+     "ok": true
+    },
+    {
+     "step": 6,
+     "ic": 1402,
+     "v_mv": 0.0,
+     "id": "s3b_tdcssweepVp00native_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "p_target": 364.5889893412162,
+     "expected": 364.5889893412162,
+     "recorded_level": 0.0,
+     "ok": true
+    },
+    {
+     "step": 7,
+     "ic": 1401,
+     "v_mv": -2.0,
+     "id": "s3b_tdcssweepVm02native_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+     "p_target": 303.05052780275463,
+     "expected": 303.05052780275463,
+     "recorded_level": -2.0,
+     "ok": true
+    },
+    {
+     "step": 8,
+     "ic": 1402,
+     "v_mv": 80.0,
+     "id": "s3b_tdcssweepVp80native_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "p_target": 2826.127450879678,
+     "expected": 2826.127450879678,
+     "recorded_level": 80.0,
+     "ok": true
+    }
+   ],
+   "refused_declarations": {
+    "undeclared_level": [
+     "tonic level 12.0 is not one of the declared levels [-5.0, -2.0, 5.0, 10.0, 20.0, 35.0, 50.0, 65.0, 80.0, 95.0]"
+    ],
+    "zero_level_in_production": [
+     "tonic level 0.0 is not one of the declared levels [-5.0, -2.0, 5.0, 10.0, 20.0, 35.0, 50.0, 65.0, 80.0, 95.0]"
+    ],
+    "other_increment": [
+     "tonic increment 307.6923076923077 (tonic input 518.43514318737) differs from g v = 153.84615384615384 (p_native + g v = 518.43514318737) at v = 5.0"
+    ],
+    "other_tonic_input": [
+     "tonic increment 2923.0769230769233 (tonic input 2826.127450879678) differs from g v = 2923.0769230769233 (p_native + g v = 3287.6659124181397) at v = 95.0"
+    ],
+    "level_as_integer": [
+     "tonic level 5 is not one of the declared levels [-5.0, -2.0, 5.0, 10.0, 20.0, 35.0, 50.0, 65.0, 80.0, 95.0]"
+    ],
+    "declaration_of_another_level": [
+     "tonic increment 1538.4615384615386 (tonic input 1903.0505278027547) differs from g v = 2000.0 (p_native + g v = 2364.5889893412163) at v = 65.0"
+    ]
+   },
+   "no_level_kept_between_calls": true,
+   "frozen_functions_restored": true,
+   "note": "zero_increment: each fixture level against the native input over the first second of the record, every stored array, accumulator and final state. sequence: the tonic wrapper called for one case after another in this process; refused_declarations: declarations that the production list of levels must refuse",
+   "pass_": true
+  },
+  "segmentation": {
+   "m05": {
+    "final": true,
+    "fst": true,
+    "fc": true,
+    "u_last": true,
+    "mem_r": true,
+    "mem_zp": true,
+    "mem_raw": true,
+    "mem_c": true,
+    "mem_y": true,
+    "mem_x": true,
+    "pass": true
+   },
+   "p50": {
+    "final": true,
+    "fst": true,
+    "fc": true,
+    "u_last": true,
+    "mem_r": true,
+    "mem_zp": true,
+    "mem_raw": true,
+    "mem_c": true,
+    "mem_y": true,
+    "mem_x": true,
+    "pass": true
+   },
+   "p95": {
+    "final": true,
+    "fst": true,
+    "fc": true,
+    "u_last": true,
+    "mem_r": true,
+    "mem_zp": true,
+    "mem_raw": true,
+    "mem_c": true,
+    "mem_y": true,
+    "mem_x": true,
+    "pass": true
+   },
+   "pass_": true
+  },
+  "independent_reference": {
+   "source": "notes/2026-11-27_kaiti_tdcs_plan/field_reference.py",
+   "source_sha256": "0df0467adc0364a6873c2542713a7b911c9525a05c5f538cd5eeb42eac312bfd",
+   "rows": [
+    {
+     "matrix": "small_nonsymmetric",
+     "v_mv": -5.0,
+     "rhs_rel": 1.7288913154028698e-15,
+     "rhs_rel_increment_as_additive_input": 1.7288913154028698e-15,
+     "delivered_abs": 0.0,
+     "rate_abs": 0.0,
+     "ok": true
+    },
+    {
+     "matrix": "small_nonsymmetric",
+     "v_mv": 50.0,
+     "rhs_rel": 2.1972202360870622e-16,
+     "rhs_rel_increment_as_additive_input": 2.1972202360870622e-16,
+     "delivered_abs": 0.0,
+     "rate_abs": 0.0,
+     "ok": true
+    },
+    {
+     "matrix": "small_nonsymmetric",
+     "v_mv": 95.0,
+     "rhs_rel": 1.1924895814940011e-16,
+     "rhs_rel_increment_as_additive_input": 1.1924895814940011e-16,
+     "delivered_abs": 0.0,
+     "rate_abs": 0.0,
+     "ok": true
+    },
+    {
+     "matrix": "production_sc",
+     "v_mv": -5.0,
+     "rhs_rel": 1.1319058518052747e-15,
+     "rhs_rel_increment_as_additive_input": 1.1319058518052747e-15,
+     "delivered_abs": 0.0,
+     "rate_abs": 0.0,
+     "ok": true
+    },
+    {
+     "matrix": "production_sc",
+     "v_mv": 50.0,
+     "rhs_rel": 2.578306578930565e-16,
+     "rhs_rel_increment_as_additive_input": 2.578306578930565e-16,
+     "delivered_abs": 0.0,
+     "rate_abs": 0.0,
+     "ok": true
+    },
+    {
+     "matrix": "production_sc",
+     "v_mv": 95.0,
+     "rhs_rel": 1.3578606487775715e-16,
+     "rhs_rel_increment_as_additive_input": 1.3578606487775715e-16,
+     "delivered_abs": 0.0,
+     "rate_abs": 0.0,
+     "ok": true
+    }
+   ],
+   "max_rhs_rel": 1.7288913154028698e-15,
+   "pass_": true
+  },
+  "cases": {
+   "ids": [
+    "s3b_tdcssweepVm05native_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "s3b_tdcssweepVm05native_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+    "s3b_tdcssweepVm02native_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "s3b_tdcssweepVm02native_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+    "s3b_tdcssweepVp05native_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "s3b_tdcssweepVp05native_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+    "s3b_tdcssweepVp10native_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "s3b_tdcssweepVp10native_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+    "s3b_tdcssweepVp20native_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "s3b_tdcssweepVp20native_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+    "s3b_tdcssweepVp35native_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "s3b_tdcssweepVp35native_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+    "s3b_tdcssweepVp50native_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "s3b_tdcssweepVp50native_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+    "s3b_tdcssweepVp65native_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "s3b_tdcssweepVp65native_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+    "s3b_tdcssweepVp80native_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "s3b_tdcssweepVp80native_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+    "s3b_tdcssweepVp95native_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "s3b_tdcssweepVp95native_a1_b-1.5_ell0.45_ic1401_dt0.25ms"
+   ],
+   "order": [
+    [
+     -5.0,
+     1402,
+     "native",
+     0.0
+    ],
+    [
+     -5.0,
+     1401,
+     "native",
+     0.0
+    ],
+    [
+     -2.0,
+     1402,
+     "native",
+     0.0
+    ],
+    [
+     -2.0,
+     1401,
+     "native",
+     0.0
+    ],
+    [
+     5.0,
+     1402,
+     "native",
+     0.0
+    ],
+    [
+     5.0,
+     1401,
+     "native",
+     0.0
+    ],
+    [
+     10.0,
+     1402,
+     "native",
+     0.0
+    ],
+    [
+     10.0,
+     1401,
+     "native",
+     0.0
+    ],
+    [
+     20.0,
+     1402,
+     "native",
+     0.0
+    ],
+    [
+     20.0,
+     1401,
+     "native",
+     0.0
+    ],
+    [
+     35.0,
+     1402,
+     "native",
+     0.0
+    ],
+    [
+     35.0,
+     1401,
+     "native",
+     0.0
+    ],
+    [
+     50.0,
+     1402,
+     "native",
+     0.0
+    ],
+    [
+     50.0,
+     1401,
+     "native",
+     0.0
+    ],
+    [
+     65.0,
+     1402,
+     "native",
+     0.0
+    ],
+    [
+     65.0,
+     1401,
+     "native",
+     0.0
+    ],
+    [
+     80.0,
+     1402,
+     "native",
+     0.0
+    ],
+    [
+     80.0,
+     1401,
+     "native",
+     0.0
+    ],
+    [
+     95.0,
+     1402,
+     "native",
+     0.0
+    ],
+    [
+     95.0,
+     1401,
+     "native",
+     0.0
+    ]
+   ],
+   "problems_vs_native": {
+    "s3b_tdcssweepVm05native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVm05native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVm02native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVm02native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVp05native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVp05native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVp10native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVp10native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVp20native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVp20native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVp35native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVp35native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVp50native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVp50native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVp65native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVp65native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVp80native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVp80native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVp95native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVp95native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": []
+   },
+   "accepted_case": "notes/2026-11-27_klaus_tdcsdose/cases/s3b_tdcsdosepol100_a1_b-1.5_ell0.45_ic{ic}_dt0.25ms.json",
+   "differences_vs_accepted_pol100": {
+    "s3b_tdcssweepVm05native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVm05native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVm02native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVm02native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVp05native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVp05native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVp10native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVp10native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVp20native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVp20native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVp35native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVp35native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVp50native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVp50native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVp65native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVp65native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVp80native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVp80native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVp95native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ],
+    "s3b_tdcssweepVp95native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [
+     "block",
+     "demod",
+     "field.tonic",
+     "field.u_mv",
+     "filter.arm",
+     "id",
+     "id_prefix",
+     "release",
+     "spec",
+     "spec_notes",
+     "variant",
+     "variant_desc"
+    ]
+   },
+   "beyond_declared": {
+    "s3b_tdcssweepVm05native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVm05native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVm02native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVm02native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVp05native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVp05native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVp10native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVp10native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVp20native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVp20native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVp35native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVp35native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVp50native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVp50native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVp65native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVp65native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVp80native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVp80native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [],
+    "s3b_tdcssweepVp95native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [],
+    "s3b_tdcssweepVp95native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": []
+   },
+   "declared_tonic": {
+    "m05": {
+     "target": 25,
+     "label": "L_rostralmiddlefrontal",
+     "level": "m05",
+     "v_mv": -5.0,
+     "dp_per_s": -153.84615384615384,
+     "p_target_per_s": 210.74283549506234,
+     "nominal_d_mv": -4.798797274616555,
+     "upper_reference_mv": 105.67749391135831,
+     "rule": "p_target = p_native + g v, with g = a3 / (A3 J3) from the kernel constants a3 = sampler_nb._a1[2], A3 = sampler_nb._A1[2], J3 = sampler_nb._C1[2] and with p_native from the pinned isolated-parcel reference; dp = g v is the increment over the native tonic input of the target; the worker computes dp and p_target for the declared v and refuses another declared value",
+     "reference": {
+      "file": "notes/2026-11-28_klaus_tdcs_state/local_cycles.json",
+      "sha256": "3f75a4da2bdf6b2eec22e9b4e0f46696d1f7e6a2c72709279ef83d97196853d9",
+      "keys": {
+       "I_H_lower_per_s": "hopf_inputs_per_s[0]",
+       "I_H_upper_per_s": "hopf_inputs_per_s[1]",
+       "C_ref_per_s": "native_target.mean_incoming_per_s",
+       "p_native_per_s": "native_target.tonic_input_per_s"
+      },
+      "I_H_lower_per_s": 354.27527336615657,
+      "I_H_upper_per_s": 3605.8904706387198,
+      "C_ref_per_s": -4.1228628863382255,
+      "p_native_per_s": 364.5889893412162,
+      "g_per_mv": 30.76923076923077
+     },
+     "constants": {
+      "a3": 100.0,
+      "A3": 3.25,
+      "J3": 1.0
+     },
+     "meaning": "a model operating state of the target, one value for both initial conditions; v is the steady pyramidal polarization that the increment equals in the neural plateau identity, not a stimulation dose, not a proposed tDCS polarization and not an empirical fit. nominal_d_mv = (p_target + C_ref - I_H,lower) / g places the isolated target above its lower Hopf input under the frozen native mean input and upper_reference_mv = (I_H,upper - I_H,lower) / g is the width of the isolated cycle; the achieved position uses the mean incoming input measured in each window, and none of these locates a bifurcation of the coupled network",
+     "site": "added to the target's entry of the tonic input vector; every other parcel input and the coupling compensation mean are unchanged",
+     "transmission": "the transmitted rate reference of the target is unchanged: no new target mean is subtracted from its transmitted output, so the change of its mean rate reaches its neighbors",
+     "start": "present from initialization (t = 0); the accepted full neural initial vector of the initial condition is used unchanged, with no translated start and no continuation from another level",
+     "observation": "the tonic vector enters the BOLD drive X = 270 r_f + p + C_f, so the mean drive of the target contains the increment",
+     "chart": "the modal projection and its diagnostics keep the chart of the native input (labeled diagnostic of the unpolarized, unshifted chart)",
+     "case_hashes": "x0_sha, chart_sha and p_sha remain those of the accepted native case: the worker verifies the native input against p_sha and then adds the increment"
+    },
+    "m02": {
+     "target": 25,
+     "label": "L_rostralmiddlefrontal",
+     "level": "m02",
+     "v_mv": -2.0,
+     "dp_per_s": -61.53846153846154,
+     "p_target_per_s": 303.05052780275463,
+     "nominal_d_mv": -1.7987972746165553,
+     "upper_reference_mv": 105.67749391135831,
+     "rule": "p_target = p_native + g v, with g = a3 / (A3 J3) from the kernel constants a3 = sampler_nb._a1[2], A3 = sampler_nb._A1[2], J3 = sampler_nb._C1[2] and with p_native from the pinned isolated-parcel reference; dp = g v is the increment over the native tonic input of the target; the worker computes dp and p_target for the declared v and refuses another declared value",
+     "reference": {
+      "file": "notes/2026-11-28_klaus_tdcs_state/local_cycles.json",
+      "sha256": "3f75a4da2bdf6b2eec22e9b4e0f46696d1f7e6a2c72709279ef83d97196853d9",
+      "keys": {
+       "I_H_lower_per_s": "hopf_inputs_per_s[0]",
+       "I_H_upper_per_s": "hopf_inputs_per_s[1]",
+       "C_ref_per_s": "native_target.mean_incoming_per_s",
+       "p_native_per_s": "native_target.tonic_input_per_s"
+      },
+      "I_H_lower_per_s": 354.27527336615657,
+      "I_H_upper_per_s": 3605.8904706387198,
+      "C_ref_per_s": -4.1228628863382255,
+      "p_native_per_s": 364.5889893412162,
+      "g_per_mv": 30.76923076923077
+     },
+     "constants": {
+      "a3": 100.0,
+      "A3": 3.25,
+      "J3": 1.0
+     },
+     "meaning": "a model operating state of the target, one value for both initial conditions; v is the steady pyramidal polarization that the increment equals in the neural plateau identity, not a stimulation dose, not a proposed tDCS polarization and not an empirical fit. nominal_d_mv = (p_target + C_ref - I_H,lower) / g places the isolated target above its lower Hopf input under the frozen native mean input and upper_reference_mv = (I_H,upper - I_H,lower) / g is the width of the isolated cycle; the achieved position uses the mean incoming input measured in each window, and none of these locates a bifurcation of the coupled network",
+     "site": "added to the target's entry of the tonic input vector; every other parcel input and the coupling compensation mean are unchanged",
+     "transmission": "the transmitted rate reference of the target is unchanged: no new target mean is subtracted from its transmitted output, so the change of its mean rate reaches its neighbors",
+     "start": "present from initialization (t = 0); the accepted full neural initial vector of the initial condition is used unchanged, with no translated start and no continuation from another level",
+     "observation": "the tonic vector enters the BOLD drive X = 270 r_f + p + C_f, so the mean drive of the target contains the increment",
+     "chart": "the modal projection and its diagnostics keep the chart of the native input (labeled diagnostic of the unpolarized, unshifted chart)",
+     "case_hashes": "x0_sha, chart_sha and p_sha remain those of the accepted native case: the worker verifies the native input against p_sha and then adds the increment"
+    },
+    "p05": {
+     "target": 25,
+     "label": "L_rostralmiddlefrontal",
+     "level": "p05",
+     "v_mv": 5.0,
+     "dp_per_s": 153.84615384615384,
+     "p_target_per_s": 518.43514318737,
+     "nominal_d_mv": 5.201202725383445,
+     "upper_reference_mv": 105.67749391135831,
+     "rule": "p_target = p_native + g v, with g = a3 / (A3 J3) from the kernel constants a3 = sampler_nb._a1[2], A3 = sampler_nb._A1[2], J3 = sampler_nb._C1[2] and with p_native from the pinned isolated-parcel reference; dp = g v is the increment over the native tonic input of the target; the worker computes dp and p_target for the declared v and refuses another declared value",
+     "reference": {
+      "file": "notes/2026-11-28_klaus_tdcs_state/local_cycles.json",
+      "sha256": "3f75a4da2bdf6b2eec22e9b4e0f46696d1f7e6a2c72709279ef83d97196853d9",
+      "keys": {
+       "I_H_lower_per_s": "hopf_inputs_per_s[0]",
+       "I_H_upper_per_s": "hopf_inputs_per_s[1]",
+       "C_ref_per_s": "native_target.mean_incoming_per_s",
+       "p_native_per_s": "native_target.tonic_input_per_s"
+      },
+      "I_H_lower_per_s": 354.27527336615657,
+      "I_H_upper_per_s": 3605.8904706387198,
+      "C_ref_per_s": -4.1228628863382255,
+      "p_native_per_s": 364.5889893412162,
+      "g_per_mv": 30.76923076923077
+     },
+     "constants": {
+      "a3": 100.0,
+      "A3": 3.25,
+      "J3": 1.0
+     },
+     "meaning": "a model operating state of the target, one value for both initial conditions; v is the steady pyramidal polarization that the increment equals in the neural plateau identity, not a stimulation dose, not a proposed tDCS polarization and not an empirical fit. nominal_d_mv = (p_target + C_ref - I_H,lower) / g places the isolated target above its lower Hopf input under the frozen native mean input and upper_reference_mv = (I_H,upper - I_H,lower) / g is the width of the isolated cycle; the achieved position uses the mean incoming input measured in each window, and none of these locates a bifurcation of the coupled network",
+     "site": "added to the target's entry of the tonic input vector; every other parcel input and the coupling compensation mean are unchanged",
+     "transmission": "the transmitted rate reference of the target is unchanged: no new target mean is subtracted from its transmitted output, so the change of its mean rate reaches its neighbors",
+     "start": "present from initialization (t = 0); the accepted full neural initial vector of the initial condition is used unchanged, with no translated start and no continuation from another level",
+     "observation": "the tonic vector enters the BOLD drive X = 270 r_f + p + C_f, so the mean drive of the target contains the increment",
+     "chart": "the modal projection and its diagnostics keep the chart of the native input (labeled diagnostic of the unpolarized, unshifted chart)",
+     "case_hashes": "x0_sha, chart_sha and p_sha remain those of the accepted native case: the worker verifies the native input against p_sha and then adds the increment"
+    },
+    "p10": {
+     "target": 25,
+     "label": "L_rostralmiddlefrontal",
+     "level": "p10",
+     "v_mv": 10.0,
+     "dp_per_s": 307.6923076923077,
+     "p_target_per_s": 672.2812970335239,
+     "nominal_d_mv": 10.201202725383444,
+     "upper_reference_mv": 105.67749391135831,
+     "rule": "p_target = p_native + g v, with g = a3 / (A3 J3) from the kernel constants a3 = sampler_nb._a1[2], A3 = sampler_nb._A1[2], J3 = sampler_nb._C1[2] and with p_native from the pinned isolated-parcel reference; dp = g v is the increment over the native tonic input of the target; the worker computes dp and p_target for the declared v and refuses another declared value",
+     "reference": {
+      "file": "notes/2026-11-28_klaus_tdcs_state/local_cycles.json",
+      "sha256": "3f75a4da2bdf6b2eec22e9b4e0f46696d1f7e6a2c72709279ef83d97196853d9",
+      "keys": {
+       "I_H_lower_per_s": "hopf_inputs_per_s[0]",
+       "I_H_upper_per_s": "hopf_inputs_per_s[1]",
+       "C_ref_per_s": "native_target.mean_incoming_per_s",
+       "p_native_per_s": "native_target.tonic_input_per_s"
+      },
+      "I_H_lower_per_s": 354.27527336615657,
+      "I_H_upper_per_s": 3605.8904706387198,
+      "C_ref_per_s": -4.1228628863382255,
+      "p_native_per_s": 364.5889893412162,
+      "g_per_mv": 30.76923076923077
+     },
+     "constants": {
+      "a3": 100.0,
+      "A3": 3.25,
+      "J3": 1.0
+     },
+     "meaning": "a model operating state of the target, one value for both initial conditions; v is the steady pyramidal polarization that the increment equals in the neural plateau identity, not a stimulation dose, not a proposed tDCS polarization and not an empirical fit. nominal_d_mv = (p_target + C_ref - I_H,lower) / g places the isolated target above its lower Hopf input under the frozen native mean input and upper_reference_mv = (I_H,upper - I_H,lower) / g is the width of the isolated cycle; the achieved position uses the mean incoming input measured in each window, and none of these locates a bifurcation of the coupled network",
+     "site": "added to the target's entry of the tonic input vector; every other parcel input and the coupling compensation mean are unchanged",
+     "transmission": "the transmitted rate reference of the target is unchanged: no new target mean is subtracted from its transmitted output, so the change of its mean rate reaches its neighbors",
+     "start": "present from initialization (t = 0); the accepted full neural initial vector of the initial condition is used unchanged, with no translated start and no continuation from another level",
+     "observation": "the tonic vector enters the BOLD drive X = 270 r_f + p + C_f, so the mean drive of the target contains the increment",
+     "chart": "the modal projection and its diagnostics keep the chart of the native input (labeled diagnostic of the unpolarized, unshifted chart)",
+     "case_hashes": "x0_sha, chart_sha and p_sha remain those of the accepted native case: the worker verifies the native input against p_sha and then adds the increment"
+    },
+    "p20": {
+     "target": 25,
+     "label": "L_rostralmiddlefrontal",
+     "level": "p20",
+     "v_mv": 20.0,
+     "dp_per_s": 615.3846153846154,
+     "p_target_per_s": 979.9736047258316,
+     "nominal_d_mv": 20.201202725383443,
+     "upper_reference_mv": 105.67749391135831,
+     "rule": "p_target = p_native + g v, with g = a3 / (A3 J3) from the kernel constants a3 = sampler_nb._a1[2], A3 = sampler_nb._A1[2], J3 = sampler_nb._C1[2] and with p_native from the pinned isolated-parcel reference; dp = g v is the increment over the native tonic input of the target; the worker computes dp and p_target for the declared v and refuses another declared value",
+     "reference": {
+      "file": "notes/2026-11-28_klaus_tdcs_state/local_cycles.json",
+      "sha256": "3f75a4da2bdf6b2eec22e9b4e0f46696d1f7e6a2c72709279ef83d97196853d9",
+      "keys": {
+       "I_H_lower_per_s": "hopf_inputs_per_s[0]",
+       "I_H_upper_per_s": "hopf_inputs_per_s[1]",
+       "C_ref_per_s": "native_target.mean_incoming_per_s",
+       "p_native_per_s": "native_target.tonic_input_per_s"
+      },
+      "I_H_lower_per_s": 354.27527336615657,
+      "I_H_upper_per_s": 3605.8904706387198,
+      "C_ref_per_s": -4.1228628863382255,
+      "p_native_per_s": 364.5889893412162,
+      "g_per_mv": 30.76923076923077
+     },
+     "constants": {
+      "a3": 100.0,
+      "A3": 3.25,
+      "J3": 1.0
+     },
+     "meaning": "a model operating state of the target, one value for both initial conditions; v is the steady pyramidal polarization that the increment equals in the neural plateau identity, not a stimulation dose, not a proposed tDCS polarization and not an empirical fit. nominal_d_mv = (p_target + C_ref - I_H,lower) / g places the isolated target above its lower Hopf input under the frozen native mean input and upper_reference_mv = (I_H,upper - I_H,lower) / g is the width of the isolated cycle; the achieved position uses the mean incoming input measured in each window, and none of these locates a bifurcation of the coupled network",
+     "site": "added to the target's entry of the tonic input vector; every other parcel input and the coupling compensation mean are unchanged",
+     "transmission": "the transmitted rate reference of the target is unchanged: no new target mean is subtracted from its transmitted output, so the change of its mean rate reaches its neighbors",
+     "start": "present from initialization (t = 0); the accepted full neural initial vector of the initial condition is used unchanged, with no translated start and no continuation from another level",
+     "observation": "the tonic vector enters the BOLD drive X = 270 r_f + p + C_f, so the mean drive of the target contains the increment",
+     "chart": "the modal projection and its diagnostics keep the chart of the native input (labeled diagnostic of the unpolarized, unshifted chart)",
+     "case_hashes": "x0_sha, chart_sha and p_sha remain those of the accepted native case: the worker verifies the native input against p_sha and then adds the increment"
+    },
+    "p35": {
+     "target": 25,
+     "label": "L_rostralmiddlefrontal",
+     "level": "p35",
+     "v_mv": 35.0,
+     "dp_per_s": 1076.923076923077,
+     "p_target_per_s": 1441.512066264293,
+     "nominal_d_mv": 35.20120272538344,
+     "upper_reference_mv": 105.67749391135831,
+     "rule": "p_target = p_native + g v, with g = a3 / (A3 J3) from the kernel constants a3 = sampler_nb._a1[2], A3 = sampler_nb._A1[2], J3 = sampler_nb._C1[2] and with p_native from the pinned isolated-parcel reference; dp = g v is the increment over the native tonic input of the target; the worker computes dp and p_target for the declared v and refuses another declared value",
+     "reference": {
+      "file": "notes/2026-11-28_klaus_tdcs_state/local_cycles.json",
+      "sha256": "3f75a4da2bdf6b2eec22e9b4e0f46696d1f7e6a2c72709279ef83d97196853d9",
+      "keys": {
+       "I_H_lower_per_s": "hopf_inputs_per_s[0]",
+       "I_H_upper_per_s": "hopf_inputs_per_s[1]",
+       "C_ref_per_s": "native_target.mean_incoming_per_s",
+       "p_native_per_s": "native_target.tonic_input_per_s"
+      },
+      "I_H_lower_per_s": 354.27527336615657,
+      "I_H_upper_per_s": 3605.8904706387198,
+      "C_ref_per_s": -4.1228628863382255,
+      "p_native_per_s": 364.5889893412162,
+      "g_per_mv": 30.76923076923077
+     },
+     "constants": {
+      "a3": 100.0,
+      "A3": 3.25,
+      "J3": 1.0
+     },
+     "meaning": "a model operating state of the target, one value for both initial conditions; v is the steady pyramidal polarization that the increment equals in the neural plateau identity, not a stimulation dose, not a proposed tDCS polarization and not an empirical fit. nominal_d_mv = (p_target + C_ref - I_H,lower) / g places the isolated target above its lower Hopf input under the frozen native mean input and upper_reference_mv = (I_H,upper - I_H,lower) / g is the width of the isolated cycle; the achieved position uses the mean incoming input measured in each window, and none of these locates a bifurcation of the coupled network",
+     "site": "added to the target's entry of the tonic input vector; every other parcel input and the coupling compensation mean are unchanged",
+     "transmission": "the transmitted rate reference of the target is unchanged: no new target mean is subtracted from its transmitted output, so the change of its mean rate reaches its neighbors",
+     "start": "present from initialization (t = 0); the accepted full neural initial vector of the initial condition is used unchanged, with no translated start and no continuation from another level",
+     "observation": "the tonic vector enters the BOLD drive X = 270 r_f + p + C_f, so the mean drive of the target contains the increment",
+     "chart": "the modal projection and its diagnostics keep the chart of the native input (labeled diagnostic of the unpolarized, unshifted chart)",
+     "case_hashes": "x0_sha, chart_sha and p_sha remain those of the accepted native case: the worker verifies the native input against p_sha and then adds the increment"
+    },
+    "p50": {
+     "target": 25,
+     "label": "L_rostralmiddlefrontal",
+     "level": "p50",
+     "v_mv": 50.0,
+     "dp_per_s": 1538.4615384615386,
+     "p_target_per_s": 1903.0505278027547,
+     "nominal_d_mv": 50.201202725383446,
+     "upper_reference_mv": 105.67749391135831,
+     "rule": "p_target = p_native + g v, with g = a3 / (A3 J3) from the kernel constants a3 = sampler_nb._a1[2], A3 = sampler_nb._A1[2], J3 = sampler_nb._C1[2] and with p_native from the pinned isolated-parcel reference; dp = g v is the increment over the native tonic input of the target; the worker computes dp and p_target for the declared v and refuses another declared value",
+     "reference": {
+      "file": "notes/2026-11-28_klaus_tdcs_state/local_cycles.json",
+      "sha256": "3f75a4da2bdf6b2eec22e9b4e0f46696d1f7e6a2c72709279ef83d97196853d9",
+      "keys": {
+       "I_H_lower_per_s": "hopf_inputs_per_s[0]",
+       "I_H_upper_per_s": "hopf_inputs_per_s[1]",
+       "C_ref_per_s": "native_target.mean_incoming_per_s",
+       "p_native_per_s": "native_target.tonic_input_per_s"
+      },
+      "I_H_lower_per_s": 354.27527336615657,
+      "I_H_upper_per_s": 3605.8904706387198,
+      "C_ref_per_s": -4.1228628863382255,
+      "p_native_per_s": 364.5889893412162,
+      "g_per_mv": 30.76923076923077
+     },
+     "constants": {
+      "a3": 100.0,
+      "A3": 3.25,
+      "J3": 1.0
+     },
+     "meaning": "a model operating state of the target, one value for both initial conditions; v is the steady pyramidal polarization that the increment equals in the neural plateau identity, not a stimulation dose, not a proposed tDCS polarization and not an empirical fit. nominal_d_mv = (p_target + C_ref - I_H,lower) / g places the isolated target above its lower Hopf input under the frozen native mean input and upper_reference_mv = (I_H,upper - I_H,lower) / g is the width of the isolated cycle; the achieved position uses the mean incoming input measured in each window, and none of these locates a bifurcation of the coupled network",
+     "site": "added to the target's entry of the tonic input vector; every other parcel input and the coupling compensation mean are unchanged",
+     "transmission": "the transmitted rate reference of the target is unchanged: no new target mean is subtracted from its transmitted output, so the change of its mean rate reaches its neighbors",
+     "start": "present from initialization (t = 0); the accepted full neural initial vector of the initial condition is used unchanged, with no translated start and no continuation from another level",
+     "observation": "the tonic vector enters the BOLD drive X = 270 r_f + p + C_f, so the mean drive of the target contains the increment",
+     "chart": "the modal projection and its diagnostics keep the chart of the native input (labeled diagnostic of the unpolarized, unshifted chart)",
+     "case_hashes": "x0_sha, chart_sha and p_sha remain those of the accepted native case: the worker verifies the native input against p_sha and then adds the increment"
+    },
+    "p65": {
+     "target": 25,
+     "label": "L_rostralmiddlefrontal",
+     "level": "p65",
+     "v_mv": 65.0,
+     "dp_per_s": 2000.0,
+     "p_target_per_s": 2364.5889893412163,
+     "nominal_d_mv": 65.20120272538345,
+     "upper_reference_mv": 105.67749391135831,
+     "rule": "p_target = p_native + g v, with g = a3 / (A3 J3) from the kernel constants a3 = sampler_nb._a1[2], A3 = sampler_nb._A1[2], J3 = sampler_nb._C1[2] and with p_native from the pinned isolated-parcel reference; dp = g v is the increment over the native tonic input of the target; the worker computes dp and p_target for the declared v and refuses another declared value",
+     "reference": {
+      "file": "notes/2026-11-28_klaus_tdcs_state/local_cycles.json",
+      "sha256": "3f75a4da2bdf6b2eec22e9b4e0f46696d1f7e6a2c72709279ef83d97196853d9",
+      "keys": {
+       "I_H_lower_per_s": "hopf_inputs_per_s[0]",
+       "I_H_upper_per_s": "hopf_inputs_per_s[1]",
+       "C_ref_per_s": "native_target.mean_incoming_per_s",
+       "p_native_per_s": "native_target.tonic_input_per_s"
+      },
+      "I_H_lower_per_s": 354.27527336615657,
+      "I_H_upper_per_s": 3605.8904706387198,
+      "C_ref_per_s": -4.1228628863382255,
+      "p_native_per_s": 364.5889893412162,
+      "g_per_mv": 30.76923076923077
+     },
+     "constants": {
+      "a3": 100.0,
+      "A3": 3.25,
+      "J3": 1.0
+     },
+     "meaning": "a model operating state of the target, one value for both initial conditions; v is the steady pyramidal polarization that the increment equals in the neural plateau identity, not a stimulation dose, not a proposed tDCS polarization and not an empirical fit. nominal_d_mv = (p_target + C_ref - I_H,lower) / g places the isolated target above its lower Hopf input under the frozen native mean input and upper_reference_mv = (I_H,upper - I_H,lower) / g is the width of the isolated cycle; the achieved position uses the mean incoming input measured in each window, and none of these locates a bifurcation of the coupled network",
+     "site": "added to the target's entry of the tonic input vector; every other parcel input and the coupling compensation mean are unchanged",
+     "transmission": "the transmitted rate reference of the target is unchanged: no new target mean is subtracted from its transmitted output, so the change of its mean rate reaches its neighbors",
+     "start": "present from initialization (t = 0); the accepted full neural initial vector of the initial condition is used unchanged, with no translated start and no continuation from another level",
+     "observation": "the tonic vector enters the BOLD drive X = 270 r_f + p + C_f, so the mean drive of the target contains the increment",
+     "chart": "the modal projection and its diagnostics keep the chart of the native input (labeled diagnostic of the unpolarized, unshifted chart)",
+     "case_hashes": "x0_sha, chart_sha and p_sha remain those of the accepted native case: the worker verifies the native input against p_sha and then adds the increment"
+    },
+    "p80": {
+     "target": 25,
+     "label": "L_rostralmiddlefrontal",
+     "level": "p80",
+     "v_mv": 80.0,
+     "dp_per_s": 2461.5384615384614,
+     "p_target_per_s": 2826.127450879678,
+     "nominal_d_mv": 80.20120272538345,
+     "upper_reference_mv": 105.67749391135831,
+     "rule": "p_target = p_native + g v, with g = a3 / (A3 J3) from the kernel constants a3 = sampler_nb._a1[2], A3 = sampler_nb._A1[2], J3 = sampler_nb._C1[2] and with p_native from the pinned isolated-parcel reference; dp = g v is the increment over the native tonic input of the target; the worker computes dp and p_target for the declared v and refuses another declared value",
+     "reference": {
+      "file": "notes/2026-11-28_klaus_tdcs_state/local_cycles.json",
+      "sha256": "3f75a4da2bdf6b2eec22e9b4e0f46696d1f7e6a2c72709279ef83d97196853d9",
+      "keys": {
+       "I_H_lower_per_s": "hopf_inputs_per_s[0]",
+       "I_H_upper_per_s": "hopf_inputs_per_s[1]",
+       "C_ref_per_s": "native_target.mean_incoming_per_s",
+       "p_native_per_s": "native_target.tonic_input_per_s"
+      },
+      "I_H_lower_per_s": 354.27527336615657,
+      "I_H_upper_per_s": 3605.8904706387198,
+      "C_ref_per_s": -4.1228628863382255,
+      "p_native_per_s": 364.5889893412162,
+      "g_per_mv": 30.76923076923077
+     },
+     "constants": {
+      "a3": 100.0,
+      "A3": 3.25,
+      "J3": 1.0
+     },
+     "meaning": "a model operating state of the target, one value for both initial conditions; v is the steady pyramidal polarization that the increment equals in the neural plateau identity, not a stimulation dose, not a proposed tDCS polarization and not an empirical fit. nominal_d_mv = (p_target + C_ref - I_H,lower) / g places the isolated target above its lower Hopf input under the frozen native mean input and upper_reference_mv = (I_H,upper - I_H,lower) / g is the width of the isolated cycle; the achieved position uses the mean incoming input measured in each window, and none of these locates a bifurcation of the coupled network",
+     "site": "added to the target's entry of the tonic input vector; every other parcel input and the coupling compensation mean are unchanged",
+     "transmission": "the transmitted rate reference of the target is unchanged: no new target mean is subtracted from its transmitted output, so the change of its mean rate reaches its neighbors",
+     "start": "present from initialization (t = 0); the accepted full neural initial vector of the initial condition is used unchanged, with no translated start and no continuation from another level",
+     "observation": "the tonic vector enters the BOLD drive X = 270 r_f + p + C_f, so the mean drive of the target contains the increment",
+     "chart": "the modal projection and its diagnostics keep the chart of the native input (labeled diagnostic of the unpolarized, unshifted chart)",
+     "case_hashes": "x0_sha, chart_sha and p_sha remain those of the accepted native case: the worker verifies the native input against p_sha and then adds the increment"
+    },
+    "p95": {
+     "target": 25,
+     "label": "L_rostralmiddlefrontal",
+     "level": "p95",
+     "v_mv": 95.0,
+     "dp_per_s": 2923.0769230769233,
+     "p_target_per_s": 3287.6659124181397,
+     "nominal_d_mv": 95.20120272538347,
+     "upper_reference_mv": 105.67749391135831,
+     "rule": "p_target = p_native + g v, with g = a3 / (A3 J3) from the kernel constants a3 = sampler_nb._a1[2], A3 = sampler_nb._A1[2], J3 = sampler_nb._C1[2] and with p_native from the pinned isolated-parcel reference; dp = g v is the increment over the native tonic input of the target; the worker computes dp and p_target for the declared v and refuses another declared value",
+     "reference": {
+      "file": "notes/2026-11-28_klaus_tdcs_state/local_cycles.json",
+      "sha256": "3f75a4da2bdf6b2eec22e9b4e0f46696d1f7e6a2c72709279ef83d97196853d9",
+      "keys": {
+       "I_H_lower_per_s": "hopf_inputs_per_s[0]",
+       "I_H_upper_per_s": "hopf_inputs_per_s[1]",
+       "C_ref_per_s": "native_target.mean_incoming_per_s",
+       "p_native_per_s": "native_target.tonic_input_per_s"
+      },
+      "I_H_lower_per_s": 354.27527336615657,
+      "I_H_upper_per_s": 3605.8904706387198,
+      "C_ref_per_s": -4.1228628863382255,
+      "p_native_per_s": 364.5889893412162,
+      "g_per_mv": 30.76923076923077
+     },
+     "constants": {
+      "a3": 100.0,
+      "A3": 3.25,
+      "J3": 1.0
+     },
+     "meaning": "a model operating state of the target, one value for both initial conditions; v is the steady pyramidal polarization that the increment equals in the neural plateau identity, not a stimulation dose, not a proposed tDCS polarization and not an empirical fit. nominal_d_mv = (p_target + C_ref - I_H,lower) / g places the isolated target above its lower Hopf input under the frozen native mean input and upper_reference_mv = (I_H,upper - I_H,lower) / g is the width of the isolated cycle; the achieved position uses the mean incoming input measured in each window, and none of these locates a bifurcation of the coupled network",
+     "site": "added to the target's entry of the tonic input vector; every other parcel input and the coupling compensation mean are unchanged",
+     "transmission": "the transmitted rate reference of the target is unchanged: no new target mean is subtracted from its transmitted output, so the change of its mean rate reaches its neighbors",
+     "start": "present from initialization (t = 0); the accepted full neural initial vector of the initial condition is used unchanged, with no translated start and no continuation from another level",
+     "observation": "the tonic vector enters the BOLD drive X = 270 r_f + p + C_f, so the mean drive of the target contains the increment",
+     "chart": "the modal projection and its diagnostics keep the chart of the native input (labeled diagnostic of the unpolarized, unshifted chart)",
+     "case_hashes": "x0_sha, chart_sha and p_sha remain those of the accepted native case: the worker verifies the native input against p_sha and then adds the increment"
+    }
+   },
+   "declared_retention": {
+    "sweep": {
+     "export": true,
+     "file": "demod/<id>.npz",
+     "sidecar": "demod/<id>.json",
+     "keys": [
+      "a",
+      "c",
+      "s",
+      "sC",
+      "t",
+      "hA",
+      "hB",
+      "mean_r",
+      "mean_C"
+     ],
+     "nodes": "all 82 parcels",
+     "rate_hz": 20.0,
+     "f0_hz": 40.8,
+     "signals": "a = 2 LP[(r - <r>) exp(-i 2 pi f0 t)] of the raw sender rate, c the same of C = G W y, s = LP[r - <r>], sC = LP[C - <C>]: the arrays r1_tdcs.carrier_diag computes with r1_q2natc.demod_stream (production FIR), kept unchanged; t the centre times in absolute seconds, mean_r and mean_C the retained-record means, hA and hB the FIR taps",
+     "windows": "the whole retained record at the production cadence; the guarded diagnostic windows of the carrier statistics (carrier.diag_windows_abs) are not the primary power windows",
+     "gate": "written under a temporary name, read back and verified between the physical gate and scratch retirement, then renamed; its SHA-256 and the archive hash are bound in the sidecar, the result and the ledger",
+     "shadow_state": "SHA-256 chain over the full neural state and both observation filter states of all parcels at the start and at every chunk end of the shadow interval, recorded by the worker; a record of the state, tied to no other record of the block, because the tonic input differs from initialization",
+     "spectra": {
+      "retain": true,
+      "file": "spec/<id>.npz",
+      "sidecar": "spec/<id>.json",
+      "keys": [
+       "f",
+       "psd_r",
+       "psd_C",
+       "nseg",
+       "t",
+       "aU",
+       "cU",
+       "mean_r",
+       "mean_C"
+      ],
+      "psd": {
+       "signals": "psd_r: raw rate of all 82 parcels; psd_C: their incoming input C = G W y",
+       "windows": "the scoring windows of the case",
+       "segment_s": 8.0,
+       "overlap": 0.5,
+       "window": "hann",
+       "detrend": "segment mean removed",
+       "scaling": "one-sided density, signal units squared per Hz",
+       "stored_hz": [
+        10.0,
+        130.0
+       ],
+       "bin_hz": 0.125
+      },
+      "lines": {
+       "bands_hz": {
+        "lower": [
+         35.0,
+         48.0
+        ],
+        "upper": [
+         65.0,
+         80.0
+        ]
+       },
+       "frequency": "largest bin of the band, parabolic interpolation of the log density",
+       "line_power_half_width_hz": 0.5,
+       "prominence": "peak density over the median density of the band outside +-1 Hz of the peak bin",
+       "archived_bands_hz": [
+        [
+         10.0,
+         25.0
+        ],
+        [
+         25.0,
+         60.0
+        ],
+        [
+         60.0,
+         120.0
+        ]
+       ]
+      },
+      "upper_carrier": {
+       "f0_hz": 74.0,
+       "passband_hz": [
+        71.0,
+        77.0
+       ],
+       "stop_hz": [
+        66.0,
+        82.0
+       ],
+       "nodes": [
+        25
+       ],
+       "rate_hz": 20.0,
+       "signals": "aU = 2 LP[(r - <r>) exp(-i 2 pi f0 t)] of the target's raw rate and cU the same of its incoming input C = G W y, with the production FIR pair on the lattice of the 40.8-Hz export; t the centre times in absolute seconds, mean_r and mean_C the retained-record means",
+       "statistics": "per guarded window of the carrier statistics: envelope mean and coefficient of variation, the r1_slcal.carrier_stats frequency referred to f0, phase slips, and the locking of the rate to the incoming input (mean unit phasor of aU conj(cU))",
+       "tie": "the same function at 40.8 Hz must reproduce the target rows of the production demodulation within 1e-12 in relative terms before scratch is retired"
+      },
+      "applicability": {
+       "rule": "the upper-carrier statistics of the rate in a window are read only where the largest line of the target's rate spectrum in the upper band lies inside the passband with prominence at least 10; otherwise the window is labeled 'no upper line in the passband', its upper-carrier statistics are unavailable and only the spectra are read",
+       "prominence_min": 10.0,
+       "passband_hz": [
+        71.0,
+        77.0
+       ],
+       "input": {
+        "rule": "the phase of the incoming input at the upper carrier is read only where the largest line of the target's incoming-input spectrum in the upper band lies inside its passband with prominence at least 10 and the demodulate of the incoming input is reliable by the production carrier rule: finite samples, a positive median amplitude, a nonzero summed increment and fewer than 1% of samples below a tenth of the median amplitude",
+        "prominence_min": 10.0,
+        "passband_hz": [
+         71.0,
+         77.0
+        ],
+        "low_amplitude_fraction_max": 0.01
+       },
+       "locking": "the locking of the rate to the incoming input is reported only where the rule of the rate and the rule of the input both hold; otherwise it is unassessed. It is a phase-consistency statistic of two demodulates and does not establish forcing",
+       "validity": "a statistic that the production carrier rule leaves undefined (nonfinite samples, zero median amplitude or zero summed increment) is unavailable; an unavailable statistic and an absent upper line are outcomes of the record and do not fail it"
+      },
+      "gamma_band": {
+       "band_hz": [
+        25.0,
+        90.0
+       ],
+       "interval": "half-open: the bins from the lower limit up to, and not including, the upper limit",
+       "signals": "the densities psd_r and psd_C of every parcel in every scoring window",
+       "quantities": "band power; the largest bin and its centre frequency; the frequency and the peak density of the largest peak by parabolic interpolation of the log density at that bin (the rule of the line statistics); the local peak power within +-0.5 Hz of that bin; its prominence, the density of the largest bin over the median density of the band outside +-1 Hz of it; and whether the largest bin is an edge bin of the band",
+       "availability": "the frequency is assessed only where the band power exceeds the numerically zero level of its signal, the largest bin is interior to the band and its prominence is at least 10; otherwise the powers are kept, the frequency is unavailable and its reason is stored",
+       "prominence_min": 10.0,
+       "signal_scale_per_s": {
+        "rate": 5.0,
+        "incoming": 10000.0
+       },
+       "zero_power": {
+        "rate": 1.232595164407831e-30,
+        "incoming": 4.930380657631324e-24
+       },
+       "zero_rule": "a band power at or below (machine epsilon x the largest magnitude of the signal) squared is numerically zero: the Welch density of a constant signal is the rounding residue of its mean removal and not a spectrum",
+       "note": "the largest peak of the band is not automatically an autonomous carrier or the fundamental frequency; the stored densities keep further peaks and harmonics inspectable. A weak, missing or shifted line is an outcome of the record and does not fail it; a low power is not read as absence below the level that the checks validate"
+      },
+      "legacy": "the 40.8-Hz envelope, its carrier statistics and the 25-60 Hz screen are computed and stored unchanged as legacy quantities; across the sweep the line leaves both fixed passbands, so neither demodulate supplies the primary amplitude or frequency, and the screen rejects no record. A line of the target at the frequency of an incoming line may be forced; agreement of frequencies does not establish forcing, and it does not establish autonomy. The frozen regime-review screen keeps its thresholds and forbids pooling where it is set",
+      "frozen": "bands, segment length, passbands, the availability rule of the declared band and the applicability rule are fixed in the worker driver before any production outcome"
+     },
+     "stage_inputs": {
+      "retain": true,
+      "file": "stage/<id>.npz",
+      "sidecar": "stage/<id>.json",
+      "target": 25,
+      "keys": [
+       "v",
+       "v_init",
+       "chunks",
+       "x_init",
+       "fst_init",
+       "fc_init",
+       "x_end",
+       "fst_end",
+       "fc_end",
+       "par_t",
+       "u_t",
+       "coef",
+       "consts"
+      ],
+      "protocol": "notes/2026-11-28_kaiti_tdcs_state/REPLAY_PROTOCOL.md",
+      "content": "v[k, 0..3]: the unscaled structural row sum sum_j W_tj y_j of the target at the four RK4 stages of step k; v[k, 4]: the same after the step, from which the observation filter takes C = G v; every 0.25-ms step of the whole record from t = 0, onset included; v_init the row sum at the initial state, from which the incoming-input filter is initialized",
+      "operation_order": "the kernel adds gain * G * v / ts to the port derivative after the local right-hand side divided by ts; the stored value is the kernel's own v[target], copied after each stage",
+      "identity": "before scratch is retired the target is replayed alone from its recorded initial state, tonic input and field protocol with these inputs and must reproduce bitwise its rate at every step, its filtered rate and filtered incoming input at every stored sample, and its state and filter states at every chunk end; the final states and the window statistics of the rate must equal the archive",
+      "physical_signal": "the physical incoming signal is G v[k, 4], the product the kernel forms; it is not stored separately"
+     }
+    }
+   },
+   "unused_elsewhere": [],
+   "references_are_the_accepted_natives": true,
+   "ids_carry_the_level": true,
+   "onset_schedule": "the accepted schedule of the native case",
+   "phase_arms": {
+    "sweep": [
+     "native"
+    ]
+   },
+   "retain_stage": [
+    "sweep"
+   ],
+   "levels": [
+    -5.0,
+    -2.0,
+    5.0,
+    10.0,
+    20.0,
+    35.0,
+    50.0,
+    65.0,
+    80.0,
+    95.0
+   ],
+   "schedule": {
+    "T": 2400.0,
+    "windows": [
+     [
+      400.0,
+      1400.0
+     ],
+     [
+      1400.0,
+      2400.0
+     ]
+    ],
+    "norm": [
+     400.0,
+     2400.0
+    ],
+    "onset": {
+     "shadow_end": 400.0,
+     "ramp_end": 600.0,
+     "t_total": 3000.0,
+     "t_retain0": 600.0,
+     "windows_abs": [
+      [
+       1000.0,
+       2000.0
+      ],
+      [
+       2000.0,
+       3000.0
+      ]
+     ],
+     "norm_abs": [
+      1000.0,
+      3000.0
+     ]
+    },
+    "dt": 0.00025
+   },
+   "pass_": true
+  },
+  "plumbing_and_initial_vectors": {
+   "rows": {
+    "s3b_tdcssweepVm05native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+     "ic": 1402,
+     "v_mv": -5.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": -153.84615384615384,
+     "p_target": 210.74283549506234,
+     "others_unchanged": true,
+     "kernel_par_target": 210.74283549506234,
+     "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "kernel_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "native_case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.2903035402666643,
+      4.321020605019802,
+      -16.592678641814224,
+      -219.47457306457363,
+      11.849142153589526,
+      2.021631841001438e-15,
+      3.6865815436190394,
+      12.345773157199348,
+      -3.0168506621480407,
+      -39.90446782992251
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.381466155737649,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVm05native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+     "ic": 1401,
+     "v_mv": -5.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": -153.84615384615384,
+     "p_target": 210.74283549506234,
+     "others_unchanged": true,
+     "kernel_par_target": 210.74283549506234,
+     "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "kernel_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "native_case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.174999820750587,
+      33.27891692750259,
+      -14.94178174679046,
+      -178.9436773670707,
+      11.849142153589526,
+      9.206846603390141e-16,
+      3.3571423450016775,
+      95.08261979286482,
+      -2.716687590325537,
+      -32.53521406674015
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.816498845965259,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVm02native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+     "ic": 1402,
+     "v_mv": -2.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": -61.53846153846154,
+     "p_target": 303.05052780275463,
+     "others_unchanged": true,
+     "kernel_par_target": 303.05052780275463,
+     "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "kernel_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "native_case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.2903035402666643,
+      4.321020605019802,
+      -16.592678641814224,
+      -219.47457306457363,
+      11.849142153589526,
+      2.021631841001438e-15,
+      3.6865815436190394,
+      12.345773157199348,
+      -3.0168506621480407,
+      -39.90446782992251
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.381466155737649,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVm02native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+     "ic": 1401,
+     "v_mv": -2.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": -61.53846153846154,
+     "p_target": 303.05052780275463,
+     "others_unchanged": true,
+     "kernel_par_target": 303.05052780275463,
+     "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "kernel_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "native_case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.174999820750587,
+      33.27891692750259,
+      -14.94178174679046,
+      -178.9436773670707,
+      11.849142153589526,
+      9.206846603390141e-16,
+      3.3571423450016775,
+      95.08261979286482,
+      -2.716687590325537,
+      -32.53521406674015
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.816498845965259,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVp05native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+     "ic": 1402,
+     "v_mv": 5.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": 153.84615384615384,
+     "p_target": 518.43514318737,
+     "others_unchanged": true,
+     "kernel_par_target": 518.43514318737,
+     "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "kernel_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "native_case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.2903035402666643,
+      4.321020605019802,
+      -16.592678641814224,
+      -219.47457306457363,
+      11.849142153589526,
+      2.021631841001438e-15,
+      3.6865815436190394,
+      12.345773157199348,
+      -3.0168506621480407,
+      -39.90446782992251
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.381466155737649,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVp05native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+     "ic": 1401,
+     "v_mv": 5.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": 153.84615384615384,
+     "p_target": 518.43514318737,
+     "others_unchanged": true,
+     "kernel_par_target": 518.43514318737,
+     "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "kernel_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "native_case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.174999820750587,
+      33.27891692750259,
+      -14.94178174679046,
+      -178.9436773670707,
+      11.849142153589526,
+      9.206846603390141e-16,
+      3.3571423450016775,
+      95.08261979286482,
+      -2.716687590325537,
+      -32.53521406674015
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.816498845965259,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVp10native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+     "ic": 1402,
+     "v_mv": 10.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": 307.6923076923077,
+     "p_target": 672.2812970335239,
+     "others_unchanged": true,
+     "kernel_par_target": 672.2812970335239,
+     "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "kernel_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "native_case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.2903035402666643,
+      4.321020605019802,
+      -16.592678641814224,
+      -219.47457306457363,
+      11.849142153589526,
+      2.021631841001438e-15,
+      3.6865815436190394,
+      12.345773157199348,
+      -3.0168506621480407,
+      -39.90446782992251
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.381466155737649,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVp10native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+     "ic": 1401,
+     "v_mv": 10.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": 307.6923076923077,
+     "p_target": 672.2812970335239,
+     "others_unchanged": true,
+     "kernel_par_target": 672.2812970335239,
+     "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "kernel_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "native_case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.174999820750587,
+      33.27891692750259,
+      -14.94178174679046,
+      -178.9436773670707,
+      11.849142153589526,
+      9.206846603390141e-16,
+      3.3571423450016775,
+      95.08261979286482,
+      -2.716687590325537,
+      -32.53521406674015
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.816498845965259,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVp20native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+     "ic": 1402,
+     "v_mv": 20.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": 615.3846153846154,
+     "p_target": 979.9736047258316,
+     "others_unchanged": true,
+     "kernel_par_target": 979.9736047258316,
+     "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "kernel_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "native_case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.2903035402666643,
+      4.321020605019802,
+      -16.592678641814224,
+      -219.47457306457363,
+      11.849142153589526,
+      2.021631841001438e-15,
+      3.6865815436190394,
+      12.345773157199348,
+      -3.0168506621480407,
+      -39.90446782992251
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.381466155737649,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVp20native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+     "ic": 1401,
+     "v_mv": 20.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": 615.3846153846154,
+     "p_target": 979.9736047258316,
+     "others_unchanged": true,
+     "kernel_par_target": 979.9736047258316,
+     "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "kernel_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "native_case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.174999820750587,
+      33.27891692750259,
+      -14.94178174679046,
+      -178.9436773670707,
+      11.849142153589526,
+      9.206846603390141e-16,
+      3.3571423450016775,
+      95.08261979286482,
+      -2.716687590325537,
+      -32.53521406674015
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.816498845965259,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVp35native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+     "ic": 1402,
+     "v_mv": 35.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": 1076.923076923077,
+     "p_target": 1441.512066264293,
+     "others_unchanged": true,
+     "kernel_par_target": 1441.512066264293,
+     "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "kernel_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "native_case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.2903035402666643,
+      4.321020605019802,
+      -16.592678641814224,
+      -219.47457306457363,
+      11.849142153589526,
+      2.021631841001438e-15,
+      3.6865815436190394,
+      12.345773157199348,
+      -3.0168506621480407,
+      -39.90446782992251
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.381466155737649,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVp35native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+     "ic": 1401,
+     "v_mv": 35.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": 1076.923076923077,
+     "p_target": 1441.512066264293,
+     "others_unchanged": true,
+     "kernel_par_target": 1441.512066264293,
+     "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "kernel_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "native_case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.174999820750587,
+      33.27891692750259,
+      -14.94178174679046,
+      -178.9436773670707,
+      11.849142153589526,
+      9.206846603390141e-16,
+      3.3571423450016775,
+      95.08261979286482,
+      -2.716687590325537,
+      -32.53521406674015
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.816498845965259,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVp50native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+     "ic": 1402,
+     "v_mv": 50.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": 1538.4615384615386,
+     "p_target": 1903.0505278027547,
+     "others_unchanged": true,
+     "kernel_par_target": 1903.0505278027547,
+     "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "kernel_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "native_case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.2903035402666643,
+      4.321020605019802,
+      -16.592678641814224,
+      -219.47457306457363,
+      11.849142153589526,
+      2.021631841001438e-15,
+      3.6865815436190394,
+      12.345773157199348,
+      -3.0168506621480407,
+      -39.90446782992251
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.381466155737649,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVp50native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+     "ic": 1401,
+     "v_mv": 50.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": 1538.4615384615386,
+     "p_target": 1903.0505278027547,
+     "others_unchanged": true,
+     "kernel_par_target": 1903.0505278027547,
+     "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "kernel_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "native_case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.174999820750587,
+      33.27891692750259,
+      -14.94178174679046,
+      -178.9436773670707,
+      11.849142153589526,
+      9.206846603390141e-16,
+      3.3571423450016775,
+      95.08261979286482,
+      -2.716687590325537,
+      -32.53521406674015
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.816498845965259,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVp65native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+     "ic": 1402,
+     "v_mv": 65.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": 2000.0,
+     "p_target": 2364.5889893412163,
+     "others_unchanged": true,
+     "kernel_par_target": 2364.5889893412163,
+     "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "kernel_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "native_case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.2903035402666643,
+      4.321020605019802,
+      -16.592678641814224,
+      -219.47457306457363,
+      11.849142153589526,
+      2.021631841001438e-15,
+      3.6865815436190394,
+      12.345773157199348,
+      -3.0168506621480407,
+      -39.90446782992251
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.381466155737649,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVp65native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+     "ic": 1401,
+     "v_mv": 65.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": 2000.0,
+     "p_target": 2364.5889893412163,
+     "others_unchanged": true,
+     "kernel_par_target": 2364.5889893412163,
+     "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "kernel_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "native_case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.174999820750587,
+      33.27891692750259,
+      -14.94178174679046,
+      -178.9436773670707,
+      11.849142153589526,
+      9.206846603390141e-16,
+      3.3571423450016775,
+      95.08261979286482,
+      -2.716687590325537,
+      -32.53521406674015
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.816498845965259,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVp80native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+     "ic": 1402,
+     "v_mv": 80.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": 2461.5384615384614,
+     "p_target": 2826.127450879678,
+     "others_unchanged": true,
+     "kernel_par_target": 2826.127450879678,
+     "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "kernel_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "native_case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.2903035402666643,
+      4.321020605019802,
+      -16.592678641814224,
+      -219.47457306457363,
+      11.849142153589526,
+      2.021631841001438e-15,
+      3.6865815436190394,
+      12.345773157199348,
+      -3.0168506621480407,
+      -39.90446782992251
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.381466155737649,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVp80native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+     "ic": 1401,
+     "v_mv": 80.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": 2461.5384615384614,
+     "p_target": 2826.127450879678,
+     "others_unchanged": true,
+     "kernel_par_target": 2826.127450879678,
+     "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "kernel_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "native_case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.174999820750587,
+      33.27891692750259,
+      -14.94178174679046,
+      -178.9436773670707,
+      11.849142153589526,
+      9.206846603390141e-16,
+      3.3571423450016775,
+      95.08261979286482,
+      -2.716687590325537,
+      -32.53521406674015
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.816498845965259,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVp95native_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+     "ic": 1402,
+     "v_mv": 95.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": 2923.0769230769233,
+     "p_target": 3287.6659124181397,
+     "others_unchanged": true,
+     "kernel_par_target": 3287.6659124181397,
+     "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "kernel_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "native_case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.2903035402666643,
+      4.321020605019802,
+      -16.592678641814224,
+      -219.47457306457363,
+      11.849142153589526,
+      2.021631841001438e-15,
+      3.6865815436190394,
+      12.345773157199348,
+      -3.0168506621480407,
+      -39.90446782992251
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.381466155737649,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    },
+    "s3b_tdcssweepVp95native_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+     "ic": 1401,
+     "v_mv": 95.0,
+     "arm": "native",
+     "p_target_native": 364.5889893412162,
+     "dp_per_s": 2923.0769230769233,
+     "p_target": 3287.6659124181397,
+     "others_unchanged": true,
+     "kernel_par_target": 3287.6659124181397,
+     "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "kernel_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "native_case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+     "x0_shape": [
+      82,
+      10
+     ],
+     "x0_target": [
+      1.174999820750587,
+      33.27891692750259,
+      -14.94178174679046,
+      -178.9436773670707,
+      11.849142153589526,
+      9.206846603390141e-16,
+      3.3571423450016775,
+      95.08261979286482,
+      -2.716687590325537,
+      -32.53521406674015
+     ],
+     "initial_rates": {
+      "equal_native_archive": true
+     },
+     "initial_rate_target": 0.816498845965259,
+     "filter_init_expected": true,
+     "u_target": 0.0,
+     "others_zero": true,
+     "field_at_start": 0.0,
+     "field_at_plateau": 0.0,
+     "reference": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+     "mu_assessed": 82,
+     "ok": true
+    }
+   },
+   "conventions": {
+    "initial_vector": "the accepted full neural initial vector of the initial condition (r1_stage3.initial_state through r1_stage3b.setup_auto), 82 x 10, unchanged; its SHA-256 is the case's x0_sha",
+    "target_filter_state": "none (arm without the target high-pass: the cascade state is empty)",
+    "observation_filters": "the 5-Hz rate filter of every parcel starts at the steady state of its initial rate S(x0 + x2 + x4), the incoming-input filter at the steady state of G W (r(0) - m); the tonic vector is not filtered and enters X = 270 r_f + p + C_f directly",
+    "projection": "modal projection on the chart of the native input at the unpolarized fixed point; under the tonic state it is a labeled diagnostic, not a physical amplitude",
+    "field": "zero throughout: the onset weight of the accepted schedule multiplies a zero offset",
+    "time": "sample k of a stored series lies at (k + 1) times its storage interval"
+   },
+   "note": "initial_rates compares S(x0 + x2 + x4) of the vector used here with the archived filter_init of the accepted native record of the same initial condition",
+   "pass_": true
+  },
+  "spectral_tone_and_leakage": {
+   "signal": {
+    "mean": 4.1,
+    "f_lower_hz": 41.3,
+    "amp_lower": 0.2,
+    "f_upper_hz": 73.6,
+    "amp_upper": 0.3,
+    "slow_hz": 0.05,
+    "slow_factor": 100.0,
+    "seconds": 200.0,
+    "f_tol_bins": 1.0,
+    "power_rtol": 0.01,
+    "leak_max": 1e-06,
+    "demod_f_tol_hz": 0.001,
+    "demod_amp_rtol": 0.001
+   },
+   "samples": 800000,
+   "nperseg": 32000,
+   "bin_hz": 0.125,
+   "stored_bins": 961,
+   "stored_hz": [
+    10.0,
+    130.0
+   ],
+   "lines": {
+    "lower": {
+     "band_hz": [
+      35.0,
+      48.0
+     ],
+     "f_true_hz": 41.3,
+     "amplitude": 0.2,
+     "f_hz": 41.30151737443378,
+     "f_without_slow_hz": 41.301517540891396,
+     "f_error_bins": 0.012138995470252212,
+     "power_true": 0.020000000000000004,
+     "line_power": 0.01999969929369044,
+     "line_power_without_slow": 0.019999699343013492,
+     "power_rel_error": 1.5035315478195699e-05,
+     "prominence": 7331335264.043707,
+     "prominence_of_white_noise": 1.4481575246825826,
+     "ok": true
+    },
+    "upper": {
+     "band_hz": [
+      65.0,
+      80.0
+     ],
+     "f_true_hz": 73.6,
+     "amplitude": 0.3,
+     "f_hz": 73.59826625116865,
+     "f_without_slow_hz": 73.59826625071983,
+     "f_error_bins": 0.013869990650732689,
+     "power_true": 0.045,
+     "line_power": 0.04499976321444555,
+     "line_power_without_slow": 0.04499976321496518,
+     "power_rel_error": 5.2619012099741624e-06,
+     "prominence": 45454370216.39647,
+     "prominence_of_white_noise": 1.568402109630945,
+     "ok": true
+    }
+   },
+   "slow_leakage": {
+    "slow_power": 450.0,
+    "smallest_line_power": 0.020000000000000004,
+    "stored_band_power": 3.5085863694141906e-09,
+    "stored_band_over_smallest_line": 1.754293184707095e-07,
+    "largest_line_window_over_smallest_line": 7.282000014685332e-08,
+    "largest_density_hz": 10.0,
+    "limit": 1e-06,
+    "ok": true
+   },
+   "white_noise": {
+    "mean_density_over_expected": 1.0089592490109174,
+    "segments": 48,
+    "ok": true
+   },
+   "archived_band_powers": {
+    "10-25 Hz": {
+     "tones_power": 6.1229482592046406e-15,
+     "tones_power_archived_form": 7.478944307779953e-14,
+     "tones_rel_difference": 0.9181308483226001,
+     "white_noise_rel_difference": 0.003719139118201431
+    },
+    "25-60 Hz": {
+     "tones_power": 0.020000000000003692,
+     "tones_power_archived_form": 0.020000000000979026,
+     "tones_rel_difference": 4.8766768401264926e-11,
+     "white_noise_rel_difference": 0.0010603888293445607
+    },
+    "60-120 Hz": {
+     "tones_power": 0.044999999999987716,
+     "tones_power_archived_form": 0.0449999999989364,
+     "tones_rel_difference": 2.3362645151792094e-11,
+     "white_noise_rel_difference": 0.0016354049755203937
+    },
+    "ok": true
+   },
+   "upper_carrier_demodulation": {
+    "window": [
+     3.26275,
+     196.71275
+    ],
+    "samples": 3869,
+    "f_upper_hz": 73.59999999999998,
+    "f_upper_without_slow_hz": 73.60000000000002,
+    "envelope_upper": 0.30000000042553765,
+    "envelope_upper_without_slow": 0.3000000004253185,
+    "envelope_cv": 2.747219433262847e-09,
+    "slips": 0,
+    "reliable": true,
+    "incoming_envelope": 0.1500000002128061,
+    "locking_plv": 1.0000000000000002,
+    "locking_lag_rad": 0.8092742675639946,
+    "locking_lag_expected_rad": 0.8092742675647306,
+    "f_lower_hz": 41.300000000008495,
+    "envelope_lower": 0.20000000020480596,
+    "slow_only_envelope_max": 1.6098521378039595e-09,
+    "slow_changes_envelope_by": 1.6041842298974984e-09,
+    "fir": {
+     "pass_err_max": 1.6803528568587467e-09,
+     "stop_amp_max": 7.837076360732696e-10,
+     "stop_db": 182.11691843306497,
+     "len_A": 261,
+     "len_B": 493,
+     "half_support_s": 1.2625,
+     "pass_hz": 3.0,
+     "stop_hz": 8.0
+    },
+    "ok": true
+   },
+   "tie_to_production_demodulation": {
+    "all_rows": {
+     "a": true,
+     "c": true,
+     "t": true,
+     "means": true
+    },
+    "row_subset": {
+     "rows": [
+      1,
+      3
+     ],
+     "a": true,
+     "c": true,
+     "means": true
+    },
+    "a_max_rel": 0.0,
+    "c_max_rel": 0.0,
+    "production_function_is_frozen": true,
+    "ok": true
+   },
+   "zero_and_unavailable_carriers": {
+    "tie_of_identical_zero_demodulates": 0.0,
+    "tie_of_demodulates_that_differ": 1.0000000817403708e-09,
+    "statistics_of_a_zero_demodulate": {
+     "rate_f_hz": [
+      null
+     ],
+     "rate_low_fraction": [
+      null
+     ],
+     "rate_reliable": [
+      false
+     ],
+     "envelope_mean": [
+      0.0
+     ],
+     "envelope_cv": [
+      null
+     ],
+     "slips": [
+      0
+     ],
+     "incoming_f_hz": [
+      null
+     ],
+     "incoming_reliable": [
+      false
+     ],
+     "locking_plv": [
+      null
+     ],
+     "locking_lag_rad": [
+      null
+     ]
+    },
+    "statistics_of_a_demodulate_whose_increment_underflows": {
+     "rate_f_hz": [
+      null
+     ],
+     "rate_low_fraction": [
+      0.0
+     ],
+     "rate_reliable": [
+      false
+     ]
+    },
+    "line_of_a_zero_density": {
+     "f_hz": [
+      65.0
+     ],
+     "peak_density": [
+      0.0
+     ],
+     "line_power": [
+      0.0
+     ],
+     "band_power": [
+      0.0
+     ],
+     "prominence": [
+      null
+     ],
+     "at_band_edge": [
+      true
+     ]
+    },
+    "note": "an identically zero demodulate ties to an identical production demodulate without a division; the production carrier rule leaves its frequency and low-amplitude fraction undefined and it is not reliable; its coefficient of variation and locking are unavailable; a zero density has zero powers and no prominence",
+    "ok": true
+   },
+   "failed_tie_refused": "pre-retirement spectral check failed (scratch kept): the upper-carrier function at 40.8 Hz does not reproduce the production demodulation of the targe",
+   "note": "synthetic signals; the thresholds are those of TONE. The tie compares demod_rows at 40.8 Hz with r1_q2natc.demod_stream on the same readers, for all rows and for a subset of rows",
+   "pass_": true
+  },
+  "gamma_band_rules": {
+   "signal": {
+    "seconds": 100.0,
+    "mean": 2.0,
+    "amplitude": 0.2,
+    "weak_amplitude": 1e-06,
+    "f_tol_bins": 1.0,
+    "power_rtol": 0.01,
+    "tones_hz": [
+     26.0,
+     33.3,
+     41.3,
+     48.5,
+     52.0,
+     56.7,
+     61.3,
+     64.9,
+     73.6,
+     81.2,
+     88.9
+    ],
+    "outside_hz": [
+     20.03,
+     100.07
+    ],
+    "constants": {
+     "rate": [
+      4.1,
+      0.509
+     ],
+     "incoming": [
+      364.6,
+      3542.3
+     ]
+    }
+   },
+   "samples": 400000,
+   "nperseg": 32000,
+   "segments": 23,
+   "bin_hz": 0.125,
+   "band_hz": [
+    25.0,
+    90.0
+   ],
+   "prominence_min": 10.0,
+   "zero_power": {
+    "rate": 1.232595164407831e-30,
+    "incoming": 4.930380657631324e-24
+   },
+   "rows": {
+    "zero": {
+     "band_power": 0.0,
+     "largest_bin_hz": 25.0,
+     "f_hz": null,
+     "peak_density": 0.0,
+     "peak_power": 0.0,
+     "prominence": null,
+     "at_band_edge": true,
+     "assessed": false,
+     "reason": "numerically zero: the band power does not exceed the double-precision resolution of the signal",
+     "ok": true
+    },
+    "constant_rate_4.1": {
+     "band_power": 3.361653654966384e-64,
+     "largest_bin_hz": 47.0,
+     "f_hz": null,
+     "peak_density": 1.631070206843465e-64,
+     "peak_power": 3.793705290142008e-65,
+     "prominence": 76.6742068019614,
+     "at_band_edge": false,
+     "assessed": false,
+     "reason": "numerically zero: the band power does not exceed the double-precision resolution of the signal",
+     "signal": "rate",
+     "zero_power": 1.232595164407831e-30,
+     "ok": true
+    },
+    "constant_rate_0.509": {
+     "band_power": 5.252583835884975e-66,
+     "largest_bin_hz": 47.0,
+     "f_hz": null,
+     "peak_density": 2.548547198192914e-66,
+     "peak_power": 5.927664515846887e-67,
+     "prominence": 76.6742068019614,
+     "at_band_edge": false,
+     "assessed": false,
+     "reason": "numerically zero: the band power does not exceed the double-precision resolution of the signal",
+     "signal": "rate",
+     "zero_power": 1.232595164407831e-30,
+     "ok": true
+    },
+    "constant_incoming_364.6": {
+     "band_power": 1.3769333370742308e-60,
+     "largest_bin_hz": 47.0,
+     "f_hz": null,
+     "peak_density": 6.680863567230833e-61,
+     "peak_power": 1.5539016868421664e-61,
+     "prominence": 76.6742068019614,
+     "at_band_edge": false,
+     "assessed": false,
+     "reason": "numerically zero: the band power does not exceed the double-precision resolution of the signal",
+     "signal": "incoming",
+     "zero_power": 4.930380657631324e-24,
+     "ok": true
+    },
+    "constant_incoming_3542.3": {
+     "band_power": 3.524949342910031e-58,
+     "largest_bin_hz": 47.0,
+     "f_hz": null,
+     "peak_density": 1.7103010732110932e-58,
+     "peak_power": 3.977988318315946e-59,
+     "prominence": 76.6742068019614,
+     "at_band_edge": false,
+     "assessed": false,
+     "reason": "numerically zero: the band power does not exceed the double-precision resolution of the signal",
+     "signal": "incoming",
+     "zero_power": 4.930380657631324e-24,
+     "ok": true
+    },
+    "tone_26": {
+     "band_power": 0.020000000000000007,
+     "largest_bin_hz": 26.0,
+     "f_hz": 26.0,
+     "peak_density": 0.10666666666666669,
+     "peak_power": 0.020000000000000007,
+     "prominence": 1.0715265557449548e+30,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "f_true_hz": 26.0,
+     "power_true": 0.020000000000000004,
+     "f_error_bins": 0.0,
+     "ok": true
+    },
+    "tone_33.3": {
+     "band_power": 0.019999999999817695,
+     "largest_bin_hz": 33.25,
+     "f_hz": 33.3015175409605,
+     "peak_density": 0.11209319953071122,
+     "peak_power": 0.019999699343074145,
+     "prominence": 593808962884255.6,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "f_true_hz": 33.3,
+     "power_true": 0.020000000000000004,
+     "f_error_bins": 0.012140327684051044,
+     "ok": true
+    },
+    "tone_41.3": {
+     "band_power": 0.019999999999993634,
+     "largest_bin_hz": 41.25,
+     "f_hz": 41.30151754096345,
+     "peak_density": 0.11209319952542968,
+     "peak_power": 0.01999969934307519,
+     "prominence": 60099594151817.96,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "f_true_hz": 41.3,
+     "power_true": 0.020000000000000004,
+     "f_error_bins": 0.012140327707641063,
+     "ok": true
+    },
+    "tone_48.5": {
+     "band_power": 0.02000000000000001,
+     "largest_bin_hz": 48.5,
+     "f_hz": 48.49999999999999,
+     "peak_density": 0.10666666666666673,
+     "peak_power": 0.02000000000000001,
+     "prominence": 1.4798329886466887e+29,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "f_true_hz": 48.5,
+     "power_true": 0.020000000000000004,
+     "f_error_bins": 5.684341886080802e-14,
+     "ok": true
+    },
+    "tone_52": {
+     "band_power": 0.020000000000000025,
+     "largest_bin_hz": 52.0,
+     "f_hz": 52.0,
+     "peak_density": 0.10666666666666677,
+     "peak_power": 0.020000000000000025,
+     "prominence": 3.897063534622302e+29,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "f_true_hz": 52.0,
+     "power_true": 0.020000000000000004,
+     "f_error_bins": 0.0,
+     "ok": true
+    },
+    "tone_56.7": {
+     "band_power": 0.019999999999999594,
+     "largest_bin_hz": 56.75,
+     "f_hz": 56.698482459033855,
+     "peak_density": 0.11209319952062712,
+     "peak_power": 0.01999969934307617,
+     "prominence": 52202271696578.45,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "f_true_hz": 56.7,
+     "power_true": 0.020000000000000004,
+     "f_error_bins": 0.012140327729184719,
+     "ok": true
+    },
+    "tone_61.3": {
+     "band_power": 0.0199999999999995,
+     "largest_bin_hz": 61.25,
+     "f_hz": 61.30151754096576,
+     "peak_density": 0.11209319952133508,
+     "peak_power": 0.019999699343076105,
+     "prominence": 52209024260711.7,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "f_true_hz": 61.3,
+     "power_true": 0.020000000000000004,
+     "f_error_bins": 0.012140327726115174,
+     "ok": true
+    },
+    "tone_64.9": {
+     "band_power": 0.019999999999999678,
+     "largest_bin_hz": 64.875,
+     "f_hz": 64.90173374930536,
+     "peak_density": 0.1080721057162664,
+     "peak_power": 0.019999894762226206,
+     "prominence": 158509938706465.56,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "f_true_hz": 64.9,
+     "power_true": 0.020000000000000004,
+     "f_error_bins": 0.013869994442870848,
+     "ok": true
+    },
+    "tone_73.6": {
+     "band_power": 0.01999999999999754,
+     "largest_bin_hz": 73.625,
+     "f_hz": 73.59826625069385,
+     "peak_density": 0.10807210571352054,
+     "peak_power": 0.01999989476222643,
+     "prominence": 185720799829787.56,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "f_true_hz": 73.6,
+     "power_true": 0.020000000000000004,
+     "f_error_bins": 0.013869994449123624,
+     "ok": true
+    },
+    "tone_81.2": {
+     "band_power": 0.01999999999985354,
+     "largest_bin_hz": 81.25,
+     "f_hz": 81.19848245903346,
+     "peak_density": 0.11209319951990486,
+     "peak_power": 0.019999699343076435,
+     "prominence": 543362047854658.5,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "f_true_hz": 81.2,
+     "power_true": 0.020000000000000004,
+     "f_error_bins": 0.01214032773236795,
+     "ok": true
+    },
+    "tone_88.9": {
+     "band_power": 0.019999997623850418,
+     "largest_bin_hz": 88.875,
+     "f_hz": 88.9017337493058,
+     "peak_density": 0.1080721057146923,
+     "peak_power": 0.01999989476222633,
+     "prominence": 8430209734152501.0,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "f_true_hz": 88.9,
+     "power_true": 0.020000000000000004,
+     "f_error_bins": 0.01386999444639514,
+     "ok": true
+    },
+    "weak_tone_56.7": {
+     "band_power": 5.00000000000336e-13,
+     "largest_bin_hz": 56.75,
+     "f_hz": 56.69848245903386,
+     "peak_density": 2.8023299880175043e-12,
+     "peak_power": 4.999924835772515e-13,
+     "prominence": 52202082592784.266,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "f_true_hz": 56.7,
+     "amplitude": 1e-06,
+     "power_true": 5e-13,
+     "power_over_zero_power": 4.056481920730334e+17,
+     "ok": true
+    },
+    "tone_outside_20.03": {
+     "band_power": 1.358077372086112e-12,
+     "largest_bin_hz": 25.0,
+     "f_hz": null,
+     "peak_density": 1.2837529912438352e-12,
+     "peak_power": 1.5781508349566528e-12,
+     "prominence": 193732.13519926608,
+     "at_band_edge": true,
+     "assessed": false,
+     "reason": "largest bin at an edge of the band",
+     "f_true_hz": 20.03,
+     "ok": true
+    },
+    "tone_outside_100.07": {
+     "band_power": 7.449220417603655e-14,
+     "largest_bin_hz": 89.875,
+     "f_hz": null,
+     "peak_density": 3.5438451535488646e-14,
+     "peak_power": 4.071651467026676e-14,
+     "prominence": 5781.199408694741,
+     "at_band_edge": true,
+     "assessed": false,
+     "reason": "largest bin at an edge of the band",
+     "f_true_hz": 100.07,
+     "ok": true
+    },
+    "tone_at_the_first_bin": {
+     "band_power": 0.01666666666666658,
+     "largest_bin_hz": 25.0,
+     "f_hz": null,
+     "peak_density": 0.10666666666666667,
+     "peak_power": 0.020000000000000004,
+     "prominence": 1.563661830017656e+30,
+     "at_band_edge": true,
+     "assessed": false,
+     "reason": "largest bin at an edge of the band",
+     "f_true_hz": 25.0,
+     "ok": true
+    },
+    "tone_at_the_second_bin": {
+     "band_power": 0.02,
+     "largest_bin_hz": 25.125,
+     "f_hz": 25.125,
+     "peak_density": 0.10666666666666669,
+     "peak_power": 0.02,
+     "prominence": 1.44606079318919e+30,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "f_true_hz": 25.125,
+     "ok": true
+    },
+    "tone_at_the_last_bin": {
+     "band_power": 0.016666666666665948,
+     "largest_bin_hz": 89.875,
+     "f_hz": null,
+     "peak_density": 0.1066666666666667,
+     "peak_power": 0.02000000000000001,
+     "prominence": 1.4799900726059881e+29,
+     "at_band_edge": true,
+     "assessed": false,
+     "reason": "largest bin at an edge of the band",
+     "f_true_hz": 89.875,
+     "ok": true
+    },
+    "tone_at_the_upper_limit": {
+     "band_power": 0.0033333333333330053,
+     "largest_bin_hz": 89.875,
+     "f_hz": null,
+     "peak_density": 0.026666666666664042,
+     "peak_power": 0.020000000000000007,
+     "prominence": 3.0545064954337823e+28,
+     "at_band_edge": true,
+     "assessed": false,
+     "reason": "largest bin at an edge of the band",
+     "f_true_hz": 90.0,
+     "ok": true
+    },
+    "two_tones_52_61": {
+     "band_power": 0.05000000000000006,
+     "largest_bin_hz": 52.0,
+     "f_hz": 52.0,
+     "peak_density": 0.24000000000000024,
+     "peak_power": 0.045000000000000054,
+     "prominence": 1.850686653891305e+29,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "tones": [
+      [
+       52.0,
+       0.3
+      ],
+      [
+       61.0,
+       0.1
+      ]
+     ],
+     "band_power_true": 0.05,
+     "largest_tones_hz": [
+      52.0
+     ],
+     "ok": true
+    },
+    "two_tones_48.5_64.5": {
+     "band_power": 0.0325,
+     "largest_bin_hz": 64.5,
+     "f_hz": 64.5,
+     "peak_density": 0.16666666666666669,
+     "peak_power": 0.031249999999999993,
+     "prominence": 1.3544279848891317e+29,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "tones": [
+      [
+       48.5,
+       0.05
+      ],
+      [
+       64.5,
+       0.25
+      ]
+     ],
+     "band_power_true": 0.0325,
+     "largest_tones_hz": [
+      64.5
+     ],
+     "ok": true
+    },
+    "two_tones_41.3_73.6": {
+     "band_power": 0.06499999999998377,
+     "largest_bin_hz": 73.625,
+     "f_hz": 73.59826625074801,
+     "peak_density": 0.24316223825708286,
+     "peak_power": 0.04499976321491706,
+     "prominence": 2284929634400.0435,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "tones": [
+      [
+       41.3,
+       0.2
+      ],
+      [
+       73.6,
+       0.3
+      ]
+     ],
+     "band_power_true": 0.065,
+     "largest_tones_hz": [
+      73.6
+     ],
+     "ok": true
+    },
+    "two_tones_50_63": {
+     "band_power": 0.04000000000000003,
+     "largest_bin_hz": 63.0,
+     "f_hz": 63.0,
+     "peak_density": 0.10666666666666677,
+     "peak_power": 0.02000000000000002,
+     "prominence": 1.0124518219266607e+29,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "tones": [
+      [
+       50.0,
+       0.2
+      ],
+      [
+       63.0,
+       0.2
+      ]
+     ],
+     "band_power_true": 0.04000000000000001,
+     "largest_tones_hz": [
+      50.0,
+      63.0
+     ],
+     "ok": true
+    },
+    "two_tones_56.7_100.07": {
+     "band_power": 5.000167607574313e-09,
+     "largest_bin_hz": 56.75,
+     "f_hz": 56.698482473577265,
+     "peak_density": 2.802330636757172e-08,
+     "peak_power": 4.99992484985511e-09,
+     "prominence": 700756367.2463776,
+     "at_band_edge": false,
+     "assessed": true,
+     "reason": null,
+     "tones": [
+      [
+       56.7,
+       0.0001
+      ],
+      [
+       100.07,
+       0.3
+      ]
+     ],
+     "band_power_true": 5e-09,
+     "largest_tones_hz": [
+      56.7
+     ],
+     "ok": true
+    },
+    "white_noise": {
+     "band_power": 0.03319029610029288,
+     "largest_bin_hz": 83.125,
+     "f_hz": null,
+     "peak_density": 0.00087634953794779,
+     "peak_power": 0.000627568789599197,
+     "prominence": 1.7541899987914205,
+     "at_band_edge": false,
+     "assessed": false,
+     "reason": "prominence below 10",
+     "ok": true
+    }
+   },
+   "single_tones_between_48_and_65_hz": [
+    48.5,
+    52.0,
+    56.7,
+    61.3,
+    64.9
+   ],
+   "note": "synthetic signals; the thresholds are those of BAND_TEST. The Welch density of a constant is the rounding residue of its mean removal: it is not identically zero and its largest bin has a prominence above the threshold, so the rule needs the numerically zero level to leave the frequency of a constant unavailable. The weak tone lies far above that level and is assessed",
+   "pass_": true
+  },
+  "signal_scales": {
+   "rate_per_s": 5.0,
+   "sigmoid_range_per_s": 5.0,
+   "incoming_per_s": 10000.0,
+   "incoming_bound_per_s": 2880.5323205759705,
+   "zero_power": {
+    "rate": 1.232595164407831e-30,
+    "incoming": 4.930380657631324e-24
+   },
+   "note": "incoming_bound_per_s = G max_i sum_j |W_ij| R_MAX bounds |G W (r - m)| for rates and reference rates inside the sigmoid range",
+   "pass_": true
+  }
+ },
+ "pins": {
+  "manuscript/code/data/sc_enigma82/strucLabels_with_sctx.csv": "331333840228ccb9489d7b63f6d12c08bef9ee12ec0fbe95e27b7d86759ce97a",
+  "manuscript/code/data/sc_enigma82/strucMatrix_with_sctx.csv": "ee3825eed9d83786fbfa4804c13c78ef4b94267ad48b517e2a732f2c05300634",
+  "manuscript/code/ping/hemodynamics.py": "3a03f07daf80200dd2f0dae240856d4293a50b4273ef71e07d8390179be9ca0a",
+  "manuscript/code/ping/network82.py": "004e584aea2b66f4809a02d958b2aba20c7701b80aa1de0672ce426db13bac19",
+  "manuscript/code/ping/network82_auto.py": "7d81c57a9384ec2a4cc1b5d2468aa4a978ae2d4d4e11acbec0ad9a7f5b14a9c8",
+  "manuscript/code/ping/network82_calib.py": "ce7f2d90517ba525f55f60c04919ebc19a846f3f5244e9be0c9b3bddd8e8d585",
+  "manuscript/code/ping/network82_het.py": "fffa799bb53abaf18fecf92abee0666ba40a733ac452346c653c1d5a3b7731a7",
+  "manuscript/code/ping/network82_overnight.py": "060f68ddb1f419a13930bbff8c158f813d849951a1a393cad1986a279709141b",
+  "manuscript/code/ping/network_compare.py": "10e79c2ff80b78fc66d025ad74d2805da1987b3b2924edaba33cc9450a670eab",
+  "manuscript/code/ping/network_fields.py": "4bb50d7f4f5aee1ce659d898487386849332ac10b41c026a6d25e6d1c51318ec",
+  "manuscript/code/ping/network_full.py": "8d7ae6c60586efd90f5ec87e00ed526e5eefe7637d797b7af0c4528a4ea8cdfa",
+  "manuscript/code/ping/nodes.py": "2d1d7abc01440c9f49a3a521d9272ad440fe41f671a42cd4eba39a86b248d97a",
+  "manuscript/code/ping/noise_compare.py": "2852140d27edf147571254ff3e719382c6f7c9757ce36b4908116b49680716f0",
+  "manuscript/code/ping/normal_form.py": "35426582fb2d21445c14b9390273da57457c4adbed92300c05e591314ed10c04",
+  "manuscript/code/ping/r1_core.py": "34c43de637fa3a500ce758fc951d2efd0f13f6b843671c44a70a4bf5d7a4f2f0",
+  "manuscript/code/ping/r1_observe.py": "4680b6ddc675ae3c0a6ef68d2f13d51976b2f3057b080a60dee6361d418da40a",
+  "manuscript/code/ping/r1_preflight5.py": "8e47cab8a84aa2179946f096ca0e23b2b980f2a7c41fecc0eabf260b5919e428",
+  "manuscript/code/ping/r1_queue.py": "32e1abee3f0c8667f1f8bfea8af6b71ac7090ad00745d0f246f0e9dc3e0762b9",
+  "manuscript/code/ping/r1_stage1.py": "8c12edc9fa87380d57eb8c00c0486ce05b48b71db06a4556510f0cf0f3e740bd",
+  "manuscript/code/ping/r1_stage1_launch.py": "b8884e1712e4a35bb689fd49d4827fab481ad2e6d37115b754301c9da5864dda",
+  "manuscript/code/ping/r1_stage2.py": "80581d4dfd433d3da7303f6a5c136b93f5cef4f0ca487548b5eefbc003dfc0d5",
+  "manuscript/code/ping/r1_stage3.py": "ced502214f046926f187a03774cc8f98108fca0c6cd4d58113c7dd2d578bfae8",
+  "manuscript/code/ping/r1_stage3_fixtures.py": "b6b41bb1ba0f757f98ddce958fe2cec79612a6c04f134d6bc724f204da91dac4",
+  "manuscript/code/ping/r1_stage3_fixtures2.py": "6a670f62955453d8eb8c258cb91f6912ec0b2d3d37f79187add833548fa4f9fb",
+  "manuscript/code/ping/r1_stage3_launch.py": "6798edc5448540c24d7145d34d132fcf93757ecf6f0ff75689145dd2ff9e509b",
+  "manuscript/code/ping/r1_store.py": "055434da64ead086b2c9aefa0c9648e94acdef974381fc0dd671aa0d0969ff25",
+  "manuscript/code/ping/receptor_crosswalk_scale033.csv": "5e15d5a4d03580c79d1305d2678a21bcf175bc55e5beafdc77b9c863c21b5c57",
+  "manuscript/code/ping/sampler_nb.py": "3dbe4ac97cbb4263f36b50f8c18f383b481c5faca87276594d140a04cceb185a",
+  "notes/2026-10-17_kaiti_campaign_review/R1_release.json": "915264cc0c9c7e9ddb71c37110e31561c9439f1d6ea3e7873a6544dfc8a0d68d",
+  "notes/2026-10-17_kaiti_campaign_review/R1_release.md": "d7446e558a1e7da2204efcb79bae3a2e8eb7f7f2f3c8ca09453e6b15cbf24611",
+  "notes/2026-10-17_kaiti_campaign_review/R1_specification_draft.md": "a2f2327264e9b7160db2f2af1a10d526f59dad1c8112ed3efa30b074c98f265a",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage2_acceptance.json": "d44198197cc41f691884431f253889d73d64b5050999b36f39cbd1b54cca94f7",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage2_results_audit.json": "328d10a1859170cef2c68d4d01b3f4815ec01b47b497ce4dcc89a079a61bd1d1",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage2_results_review.md": "d7ff7f83c133108f3912d226caa3413f5c656781cd282600ff8697768f89cb3a",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_acceptance.json": "8114ff277a5e0fdee4faa1f6eba53b5997231f335cb800f8323cdf79a4d88587",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_acceptance_review.md": "8523b880bd8ce253c6f7d5ec46e058699260ffaf85c3d2e4d27302192ab8706e",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_acceptance_v2_review.md": "78d1d17b0f7f19066ad80490708220020a2530de82f10c88ae119c1a60098151",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_design_clarification.md": "b0b6a26350f95442e6c4f68a306fbc7301575084a4bba65f0d0bb2973e89f199",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_implementation_review.md": "c9b340fc3801eeddbe28cc002c907940b33cf09dc46ab39530c5cfbd66e4c2b8",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_launcher_audit.json": "82ed6878f3a90e2e9f48df1943688e7c323f0657045b07f45255fd2b07c35dbd",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_launcher_audit.py": "850b576eb00675793bf4474ef261686cea93ff283c35a486c20ab5cfeab5e47d",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_manifest_audit.json": "3b98393b8f606fa2ccb098f9759a1857c2bfdb1a928a3f0f80de4624b4df552b",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_manifest_audit.log": "cb90a9364a29349e868289d93251ed031b4a82ad24f530674e8ecdaacfc859c3",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_manifest_audit.py": "627a08317998dba2334d8dafe0496945b76c3756886db4106bfc57080946090b",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_repair_audit.json": "84fb2270f98b81c5990206326285efcaa390fcb68f967a5d7a1b204c79debf69",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_repair_review.md": "3ea9c5c3f7e94514e195e7b80cf9707dcfa1075467a0be491bf1ef0c64fbdae7",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_review_witnesses.json": "6677e2835bfd80d072368eb3b25e47a24618cae0ae6085301a5a03e043e6d4df",
+  "notes/2026-10-17_klaus_R1/R1_stage2_processing_ledger.json": "809ddd3521880170f24dbf15b53108547a3570bd2cae5c54fa463b89a12e140d",
+  "notes/2026-10-17_klaus_R1/stage0f_run2/stage0f_preflight.json": "0402f73429c215c754292e27f8be54006a759ab92740011c5209767f2cddd79c",
+  "notes/2026-10-17_klaus_R1/stage0g_run3/forecast_corrected.json": "19b92c15b457b79afb8effcc3320529e323df743e2923277860497cc4658941d",
+  "notes/2026-10-17_klaus_R1/stage0g_run3/stage0g_fixtures.json": "2503aba3b77cc2cd7c1c628f666ce18aeea1169ef52606c5a9ff83d539ed8b12",
+  "notes/2026-10-17_klaus_R1/stage0g_run3/stage3_manifest_v2.json": "9c088e539a142bee9a9f1b34e8483af92110d48fc7c5c72ec07be2cdbda6af3f",
+  "notes/2026-10-17_klaus_R1/stage0h/stage0h_fixtures.json": "3a7ef760add3bf301e732067b1996095da611e20e5d15bb4a2313724fe2725a4",
+  "notes/2026-10-17_klaus_R1/stage1/T05_local_validity.json": "c321237469f4258d9903b7721f08a4c0b3fe15ac0ef4333e48d43398f34ea988",
+  "notes/2026-10-17_klaus_R1/stage1/stage1_manifest.json": "ee6276af382cf6543fc572c9efdbe5ebe04b28268f90698ea9ccb989dbf4bbb1",
+  "notes/2026-10-17_klaus_R1/stage2/T03_regime_map.json": "c44c05139c2291427d9dd2ff607125e9475ea169133dee55794d01652c0672ce",
+  "notes/2026-10-17_klaus_R1/stage2/T04_selection.json": "482c5631d40ff14b08fed73a5b528c0bdd3c19a94f6a9524eea2f3346275a3d9",
+  "notes/2026-10-17_klaus_R1/stage2/T04_transfer_atlas.json": "e03ff3ce61d388b92a4f71b52f08fa18fb1163870e604e73be92cb46b25d8bd3",
+  "notes/2026-10-17_klaus_R1/stage2/records/s2_mu-4_a0_b0_ell0.01.json": "b9adc3cc82e6cb684df7afdce9c45bbdedaeb9f69f8021a23192ec08ec7c0223",
+  "notes/2026-10-17_klaus_R1/stage2/records/s2_mu-4_a0_b0_ell0.01.npz": "d35c2feb4a83cd2209b2ced8ac80eb54e44859c63c68fd574a43be3d3dcb2810",
+  "notes/2026-10-17_klaus_R1/stage2/records/s2_mu-4_a1_b0_ell0.9.json": "01d1438859511a549210c0065f4c5b492172778123ed44d417ee6ff6f333f785",
+  "notes/2026-10-17_klaus_R1/stage2/records/s2_mu-4_a1_b0_ell0.9.npz": "54d9c006ef9d16f6568fbe55a446c0366c2df023deabc88370eff961c5f281aa",
+  "notes/2026-10-17_klaus_R1/stage2/stage2_launch_record.json": "4ca9b3316f6981d715eafd4209fe2c568a4c550b87406b0df4f9f175481ee1b3",
+  "notes/2026-10-17_klaus_R1/stage2_wrapper_receipt.json": "8f51c25031bcc514261c913c7d3f0fbbe1209cad3ed285c00d79b89c834368bc",
+  "notes/2026-10-17_klaus_R1/stage3_attempt1/PRESERVATION.json": "7c76a155d970bebe11f7316bac5a0f70c96ad7006a2238665e5e7a3535a0b810",
+  "notes/2026-10-17_klaus_R1/stage3_attempt1/R1_stage3_processing_ledger.json": "5fa2d0f21d623f0f21269c076b770b49ce46ed8d478906a357f3e0356ec7e0f4",
+  "notes/2026-10-17_klaus_R1/stage3_attempt1/stage3/stage3_launch_record.json": "ebed8109898ce5bc89422d135f4b796482ba03c3d3ea0207657d7c7ef512e9e1",
+  "notes/2026-10-17_klaus_R1/stage3_attempt1/stage3_wrapper_receipt.json": "dd1fa44c1ef35e40747d28d162675cca78d80f447037c52634e9c301f05a7a47",
+  "notes/2026-10-17_klaus_R1/stage3_design.md": "ec9e6659e7f88e00f80ef1a6de24c4dd4c09479f48826a8028f435592109e3c1",
+  "notes/2026-10-17_klaus_campaign_review/R0/family_atlas.json": "8538e3baa74c290f6e58a2f4e06a1e2e8a5520e2455544ea23eaa7664ec5bb39",
+  "references/receptor_maps_hansen2022/5HT2a_cimbi_hc29_beliveau.csv": "5b724b1575e3f5bff256dbe2c9ad30bd5bfc8b77b805f56db07348a6ecda651e",
+  "manuscript/code/ping/r1_stage3b.py": "4488b91f0c6de0ace5de1571159927a4b21c7be93ba3ed771e98c2e7d6b2a869",
+  "manuscript/code/ping/r1_fc_score_saved.py": "6267621fb242914a6552b8efade55d697d8ecca1938f77baccf903965dcd8972",
+  "notes/2026-10-18_kaiti_fit_first/decision.md": "7be055ade8e165381759696f746abe922cac02b3c6ae26a4da3168fa7fac0909",
+  "notes/2026-10-18_kaiti_fit_first/first_queue.md": "dfd7d1b7b56285c04101d043813bff1f04dcd8610fbda074377065efe800d885",
+  "notes/2026-10-18_kaiti_fit_first/second_queue.md": "517e92ac7773bc1dcc1de4b454667e021916d122f6cd3503df2dd67fe466c107",
+  "notes/2026-10-18_kaiti_fit_first/third_queue.md": "5c19507c92442ed1d983ecafc9d0fc8934aa53487f90a216b374c768995ccfdf",
+  "notes/2026-10-18_kaiti_fit_first/fourth_queue.md": "9056d7c7eb72e53bf1aee74044e9050e99cb926ae7e433388d183d7eaab7326d",
+  "notes/2026-10-18_kaiti_fit_first/fifth_queue.md": "7521d2be45d84c67d82290874dec1289eef81c17ec8405d1cde161649e27cc28",
+  "notes/2026-10-18_kaiti_fit_first/sixth_queue.md": "415b419b25b1c320ce76a93b94ba5238a078cc29c38f2d81b742f2097903475c",
+  "notes/2026-10-19_kaiti_fit_review/seventh_queue.md": "d4ff7ea732b348deb23dd77e1b5ed3e8c973e1883177cc04c3cb3d9232083d69",
+  "notes/2026-10-19_kaiti_fit_review/eighth_queue.md": "de03b74d15ba02655983ef35d37a977470ffb92852c1bc277928fd0aacf34e65",
+  "manuscript/code/ping/r1_variants.py": "b34693b412030098c5e5c2ca2add895368178e929a201da5c5bb442af45810e9",
+  "notes/2026-10-19_kaiti_fit_next/ninth_queue.md": "6f148e1d6b03f12a590898e1a2b84ef6c67791803dc8705ef2f5c484c092045a",
+  "notes/2026-10-19_kaiti_fit_next/noisy_ell075_equilibrium.json": "1779675965ae2d9a6deda0e4072994dcf291f836aab8a926eed9914b04dafe0f",
+  "notes/2026-10-19_kaiti_fit_next/noisy_saved_equilibria.json": "8011133a87d0c5925a5023ae07431dfca5c8948766912fa64c61bd9f4cb2ebb8",
+  "manuscript/code/ping/r1_signal_io.py": "fb45ecd3f04f72fe828ed771ec35f1d2466ad9b7adedebc45ba268b673dbad3b",
+  "notes/2026-10-19_kaiti_fit_next/tenth_queue.md": "7c13dfc60e4aadb7c1971047ace7d48b1ab5f7eb1ab4ed82582cd3212db982d7",
+  "notes/2026-10-19_klaus_feasibility/block10_feasibility.json": "f8749e3390db99c941e1089ba9c68207cfa3a88c560a26aa11a949c63d6d3d32",
+  "notes/2026-10-19_klaus_feasibility/fixed_points.json": "1e3721b616035e73bdee36bab504c627eef8e65415f25d96770ffe19f30d77ad",
+  "notes/2026-10-19_kaiti_fit_next/local_refinement_proposal.md": "453cca1263b304b35507313ef7ffbb1b9f69022250abb030d58581f0c28dace1",
+  "notes/2026-10-19_kaiti_fit_next/local_refinement_inputs.json": "8d00c325ff20b61e31c8f9a92c4d7466ee090acf708af44433dbc97a9f342a78",
+  "manuscript/code/ping/r1_delay.py": "6452ba87c3954d6c8d3bd0fdec2b2e989f167164300fd07c6e11b18cf7e2bdcc",
+  "manuscript/code/ping/r1_q2.py": "51575d0cb110463d21e7e7062e914d0f03815b5dd847e5f86ec3d7634fe55f4d",
+  "manuscript/code/ping/r1_q2onset.py": "3f5ac9b31aa11e01eddd4abdf12f8821d28ad54378f453f8add6396c57ca5a46",
+  "manuscript/code/ping/r1_q2fast.py": "11f068d5481e7258a6c61e799e645cda819b24b71929d6da09ffce21133fbd72",
+  "manuscript/code/ping/r1_q2comp.py": "cf1dab0aab0cf349051d4e86402cafbb987a35d0e1bbfa8417191b2f3cfafea4",
+  "manuscript/code/ping/r1_q2natc.py": "12c7b12f94689b4758b0b5fb3a7e64cb614986193041be47c2c8255c9180de8d",
+  "manuscript/code/ping/r1_q2noisyf.py": "c2ba9808595ec5013ff09e2f336b0e1823d5534bd59823e6bc33a64feee11f12",
+  "manuscript/code/ping/r1_q2isominus.py": "27c36d0aff584c3aa34a7073dfd135c30175aa08168e4d605ee4b8d68b9b7a80",
+  "manuscript/code/ping/r1_slcal.py": "4cb2e2d2552fb2c0b4634bf1c8053da23fa368d581b063c1d7eed8b3e13e74ac",
+  "manuscript/code/ping/r1_noise_ens.py": "72134510d751d16892282e8e73400871eabc812b8e75168c9ca21e6c5e3a2478",
+  "manuscript/code/ping/r1_tdcs.py": "89b53322263f29fd329474bda9824aec318a22c06568f9a00f16e272d4181c3b",
+  "notes/2026-10-22_klaus_natc/records/s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz": "f9df43a4448b596aff9518290e59c98e1ab0b9ecdd5433c5d8aee74f3bc41dba",
+  "notes/2026-10-22_klaus_natc/cases/s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json": "c84d36ec9f1033aa2538a7ee77aa64ee135f88f03ee0bdc6d500353ff1cd88d7",
+  "notes/2026-10-22_klaus_natc/records/s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json": "b04ec0a2d99f3d251d55d848ed8b49b9dd9e4be5120c7e921c9a2ddc71bc148f",
+  "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.npz": "d6251774a0b8b7534f8cd5764667bade5e5ef661f20e8f20e6091fed12567ad3",
+  "notes/2026-10-23_klaus_noiseens/cases/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.json": "5afa2367d0929b5ee11495f5044b5e19a97fcbfe20844788ff6341e6d8f19ccd",
+  "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.json": "ed228e9208c353f8e30da3b178ed43e8b1d40aedb59c3fd39a7597c115bbec69",
+  "notes/2026-10-22_klaus_natc/records/s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms.npz": "0e72935a7e0b0a9a067f0b148bdcbd1205e2ee7cfea1d65ff4a33e1c117fb03b",
+  "notes/2026-10-22_klaus_natc/cases/s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms.json": "a72d4afce77a27663b2ca379aa6f6eff74eb81a70f4f1bd4b771983d2e639a30",
+  "notes/2026-10-22_klaus_natc/records/s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms.json": "d0f1c105bf5a13f4bb2809c405ee7a8a8e7847ff9cfad52616a99adf03a869fc",
+  "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms.npz": "29434a22d562f88ae9c23e41cfb30980a42590b1d259e798ae2e82d8a558a7c9",
+  "notes/2026-10-23_klaus_noiseens/cases/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms.json": "0d729b2be09738349ac83c21525df89ceef1a3aadf87ea9f7effc884993318a3",
+  "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms.json": "dc8d3828f2ea4a82de4ed85b90f88bc5c931615f1fae53bc113abd0bb90b4580",
+  "manuscript/code/ping/r1_tdcsdose.py": "15759e4f763347b368ebae69c429ffaa7f615189f93f5f4064dfac13f0fcc593",
+  "manuscript/code/ping/r1_tdcssweep.py": "d80c3342fef8fd4459503da5e7c5af3750b4c83238bfebb27fb6eeb06bc9439b",
+  "notes/2026-11-28_klaus_tdcs_state/local_cycles.json": "3f75a4da2bdf6b2eec22e9b4e0f46696d1f7e6a2c72709279ef83d97196853d9"
+ },
+ "spec_pins": {
+  "notes/2026-12-01_kaiti_gamma_sweep/SPEC.md": "4a9000a39c5e0dfb55bcdc323a2811a4e637992c40e29430adf3ff109b332248",
+  "notes/2026-11-28_kaiti_tdcs_state/REPLAY_PROTOCOL.md": "f518392feaad46bbb947c0297cb75d196554f20e8a02f7ead768735c064a16e5",
+  "notes/2026-11-28_kaiti_tdcsdeep_review/production_release.md": "4c4ee86430bc91b1ca6d410a914e27e27ff597a8859495f51fbfcf390c6e5c7e",
+  "notes/2026-11-27_kaiti_tdcs_plan/baseline_audit.json": "e9ce171df4a8646019fd078934cde63e7ddcf7f7948bdad06c0ed838447a6708",
+  "notes/2026-11-27_kaiti_tdcs_plan/polarization_calibration.json": "85aa1c8f869c89d961f0a86adc7c31692d82d792689f7cc9694cad4e40a3021b",
+  "notes/2026-11-27_kaiti_tdcs_plan/field_reference.py": "0df0467adc0364a6873c2542713a7b911c9525a05c5f538cd5eeb42eac312bfd"
+ },
+ "driver_sha256": "d80c3342fef8fd4459503da5e7c5af3750b4c83238bfebb27fb6eeb06bc9439b",
+ "frozen": {
+  "manuscript/code/ping/r1_tdcs.py": "89b53322263f29fd329474bda9824aec318a22c06568f9a00f16e272d4181c3b",
+  "manuscript/code/ping/r1_tdcsdose.py": "15759e4f763347b368ebae69c429ffaa7f615189f93f5f4064dfac13f0fcc593",
+  "manuscript/code/ping/r1_tdcsdose_run.py": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff",
+  "manuscript/code/ping/r1_tdcsdose_report.py": "0ad6efe834a101885caa246a34a74116a194ce15ad1364051b4a00b2ed96c9c1",
+  "manuscript/code/ping/r1_tdcs_report.py": "7c5efece4a5b44bf1e604210242c18e43d220f50dc9c37f16726bbfb725ea51a",
+  "manuscript/code/ping/r1_tdcsext.py": "5610db5a2893de1598927af748eb31468e58305aad21a22a2669ee4ba57a7b16",
+  "manuscript/code/ping/r1_tdcsext_run.py": "2e6fdf933a806ce8c541a876ecab68820ee8af9ce340234170d115f28bf252e5",
+  "manuscript/code/ping/r1_tdcsext_report.py": "635fe24e36968b9923a580406b4c9164fef0d7b5b2c841fa5c31ab48e9c14330",
+  "manuscript/code/ping/r1_tdcsbrk.py": "0da9a4cd44efe526598f3de8454d33eb93dc66ad155acad214047122f92fcb77",
+  "manuscript/code/ping/r1_tdcsbrk_run.py": "17321efbe7d11942958677368564a61ec9858ebcaf15764dede0b3af6da40456",
+  "manuscript/code/ping/r1_tdcsbrk_report.py": "c6cf569eb70b65ec0ad3f1b9c5754ba73dd8efecc5f203aa4a55a4f8c7191cb0",
+  "manuscript/code/ping/r1_tdcsdeep.py": "4504818f23a9ca427dae732bc7a32d443cc540b09235897b41dd8fbc7b0a00e4",
+  "manuscript/code/ping/r1_tdcsdeep_run.py": "6f7198b3a96541cd009d4a585ba141e6c9745931a18f04622bebf308eafe420a",
+  "manuscript/code/ping/r1_tdcsdeep_report.py": "c321532dda29fbb96b5bf2628ae73f02147afeec68e80bbee2182a1755452f87",
+  "manuscript/code/ping/r1_tdcsup.py": "b8e694632f6a661c57cfe08b6be8bda82ee18cb3b62cf21ecfd2eda47974a4dd",
+  "manuscript/code/ping/r1_tdcsup_run.py": "79b3ccc06f3a300fe93969b5c9d87541c2b4edfdf296a8bf2197b287801adaa6",
+  "manuscript/code/ping/r1_tdcsup_report.py": "1fa94cc15bb519756994dffb54b688d69474c54099cd6b6c3c915ce2f9c14442"
+ },
+ "free_gb": 398.376517632,
+ "other_workers": [],
+ "memory_level": 51,
+ "pass_all": true
+}

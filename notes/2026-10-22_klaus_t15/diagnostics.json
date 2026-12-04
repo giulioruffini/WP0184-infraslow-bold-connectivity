@@ -1,0 +1,240 @@
+{
+ "created": "2026-10-22 12:28:15 CEST",
+ "spec": "ef336d0",
+ "coupled_equilibrium": {
+  "newton_iterations": 4,
+  "residual_max": 6.984919309616089e-10,
+  "shift_from_isolated_max": 0.31929567306812245,
+  "constant_residual_at_isolated": {
+   "min": -5.685898300919657,
+   "max": -0.3891391502032452,
+   "median": -2.395756554474205
+  },
+  "ubar_minus_p": {
+   "min": -9.824482248249865,
+   "max": -0.8873133515966742,
+   "median": -4.29656925214195
+  },
+  "native_T13_mean_incoming_median": -0.847,
+  "rbar_minus_rstar_max": 0.013662528384483452
+ },
+ "network_spectrum": {
+  "leading_real": [
+   1.443178279813778,
+   8.537515092578538
+  ],
+  "leading_hz": [
+   30.77720629271815,
+   42.613641922865675
+  ],
+  "n_unstable": 164,
+  "n_unstable_pairs": 82,
+  "next_real_after_164": -124.00210604404603,
+  "top_real_values": [
+   8.537515092578538,
+   8.537515092578538,
+   7.9496008480716895,
+   7.9496008480716895,
+   7.2764167936372575,
+   7.2764167936372575
+  ],
+  "real_at_rank_160_170": [
+   1.6842636509293831,
+   1.6842636509293831,
+   1.6057096894263272,
+   1.6057096894263272,
+   1.443178279813778,
+   1.443178279813778,
+   -124.00210604404603,
+   -124.00210604404603,
+   -124.00210711406642,
+   -124.00210711406642,
+   -124.00210723022815,
+   -124.00210723022815
+  ],
+  "leading_are_82_pairs": true
+ },
+ "node_basis": {
+  "lam_real": [
+   -0.13190744610910154,
+   9.469179906158878
+  ],
+  "lam_hz": [
+   39.96863691706883,
+   42.272604234962536
+  ],
+  "rest_max": -124.00211261115032,
+  "lam_isolated_real": [
+   1.1339013676076801,
+   9.734575373327505
+  ],
+  "K_rowsum_abs": [
+   9.391841846354586,
+   94.69080590057823,
+   42.82687995266899
+  ],
+  "K_diag_free_spectral_radius": 53.080594730169636,
+  "Kt_rowsum_abs_median": 42.82687995266899,
+  "ratio_K_to_Re_lam_median": 15.812313843745299,
+  "ratio_K_to_gap_median": 0.33377851416303006,
+  "invariance_defect_rel": 0.11465865378390136,
+  "invariance_defect_rel_per_column_median": 0.1124842795969287,
+  "principal_angles_deg_vs_network": {
+   "max": 56.80361952984048,
+   "median": 0.2109390595285762
+  }
+ },
+ "local_coefficients": {
+  "c1_real": [
+   -0.00012333754543507384,
+   -0.0001095046413366476
+  ],
+  "c1_imag": [
+   -0.00014113441999670908,
+   -0.00011958187525800833
+  ],
+  "c1_hopf_frozen": [
+   -0.00012312877977349148,
+   -0.00014080562406428734
+  ],
+  "h11_rel_diff_vs_hopf_median": 4.2188567629173175,
+  "h20_rel_diff_vs_hopf_median": 0.03923781074536184,
+  "predicted_isolated_radius": [
+   NaN,
+   294.0626863945408
+  ]
+ },
+ "local_chart_invariance": {
+  "off_hopf_ratio_per_decade": [
+   306.21227556290944,
+   1302.1505532114531
+  ],
+  "hopf_frozen_ratio_per_decade": [
+   93.72345113739499,
+   122.36733718940793
+  ],
+  "defect_at_eps1_off_hopf_median": 0.00029970280604629806,
+  "defect_at_eps1_hopf_frozen_median": 0.004672345392691568,
+  "note": "ratio ~1000 per decade = O(eps^3); ~100 = O(eps^2); the eps = 0.01 step can sit at the rounding floor"
+ },
+ "term_sizes_at_native_amplitude": {
+  "z_abs_median": 167.05135198712463,
+  "lam_z": 42801.832116797515,
+  "Re_lam_z": 455.1255682010478,
+  "cubic": 827.97543031788,
+  "linear_coupling": 7383.251752240498,
+  "conj_coupling": 7383.251752240498,
+  "quadratic_transmission": 2854.2819343577507,
+  "rate_quad_over_lin_median": 0.17693932472423696,
+  "constant_residual_isolated": 355.3852248984025
+ },
+ "transformed_field_defect": {
+  "A": {
+   "rows": [
+    {
+     "eps": 0.001,
+     "max_abs": 2291.432739582641,
+     "critical_projection_max": 0.0014371968752230162
+    },
+    {
+     "eps": 0.01,
+     "max_abs": 2291.221593371497,
+     "critical_projection_max": 0.01437005313666704
+    },
+    {
+     "eps": 0.1,
+     "max_abs": 2289.109161656652,
+     "critical_projection_max": 0.14350995533864896
+    },
+    {
+     "eps": 1.0,
+     "max_abs": 2267.887920762614,
+     "critical_projection_max": 1.4169112533910637
+    },
+    {
+     "eps": 10.0,
+     "max_abs": 2115.3034756872,
+     "critical_projection_max": 16.831056140096308
+    }
+   ],
+   "ratio_per_decade": [
+    0.9999078540654952,
+    0.9990780325565383,
+    0.9907294762305352,
+    0.9327195829747594
+   ]
+  },
+  "B": {
+   "rows": [
+    {
+     "eps": 0.001,
+     "max_abs": 0.061906136743346,
+     "critical_projection_max": 4.352589468034716e-08
+    },
+    {
+     "eps": 0.01,
+     "max_abs": 0.6190760654876613,
+     "critical_projection_max": 4.353110537588349e-06
+    },
+    {
+     "eps": 0.1,
+     "max_abs": 6.1922303909009315,
+     "critical_projection_max": 0.00043511418571415375
+    },
+    {
+     "eps": 1.0,
+     "max_abs": 62.06919549486657,
+     "critical_projection_max": 0.04331489576362906
+    },
+    {
+     "eps": 10.0,
+     "max_abs": 635.2934755285282,
+     "critical_projection_max": 4.278223111657035
+    }
+   ],
+   "ratio_per_decade": [
+    10.000237424833376,
+    10.002374079868781,
+    10.02372191869235,
+    10.235245848821581
+   ]
+  },
+  "C": {
+   "rows": [
+    {
+     "eps": 0.001,
+     "max_abs": 2.2551521977054456e-06,
+     "critical_projection_max": 1.3762569191663416e-06
+    },
+    {
+     "eps": 0.01,
+     "max_abs": 0.00022551970932438437,
+     "critical_projection_max": 0.00013762121899104116
+    },
+    {
+     "eps": 0.1,
+     "max_abs": 0.0225506770569055,
+     "critical_projection_max": 0.013759910453323924
+    },
+    {
+     "eps": 1.0,
+     "max_abs": 2.2537650755868412,
+     "critical_projection_max": 1.3737760705510642
+    },
+    {
+     "eps": 10.0,
+     "max_abs": 224.07855850011902,
+     "critical_projection_max": 135.15560294232782
+    }
+   ],
+   "ratio_per_decade": [
+    100.00199079860081,
+    99.99426269421501,
+    99.94223543264702,
+    99.42409744803275
+   ]
+  },
+  "note": "A: SL1 as implemented; B: node basis at the coupled equilibrium (off-Hopf local chart, projected linear and quadratic coupling, local cubic); C: linear network-eigenvector chart (82 leading pairs) at xbar. Ratio 10 per decade = O(eps) defect, 100 = O(eps^2), 1000 = O(eps^3). Native amplitude |z| ~ 170."
+ },
+ "wall_s": 0.48357510566711426
+}

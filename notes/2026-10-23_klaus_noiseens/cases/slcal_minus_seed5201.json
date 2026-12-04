@@ -1,0 +1,63 @@
+{
+ "id": "slcal_minus_seed5201",
+ "branch": "minus",
+ "realization": 5201,
+ "kappa": 1.0,
+ "offset_hz": 0.0,
+ "G_ref": 427.93305437402654,
+ "lam_file": "notes/2026-10-22_klaus_slcal/inputs/lam_minus.npy",
+ "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+ "coeff_sha": "7b88bdc9feb483b0a9f6531e35c89ee366984cab49c4f21800a88e01a36b92b9",
+ "z0_sha": "d47a640e06c353c26809d8a30a4882dbe4759435b3d488c7d96da68b7bd83673",
+ "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+ "dt": 0.00025,
+ "T": 2400.0,
+ "windows": [
+  [
+   400.0,
+   1400.0
+  ],
+  [
+   1400.0,
+   2400.0
+  ]
+ ],
+ "norm": [
+  400.0,
+  2400.0
+ ],
+ "t_retain0": 600.0,
+ "calibration_realization": 4101,
+ "held_out": true,
+ "lineage": "r1_core.local_point at each parcel's tonic input p_i (block-4 PING- setting); Hopf-frozen c1/h11/h20 (approximation); P2 rate coefficients; z0 = p^H (x0 - x*)",
+ "sigma_input": 2.572448200177358,
+ "variant": "slcal_minus",
+ "spec": "b1a7106",
+ "spec_note": "notes/2026-10-23_kaiti_synthesis/noise_followup.md",
+ "spec_amendment": "notes/2026-10-22_kaiti_sl/spec.md (18105b0); notes/2026-10-22_kaiti_sl/release_decision.md (346d34e)",
+ "model_class": "calibrated signed-amplitude SL surrogate",
+ "release": "496fdb6",
+ "status": "ok",
+ "noise_seed": 5201,
+ "initial_state_realization": 4102,
+ "block": "fit_noiseens",
+ "task": "independent-noise ensemble: primary first-order SL- comparator at the frozen calibration, new noise path",
+ "calibration_sha256": "ed9d434ad807e3af3c5411165045a099e0d7df014010d879049887a86e5ee1e8",
+ "frozen_from": {
+  "model": "sl",
+  "case": "slcal_minus_seed4102",
+  "case_sha256": "7a7c15b01ab35e05a2a4c05020ece9104c956d400160ca03e1279d735642fa6b",
+  "archive": "notes/2026-10-22_klaus_slcal/records/slcal_minus_seed4102_X1.npz",
+  "npz_sha256": "2b09bd6b3ce9f214c7e240a066422dc3943c6f83c3b19019b72de22e24c1887c",
+  "release": "7de3704"
+ },
+ "independent_factor": "noise path only: PCG64(realization) regional Wiener increments from absolute t = 0 through pb_i and the 5-Hz filtered direct drive; z0 = p^H (x0 - x*) of realization 4102 (z0_sha)",
+ "native_normalization_source": "reviewed block-M native seed4102 record for every SL seed (r1_slcal.native_mu adapted; no paired native record exists)",
+ "runtime_adaptations": [
+  "r1_slcal.branch_setup: z0 table extended with the new seeds mapped to z0[4102] (hash-verified)",
+  "r1_slcal.native_mu: M_NATIVE(4102) for the minus branch",
+  "r1_slcal.BLOCK = 'noiseens' (archive identity block fit_noiseens)"
+ ],
+ "zdata_exports": "verified bitwise against the scratch (acceptance), hashes recorded, then retired: no new long trajectory exports (spec)",
+ "model": "sl"
+}

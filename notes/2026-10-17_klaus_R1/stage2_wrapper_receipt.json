@@ -1,0 +1,177 @@
+{
+  "status": "ok",
+  "error": null,
+  "approval_path": "./notes/2026-10-17_kaiti_campaign_review/R1_stage2_acceptance.json",
+  "approval_sha256": "d44198197cc41f691884431f253889d73d64b5050999b36f39cbd1b54cca94f7",
+  "wrapper_sha256": "591ebefabedd4812e2a5b384a5bcd3e10d4d4df98f341a749605cb34024077b9",
+  "competition": {
+    "command": "ps -axo pid=,ppid=,command=",
+    "competing_launchers": [],
+    "own_pid": 66463,
+    "ancestor_pids": [
+      1,
+      764,
+      27000,
+      27001,
+      27086,
+      66460
+    ],
+    "excluded_matching_pids": [
+      66460,
+      66463
+    ]
+  },
+  "git_head": "068da0e01ea7e331ab37a359fb2bd54c923d2e3a",
+  "ping_tree_clean": true,
+  "admission": {
+    "processing_s": 16138.014448708343,
+    "active_elapsed_s": 14249.914217567444,
+    "output_bytes": 3525877889.0,
+    "stage2_cap_reserved_s": 3600.0
+  },
+  "carry_forward": {
+    "processing_s": 958.3142175674438,
+    "active_elapsed_s": 958.3142175674438,
+    "output_bytes": 125877889.0,
+    "base_record": "notes/2026-10-17_klaus_R1/stage0d_run6/stage0d_preflight.json",
+    "base_record_sha256": "cbc824cdb73645b0c037f052d9fc177b3ad4d39d4ad6123f73549c621c90baee",
+    "base_processing_s": 905.5929589271545,
+    "base_elapsed_s": 905.5929589271545,
+    "additional_costs": [
+      {
+        "record": "notes/2026-10-17_klaus_R1/stage0d_run6/stage0d_preflight.json",
+        "sha256": "cbc824cdb73645b0c037f052d9fc177b3ad4d39d4ad6123f73549c621c90baee",
+        "charged_s": 31.63983988761902,
+        "pass_all": true
+      },
+      {
+        "record": "notes/2026-10-17_klaus_R1/stage0e/stage0e_fixtures.json",
+        "sha256": "1c8c6b0e77dfde73d18b1266150db3aebab62be8990692ee7f1cbcbf67e4bc8d",
+        "charged_s": 4.297475814819336,
+        "pass_all": false
+      },
+      {
+        "record": "notes/2026-10-17_klaus_R1/stage0e_run2/stage0e_fixtures.json",
+        "sha256": "6ea8a07b0b900cb242b49af3cf134c824f5345c040c6be019eb055049650e5b2",
+        "charged_s": 4.17578387260437,
+        "pass_all": false
+      },
+      {
+        "record": "notes/2026-10-17_klaus_R1/stage0e_run3/stage0e_fixtures.json",
+        "sha256": "5b450a87df90bfaf780de7025d9141e406311279a5d8bbd9bbde9f70f152b3fd",
+        "charged_s": 4.2570860385894775,
+        "pass_all": true
+      },
+      {
+        "record": "notes/2026-10-17_klaus_R1/stage0e_run4/stage0e_fixtures.json",
+        "sha256": "1985fbd5cc6e3fddeb55ba6b14b1915187620dc5a835943e9a9114b0a04b3ad8",
+        "charged_s": 4.3510730266571045,
+        "pass_all": true
+      },
+      {
+        "record": "notes/2026-10-17_kaiti_campaign_review/R1_stage2_launcher_audit.json",
+        "sha256": "5bb22af46fdc0b32a60bc8d94499115b055c068338262e00550af845d88c6d7b",
+        "charged_s": 2.0,
+        "convention": "rounds up the 0.12-s fixtures and interpreter/import wall"
+      },
+      {
+        "record": "final source comparison and approval verification",
+        "charged_s": 2.0,
+        "convention": "conservative reservation; no scientific run"
+      }
+    ],
+    "additional_output_bytes": 616868,
+    "additional_output_convention": "All Stage-0d/e evidence directories plus a 65536-byte reservation for Kaiti review and audit records",
+    "base_rows": [
+      {
+        "kind": "job_done",
+        "job": "stage1_ledger_carry",
+        "charged_s": 611.5256597995758,
+        "output_bytes": 125261021.0,
+        "provenance": {
+          "source": "notes/2026-10-17_klaus_R1/R1_processing_ledger.json",
+          "sha256": "88134afc1c8b06695324ffd05dab6e498f0cd1e0a3b23258c0491979bf9c23a5",
+          "elapsed_union_s": 611.5256597995758
+        },
+        "convention": "measured totals of the completed Stage-1 ledger, carried as one row"
+      },
+      {
+        "kind": "stage_interval",
+        "stage": "stage1_ledger_elapsed_carry",
+        "t0": 0.0,
+        "t1": 611.5256597995758,
+        "coordinate": "duration_only"
+      },
+      {
+        "kind": "job_done",
+        "job": "stage1_results_audit_charge",
+        "charged_s": 2.0,
+        "output_bytes": 0,
+        "convention": "conservative charge, Kaiti de0934e"
+      },
+      {
+        "kind": "job_done",
+        "job": "stage2_review_witnesses_charge",
+        "charged_s": 2.0,
+        "output_bytes": 0,
+        "convention": "conservative charge, Kaiti 7d8c387"
+      },
+      {
+        "kind": "job_failed",
+        "job": "stage0d_run1_preflight4",
+        "charged_s": 17.0,
+        "output_bytes": 0,
+        "convention": "measured from the preserved log timestamps (12:59:48-13:00:05), rounded up",
+        "started": "2026-10-18 12:59:48 CEST",
+        "error": "FileNotFoundError: python executable (record write)"
+      },
+      {
+        "kind": "job_failed",
+        "job": "stage0d_run2_preflight4",
+        "charged_s": 16.221962928771973,
+        "output_bytes": 0,
+        "convention": "measured wall_s of the preserved record",
+        "started": "2026-10-18 13:00:40 CEST",
+        "error": "41/42: gamma-band quadrature unconverged on merged panels"
+      },
+      {
+        "kind": "job_done",
+        "job": "stage0d_run3_preflight4",
+        "charged_s": 21.888501167297363,
+        "output_bytes": 0,
+        "convention": "measured wall_s of the preserved record",
+        "started": "2026-10-18 13:03:16 CEST",
+        "error": null
+      },
+      {
+        "kind": "job_failed",
+        "job": "stage0d_run4_preflight4",
+        "charged_s": 23.0,
+        "output_bytes": 0,
+        "convention": "measured from the preserved log timestamps (13:25:04-13:25:27), rounded up",
+        "started": "2026-10-18 13:25:04 CEST",
+        "error": "ValueError: empty off-diagonal statistic in atlas_summary on the one-node comparator witness"
+      },
+      {
+        "kind": "job_failed",
+        "job": "stage0d_run5_preflight4",
+        "charged_s": 31.9568350315094,
+        "output_bytes": 0,
+        "convention": "measured wall_s of the preserved record",
+        "started": "2026-10-18 13:26:08 CEST",
+        "error": "66/67: fixture assumed exactly 82 coupled gamma pairs; the driver counted 85 correctly"
+      },
+      {
+        "kind": "job_done",
+        "job": "stage2_adhoc_diagnostics_reservation",
+        "charged_s": 180.0,
+        "output_bytes": 0,
+        "convention": "conservative reservation for unrecorded smoke tests and reach diagnostics during Stage-2 implementation"
+      }
+    ]
+  },
+  "wall_before_closure_s": 233.0340600013733,
+  "cost_note": "Ledger includes partial outputs, receipt bytes and wrapper time; prior ledger is unchanged.",
+  "stage_result_count": 180,
+  "later_stages_released": false
+}

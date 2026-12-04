@@ -1,0 +1,563 @@
+{
+ "stage": "3b",
+ "kind": "autonomous",
+ "alpha": 1,
+ "beta_over_H": -1.5,
+ "beta": -9.583107410332383,
+ "beta_H": 6.388738273554922,
+ "ell": 0.45,
+ "G": 324.0117481858343,
+ "ic": 1401,
+ "ic_set": null,
+ "dt": 0.00025,
+ "T": 2400.0,
+ "I": 373.635114375929,
+ "m": 0.532879117091436,
+ "m_provenance": "T05 complete-cycle mean (qualified)",
+ "windows": [
+  [
+   400.0,
+   1400.0
+  ],
+  [
+   1400.0,
+   2400.0
+  ]
+ ],
+ "norm": [
+  400.0,
+  2400.0
+ ],
+ "id": "s3b_tdcssweepVp95native_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+ "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+ "chart_sha": "933cb51545f70caa7278724da2f96bbf756cd8e7700ed15335bd1b703ccb9505",
+ "p_sha": "934bebf502c8143251dd3b3066123ffcce4c9b2cdc8640b03178cacbc6656c61",
+ "input_convention": "general: p_i = I + beta eta_i + (1 - alpha) G m k_i; I_phys = I + beta eta_i - alpha G m k_i (r1_variants.inputs_general)",
+ "compensation": "full compensation (alpha 1)",
+ "I_phys_min": 66.64001042755535,
+ "I_phys_max": 339.97949981378554,
+ "I_phys_negative_nodes": 0,
+ "I_init_min": 359.69123294038445,
+ "I_init_max": 402.67487589059465,
+ "delivered_reference_min": 359.69123294038445,
+ "delivered_reference_max": 402.67487589059465,
+ "delivered_reference_sd": 8.726777154520214,
+ "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+ "release": "723d989",
+ "status": "ok",
+ "variant": "tdcssweepVp95native",
+ "variant_desc": "tonic level v = +95 mV-equivalent at the target from initialization; zero field, no filter",
+ "spec": "d586ec4",
+ "spec_notes": [
+  "notes/2026-12-01_kaiti_gamma_sweep/SPEC.md",
+  "notes/2026-11-28_kaiti_tdcs_state/REPLAY_PROTOCOL.md",
+  "notes/2026-11-28_kaiti_tdcsdeep_review/production_release.md"
+ ],
+ "task": "left-DLPFC polarization and target-output ISO filter",
+ "filter": {
+  "arm": "native",
+  "hp": false,
+  "target": 25,
+  "kind": 0,
+  "n_states": 0,
+  "pole_hz": 5.0,
+  "wc_rad_s": 31.41592653589793,
+  "sections": "exact bypass y_j = d_j for every sender",
+  "initialization": null,
+  "clocks": "physical seconds",
+  "integration": "joint RK4 with the neural states at all four stages",
+  "baseline": null
+ },
+ "onset": {
+  "shadow_end": 400.0,
+  "ramp_end": 600.0,
+  "t_total": 3000.0,
+  "t_retain0": 600.0,
+  "ramp": "a(t) = (1 - cos(pi (t - shadow_end)/(ramp_end - shadow_end)))/2 at every RK4 stage; 0 before, 1 after",
+  "delivered": "(1 - a) d + a F[d], d = r - m; native: d exactly; filter states integrate with input d from t = 0",
+  "windows_abs": [
+   [
+    1000.0,
+    2000.0
+   ],
+   [
+    2000.0,
+    3000.0
+   ]
+  ],
+  "norm_abs": [
+   1000.0,
+   3000.0
+  ],
+  "time_convention": "T, windows and norm in this case are relative to t_retain0 (the retained segment); absolute time = relative + t_retain0"
+ },
+ "fast_measurement": {
+  "record": "float64 post-step delivered deviation y over the retained interval (measurement only)",
+  "welch_s": 4.0,
+  "overlap": 0.5,
+  "window": "periodic Hann",
+  "detrend": "constant",
+  "scaling": "one-sided density (DC and Nyquist single weight)",
+  "bands_hz": [
+   [
+    1.0,
+    10.0
+   ],
+   [
+    10.0,
+    25.0
+   ],
+   [
+    25.0,
+    60.0
+   ],
+   [
+    60.0,
+    120.0
+   ],
+   [
+    120.0,
+    200.0
+   ],
+   [
+    37.8,
+    43.8
+   ]
+  ],
+  "signals": [
+   "rate (raw P2 sender rate)",
+   "y",
+   "C = G W y"
+  ]
+ },
+ "id_prefix": "tdcssweepVp95",
+ "block": "fit_tdcssweep",
+ "branch": "plus",
+ "field": {
+  "target": 25,
+  "label": "L_rostralmiddlefrontal",
+  "u_mv": 0.0,
+  "units": "mV, model somatic voltage (no montage or current conversion)",
+  "site": "pyramidal (P2) somatic offset inside the target's sigmoid, r_t = S(x0 + x2 + x4 + u(t)), at all four RK4 stages and the post-step rate; PV offset 0",
+  "ramp": "u(t) = a(t) u_mv with the onset weight a(t)",
+  "routing": "r_t drives the target's local pyramidal-output synapses (state indices 1, 7), its transmitted deviation d_t = r_t - m_t, the recorded rate and the local BOLD term 270 r_f",
+  "observation": "no direct term: u reaches X only through rates and delivered input",
+  "tonic": {
+   "target": 25,
+   "label": "L_rostralmiddlefrontal",
+   "level": "p95",
+   "v_mv": 95.0,
+   "dp_per_s": 2923.0769230769233,
+   "p_target_per_s": 3287.6659124181397,
+   "nominal_d_mv": 95.20120272538347,
+   "upper_reference_mv": 105.67749391135831,
+   "rule": "p_target = p_native + g v, with g = a3 / (A3 J3) from the kernel constants a3 = sampler_nb._a1[2], A3 = sampler_nb._A1[2], J3 = sampler_nb._C1[2] and with p_native from the pinned isolated-parcel reference; dp = g v is the increment over the native tonic input of the target; the worker computes dp and p_target for the declared v and refuses another declared value",
+   "reference": {
+    "file": "notes/2026-11-28_klaus_tdcs_state/local_cycles.json",
+    "sha256": "3f75a4da2bdf6b2eec22e9b4e0f46696d1f7e6a2c72709279ef83d97196853d9",
+    "keys": {
+     "I_H_lower_per_s": "hopf_inputs_per_s[0]",
+     "I_H_upper_per_s": "hopf_inputs_per_s[1]",
+     "C_ref_per_s": "native_target.mean_incoming_per_s",
+     "p_native_per_s": "native_target.tonic_input_per_s"
+    },
+    "I_H_lower_per_s": 354.27527336615657,
+    "I_H_upper_per_s": 3605.8904706387198,
+    "C_ref_per_s": -4.1228628863382255,
+    "p_native_per_s": 364.5889893412162,
+    "g_per_mv": 30.76923076923077
+   },
+   "constants": {
+    "a3": 100.0,
+    "A3": 3.25,
+    "J3": 1.0
+   },
+   "meaning": "a model operating state of the target, one value for both initial conditions; v is the steady pyramidal polarization that the increment equals in the neural plateau identity, not a stimulation dose, not a proposed tDCS polarization and not an empirical fit. nominal_d_mv = (p_target + C_ref - I_H,lower) / g places the isolated target above its lower Hopf input under the frozen native mean input and upper_reference_mv = (I_H,upper - I_H,lower) / g is the width of the isolated cycle; the achieved position uses the mean incoming input measured in each window, and none of these locates a bifurcation of the coupled network",
+   "site": "added to the target's entry of the tonic input vector; every other parcel input and the coupling compensation mean are unchanged",
+   "transmission": "the transmitted rate reference of the target is unchanged: no new target mean is subtracted from its transmitted output, so the change of its mean rate reaches its neighbors",
+   "start": "present from initialization (t = 0); the accepted full neural initial vector of the initial condition is used unchanged, with no translated start and no continuation from another level",
+   "observation": "the tonic vector enters the BOLD drive X = 270 r_f + p + C_f, so the mean drive of the target contains the increment",
+   "chart": "the modal projection and its diagnostics keep the chart of the native input (labeled diagnostic of the unpolarized, unshifted chart)",
+   "case_hashes": "x0_sha, chart_sha and p_sha remain those of the accepted native case: the worker verifies the native input against p_sha and then adds the increment"
+  }
+ },
+ "carrier": {
+  "f0_hz": 40.8,
+  "rate_hz": 20.0,
+  "pass_hz": 3.0,
+  "stop_hz": 8.0,
+  "att_design_db": 184.0,
+  "att_required_db": 180.0,
+  "decimation": [
+   20,
+   10
+  ],
+  "diag_windows_abs": [
+   [
+    1002.0,
+    1998.0
+   ],
+   [
+    2002.0,
+    2998.0
+   ]
+  ],
+  "guard_s": 2.0,
+  "blocks_abs": [
+   [
+    [
+     1002.0,
+     1051.8
+    ],
+    [
+     1051.8,
+     1101.6
+    ],
+    [
+     1101.6,
+     1151.4
+    ],
+    [
+     1151.4,
+     1201.2
+    ],
+    [
+     1201.2,
+     1251.0
+    ],
+    [
+     1251.0,
+     1300.8
+    ],
+    [
+     1300.8,
+     1350.6
+    ],
+    [
+     1350.6,
+     1400.4
+    ],
+    [
+     1400.4,
+     1450.2
+    ],
+    [
+     1450.2,
+     1500.0
+    ],
+    [
+     1500.0,
+     1549.8
+    ],
+    [
+     1549.8,
+     1599.6
+    ],
+    [
+     1599.6,
+     1649.4
+    ],
+    [
+     1649.4,
+     1699.1999999999998
+    ],
+    [
+     1699.1999999999998,
+     1749.0
+    ],
+    [
+     1749.0,
+     1798.8
+    ],
+    [
+     1798.8,
+     1848.6
+    ],
+    [
+     1848.6,
+     1898.4
+    ],
+    [
+     1898.4,
+     1948.1999999999998
+    ],
+    [
+     1948.1999999999998,
+     1998.0
+    ]
+   ],
+   [
+    [
+     2002.0,
+     2051.8
+    ],
+    [
+     2051.8,
+     2101.6
+    ],
+    [
+     2101.6,
+     2151.4
+    ],
+    [
+     2151.4,
+     2201.2
+    ],
+    [
+     2201.2,
+     2251.0
+    ],
+    [
+     2251.0,
+     2300.8
+    ],
+    [
+     2300.8,
+     2350.6
+    ],
+    [
+     2350.6,
+     2400.4
+    ],
+    [
+     2400.4,
+     2450.2
+    ],
+    [
+     2450.2,
+     2500.0
+    ],
+    [
+     2500.0,
+     2549.8
+    ],
+    [
+     2549.8,
+     2599.6
+    ],
+    [
+     2599.6,
+     2649.4
+    ],
+    [
+     2649.4,
+     2699.2
+    ],
+    [
+     2699.2,
+     2749.0
+    ],
+    [
+     2749.0,
+     2798.8
+    ],
+    [
+     2798.8,
+     2848.6
+    ],
+    [
+     2848.6,
+     2898.4
+    ],
+    [
+     2898.4,
+     2948.2
+    ],
+    [
+     2948.2,
+     2998.0
+    ]
+   ]
+  ],
+  "signals": "a = 2 LP[(r - <r>) e^{-i w0 t}] of the raw rate, c = 2 LP[(C - <C>) e^{-i w0 t}] of C = G W y, s, sC the real low-passes (r1_q2natc.demod_stream, production FIR)",
+  "estimator": "r1_slcal.carrier_stats: F0 + amplitude-weighted mean phase increment (primary), unwrapped mean phase slope (independent), low-amplitude fraction; same estimator for every arm",
+  "reliability": "fewer than 1% of samples with |a| < 0.1 median |a| (production rule); a finite phase statistic alone does not establish a resolved carrier",
+  "ridge": {
+   "band_hz": [
+    30.0,
+    50.0
+   ],
+   "window_segment_s": 20.0,
+   "block_segment_s": 10.0,
+   "estimator": "Welch, Hann, 50% overlap, constant detrend; peak by parabolic interpolation of log power; FWHM by linear half-maximum crossings"
+  }
+ },
+ "native_reference": {
+  "id": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+  "archive": "notes/2026-10-22_klaus_natc/records/s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms.npz",
+  "npz_sha256": "0e72935a7e0b0a9a067f0b148bdcbd1205e2ee7cfea1d65ff4a33e1c117fb03b",
+  "case_sha256": "a72d4afce77a27663b2ca379aa6f6eff74eb81a70f4f1bd4b771983d2e639a30",
+  "branch": "plus",
+  "realization": 1401,
+  "self": false,
+  "rule": "cn_mu = bold_mu (bold_status 0) of this archive; windows, normalization, onset, initial state, input, SC, coupling and noise path must match; a missing or mismatched archive fails the record"
+ },
+ "demod": {
+  "export": true,
+  "file": "demod/<id>.npz",
+  "sidecar": "demod/<id>.json",
+  "keys": [
+   "a",
+   "c",
+   "s",
+   "sC",
+   "t",
+   "hA",
+   "hB",
+   "mean_r",
+   "mean_C"
+  ],
+  "nodes": "all 82 parcels",
+  "rate_hz": 20.0,
+  "f0_hz": 40.8,
+  "signals": "a = 2 LP[(r - <r>) exp(-i 2 pi f0 t)] of the raw sender rate, c the same of C = G W y, s = LP[r - <r>], sC = LP[C - <C>]: the arrays r1_tdcs.carrier_diag computes with r1_q2natc.demod_stream (production FIR), kept unchanged; t the centre times in absolute seconds, mean_r and mean_C the retained-record means, hA and hB the FIR taps",
+  "windows": "the whole retained record at the production cadence; the guarded diagnostic windows of the carrier statistics (carrier.diag_windows_abs) are not the primary power windows",
+  "gate": "written under a temporary name, read back and verified between the physical gate and scratch retirement, then renamed; its SHA-256 and the archive hash are bound in the sidecar, the result and the ledger",
+  "shadow_state": "SHA-256 chain over the full neural state and both observation filter states of all parcels at the start and at every chunk end of the shadow interval, recorded by the worker; a record of the state, tied to no other record of the block, because the tonic input differs from initialization",
+  "spectra": {
+   "retain": true,
+   "file": "spec/<id>.npz",
+   "sidecar": "spec/<id>.json",
+   "keys": [
+    "f",
+    "psd_r",
+    "psd_C",
+    "nseg",
+    "t",
+    "aU",
+    "cU",
+    "mean_r",
+    "mean_C"
+   ],
+   "psd": {
+    "signals": "psd_r: raw rate of all 82 parcels; psd_C: their incoming input C = G W y",
+    "windows": "the scoring windows of the case",
+    "segment_s": 8.0,
+    "overlap": 0.5,
+    "window": "hann",
+    "detrend": "segment mean removed",
+    "scaling": "one-sided density, signal units squared per Hz",
+    "stored_hz": [
+     10.0,
+     130.0
+    ],
+    "bin_hz": 0.125
+   },
+   "lines": {
+    "bands_hz": {
+     "lower": [
+      35.0,
+      48.0
+     ],
+     "upper": [
+      65.0,
+      80.0
+     ]
+    },
+    "frequency": "largest bin of the band, parabolic interpolation of the log density",
+    "line_power_half_width_hz": 0.5,
+    "prominence": "peak density over the median density of the band outside +-1 Hz of the peak bin",
+    "archived_bands_hz": [
+     [
+      10.0,
+      25.0
+     ],
+     [
+      25.0,
+      60.0
+     ],
+     [
+      60.0,
+      120.0
+     ]
+    ]
+   },
+   "upper_carrier": {
+    "f0_hz": 74.0,
+    "passband_hz": [
+     71.0,
+     77.0
+    ],
+    "stop_hz": [
+     66.0,
+     82.0
+    ],
+    "nodes": [
+     25
+    ],
+    "rate_hz": 20.0,
+    "signals": "aU = 2 LP[(r - <r>) exp(-i 2 pi f0 t)] of the target's raw rate and cU the same of its incoming input C = G W y, with the production FIR pair on the lattice of the 40.8-Hz export; t the centre times in absolute seconds, mean_r and mean_C the retained-record means",
+    "statistics": "per guarded window of the carrier statistics: envelope mean and coefficient of variation, the r1_slcal.carrier_stats frequency referred to f0, phase slips, and the locking of the rate to the incoming input (mean unit phasor of aU conj(cU))",
+    "tie": "the same function at 40.8 Hz must reproduce the target rows of the production demodulation within 1e-12 in relative terms before scratch is retired"
+   },
+   "applicability": {
+    "rule": "the upper-carrier statistics of the rate in a window are read only where the largest line of the target's rate spectrum in the upper band lies inside the passband with prominence at least 10; otherwise the window is labeled 'no upper line in the passband', its upper-carrier statistics are unavailable and only the spectra are read",
+    "prominence_min": 10.0,
+    "passband_hz": [
+     71.0,
+     77.0
+    ],
+    "input": {
+     "rule": "the phase of the incoming input at the upper carrier is read only where the largest line of the target's incoming-input spectrum in the upper band lies inside its passband with prominence at least 10 and the demodulate of the incoming input is reliable by the production carrier rule: finite samples, a positive median amplitude, a nonzero summed increment and fewer than 1% of samples below a tenth of the median amplitude",
+     "prominence_min": 10.0,
+     "passband_hz": [
+      71.0,
+      77.0
+     ],
+     "low_amplitude_fraction_max": 0.01
+    },
+    "locking": "the locking of the rate to the incoming input is reported only where the rule of the rate and the rule of the input both hold; otherwise it is unassessed. It is a phase-consistency statistic of two demodulates and does not establish forcing",
+    "validity": "a statistic that the production carrier rule leaves undefined (nonfinite samples, zero median amplitude or zero summed increment) is unavailable; an unavailable statistic and an absent upper line are outcomes of the record and do not fail it"
+   },
+   "gamma_band": {
+    "band_hz": [
+     25.0,
+     90.0
+    ],
+    "interval": "half-open: the bins from the lower limit up to, and not including, the upper limit",
+    "signals": "the densities psd_r and psd_C of every parcel in every scoring window",
+    "quantities": "band power; the largest bin and its centre frequency; the frequency and the peak density of the largest peak by parabolic interpolation of the log density at that bin (the rule of the line statistics); the local peak power within +-0.5 Hz of that bin; its prominence, the density of the largest bin over the median density of the band outside +-1 Hz of it; and whether the largest bin is an edge bin of the band",
+    "availability": "the frequency is assessed only where the band power exceeds the numerically zero level of its signal, the largest bin is interior to the band and its prominence is at least 10; otherwise the powers are kept, the frequency is unavailable and its reason is stored",
+    "prominence_min": 10.0,
+    "signal_scale_per_s": {
+     "rate": 5.0,
+     "incoming": 10000.0
+    },
+    "zero_power": {
+     "rate": 1.232595164407831e-30,
+     "incoming": 4.930380657631324e-24
+    },
+    "zero_rule": "a band power at or below (machine epsilon x the largest magnitude of the signal) squared is numerically zero: the Welch density of a constant signal is the rounding residue of its mean removal and not a spectrum",
+    "note": "the largest peak of the band is not automatically an autonomous carrier or the fundamental frequency; the stored densities keep further peaks and harmonics inspectable. A weak, missing or shifted line is an outcome of the record and does not fail it; a low power is not read as absence below the level that the checks validate"
+   },
+   "legacy": "the 40.8-Hz envelope, its carrier statistics and the 25-60 Hz screen are computed and stored unchanged as legacy quantities; across the sweep the line leaves both fixed passbands, so neither demodulate supplies the primary amplitude or frequency, and the screen rejects no record. A line of the target at the frequency of an incoming line may be forced; agreement of frequencies does not establish forcing, and it does not establish autonomy. The frozen regime-review screen keeps its thresholds and forbids pooling where it is set",
+   "frozen": "bands, segment length, passbands, the availability rule of the declared band and the applicability rule are fixed in the worker driver before any production outcome"
+  },
+  "stage_inputs": {
+   "retain": true,
+   "file": "stage/<id>.npz",
+   "sidecar": "stage/<id>.json",
+   "target": 25,
+   "keys": [
+    "v",
+    "v_init",
+    "chunks",
+    "x_init",
+    "fst_init",
+    "fc_init",
+    "x_end",
+    "fst_end",
+    "fc_end",
+    "par_t",
+    "u_t",
+    "coef",
+    "consts"
+   ],
+   "protocol": "notes/2026-11-28_kaiti_tdcs_state/REPLAY_PROTOCOL.md",
+   "content": "v[k, 0..3]: the unscaled structural row sum sum_j W_tj y_j of the target at the four RK4 stages of step k; v[k, 4]: the same after the step, from which the observation filter takes C = G v; every 0.25-ms step of the whole record from t = 0, onset included; v_init the row sum at the initial state, from which the incoming-input filter is initialized",
+   "operation_order": "the kernel adds gain * G * v / ts to the port derivative after the local right-hand side divided by ts; the stored value is the kernel's own v[target], copied after each stage",
+   "identity": "before scratch is retired the target is replayed alone from its recorded initial state, tonic input and field protocol with these inputs and must reproduce bitwise its rate at every step, its filtered rate and filtered incoming input at every stored sample, and its state and filter states at every chunk end; the final states and the window statistics of the rate must equal the archive",
+   "physical_signal": "the physical incoming signal is G v[k, 4], the product the kernel forms; it is not stored separately"
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "release": "f914dbc",
+ "n_release": "d7f76db",
+ "driver_sha256": "c2ba9808595ec5013ff09e2f336b0e1823d5534bd59823e6bc33a64feee11f12",
+ "steps": [
+  {
+   "step": "verify_N",
+   "time": "2026-10-22 19:17:57 CEST",
+   "ids": [
+    "s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "s3b_q2nnnotch_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+    "s3b_q2nnnotch_a1_b-1.5_ell0.45_ic1401_dt0.25ms"
+   ],
+   "problems": []
+  },
+  {
+   "step": "open_M",
+   "time": "2026-10-22 19:17:57 CEST",
+   "deadline": 1792696677.954884,
+   "queue_native_sha256": "a7dd62e615f6d181b1dbd0139dca692e7a87e4af03f7961249d7c2d93665e092"
+  },
+  {
+   "step": "verify_M_native",
+   "time": "2026-10-22 19:37:55 CEST",
+   "ids": [
+    "s3b_q2mnative_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms",
+    "s3b_q2mnative_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms"
+   ],
+   "problems": []
+  },
+  {
+   "step": "plan_filtered",
+   "time": "2026-10-22 19:37:56 CEST",
+   "queue_filtered_sha256": "ea2c30c44b7a16807d219b0e72dac76585a0e4baae400e1b7c3bdbfec732b864",
+   "frozen_means": {
+    "4101": {
+     "file": "notes/2026-10-22_klaus_noisyf/inputs/b_seed4101.npy",
+     "sha": "ecf2682732b0fb909e8ebecac95f3ba498d639ffe387901fc6323563bcb880a3",
+     "source": "notes/2026-10-22_klaus_noisyf/records/s3b_q2mnative_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms.npz",
+     "source_sha256": "c995de944e106ee4fc4119d2b4bc9d437a80c60318f0693b9318ef73cdcb90dc"
+    },
+    "4102": {
+     "file": "notes/2026-10-22_klaus_noisyf/inputs/b_seed4102.npy",
+     "sha": "a5af540ba325bce24c6ad940bb9fa6906d9844243b991ad63cb4c26d875730fd",
+     "source": "notes/2026-10-22_klaus_noisyf/records/s3b_q2mnative_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms.npz",
+     "source_sha256": "9b038fbf9ce7c4e28536e5fdc80ce6752f6c02e336923583c3ca318f4f1b9969"
+    }
+   },
+   "order": [
+    [
+     4101,
+     "hpass"
+    ],
+    [
+     4101,
+     "lpass"
+    ],
+    [
+     4102,
+     "hpass"
+    ],
+    [
+     4102,
+     "lpass"
+    ]
+   ],
+   "problems": []
+  },
+  {
+   "step": "verify_M_filtered",
+   "time": "2026-10-22 20:20:11 CEST",
+   "ids": [
+    "s3b_q2mhpass_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms",
+    "s3b_q2mlpass_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms",
+    "s3b_q2mhpass_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms",
+    "s3b_q2mlpass_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms"
+   ],
+   "problems": [],
+   "final_driver_sha256": "c2ba9808595ec5013ff09e2f336b0e1823d5534bd59823e6bc33a64feee11f12"
+  }
+ ]
+}

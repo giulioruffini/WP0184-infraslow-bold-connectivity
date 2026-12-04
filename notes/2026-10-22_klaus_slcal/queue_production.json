@@ -1,0 +1,168 @@
+{
+ "cases": [
+  {
+   "id": "slcal_plus_ic1402",
+   "branch": "plus",
+   "realization": 1402,
+   "kappa": 0.02209708691207961,
+   "offset_hz": -0.004701610398038625,
+   "G_ref": 324.0117481858343,
+   "lam_file": "notes/2026-10-22_klaus_slcal/inputs/lam_plus.npy",
+   "lam_sha": "2c700dcf47093b3fbc37185113241a7d721d407ea5d95aa7100c20f98dfb7f29",
+   "coeff_sha": "9fe4a8492cd52a5ab5cffd09ba31da511e721bb708bc47d1087dce622e722d97",
+   "z0_sha": "5b1198072ac9664085e48f0494dd10c2acf6bcb7b9db3e31b3998933a52e6437",
+   "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+   "dt": 0.00025,
+   "T": 2400.0,
+   "windows": [
+    [
+     400.0,
+     1400.0
+    ],
+    [
+     1400.0,
+     2400.0
+    ]
+   ],
+   "norm": [
+    400.0,
+    2400.0
+   ],
+   "t_retain0": 600.0,
+   "calibration_realization": 1402,
+   "held_out": false,
+   "lineage": "T14 chart/coefficients (r1_t14.coefficients, coeff_sha cfb57d5af3af4573656edb53b49b37eb1b0ca42e51a6722aa12567217edba1d2): local_point at compensated p_i, Hopf-frozen c1/h11/h20, P2 rate coefficients",
+   "sigma_input": 0.0,
+   "variant": "slcal_plus",
+   "spec": "18105b0",
+   "spec_note": "notes/2026-10-22_kaiti_sl/spec.md",
+   "spec_amendment": "notes/2026-10-22_kaiti_sl/release_decision.md (346d34e)",
+   "model_class": "calibrated signed-amplitude SL surrogate",
+   "release": null,
+   "status": "ok"
+  },
+  {
+   "id": "slcal_plus_ic1401",
+   "branch": "plus",
+   "realization": 1401,
+   "kappa": 0.02209708691207961,
+   "offset_hz": -0.004701610398038625,
+   "G_ref": 324.0117481858343,
+   "lam_file": "notes/2026-10-22_klaus_slcal/inputs/lam_plus.npy",
+   "lam_sha": "2c700dcf47093b3fbc37185113241a7d721d407ea5d95aa7100c20f98dfb7f29",
+   "coeff_sha": "9fe4a8492cd52a5ab5cffd09ba31da511e721bb708bc47d1087dce622e722d97",
+   "z0_sha": "57d9e71e986f49d8207f8ccfa839a678eb988e8f880cce239261bc84b681f9d0",
+   "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+   "dt": 0.00025,
+   "T": 2400.0,
+   "windows": [
+    [
+     400.0,
+     1400.0
+    ],
+    [
+     1400.0,
+     2400.0
+    ]
+   ],
+   "norm": [
+    400.0,
+    2400.0
+   ],
+   "t_retain0": 600.0,
+   "calibration_realization": 1402,
+   "held_out": true,
+   "lineage": "T14 chart/coefficients (r1_t14.coefficients, coeff_sha cfb57d5af3af4573656edb53b49b37eb1b0ca42e51a6722aa12567217edba1d2): local_point at compensated p_i, Hopf-frozen c1/h11/h20, P2 rate coefficients",
+   "sigma_input": 0.0,
+   "variant": "slcal_plus",
+   "spec": "18105b0",
+   "spec_note": "notes/2026-10-22_kaiti_sl/spec.md",
+   "spec_amendment": "notes/2026-10-22_kaiti_sl/release_decision.md (346d34e)",
+   "model_class": "calibrated signed-amplitude SL surrogate",
+   "release": null,
+   "status": "ok"
+  },
+  {
+   "id": "slcal_minus_seed4101",
+   "branch": "minus",
+   "realization": 4101,
+   "kappa": 1.0,
+   "offset_hz": 0.0,
+   "G_ref": 427.93305437402654,
+   "lam_file": "notes/2026-10-22_klaus_slcal/inputs/lam_minus.npy",
+   "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+   "coeff_sha": "7b88bdc9feb483b0a9f6531e35c89ee366984cab49c4f21800a88e01a36b92b9",
+   "z0_sha": "d47a640e06c353c26809d8a30a4882dbe4759435b3d488c7d96da68b7bd83673",
+   "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+   "dt": 0.00025,
+   "T": 2400.0,
+   "windows": [
+    [
+     400.0,
+     1400.0
+    ],
+    [
+     1400.0,
+     2400.0
+    ]
+   ],
+   "norm": [
+    400.0,
+    2400.0
+   ],
+   "t_retain0": 600.0,
+   "calibration_realization": 4101,
+   "held_out": false,
+   "lineage": "r1_core.local_point at each parcel's tonic input p_i (block-4 PING- setting); Hopf-frozen c1/h11/h20 (approximation); P2 rate coefficients; z0 = p^H (x0 - x*)",
+   "sigma_input": 2.572448200177358,
+   "variant": "slcal_minus",
+   "spec": "18105b0",
+   "spec_note": "notes/2026-10-22_kaiti_sl/spec.md",
+   "spec_amendment": "notes/2026-10-22_kaiti_sl/release_decision.md (346d34e)",
+   "model_class": "calibrated signed-amplitude SL surrogate",
+   "release": null,
+   "status": "ok"
+  },
+  {
+   "id": "slcal_minus_seed4102",
+   "branch": "minus",
+   "realization": 4102,
+   "kappa": 1.0,
+   "offset_hz": 0.0,
+   "G_ref": 427.93305437402654,
+   "lam_file": "notes/2026-10-22_klaus_slcal/inputs/lam_minus.npy",
+   "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+   "coeff_sha": "7b88bdc9feb483b0a9f6531e35c89ee366984cab49c4f21800a88e01a36b92b9",
+   "z0_sha": "d47a640e06c353c26809d8a30a4882dbe4759435b3d488c7d96da68b7bd83673",
+   "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+   "dt": 0.00025,
+   "T": 2400.0,
+   "windows": [
+    [
+     400.0,
+     1400.0
+    ],
+    [
+     1400.0,
+     2400.0
+    ]
+   ],
+   "norm": [
+    400.0,
+    2400.0
+   ],
+   "t_retain0": 600.0,
+   "calibration_realization": 4101,
+   "held_out": true,
+   "lineage": "r1_core.local_point at each parcel's tonic input p_i (block-4 PING- setting); Hopf-frozen c1/h11/h20 (approximation); P2 rate coefficients; z0 = p^H (x0 - x*)",
+   "sigma_input": 2.572448200177358,
+   "variant": "slcal_minus",
+   "spec": "18105b0",
+   "spec_note": "notes/2026-10-22_kaiti_sl/spec.md",
+   "spec_amendment": "notes/2026-10-22_kaiti_sl/release_decision.md (346d34e)",
+   "model_class": "calibrated signed-amplitude SL surrogate",
+   "release": null,
+   "status": "ok"
+  }
+ ]
+}

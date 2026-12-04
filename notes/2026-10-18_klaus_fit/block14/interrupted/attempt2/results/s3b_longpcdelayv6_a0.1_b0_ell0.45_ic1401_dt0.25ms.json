@@ -1,0 +1,9 @@
+{
+ "status": "failed",
+ "id": "s3b_longpcdelayv6_a0.1_b0_ell0.45_ic1401_dt0.25ms",
+ "error": "FileExistsError('./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_block14/s3b_longpcdelayv6_a0.1_b0_ell0.45_ic1401_dt0.25ms_r.dat')",
+ "traceback": "Traceback (most recent call last):\n  File \"./manuscript/code/ping/r1_delay.py\", line 483, in record_main\n    sig_dir = os.path.join(OUT, \"signals\", cid); os.makedirs(SCRATCH, exist_ok=True); sc = DelayScratch(SCRATCH, cid, N, dt, c[\"T\"], sig_dir, snapshots=bool(c.get(\"snapshots_1ms\", True)))\n                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./manuscript/code/ping/r1_delay.py\", line 297, in __init__\n    super().__init__(root, cid, N, dt, T, store_raw=True)\n  File \"./manuscript/code/ping/r1_stage3.py\", line 398, in __init__\n    raise FileExistsError(self.paths[k])\nFileExistsError: ./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_block14/s3b_longpcdelayv6_a0.1_b0_ell0.45_ic1401_dt0.25ms_r.dat\n",
+ "wall_s": 0.05012083053588867,
+ "peak_rss_bytes": 152338432,
+ "scratch_kept": []
+}

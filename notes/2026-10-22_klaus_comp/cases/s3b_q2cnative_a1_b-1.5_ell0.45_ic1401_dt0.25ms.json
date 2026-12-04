@@ -1,0 +1,126 @@
+{
+ "stage": "3b",
+ "kind": "autonomous",
+ "alpha": 1,
+ "beta_over_H": -1.5,
+ "beta": -9.583107410332383,
+ "beta_H": 6.388738273554922,
+ "ell": 0.45,
+ "G": 324.0117481858343,
+ "ic": 1401,
+ "ic_set": null,
+ "dt": 0.00025,
+ "T": 2400.0,
+ "I": 373.635114375929,
+ "m": 0.532879117091436,
+ "m_provenance": "T05 complete-cycle mean (qualified)",
+ "windows": [
+  [
+   400.0,
+   1400.0
+  ],
+  [
+   1400.0,
+   2400.0
+  ]
+ ],
+ "norm": [
+  400.0,
+  2400.0
+ ],
+ "id": "s3b_q2cnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+ "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+ "chart_sha": "933cb51545f70caa7278724da2f96bbf756cd8e7700ed15335bd1b703ccb9505",
+ "p_sha": "934bebf502c8143251dd3b3066123ffcce4c9b2cdc8640b03178cacbc6656c61",
+ "input_convention": "general: p_i = I + beta eta_i + (1 - alpha) G m k_i; I_phys = I + beta eta_i - alpha G m k_i (r1_variants.inputs_general)",
+ "compensation": "full compensation (alpha 1)",
+ "I_phys_min": 66.64001042755535,
+ "I_phys_max": 339.97949981378554,
+ "I_phys_negative_nodes": 0,
+ "I_init_min": 359.69123294038445,
+ "I_init_max": 402.67487589059465,
+ "delivered_reference_min": 359.69123294038445,
+ "delivered_reference_max": 402.67487589059465,
+ "delivered_reference_sd": 8.726777154520214,
+ "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+ "release": null,
+ "status": "ok",
+ "variant": "q2cnative",
+ "variant_desc": "native transmission, F = 1 (exact bypass); gradual onset",
+ "spec": "967e2a7",
+ "spec_notes": [
+  "notes/2026-10-22_kaiti_fast_input/complementary_spec.md"
+ ],
+ "task": "Q2 complementary transmission",
+ "filter": {
+  "arm": "native",
+  "kind": 0,
+  "n_states": 0,
+  "pole_hz": 5.0,
+  "wc_rad_s": 31.41592653589793,
+  "sections": "four low-pass sections dq/dt = wc (v - q); lpass delivers q4, hpass delivers d - q4 + (b - m); native exact bypass",
+  "initialization": "every state at d(0)",
+  "clocks": "physical seconds",
+  "integration": "joint RK4 with the neural states at all four stages"
+ },
+ "onset": {
+  "shadow_end": 400.0,
+  "ramp_end": 600.0,
+  "t_total": 3000.0,
+  "t_retain0": 600.0,
+  "ramp": "a(t) = (1 - cos(pi (t - shadow_end)/(ramp_end - shadow_end)))/2 at every RK4 stage; 0 before, 1 after",
+  "delivered": "(1 - a) d + a F[d], d = r - m; native: d exactly; filter states integrate with input d from t = 0",
+  "windows_abs": [
+   [
+    1000.0,
+    2000.0
+   ],
+   [
+    2000.0,
+    3000.0
+   ]
+  ],
+  "norm_abs": [
+   1000.0,
+   3000.0
+  ],
+  "time_convention": "T, windows and norm in this case are relative to t_retain0 (the retained segment); absolute time = relative + t_retain0"
+ },
+ "fast_measurement": {
+  "record": "float64 post-step delivered deviation y over the retained interval (measurement only)",
+  "welch_s": 4.0,
+  "overlap": 0.5,
+  "window": "periodic Hann",
+  "detrend": "constant",
+  "scaling": "one-sided density (DC and Nyquist single weight)",
+  "bands_hz": [
+   [
+    1.0,
+    10.0
+   ],
+   [
+    10.0,
+    25.0
+   ],
+   [
+    25.0,
+    60.0
+   ],
+   [
+    60.0,
+    120.0
+   ],
+   [
+    120.0,
+    200.0
+   ]
+  ],
+  "signals": [
+   "rate (raw P2 sender rate)",
+   "y",
+   "C = G W y"
+  ]
+ },
+ "id_prefix": "q2c",
+ "block": "fit_q2comp"
+}

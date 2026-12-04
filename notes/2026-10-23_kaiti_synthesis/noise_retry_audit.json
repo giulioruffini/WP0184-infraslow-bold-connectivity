@@ -1,0 +1,131 @@
+{
+  "reviewed_commit": "1040ad9",
+  "changed_functions": [
+    "_run_record",
+    "fixture_main",
+    "identifiers_unused",
+    "plan_main",
+    "requirements",
+    "run_main",
+    "witness_main"
+  ],
+  "added_functions": [
+    "monitored"
+  ],
+  "source_pin_count": 108,
+  "changed_source_pins": [
+    "manuscript/code/ping/r1_noise_ens.py"
+  ],
+  "queue_and_declared_cases_unchanged": true,
+  "launch_problems": [],
+  "fixtures": [
+    {
+      "id": "s3b_q2enative_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms",
+      "accepted": true,
+      "archive": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms.npz",
+      "rss_gb": 5.076434944,
+      "ceiling_gb": 45.0
+    },
+    {
+      "id": "slcal_minus_seed4102",
+      "accepted": true,
+      "archive": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_noiseens/records/slcal_minus_seed4102_X1.npz",
+      "rss_gb": 3.808608256,
+      "ceiling_gb": 40.0
+    },
+    {
+      "id": "s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms",
+      "accepted": true,
+      "archive": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.npz",
+      "rss_gb": 5.073813504,
+      "ceiling_gb": 45.0
+    },
+    {
+      "id": "slcal_minus_seed5201",
+      "accepted": true,
+      "archive": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_noiseens/records/slcal_minus_seed5201_X1.npz",
+      "rss_gb": 3.814801408,
+      "ceiling_gb": 40.0
+    }
+  ],
+  "monitor_selection": [
+    45.0,
+    40.0
+  ],
+  "monitor_restoration_pass": true,
+  "monitor_termination_witnesses": {
+    "selected": {
+      "ping": 45.0,
+      "sl": 40.0
+    },
+    "expected": {
+      "ping": 45.0,
+      "sl": 40.0
+    },
+    "restored_after_calls": true,
+    "exception_propagated": true,
+    "restored_after_exception": true,
+    "limit_stop": {
+      "breach": "rss 0.4 GB above the ceiling",
+      "rss_gb": 0.413925376,
+      "ceiling_gb": 0.05,
+      "code": -15,
+      "pass_": true
+    },
+    "deadline_stop": {
+      "breach": "shared deadline reached",
+      "code": -15,
+      "pass_": true
+    },
+    "pass_": true
+  },
+  "preserved_scratch": [
+    {
+      "path": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noiseens_attempt1_6c2b2a1/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_c.dat",
+      "bytes": 3148800000,
+      "sha256": "a6de26fd95b73792bc2728864bf225a335632b94aa0ca1751a1651e26c742ffe"
+    },
+    {
+      "path": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noiseens_attempt1_6c2b2a1/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_r.dat",
+      "bytes": 3148800000,
+      "sha256": "101fec3fac808b6184ce4b41690b3b8d525b0717cb62e8901a2e42f46fd6973a"
+    },
+    {
+      "path": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noiseens_attempt1_6c2b2a1/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_raw.dat",
+      "bytes": 6297600000,
+      "sha256": "e6b0dafd1fdcc60892cc5744b921b94c76cd35d9da26c2553fedc41c0e15fbcb"
+    },
+    {
+      "path": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noiseens_attempt1_6c2b2a1/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_x.dat",
+      "bytes": 3148800000,
+      "sha256": "1e5aec41a6b250039855cd22057d8ba46d2154e747a5dfb5bd66acaa4ee16bdf"
+    },
+    {
+      "path": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noiseens_attempt1_6c2b2a1/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_y.dat",
+      "bytes": 6297600000,
+      "sha256": "ce6a6a26a0dc53d0dd432f9fb1fc1d139c6747ce4b91c9d3b63e889d3e6a23c6"
+    },
+    {
+      "path": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noiseens_attempt1_6c2b2a1/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_zp.dat",
+      "bytes": 3148800000,
+      "sha256": "5f114760f6fb89ded8fc626761780bf955f4a294b4a20e763f9e5a7315e984fc"
+    }
+  ],
+  "preserved_scratch_bytes": 25190400000,
+  "active_scratch_and_cases_empty": true,
+  "free_gb": 420.063350784,
+  "new_neural_trajectories": 0,
+  "release_pins": {
+    "manuscript/code/ping/r1_noise_ens.py": "72134510d751d16892282e8e73400871eabc812b8e75168c9ca21e6c5e3a2478",
+    "manuscript/code/ping/r1_noise_ens_report.py": "f127a6175c5f8c98a9a619d3fd93591eabed3e9ece126c22f00064f35600388f",
+    "notes/2026-10-23_klaus_noiseens/manifest.json": "e0a622e9acfd258d69fd6cbd412f27aaaabe2bc41b5b31eb8d752fb064453c6e",
+    "notes/2026-10-23_klaus_noiseens/queue.json": "2278a53b6fbb27a5ca7cdcf38a9711a5a93698b1df9a7507b81054682abae1bf",
+    "notes/2026-10-23_klaus_noiseens/checks.json": "d69a3e55a393aaeb9392a48fc2b91638b6efb6f716b942324c0664f463c1a85c",
+    "notes/2026-10-23_klaus_noiseens/fixture.json": "d9b339161ee3b994256a95eb2b02e133ac5c6920712db6a73ffe8071874087fb",
+    "notes/2026-10-23_klaus_noiseens/witnesses.json": "5a8840b0591cb9dd8bde46244605f0c020e54c85e005b9219981e50b00cb54df",
+    "notes/2026-10-23_klaus_noiseens/report_witnesses.json": "bb67e829745dd5ed1643538a5c1620d57e19356743420e34d5194b6a134df3a6",
+    "notes/2026-10-23_klaus_noiseens/wait_and_run.sh": "b3d378e520dccd481a36fb4f1f3df4f1494e7fdca70ab50d3d494278b4e6f1bd",
+    "notes/2026-10-23_klaus_noiseens/attempt1_6c2b2a1/scratch_inventory.json": "9985e3f4e39afd33d9bef206b20a67a78bfddeac2726ba72d7e3c5dfaf9f4208",
+    "notes/2026-10-23_klaus_noiseens/attempt1_6c2b2a1/ledger.json": "e8d36af44f17715aa3f8524408e18198dbbf317b8b43bd1822d04779663c5ab2"
+  }
+}

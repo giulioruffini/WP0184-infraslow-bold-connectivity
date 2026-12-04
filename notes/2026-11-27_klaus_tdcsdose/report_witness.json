@@ -1,0 +1,60 @@
+{
+  "script_sha256": "0ad6efe834a101885caa246a34a74116a194ce15ad1364051b4a00b2ed96c9c1",
+  "self_comparison_null": true,
+  "incomplete_window_rule": true,
+  "transmission_identity_independent_natives": {
+    "max_abs_discrepancy": [
+      9.684640242535458e-13,
+      7.984600394056462e-13
+    ],
+    "max_abs_change": [
+      0.018821684301940422,
+      0.019295874925660428
+    ]
+  },
+  "constant_vector_correlation_undefined": true,
+  "summary_rules": {
+    "constant_vector_unavailable": true,
+    "mixed_screens_not_pooled": true,
+    "clean_dose_pooled": true,
+    "earlier_rows_in_ic_column": true
+  },
+  "admission": {
+    "status": "pass",
+    "consistent_two_worker_block_admitted": true,
+    "refusal_witnesses": {
+      "wrong_release": "ValueError: Release/block boundary mismatch",
+      "incomplete_block": "ValueError: Exactly one block opening and completion required",
+      "stopped_block": "ValueError: Stopped/incomplete block cannot be reported as complete",
+      "skipped_job": "ValueError: Failed/skipped jobs in complete report",
+      "start_order_differs": "ValueError: Starts do not follow the declared queue order",
+      "completion_before_start": "ValueError: Job completion precedes submission",
+      "ledger_worker_count": "ValueError: Ledger worker count differs from the manifest",
+      "failed_worker": "ValueError: Worker id/status invalid",
+      "negative_delivery": "ValueError: Physical or delivery acceptance failed: result negative_total 3 differs from archive 0",
+      "nonphysical_nodes": "ValueError: Physical or delivery acceptance failed: result physical_ok_nodes 81 differs from archive 82",
+      "submitted_dose_differs_from_queue": "ValueError: Submitted case differs from queue/release/start hash",
+      "dose_not_in_table": "ValueError: Queued IC/arm/dose order differs from the dose table",
+      "native_not_block_n": "ValueError: Native reference differs from the matched block-N native",
+      "wrong_report_pin": "ValueError: Report pins differ from this report",
+      "wrong_accepted_driver_pin": "ValueError: Source pin differs: manuscript/code/ping/r1_tdcs.py",
+      "missing_checks": "ValueError: checks did not pass on the release pins",
+      "wrong_archive_hash": "ValueError: Archive hashes differ",
+      "undeclared_result": "ValueError: Undeclared or missing results",
+      "consistent_wrong_target": "ValueError: Branch/block/target/filter differs",
+      "consistent_wrong_windows": "ValueError: Windows, normalization, length or onset differ",
+      "consistent_wrong_onset": "ValueError: Windows, normalization, length or onset differ",
+      "consistent_filter_arm": "ValueError: Branch/block/target/filter differs",
+      "concurrency_above_declared": "ValueError: 2 concurrent jobs exceed the declared 1",
+      "undeclared_job_start": "ValueError: Starts do not follow the declared queue order",
+      "nonphysical_node_in_archive": "ValueError: Physical or delivery acceptance failed: 81 of 82 nodes physical in the archive",
+      "stage_negative_delivery_in_archive": "ValueError: Physical or delivery acceptance failed: archive stage_neg_retained nonzero",
+      "nonpositive_delivered_minimum_in_archive": "ValueError: Physical or delivery acceptance failed: archive dmin_retained not finite and positive",
+      "archived_dose_differs": "ValueError: Archived field amplitude differs",
+      "result_differs_from_archive": "ValueError: Physical or delivery acceptance failed: result delivered_min 0.5 differs from archive 0.0762739919134745"
+    },
+    "scope": "Temporary metadata around saved native arrays; no simulations, no intervention evidence"
+  },
+  "status": "pass",
+  "scope": "Saved native coefficients and temporary synthetic metadata only; no simulations and no intervention evidence."
+}

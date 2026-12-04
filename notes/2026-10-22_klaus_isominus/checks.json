@@ -1,0 +1,73 @@
+{
+ "created": "2026-10-22 11:28:00 CEST",
+ "spec": "b2a6df8",
+ "checks": {
+  "identities_and_mean_input": {
+   "seed4101": {
+    "archive": "notes/2026-10-18_klaus_fit/block4/records/s3b_noisy_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms.npz",
+    "npz_sha256": "a3c21bccbf187f5b057bcbaef0f8f11901290cc692079eb38a0dd78c2cd9afe5",
+    "identity_ok": true,
+    "m_case": 0.47057436051246876,
+    "m_setting": 0.47057436051246876,
+    "mean_vs_sender_reconstruction_max_abs": 5.115907697472721e-13,
+    "norm_equals_window_average_max_rel": 8.304348644841687e-16,
+    "incoming_mean_min": 0.7352370715307188,
+    "incoming_mean_max": 8.273528395620644,
+    "incoming_mean_median": 3.5905573346172446
+   },
+   "seed4102": {
+    "archive": "notes/2026-10-18_klaus_fit/block4/records/s3b_noisy_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms.npz",
+    "npz_sha256": "86429d4a1246f356886d60fe21212869ad66745c9b1070a583345d89b348537f",
+    "identity_ok": true,
+    "m_case": 0.47057436051246876,
+    "m_setting": 0.47057436051246876,
+    "mean_vs_sender_reconstruction_max_abs": 4.547473508864641e-13,
+    "norm_equals_window_average_max_rel": 1.3425586719473309e-15,
+    "incoming_mean_min": 0.7364204415179643,
+    "incoming_mean_max": 8.232047828017585,
+    "incoming_mean_median": 3.5698915457498117
+   },
+   "pass_": true
+  },
+  "zero_coupling_2s": {
+   "empty_vs_full_csr_at_G0": {
+    "r": true,
+    "zp": true,
+    "raw": true,
+    "x": true,
+    "final": true
+   },
+   "others_unchanged": true,
+   "node0_changed": true,
+   "pass_": true
+  },
+  "noise_path": {
+   "chunking_bitwise": true,
+   "xi_identical_ref_vs_mean": true,
+   "xi_identical_iso_vs_coupled_native": true,
+   "mean_arm_differs": true,
+   "coupled_differs": true,
+   "xi_nonzero": true,
+   "pass_": true
+  },
+  "observation_and_input": {
+   "drive_equals_270r_u_xi_bitwise": true,
+   "accumulator_mean_max_rel_err": 1.0424304536905542e-13,
+   "pass_": true
+  },
+  "component_bold_waveform_closure": {
+   "max_rel": 6.553779246368847e-14,
+   "pass_": true
+  },
+  "cases": {
+   "ids": [
+    "s3b_q2isominusref_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms",
+    "s3b_q2isominusmean_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms",
+    "s3b_q2isominusref_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms",
+    "s3b_q2isominusmean_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms"
+   ],
+   "pass_": true
+  }
+ },
+ "pass_all": true
+}

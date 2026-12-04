@@ -1,0 +1,897 @@
+{
+ "created": "2026-12-01 18:17:26 CET",
+ "gate_sha256": "a826913358339bb569dba2c21373ec412d8a497adca9747857c4f2e0b7059787",
+ "script_sha256": "b77e45438b7c44eceffac93b4992092a57d92a0eafcc9d999c43fd77aa3ecbca",
+ "helpers_sha256": "91ec5255ee20f852808b1d087adc6f0597bf45404c1d907186045ad76525368b",
+ "checks": {
+  "passing_readings": {
+   "conditions": 31,
+   "sweep_conditions": [
+    "sweep_admitted",
+    "sweep_arguments_given",
+    "sweep_complete",
+    "sweep_ledger_closed",
+    "sweep_ledger_of_the_given_release",
+    "sweep_release_is_a_commit",
+    "sweep_without_a_stop"
+   ],
+   "failed": [],
+   "pass_all": true,
+   "pass_": true
+  },
+  "production_ledgers": {
+   "notes/2026-11-28_klaus_tdcsup/base": {
+    "exists": true,
+    "sha256": "24ef9ce63e06eb18dd7be45501147bef207322f63ca89a5b7721e3585098987b",
+    "rows": 6,
+    "blocks_opened": 1,
+    "blocks_closed": 1,
+    "every_block_closed_in_order": true,
+    "releases": [
+     "fa2a9b4"
+    ],
+    "queue_records": 2,
+    "accepted_records": 2,
+    "completion_rows": 2,
+    "records_outside_the_queue": 0,
+    "failed_rows": 0,
+    "errors": [],
+    "stops": 0,
+    "conditions_failed": [],
+    "ledger_unchanged_by_the_read": true,
+    "ok": true
+   },
+   "notes/2026-11-28_klaus_tdcsup/pos": {
+    "exists": true,
+    "sha256": "e3188d6516a7a1dd2f2827f2df2601e33877f5b0d2bb3a68f1b7b18ee8570475",
+    "rows": 6,
+    "blocks_opened": 1,
+    "blocks_closed": 1,
+    "every_block_closed_in_order": true,
+    "releases": [
+     "f8ab9da"
+    ],
+    "queue_records": 2,
+    "accepted_records": 2,
+    "completion_rows": 2,
+    "records_outside_the_queue": 0,
+    "failed_rows": 0,
+    "errors": [],
+    "stops": 0,
+    "conditions_failed": [],
+    "ledger_unchanged_by_the_read": true,
+    "ok": true
+   },
+   "notes/2026-11-28_klaus_tdcsup/neg": {
+    "exists": true,
+    "sha256": "4af8e92d4882df9ecfb3a9267a09c8c9e94b8fbb212b028e0d6efc9d78aa3ca9",
+    "rows": 6,
+    "blocks_opened": 1,
+    "blocks_closed": 1,
+    "every_block_closed_in_order": true,
+    "releases": [
+     "c789abd"
+    ],
+    "queue_records": 2,
+    "accepted_records": 2,
+    "completion_rows": 2,
+    "records_outside_the_queue": 0,
+    "failed_rows": 0,
+    "errors": [],
+    "stops": 0,
+    "conditions_failed": [],
+    "ledger_unchanged_by_the_read": true,
+    "ok": true
+   },
+   "notes/2026-11-28_klaus_tdcslong/base": {
+    "exists": true,
+    "sha256": "36abe964eee3ece50c3119c40a3f1ee8cea1e5fe0b038edee35e05d570aae5fe",
+    "rows": 50,
+    "blocks_opened": 1,
+    "blocks_closed": 1,
+    "every_block_closed_in_order": true,
+    "releases": [
+     "7c1d707"
+    ],
+    "queue_records": 24,
+    "accepted_records": 24,
+    "completion_rows": 24,
+    "records_outside_the_queue": 0,
+    "failed_rows": 0,
+    "errors": [],
+    "stops": 0,
+    "conditions_failed": [],
+    "ledger_unchanged_by_the_read": true,
+    "ok": true
+   },
+   "notes/2026-11-28_klaus_tdcslong/arm": {
+    "exists": true,
+    "sha256": "a336d5eb381142a87fe61a6acf330bc49ec04c02bc6941f952585c9bc6ad2e15",
+    "rows": 98,
+    "blocks_opened": 1,
+    "blocks_closed": 1,
+    "every_block_closed_in_order": true,
+    "releases": [
+     "d579085"
+    ],
+    "queue_records": 48,
+    "accepted_records": 48,
+    "completion_rows": 48,
+    "records_outside_the_queue": 0,
+    "failed_rows": 0,
+    "errors": [],
+    "stops": 0,
+    "conditions_failed": [],
+    "ledger_unchanged_by_the_read": true,
+    "ok": true
+   },
+   "notes/2026-11-28_klaus_tdcslong/bench": {
+    "exists": true,
+    "sha256": "3d9c0475dbaddace522a2239bd3cdfa40c4ac5df5b41edeb6b209b5881f0b0b6",
+    "rows": 6,
+    "blocks_opened": 1,
+    "blocks_closed": 1,
+    "every_block_closed_in_order": true,
+    "releases": [
+     "ef92f93"
+    ],
+    "queue_records": 2,
+    "accepted_records": 2,
+    "completion_rows": 2,
+    "records_outside_the_queue": 0,
+    "failed_rows": 0,
+    "errors": [],
+    "stops": 0,
+    "conditions_failed": [],
+    "ledger_unchanged_by_the_read": true,
+    "ok": true
+   },
+   "pass_": true
+  },
+  "handoff_conditions": {
+   "no ledger in the sweep block": {
+    "failed": [
+     "sweep_complete",
+     "sweep_ledger_closed",
+     "sweep_ledger_of_the_given_release",
+     "sweep_without_a_stop"
+    ],
+    "expected": [
+     "sweep_complete",
+     "sweep_ledger_closed",
+     "sweep_ledger_of_the_given_release",
+     "sweep_without_a_stop"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "a block of the sweep is not closed": {
+    "failed": [
+     "sweep_ledger_closed"
+    ],
+    "expected": [
+     "sweep_ledger_closed"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the sweep was stopped": {
+    "failed": [
+     "sweep_complete",
+     "sweep_without_a_stop"
+    ],
+    "expected": [
+     "sweep_complete",
+     "sweep_without_a_stop"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the sweep was stopped and resumed to completion": {
+    "failed": [
+     "sweep_without_a_stop"
+    ],
+    "expected": [
+     "sweep_without_a_stop"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "a record of the sweep failed": {
+    "failed": [
+     "sweep_complete"
+    ],
+    "expected": [
+     "sweep_complete"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "a record of the sweep has no completion": {
+    "failed": [
+     "sweep_complete"
+    ],
+    "expected": [
+     "sweep_complete"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "a completion outside the queue of the sweep": {
+    "failed": [
+     "sweep_complete"
+    ],
+    "expected": [
+     "sweep_complete"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the sweep ledger holds two releases": {
+    "failed": [
+     "sweep_ledger_of_the_given_release"
+    ],
+    "expected": [
+     "sweep_ledger_of_the_given_release"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the ledger of the sweep names another commit than --sweep-release": {
+    "failed": [
+     "sweep_ledger_of_the_given_release"
+    ],
+    "expected": [
+     "sweep_ledger_of_the_given_release"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "--sweep-release is no commit": {
+    "failed": [
+     "sweep_ledger_of_the_given_release",
+     "sweep_release_is_a_commit"
+    ],
+    "expected": [
+     "sweep_ledger_of_the_given_release",
+     "sweep_release_is_a_commit"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the admission of the sweep exits with status 1": {
+    "failed": [
+     "sweep_admitted"
+    ],
+    "expected": [
+     "sweep_admitted"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the admission of the sweep gives no result within the time limit": {
+    "failed": [
+     "sweep_admitted"
+    ],
+    "expected": [
+     "sweep_admitted"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the admission command lacks a placeholder": {
+    "failed": [
+     "sweep_admitted",
+     "sweep_arguments_given"
+    ],
+    "expected": [
+     "sweep_admitted",
+     "sweep_arguments_given"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "no reading of the sweep": {
+    "failed": [
+     "sweep_admitted",
+     "sweep_arguments_given",
+     "sweep_complete",
+     "sweep_ledger_closed",
+     "sweep_ledger_of_the_given_release",
+     "sweep_release_is_a_commit",
+     "sweep_without_a_stop"
+    ],
+    "expected": [
+     "sweep_admitted",
+     "sweep_arguments_given",
+     "sweep_complete",
+     "sweep_ledger_closed",
+     "sweep_ledger_of_the_given_release",
+     "sweep_release_is_a_commit",
+     "sweep_without_a_stop"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "sweep_ledgers": {
+    "closed_and_complete": {
+     "exists": true,
+     "blocks_opened": 1,
+     "blocks_closed": 1,
+     "every_block_closed_in_order": true,
+     "releases": [
+      "1234567"
+     ],
+     "stops": [],
+     "queue_records": 3,
+     "accepted_records": 3,
+     "completion_rows": 3,
+     "records_outside_the_queue": 0,
+     "failed_rows": 0,
+     "errors": []
+    },
+    "absent": {
+     "exists": false,
+     "blocks_opened": 0,
+     "blocks_closed": 0,
+     "every_block_closed_in_order": false,
+     "releases": [],
+     "stops": [],
+     "queue_records": 3,
+     "accepted_records": 0,
+     "completion_rows": 0,
+     "records_outside_the_queue": 0,
+     "failed_rows": 0,
+     "errors": []
+    },
+    "open_block": {
+     "exists": true,
+     "blocks_opened": 1,
+     "blocks_closed": 0,
+     "every_block_closed_in_order": false,
+     "releases": [
+      "1234567"
+     ],
+     "stops": [],
+     "queue_records": 3,
+     "accepted_records": 3,
+     "completion_rows": 3,
+     "records_outside_the_queue": 0,
+     "failed_rows": 0,
+     "errors": []
+    },
+    "stopped": {
+     "exists": true,
+     "blocks_opened": 1,
+     "blocks_closed": 1,
+     "every_block_closed_in_order": true,
+     "releases": [
+      "1234567"
+     ],
+     "stops": [
+      "stopped after b"
+     ],
+     "queue_records": 3,
+     "accepted_records": 1,
+     "completion_rows": 1,
+     "records_outside_the_queue": 0,
+     "failed_rows": 0,
+     "errors": []
+    },
+    "stopped_then_resumed_to_completion": {
+     "exists": true,
+     "blocks_opened": 2,
+     "blocks_closed": 2,
+     "every_block_closed_in_order": true,
+     "releases": [
+      "1234567"
+     ],
+     "stops": [
+      "stopped after b"
+     ],
+     "queue_records": 3,
+     "accepted_records": 3,
+     "completion_rows": 3,
+     "records_outside_the_queue": 0,
+     "failed_rows": 0,
+     "errors": []
+    },
+    "failed_record": {
+     "exists": true,
+     "blocks_opened": 1,
+     "blocks_closed": 1,
+     "every_block_closed_in_order": true,
+     "releases": [
+      "1234567"
+     ],
+     "stops": [],
+     "queue_records": 3,
+     "accepted_records": 2,
+     "completion_rows": 2,
+     "records_outside_the_queue": 0,
+     "failed_rows": 1,
+     "errors": []
+    },
+    "record_without_completion": {
+     "exists": true,
+     "blocks_opened": 1,
+     "blocks_closed": 1,
+     "every_block_closed_in_order": true,
+     "releases": [
+      "1234567"
+     ],
+     "stops": [],
+     "queue_records": 3,
+     "accepted_records": 2,
+     "completion_rows": 2,
+     "records_outside_the_queue": 0,
+     "failed_rows": 0,
+     "errors": []
+    },
+    "completion_outside_the_queue": {
+     "exists": true,
+     "blocks_opened": 1,
+     "blocks_closed": 1,
+     "every_block_closed_in_order": true,
+     "releases": [
+      "1234567"
+     ],
+     "stops": [],
+     "queue_records": 3,
+     "accepted_records": 3,
+     "completion_rows": 4,
+     "records_outside_the_queue": 1,
+     "failed_rows": 0,
+     "errors": []
+    },
+    "two_releases": {
+     "exists": true,
+     "blocks_opened": 2,
+     "blocks_closed": 2,
+     "every_block_closed_in_order": true,
+     "releases": [
+      "1234567",
+      "7654321"
+     ],
+     "stops": [],
+     "queue_records": 3,
+     "accepted_records": 3,
+     "completion_rows": 3,
+     "records_outside_the_queue": 0,
+     "failed_rows": 0,
+     "errors": []
+    }
+   },
+   "pass_": true
+  },
+  "ordinary_conditions": {
+   "a simulation worker of another block runs": {
+    "failed": [
+     "no_other_worker"
+    ],
+    "expected": [
+     "no_other_worker"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "a launcher of another block runs": {
+    "failed": [
+     "no_other_worker"
+    ],
+    "expected": [
+     "no_other_worker"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the frozen worker inventory of the launcher finds a worker": {
+    "failed": [
+     "no_other_worker"
+    ],
+    "expected": [
+     "no_other_worker"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the process listing cannot be read": {
+    "failed": [
+     "no_other_worker",
+     "process_listing_known"
+    ],
+    "expected": [
+     "no_other_worker",
+     "process_listing_known"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the phase folder holds a ledger": {
+    "failed": [
+     "no_ledger"
+    ],
+    "expected": [
+     "no_ledger"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "a pinned file differs from its pin": {
+    "failed": [
+     "pins_match"
+    ],
+    "expected": [
+     "pins_match"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the manifest is not among the pins": {
+    "failed": [
+     "manifest_pinned"
+    ],
+    "expected": [
+     "manifest_pinned"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the gate is not among the pins": {
+    "failed": [
+     "gate_pinned"
+    ],
+    "expected": [
+     "gate_pinned"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the audit did not pass": {
+    "failed": [
+     "audit_usable"
+    ],
+    "expected": [
+     "audit_usable"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "another queue hash": {
+    "failed": [
+     "audit_usable",
+     "queue_is_released"
+    ],
+    "expected": [
+     "audit_usable",
+     "queue_is_released"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the launcher's own gate has a problem": {
+    "failed": [
+     "file_gate_clean"
+    ],
+    "expected": [
+     "file_gate_clean"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "a read of the launcher raised": {
+    "failed": [
+     "launcher_reads_complete"
+    ],
+    "expected": [
+     "launcher_reads_complete"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the elapsed budget is spent": {
+    "failed": [
+     "budget_available"
+    ],
+    "expected": [
+     "budget_available"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "an entry in the production scratch root": {
+    "failed": [
+     "scratch_entries_allowed"
+    ],
+    "expected": [
+     "scratch_entries_allowed"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "a fixture permission is present": {
+    "failed": [
+     "fixture_permissions_withdrawn"
+    ],
+    "expected": [
+     "fixture_permissions_withdrawn"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the fixture permission of the sweep is present": {
+    "failed": [
+     "fixture_permissions_withdrawn"
+    ],
+    "expected": [
+     "fixture_permissions_withdrawn"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "memory level below the second-start level": {
+    "failed": [
+     "memory"
+    ],
+    "expected": [
+     "memory"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "free disk below two records": {
+    "failed": [
+     "disk"
+    ],
+    "expected": [
+     "disk"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "battery power": {
+    "failed": [
+     "mains"
+    ],
+    "expected": [
+     "mains"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the lid is closed": {
+    "failed": [
+     "lid_open"
+    ],
+    "expected": [
+     "lid_open"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the state of the lid cannot be read": {
+    "failed": [
+     "lid_open"
+    ],
+    "expected": [
+     "lid_open"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "a reading of the lid without its state": {
+    "failed": [
+     "lid_open"
+    ],
+    "expected": [
+     "lid_open"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the release names no commit": {
+    "failed": [
+     "release_is_a_commit"
+    ],
+    "expected": [
+     "release_is_a_commit"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "the audit is not in the release commit": {
+    "failed": [
+     "audit_is_in_the_release"
+    ],
+    "expected": [
+     "audit_is_in_the_release"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "a tracked pinned file is modified": {
+    "failed": [
+     "no_pinned_tracked_file_modified"
+    ],
+    "expected": [
+     "no_pinned_tracked_file_modified"
+    ],
+    "pass_all": false,
+    "ok": true
+   },
+   "pass_": true
+  },
+  "phase_arm": {
+   "a sweep reading is given to phase arm": {
+    "failed": [
+     "no_sweep_option"
+    ],
+    "expected": [
+     "no_sweep_option"
+    ],
+    "ok": true
+   },
+   "the baselines are not admitted": {
+    "failed": [
+     "baselines_admitted"
+    ],
+    "expected": [
+     "baselines_admitted"
+    ],
+    "ok": true
+   },
+   "the block of the baselines is not pinned": {
+    "failed": [
+     "baseline_block_pinned"
+    ],
+    "expected": [
+     "baseline_block_pinned"
+    ],
+    "ok": true
+   },
+   "passing": {
+    "pass_all": true,
+    "conditions": 27,
+    "sweep_conditions": []
+   },
+   "pass_": true
+  },
+  "admission_command": {
+   "exit_status_0": {
+    "template_usable": true,
+    "ran": true,
+    "command": [
+     "/bin/sh",
+     "-c",
+     "printf status > {output}; echo admitted 1234567"
+    ],
+    "ok": true,
+    "code": 0,
+    "error": null,
+    "wall_s": 0.0055999755859375,
+    "started": "2026-12-01 18:17:26 CET",
+    "stdout_bytes": 17,
+    "output": {
+     "written": true,
+     "bytes": 6,
+     "sha256": "073c1634c496cdb649d1afe0a312bbb4b7e1741b271542e4a436c3b8824b1761"
+    },
+    "temporary_folders_left": []
+   },
+   "exit_status_3": {
+    "template_usable": true,
+    "ran": true,
+    "command": [
+     "/bin/sh",
+     "-c",
+     "echo refused: 1234567 is not admitted 1>&2; exit 3 # {output}"
+    ],
+    "ok": true,
+    "code": 3,
+    "error": "exit status 3: refused: 1234567 is not admitted",
+    "wall_s": 0.0056078433990478516,
+    "started": "2026-12-01 18:17:26 CET",
+    "stdout_bytes": 0,
+    "output": {
+     "written": false,
+     "bytes": null,
+     "sha256": null
+    },
+    "temporary_folders_left": []
+   },
+   "no_result_within_the_time_limit": {
+    "template_usable": true,
+    "ran": true,
+    "command": [
+     "/bin/sh",
+     "-c",
+     "sleep 5; echo 1234567 {output}"
+    ],
+    "ok": true,
+    "code": null,
+    "error": "no result within 1 s",
+    "wall_s": 1.002676248550415,
+    "started": "2026-12-01 18:17:26 CET",
+    "stdout_bytes": null,
+    "output": {
+     "written": false,
+     "bytes": null,
+     "sha256": null
+    },
+    "temporary_folders_left": []
+   },
+   "long_standard_output": {
+    "template_usable": true,
+    "ran": true,
+    "command": [
+     "report",
+     "1234567",
+     "{output}"
+    ],
+    "ok": true,
+    "code": 0,
+    "error": null,
+    "wall_s": 0.0003669261932373047,
+    "started": "2026-12-01 18:17:28 CET",
+    "stdout_bytes": 11200,
+    "output": {
+     "written": true,
+     "bytes": 11200,
+     "sha256": "8cd7b1d462ca4f4a4a0d78113f1f485b74e5fe3d2c3e1575700181fa2977b4ab"
+    },
+    "temporary_folders_left": []
+   },
+   "template_without_the_output_placeholder": {
+    "template_usable": false,
+    "ran": false,
+    "ok": true
+   },
+   "pass_": true
+  },
+  "templates": {
+   "both": [
+    "python",
+    "report.py",
+    "--release",
+    "abc",
+    "--output",
+    "/tmp/x"
+   ],
+   "without_output": null,
+   "without_release": null,
+   "empty": null,
+   "unbalanced_quote": null,
+   "inside_one_argument": [
+    "/bin/sh",
+    "-c",
+    "x abc > /tmp/x"
+   ],
+   "pass_": true
+  },
+  "arguments": {
+   "base_with_the_three_options": null,
+   "base_without_them": "phase base needs --sweep-block, --sweep-release, --sweep-admission",
+   "base_with_two_of_them": "phase base needs --sweep-block, --sweep-release, --sweep-admission",
+   "arm_without_them": null,
+   "arm_with_them": "phase arm takes no sweep option",
+   "option_without_value": "--sweep-block needs one value and is given once",
+   "option_twice": "--sweep-block needs one value and is given once",
+   "resume_without_authorization": "a continuation attempt needs --authorization-commit",
+   "resume_with_authorization": null,
+   "rehearsal": null,
+   "parsed": {
+    "sweep_block": "b",
+    "sweep_release": "1234567",
+    "sweep_admission": "c {release} {output}"
+   },
+   "pass_": true
+  }
+ },
+ "exit_codes": {
+  "passing": 0,
+  "passing_rehearsal": 1,
+  "failing": 1
+ },
+ "wall_s": 1.1994469165802002,
+ "pass_all": true
+}

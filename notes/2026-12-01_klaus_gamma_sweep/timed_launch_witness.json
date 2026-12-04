@@ -1,0 +1,2400 @@
+{
+ "created": "2026-12-01 17:06:23 CET",
+ "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+ "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+ "gate": "notes/2026-12-01_klaus_gamma_sweep/launch_gate.py",
+ "gate_sha256": "042379ec49601e4c01b738cba4e8aebc6b20374b9d9e960edc69548e826c30df",
+ "max_late_s_default": 300.0,
+ "due_time_condition": "due_time_missed",
+ "cases": {
+  "battery_power": {
+   "exit_code": 3,
+   "calls": [
+    "power"
+   ],
+   "sleeps": 0,
+   "waited_s": 0.0,
+   "late_by_s": 1.0,
+   "max_late_s": 300.0,
+   "due_time": {
+    "armed": "2026-12-02 23:00:01 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "late_by_s": 1.0,
+    "max_late_s": 300.0,
+    "armed_after_the_due_time": true,
+    "bound_applies": false,
+    "ok": true,
+    "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+   },
+   "jump": null,
+   "evidence_files": 1,
+   "refused": {
+    "condition": "mains_power",
+    "time": "2026-12-02 23:00:01 CET",
+    "not_run": [
+     "lid_open",
+     "idle_allocation",
+     "launch_gate"
+    ],
+    "launcher_started": false
+   },
+   "checks": [
+    {
+     "name": "mains_power",
+     "ok": false
+    }
+   ],
+   "launcher": null,
+   "launched": null,
+   "evidence_written_before_the_launch": null,
+   "evidence": {
+    "file": "/var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_timed_launch_1_bukze7/timed_launch_sweep_20261202_230001.json",
+    "scheduled_command": "timed_launch.py --due 2026-12-02T23:00:00 --release 0123abc --queue-sha ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff --audit notes/audit.json",
+    "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+    "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+    "pid": 78352,
+    "phase": "sweep",
+    "release": "0123abc",
+    "queue_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "audit": "notes/audit.json",
+    "dry_run": false,
+    "due": "2026-12-02T23:00:00",
+    "due_local": "2026-12-02 23:00:00 CET",
+    "due_epoch": 1796248800.0,
+    "armed": "2026-12-02 23:00:01 CET",
+    "armed_epoch": 1796248801.0,
+    "armed_after_the_due_time": true,
+    "max_late_s": 300.0,
+    "max_late_s_default": 300.0,
+    "launcher_command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "launcher_cwd": "manuscript/code/ping",
+    "checks": [
+     {
+      "name": "mains_power",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "ok": false,
+      "raw": "Now drawing from 'Battery Power'"
+     }
+    ],
+    "refused": {
+     "condition": "mains_power",
+     "time": "2026-12-02 23:00:01 CET",
+     "not_run": [
+      "lid_open",
+      "idle_allocation",
+      "launch_gate"
+     ],
+     "launcher_started": false
+    },
+    "launcher": null,
+    "budget": "the time budget of the release starts at the launcher's block opening; this wrapper opens no ledger and starts no clock of the block",
+    "waited_s": 0.0,
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "proceeded_epoch": 1796248801.0,
+    "late_by_s": 1.0,
+    "due_time": {
+     "armed": "2026-12-02 23:00:01 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-02 23:00:01 CET",
+     "late_by_s": 1.0,
+     "max_late_s": 300.0,
+     "armed_after_the_due_time": true,
+     "bound_applies": false,
+     "ok": true,
+     "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+    }
+   },
+   "ok": true
+  },
+  "closed_lid": {
+   "exit_code": 3,
+   "calls": [
+    "power",
+    "lid"
+   ],
+   "sleeps": 0,
+   "waited_s": 0.0,
+   "late_by_s": 1.0,
+   "max_late_s": 300.0,
+   "due_time": {
+    "armed": "2026-12-02 23:00:01 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "late_by_s": 1.0,
+    "max_late_s": 300.0,
+    "armed_after_the_due_time": true,
+    "bound_applies": false,
+    "ok": true,
+    "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+   },
+   "jump": null,
+   "evidence_files": 1,
+   "refused": {
+    "condition": "lid_open",
+    "time": "2026-12-02 23:00:01 CET",
+    "not_run": [
+     "idle_allocation",
+     "launch_gate"
+    ],
+    "launcher_started": false
+   },
+   "checks": [
+    {
+     "name": "mains_power",
+     "ok": true
+    },
+    {
+     "name": "lid_open",
+     "ok": false
+    }
+   ],
+   "launcher": null,
+   "launched": null,
+   "evidence_written_before_the_launch": null,
+   "evidence": {
+    "file": "/var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_timed_launch_f01hla_n/timed_launch_sweep_20261202_230001.json",
+    "scheduled_command": "timed_launch.py --due 2026-12-02T23:00:00 --release 0123abc --queue-sha ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff --audit notes/audit.json",
+    "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+    "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+    "pid": 78352,
+    "phase": "sweep",
+    "release": "0123abc",
+    "queue_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "audit": "notes/audit.json",
+    "dry_run": false,
+    "due": "2026-12-02T23:00:00",
+    "due_local": "2026-12-02 23:00:00 CET",
+    "due_epoch": 1796248800.0,
+    "armed": "2026-12-02 23:00:01 CET",
+    "armed_epoch": 1796248801.0,
+    "armed_after_the_due_time": true,
+    "max_late_s": 300.0,
+    "max_late_s_default": 300.0,
+    "launcher_command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "launcher_cwd": "manuscript/code/ping",
+    "checks": [
+     {
+      "name": "mains_power",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "raw": "Now drawing from 'AC Power'",
+      "ok": true
+     },
+     {
+      "name": "lid_open",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "ok": false,
+      "raw": [
+       "\"AppleClamshellState\" = Yes"
+      ],
+      "states": [
+       "Yes"
+      ]
+     }
+    ],
+    "refused": {
+     "condition": "lid_open",
+     "time": "2026-12-02 23:00:01 CET",
+     "not_run": [
+      "idle_allocation",
+      "launch_gate"
+     ],
+     "launcher_started": false
+    },
+    "launcher": null,
+    "budget": "the time budget of the release starts at the launcher's block opening; this wrapper opens no ledger and starts no clock of the block",
+    "waited_s": 0.0,
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "proceeded_epoch": 1796248801.0,
+    "late_by_s": 1.0,
+    "due_time": {
+     "armed": "2026-12-02 23:00:01 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-02 23:00:01 CET",
+     "late_by_s": 1.0,
+     "max_late_s": 300.0,
+     "armed_after_the_due_time": true,
+     "bound_applies": false,
+     "ok": true,
+     "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+    }
+   },
+   "ok": true
+  },
+  "unreadable_lid": {
+   "exit_code": 3,
+   "calls": [
+    "power",
+    "lid"
+   ],
+   "sleeps": 0,
+   "waited_s": 0.0,
+   "late_by_s": 1.0,
+   "max_late_s": 300.0,
+   "due_time": {
+    "armed": "2026-12-02 23:00:01 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "late_by_s": 1.0,
+    "max_late_s": 300.0,
+    "armed_after_the_due_time": true,
+    "bound_applies": false,
+    "ok": true,
+    "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+   },
+   "jump": null,
+   "evidence_files": 1,
+   "refused": {
+    "condition": "lid_open",
+    "time": "2026-12-02 23:00:01 CET",
+    "not_run": [
+     "idle_allocation",
+     "launch_gate"
+    ],
+    "launcher_started": false
+   },
+   "checks": [
+    {
+     "name": "mains_power",
+     "ok": true
+    },
+    {
+     "name": "lid_open",
+     "ok": false
+    }
+   ],
+   "launcher": null,
+   "launched": null,
+   "evidence_written_before_the_launch": null,
+   "evidence": {
+    "file": "/var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_timed_launch_wo_zymvw/timed_launch_sweep_20261202_230001.json",
+    "scheduled_command": "timed_launch.py --due 2026-12-02T23:00:00 --release 0123abc --queue-sha ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff --audit notes/audit.json",
+    "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+    "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+    "pid": 78352,
+    "phase": "sweep",
+    "release": "0123abc",
+    "queue_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "audit": "notes/audit.json",
+    "dry_run": false,
+    "due": "2026-12-02T23:00:00",
+    "due_local": "2026-12-02 23:00:00 CET",
+    "due_epoch": 1796248800.0,
+    "armed": "2026-12-02 23:00:01 CET",
+    "armed_epoch": 1796248801.0,
+    "armed_after_the_due_time": true,
+    "max_late_s": 300.0,
+    "max_late_s_default": 300.0,
+    "launcher_command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "launcher_cwd": "manuscript/code/ping",
+    "checks": [
+     {
+      "name": "mains_power",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "raw": "Now drawing from 'AC Power'",
+      "ok": true
+     },
+     {
+      "name": "lid_open",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "ok": false,
+      "raw": [],
+      "states": []
+     }
+    ],
+    "refused": {
+     "condition": "lid_open",
+     "time": "2026-12-02 23:00:01 CET",
+     "not_run": [
+      "idle_allocation",
+      "launch_gate"
+     ],
+     "launcher_started": false
+    },
+    "launcher": null,
+    "budget": "the time budget of the release starts at the launcher's block opening; this wrapper opens no ledger and starts no clock of the block",
+    "waited_s": 0.0,
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "proceeded_epoch": 1796248801.0,
+    "late_by_s": 1.0,
+    "due_time": {
+     "armed": "2026-12-02 23:00:01 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-02 23:00:01 CET",
+     "late_by_s": 1.0,
+     "max_late_s": 300.0,
+     "armed_after_the_due_time": true,
+     "bound_applies": false,
+     "ok": true,
+     "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+    }
+   },
+   "ok": true
+  },
+  "running_simulation_process": {
+   "exit_code": 3,
+   "calls": [
+    "power",
+    "lid",
+    "processes"
+   ],
+   "sleeps": 0,
+   "waited_s": 0.0,
+   "late_by_s": 1.0,
+   "max_late_s": 300.0,
+   "due_time": {
+    "armed": "2026-12-02 23:00:01 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "late_by_s": 1.0,
+    "max_late_s": 300.0,
+    "armed_after_the_due_time": true,
+    "bound_applies": false,
+    "ok": true,
+    "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+   },
+   "jump": null,
+   "evidence_files": 1,
+   "refused": {
+    "condition": "idle_allocation",
+    "time": "2026-12-02 23:00:01 CET",
+    "not_run": [
+     "launch_gate"
+    ],
+    "launcher_started": false
+   },
+   "checks": [
+    {
+     "name": "mains_power",
+     "ok": true
+    },
+    {
+     "name": "lid_open",
+     "ok": true
+    },
+    {
+     "name": "idle_allocation",
+     "ok": false
+    }
+   ],
+   "launcher": null,
+   "launched": null,
+   "evidence_written_before_the_launch": null,
+   "evidence": {
+    "file": "/var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_timed_launch_qo2lifo7/timed_launch_sweep_20261202_230001.json",
+    "scheduled_command": "timed_launch.py --due 2026-12-02T23:00:00 --release 0123abc --queue-sha ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff --audit notes/audit.json",
+    "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+    "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+    "pid": 78352,
+    "phase": "sweep",
+    "release": "0123abc",
+    "queue_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "audit": "notes/audit.json",
+    "dry_run": false,
+    "due": "2026-12-02T23:00:00",
+    "due_local": "2026-12-02 23:00:00 CET",
+    "due_epoch": 1796248800.0,
+    "armed": "2026-12-02 23:00:01 CET",
+    "armed_epoch": 1796248801.0,
+    "armed_after_the_due_time": true,
+    "max_late_s": 300.0,
+    "max_late_s_default": 300.0,
+    "launcher_command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "launcher_cwd": "manuscript/code/ping",
+    "checks": [
+     {
+      "name": "mains_power",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "raw": "Now drawing from 'AC Power'",
+      "ok": true
+     },
+     {
+      "name": "lid_open",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "raw": [
+       "\"AppleClamshellState\" = No"
+      ],
+      "states": [
+       "No"
+      ],
+      "ok": true
+     },
+     {
+      "name": "idle_allocation",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "ok": false,
+      "pattern": "r1_tdcs",
+      "raw": [
+       {
+        "pid": 4242,
+        "etime": "03:10",
+        "command": "python r1_tdcslow.py record case.json"
+       }
+      ]
+     }
+    ],
+    "refused": {
+     "condition": "idle_allocation",
+     "time": "2026-12-02 23:00:01 CET",
+     "not_run": [
+      "launch_gate"
+     ],
+     "launcher_started": false
+    },
+    "launcher": null,
+    "budget": "the time budget of the release starts at the launcher's block opening; this wrapper opens no ledger and starts no clock of the block",
+    "waited_s": 0.0,
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "proceeded_epoch": 1796248801.0,
+    "late_by_s": 1.0,
+    "due_time": {
+     "armed": "2026-12-02 23:00:01 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-02 23:00:01 CET",
+     "late_by_s": 1.0,
+     "max_late_s": 300.0,
+     "armed_after_the_due_time": true,
+     "bound_applies": false,
+     "ok": true,
+     "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+    }
+   },
+   "ok": true
+  },
+  "failing_gate": {
+   "exit_code": 3,
+   "calls": [
+    "power",
+    "lid",
+    "processes",
+    "gate"
+   ],
+   "sleeps": 0,
+   "waited_s": 0.0,
+   "late_by_s": 1.0,
+   "max_late_s": 300.0,
+   "due_time": {
+    "armed": "2026-12-02 23:00:01 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "late_by_s": 1.0,
+    "max_late_s": 300.0,
+    "armed_after_the_due_time": true,
+    "bound_applies": false,
+    "ok": true,
+    "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+   },
+   "jump": null,
+   "evidence_files": 1,
+   "refused": {
+    "condition": "launch_gate",
+    "time": "2026-12-02 23:00:01 CET",
+    "not_run": [],
+    "launcher_started": false
+   },
+   "checks": [
+    {
+     "name": "mains_power",
+     "ok": true
+    },
+    {
+     "name": "lid_open",
+     "ok": true
+    },
+    {
+     "name": "idle_allocation",
+     "ok": true
+    },
+    {
+     "name": "launch_gate",
+     "ok": false
+    }
+   ],
+   "launcher": null,
+   "launched": null,
+   "evidence_written_before_the_launch": null,
+   "evidence": {
+    "file": "/var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_timed_launch_xu04cuix/timed_launch_sweep_20261202_230001.json",
+    "scheduled_command": "timed_launch.py --due 2026-12-02T23:00:00 --release 0123abc --queue-sha ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff --audit notes/audit.json",
+    "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+    "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+    "pid": 78352,
+    "phase": "sweep",
+    "release": "0123abc",
+    "queue_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "audit": "notes/audit.json",
+    "dry_run": false,
+    "due": "2026-12-02T23:00:00",
+    "due_local": "2026-12-02 23:00:00 CET",
+    "due_epoch": 1796248800.0,
+    "armed": "2026-12-02 23:00:01 CET",
+    "armed_epoch": 1796248801.0,
+    "armed_after_the_due_time": true,
+    "max_late_s": 300.0,
+    "max_late_s_default": 300.0,
+    "launcher_command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "launcher_cwd": "manuscript/code/ping",
+    "checks": [
+     {
+      "name": "mains_power",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "raw": "Now drawing from 'AC Power'",
+      "ok": true
+     },
+     {
+      "name": "lid_open",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "raw": [
+       "\"AppleClamshellState\" = No"
+      ],
+      "states": [
+       "No"
+      ],
+      "ok": true
+     },
+     {
+      "name": "idle_allocation",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "pattern": "r1_tdcs",
+      "raw": [],
+      "ok": true
+     },
+     {
+      "name": "launch_gate",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "ok": false,
+      "problems": [
+       "gate exit code 1",
+       "gate record does not pass: pins_match"
+      ],
+      "command": "injected gate",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "",
+      "record": "x",
+      "record_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "record_time": "t",
+      "record_pass_all": false,
+      "record_failed": [
+       "pins_match"
+      ]
+     }
+    ],
+    "refused": {
+     "condition": "launch_gate",
+     "time": "2026-12-02 23:00:01 CET",
+     "not_run": [],
+     "launcher_started": false
+    },
+    "launcher": null,
+    "budget": "the time budget of the release starts at the launcher's block opening; this wrapper opens no ledger and starts no clock of the block",
+    "waited_s": 0.0,
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "proceeded_epoch": 1796248801.0,
+    "late_by_s": 1.0,
+    "due_time": {
+     "armed": "2026-12-02 23:00:01 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-02 23:00:01 CET",
+     "late_by_s": 1.0,
+     "max_late_s": 300.0,
+     "armed_after_the_due_time": true,
+     "bound_applies": false,
+     "ok": true,
+     "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+    }
+   },
+   "ok": true
+  },
+  "gate_record_of_an_earlier_run": {
+   "exit_code": 3,
+   "calls": [
+    "power",
+    "lid",
+    "processes",
+    "gate"
+   ],
+   "sleeps": 0,
+   "waited_s": 0.0,
+   "late_by_s": 1.0,
+   "max_late_s": 300.0,
+   "due_time": {
+    "armed": "2026-12-02 23:00:01 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "late_by_s": 1.0,
+    "max_late_s": 300.0,
+    "armed_after_the_due_time": true,
+    "bound_applies": false,
+    "ok": true,
+    "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+   },
+   "jump": null,
+   "evidence_files": 1,
+   "refused": {
+    "condition": "launch_gate",
+    "time": "2026-12-02 23:00:01 CET",
+    "not_run": [],
+    "launcher_started": false
+   },
+   "checks": [
+    {
+     "name": "mains_power",
+     "ok": true
+    },
+    {
+     "name": "lid_open",
+     "ok": true
+    },
+    {
+     "name": "idle_allocation",
+     "ok": true
+    },
+    {
+     "name": "launch_gate",
+     "ok": false
+    }
+   ],
+   "launcher": null,
+   "launched": null,
+   "evidence_written_before_the_launch": null,
+   "evidence": {
+    "file": "/var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_timed_launch_qky4cnya/timed_launch_sweep_20261202_230001.json",
+    "scheduled_command": "timed_launch.py --due 2026-12-02T23:00:00 --release 0123abc --queue-sha ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff --audit notes/audit.json",
+    "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+    "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+    "pid": 78352,
+    "phase": "sweep",
+    "release": "0123abc",
+    "queue_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "audit": "notes/audit.json",
+    "dry_run": false,
+    "due": "2026-12-02T23:00:00",
+    "due_local": "2026-12-02 23:00:00 CET",
+    "due_epoch": 1796248800.0,
+    "armed": "2026-12-02 23:00:01 CET",
+    "armed_epoch": 1796248801.0,
+    "armed_after_the_due_time": true,
+    "max_late_s": 300.0,
+    "max_late_s_default": 300.0,
+    "launcher_command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "launcher_cwd": "manuscript/code/ping",
+    "checks": [
+     {
+      "name": "mains_power",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "raw": "Now drawing from 'AC Power'",
+      "ok": true
+     },
+     {
+      "name": "lid_open",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "raw": [
+       "\"AppleClamshellState\" = No"
+      ],
+      "states": [
+       "No"
+      ],
+      "ok": true
+     },
+     {
+      "name": "idle_allocation",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "pattern": "r1_tdcs",
+      "raw": [],
+      "ok": true
+     },
+     {
+      "name": "launch_gate",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "ok": false,
+      "problems": [
+       "gate record is older than this run of the gate"
+      ],
+      "command": "injected gate",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "record": "x",
+      "record_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+      "record_time": "t",
+      "record_pass_all": true,
+      "record_failed": []
+     }
+    ],
+    "refused": {
+     "condition": "launch_gate",
+     "time": "2026-12-02 23:00:01 CET",
+     "not_run": [],
+     "launcher_started": false
+    },
+    "launcher": null,
+    "budget": "the time budget of the release starts at the launcher's block opening; this wrapper opens no ledger and starts no clock of the block",
+    "waited_s": 0.0,
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "proceeded_epoch": 1796248801.0,
+    "late_by_s": 1.0,
+    "due_time": {
+     "armed": "2026-12-02 23:00:01 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-02 23:00:01 CET",
+     "late_by_s": 1.0,
+     "max_late_s": 300.0,
+     "armed_after_the_due_time": true,
+     "bound_applies": false,
+     "ok": true,
+     "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+    }
+   },
+   "ok": true
+  },
+  "gate_record_of_another_release": {
+   "exit_code": 3,
+   "calls": [
+    "power",
+    "lid",
+    "processes",
+    "gate"
+   ],
+   "sleeps": 0,
+   "waited_s": 0.0,
+   "late_by_s": 1.0,
+   "max_late_s": 300.0,
+   "due_time": {
+    "armed": "2026-12-02 23:00:01 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "late_by_s": 1.0,
+    "max_late_s": 300.0,
+    "armed_after_the_due_time": true,
+    "bound_applies": false,
+    "ok": true,
+    "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+   },
+   "jump": null,
+   "evidence_files": 1,
+   "refused": {
+    "condition": "launch_gate",
+    "time": "2026-12-02 23:00:01 CET",
+    "not_run": [],
+    "launcher_started": false
+   },
+   "checks": [
+    {
+     "name": "mains_power",
+     "ok": true
+    },
+    {
+     "name": "lid_open",
+     "ok": true
+    },
+    {
+     "name": "idle_allocation",
+     "ok": true
+    },
+    {
+     "name": "launch_gate",
+     "ok": false
+    }
+   ],
+   "launcher": null,
+   "launched": null,
+   "evidence_written_before_the_launch": null,
+   "evidence": {
+    "file": "/var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_timed_launch_usja_91k/timed_launch_sweep_20261202_230001.json",
+    "scheduled_command": "timed_launch.py --due 2026-12-02T23:00:00 --release 0123abc --queue-sha ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff --audit notes/audit.json",
+    "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+    "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+    "pid": 78352,
+    "phase": "sweep",
+    "release": "0123abc",
+    "queue_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "audit": "notes/audit.json",
+    "dry_run": false,
+    "due": "2026-12-02T23:00:00",
+    "due_local": "2026-12-02 23:00:00 CET",
+    "due_epoch": 1796248800.0,
+    "armed": "2026-12-02 23:00:01 CET",
+    "armed_epoch": 1796248801.0,
+    "armed_after_the_due_time": true,
+    "max_late_s": 300.0,
+    "max_late_s_default": 300.0,
+    "launcher_command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "launcher_cwd": "manuscript/code/ping",
+    "checks": [
+     {
+      "name": "mains_power",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "raw": "Now drawing from 'AC Power'",
+      "ok": true
+     },
+     {
+      "name": "lid_open",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "raw": [
+       "\"AppleClamshellState\" = No"
+      ],
+      "states": [
+       "No"
+      ],
+      "ok": true
+     },
+     {
+      "name": "idle_allocation",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "pattern": "r1_tdcs",
+      "raw": [],
+      "ok": true
+     },
+     {
+      "name": "launch_gate",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "ok": false,
+      "problems": [
+       "gate record names another phase, release or queue"
+      ],
+      "command": "injected gate",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "record": "x",
+      "record_sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+      "record_time": "t",
+      "record_pass_all": true,
+      "record_failed": []
+     }
+    ],
+    "refused": {
+     "condition": "launch_gate",
+     "time": "2026-12-02 23:00:01 CET",
+     "not_run": [],
+     "launcher_started": false
+    },
+    "launcher": null,
+    "budget": "the time budget of the release starts at the launcher's block opening; this wrapper opens no ledger and starts no clock of the block",
+    "waited_s": 0.0,
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "proceeded_epoch": 1796248801.0,
+    "late_by_s": 1.0,
+    "due_time": {
+     "armed": "2026-12-02 23:00:01 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-02 23:00:01 CET",
+     "late_by_s": 1.0,
+     "max_late_s": 300.0,
+     "armed_after_the_due_time": true,
+     "bound_applies": false,
+     "ok": true,
+     "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+    }
+   },
+   "ok": true
+  },
+  "gate_without_record": {
+   "exit_code": 3,
+   "calls": [
+    "power",
+    "lid",
+    "processes",
+    "gate"
+   ],
+   "sleeps": 0,
+   "waited_s": 0.0,
+   "late_by_s": 1.0,
+   "max_late_s": 300.0,
+   "due_time": {
+    "armed": "2026-12-02 23:00:01 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "late_by_s": 1.0,
+    "max_late_s": 300.0,
+    "armed_after_the_due_time": true,
+    "bound_applies": false,
+    "ok": true,
+    "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+   },
+   "jump": null,
+   "evidence_files": 1,
+   "refused": {
+    "condition": "launch_gate",
+    "time": "2026-12-02 23:00:01 CET",
+    "not_run": [],
+    "launcher_started": false
+   },
+   "checks": [
+    {
+     "name": "mains_power",
+     "ok": true
+    },
+    {
+     "name": "lid_open",
+     "ok": true
+    },
+    {
+     "name": "idle_allocation",
+     "ok": true
+    },
+    {
+     "name": "launch_gate",
+     "ok": false
+    }
+   ],
+   "launcher": null,
+   "launched": null,
+   "evidence_written_before_the_launch": null,
+   "evidence": {
+    "file": "/var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_timed_launch_agdy2ol5/timed_launch_sweep_20261202_230001.json",
+    "scheduled_command": "timed_launch.py --due 2026-12-02T23:00:00 --release 0123abc --queue-sha ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff --audit notes/audit.json",
+    "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+    "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+    "pid": 78352,
+    "phase": "sweep",
+    "release": "0123abc",
+    "queue_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "audit": "notes/audit.json",
+    "dry_run": false,
+    "due": "2026-12-02T23:00:00",
+    "due_local": "2026-12-02 23:00:00 CET",
+    "due_epoch": 1796248800.0,
+    "armed": "2026-12-02 23:00:01 CET",
+    "armed_epoch": 1796248801.0,
+    "armed_after_the_due_time": true,
+    "max_late_s": 300.0,
+    "max_late_s_default": 300.0,
+    "launcher_command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "launcher_cwd": "manuscript/code/ping",
+    "checks": [
+     {
+      "name": "mains_power",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "raw": "Now drawing from 'AC Power'",
+      "ok": true
+     },
+     {
+      "name": "lid_open",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "raw": [
+       "\"AppleClamshellState\" = No"
+      ],
+      "states": [
+       "No"
+      ],
+      "ok": true
+     },
+     {
+      "name": "idle_allocation",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "pattern": "r1_tdcs",
+      "raw": [],
+      "ok": true
+     },
+     {
+      "name": "launch_gate",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "ok": false,
+      "problems": [
+       "no gate record"
+      ],
+      "command": "injected gate",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "record": null,
+      "record_sha256": null,
+      "record_time": null,
+      "record_pass_all": null,
+      "record_failed": []
+     }
+    ],
+    "refused": {
+     "condition": "launch_gate",
+     "time": "2026-12-02 23:00:01 CET",
+     "not_run": [],
+     "launcher_started": false
+    },
+    "launcher": null,
+    "budget": "the time budget of the release starts at the launcher's block opening; this wrapper opens no ledger and starts no clock of the block",
+    "waited_s": 0.0,
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "proceeded_epoch": 1796248801.0,
+    "late_by_s": 1.0,
+    "due_time": {
+     "armed": "2026-12-02 23:00:01 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-02 23:00:01 CET",
+     "late_by_s": 1.0,
+     "max_late_s": 300.0,
+     "armed_after_the_due_time": true,
+     "bound_applies": false,
+     "ok": true,
+     "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+    }
+   },
+   "ok": true
+  },
+  "pass_dry_run": {
+   "exit_code": 0,
+   "calls": [
+    "power",
+    "lid",
+    "processes",
+    "gate"
+   ],
+   "sleeps": 0,
+   "waited_s": 0.0,
+   "late_by_s": 1.0,
+   "max_late_s": 300.0,
+   "due_time": {
+    "armed": "2026-12-02 23:00:01 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "late_by_s": 1.0,
+    "max_late_s": 300.0,
+    "armed_after_the_due_time": true,
+    "bound_applies": false,
+    "ok": true,
+    "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+   },
+   "jump": null,
+   "evidence_files": 1,
+   "refused": null,
+   "checks": [
+    {
+     "name": "mains_power",
+     "ok": true
+    },
+    {
+     "name": "lid_open",
+     "ok": true
+    },
+    {
+     "name": "idle_allocation",
+     "ok": true
+    },
+    {
+     "name": "launch_gate",
+     "ok": true
+    }
+   ],
+   "launcher": {
+    "command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "cwd": "manuscript/code/ping",
+    "start": "2026-12-02 23:00:03 CET",
+    "start_epoch": 1796248803.0,
+    "started": false,
+    "note": "dry run: the sequence stops here and nothing is started"
+   },
+   "launched": null,
+   "evidence_written_before_the_launch": null,
+   "evidence": {
+    "file": "/var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_timed_launch_sqkw361v/timed_launch_sweep_20261202_230001.json",
+    "scheduled_command": "timed_launch.py --due 2026-12-02T23:00:00 --release 0123abc --queue-sha ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff --audit notes/audit.json --dry-run",
+    "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+    "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+    "pid": 78352,
+    "phase": "sweep",
+    "release": "0123abc",
+    "queue_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "audit": "notes/audit.json",
+    "dry_run": true,
+    "due": "2026-12-02T23:00:00",
+    "due_local": "2026-12-02 23:00:00 CET",
+    "due_epoch": 1796248800.0,
+    "armed": "2026-12-02 23:00:01 CET",
+    "armed_epoch": 1796248801.0,
+    "armed_after_the_due_time": true,
+    "max_late_s": 300.0,
+    "max_late_s_default": 300.0,
+    "launcher_command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "launcher_cwd": "manuscript/code/ping",
+    "checks": [
+     {
+      "name": "mains_power",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "raw": "Now drawing from 'AC Power'",
+      "ok": true
+     },
+     {
+      "name": "lid_open",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "raw": [
+       "\"AppleClamshellState\" = No"
+      ],
+      "states": [
+       "No"
+      ],
+      "ok": true
+     },
+     {
+      "name": "idle_allocation",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "pattern": "r1_tdcs",
+      "raw": [],
+      "ok": true
+     },
+     {
+      "name": "launch_gate",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "ok": true,
+      "problems": [],
+      "command": "injected gate",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "record": "notes/2026-12-01_klaus_gamma_sweep/launch_gate_sweep.json",
+      "record_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "record_time": "2026-12-02 23:00:03 CET",
+      "record_pass_all": true,
+      "record_failed": []
+     }
+    ],
+    "refused": null,
+    "launcher": {
+     "command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "cwd": "manuscript/code/ping",
+     "start": "2026-12-02 23:00:03 CET",
+     "start_epoch": 1796248803.0,
+     "started": false,
+     "note": "dry run: the sequence stops here and nothing is started"
+    },
+    "budget": "the time budget of the release starts at the launcher's block opening; this wrapper opens no ledger and starts no clock of the block",
+    "waited_s": 0.0,
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "proceeded_epoch": 1796248801.0,
+    "late_by_s": 1.0,
+    "due_time": {
+     "armed": "2026-12-02 23:00:01 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-02 23:00:01 CET",
+     "late_by_s": 1.0,
+     "max_late_s": 300.0,
+     "armed_after_the_due_time": true,
+     "bound_applies": false,
+     "ok": true,
+     "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+    }
+   },
+   "ok": true
+  },
+  "pass_with_an_injected_launch": {
+   "exit_code": 0,
+   "calls": [
+    "power",
+    "lid",
+    "processes",
+    "gate",
+    "launch"
+   ],
+   "sleeps": 0,
+   "waited_s": 0.0,
+   "late_by_s": 1.0,
+   "max_late_s": 300.0,
+   "due_time": {
+    "armed": "2026-12-02 23:00:01 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "late_by_s": 1.0,
+    "max_late_s": 300.0,
+    "armed_after_the_due_time": true,
+    "bound_applies": false,
+    "ok": true,
+    "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+   },
+   "jump": null,
+   "evidence_files": 1,
+   "refused": null,
+   "checks": [
+    {
+     "name": "mains_power",
+     "ok": true
+    },
+    {
+     "name": "lid_open",
+     "ok": true
+    },
+    {
+     "name": "idle_allocation",
+     "ok": true
+    },
+    {
+     "name": "launch_gate",
+     "ok": true
+    }
+   ],
+   "launcher": {
+    "command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "cwd": "manuscript/code/ping",
+    "start": "2026-12-02 23:00:03 CET",
+    "start_epoch": 1796248803.0,
+    "started": true,
+    "note": "the launcher replaces this process directly after this record is written"
+   },
+   "launched": [
+    [
+     "caffeinate",
+     "-i",
+     "./manuscript/code/.venv/bin/python",
+     "r1_tdcssweep_run.py",
+     "run",
+     "sweep",
+     "0123abc",
+     "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    ],
+    "./manuscript/code/ping"
+   ],
+   "evidence_written_before_the_launch": true,
+   "evidence": {
+    "file": "/var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_timed_launch_varu_rnl/timed_launch_sweep_20261202_230001.json",
+    "scheduled_command": "timed_launch.py --due 2026-12-02T23:00:00 --release 0123abc --queue-sha ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff --audit notes/audit.json",
+    "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+    "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+    "pid": 78352,
+    "phase": "sweep",
+    "release": "0123abc",
+    "queue_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "audit": "notes/audit.json",
+    "dry_run": false,
+    "due": "2026-12-02T23:00:00",
+    "due_local": "2026-12-02 23:00:00 CET",
+    "due_epoch": 1796248800.0,
+    "armed": "2026-12-02 23:00:01 CET",
+    "armed_epoch": 1796248801.0,
+    "armed_after_the_due_time": true,
+    "max_late_s": 300.0,
+    "max_late_s_default": 300.0,
+    "launcher_command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "launcher_cwd": "manuscript/code/ping",
+    "checks": [
+     {
+      "name": "mains_power",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "raw": "Now drawing from 'AC Power'",
+      "ok": true
+     },
+     {
+      "name": "lid_open",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "raw": [
+       "\"AppleClamshellState\" = No"
+      ],
+      "states": [
+       "No"
+      ],
+      "ok": true
+     },
+     {
+      "name": "idle_allocation",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "command": "injected",
+      "pattern": "r1_tdcs",
+      "raw": [],
+      "ok": true
+     },
+     {
+      "name": "launch_gate",
+      "time": "2026-12-02 23:00:01 CET",
+      "time_epoch": 1796248801.0,
+      "ok": true,
+      "problems": [],
+      "command": "injected gate",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "record": "notes/2026-12-01_klaus_gamma_sweep/launch_gate_sweep.json",
+      "record_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "record_time": "2026-12-02 23:00:03 CET",
+      "record_pass_all": true,
+      "record_failed": []
+     }
+    ],
+    "refused": null,
+    "launcher": {
+     "command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "cwd": "manuscript/code/ping",
+     "start": "2026-12-02 23:00:03 CET",
+     "start_epoch": 1796248803.0,
+     "started": true,
+     "note": "the launcher replaces this process directly after this record is written"
+    },
+    "budget": "the time budget of the release starts at the launcher's block opening; this wrapper opens no ledger and starts no clock of the block",
+    "waited_s": 0.0,
+    "proceeded": "2026-12-02 23:00:01 CET",
+    "proceeded_epoch": 1796248801.0,
+    "late_by_s": 1.0,
+    "due_time": {
+     "armed": "2026-12-02 23:00:01 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-02 23:00:01 CET",
+     "late_by_s": 1.0,
+     "max_late_s": 300.0,
+     "armed_after_the_due_time": true,
+     "bound_applies": false,
+     "ok": true,
+     "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+    }
+   },
+   "ok": true
+  },
+  "armed_before_the_due_time": {
+   "exit_code": 0,
+   "calls": [
+    "power",
+    "lid",
+    "processes",
+    "gate"
+   ],
+   "sleeps": 120,
+   "waited_s": 3600.0,
+   "late_by_s": 0.0,
+   "max_late_s": 300.0,
+   "due_time": {
+    "armed": "2026-12-02 22:00:00 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-02 23:00:00 CET",
+    "late_by_s": 0.0,
+    "max_late_s": 300.0,
+    "armed_after_the_due_time": false,
+    "bound_applies": true,
+    "ok": true,
+    "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+   },
+   "jump": null,
+   "evidence_files": 1,
+   "refused": null,
+   "checks": [
+    {
+     "name": "mains_power",
+     "ok": true
+    },
+    {
+     "name": "lid_open",
+     "ok": true
+    },
+    {
+     "name": "idle_allocation",
+     "ok": true
+    },
+    {
+     "name": "launch_gate",
+     "ok": true
+    }
+   ],
+   "launcher": {
+    "command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "cwd": "manuscript/code/ping",
+    "start": "2026-12-02 23:00:02 CET",
+    "start_epoch": 1796248802.0,
+    "started": false,
+    "note": "dry run: the sequence stops here and nothing is started"
+   },
+   "launched": null,
+   "evidence_written_before_the_launch": null,
+   "evidence": {
+    "file": "/var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_timed_launch_z48rq9kf/timed_launch_sweep_20261202_220000.json",
+    "scheduled_command": "timed_launch.py --due 2026-12-02T23:00:00 --release 0123abc --queue-sha ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff --audit notes/audit.json --dry-run",
+    "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+    "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+    "pid": 78352,
+    "phase": "sweep",
+    "release": "0123abc",
+    "queue_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "audit": "notes/audit.json",
+    "dry_run": true,
+    "due": "2026-12-02T23:00:00",
+    "due_local": "2026-12-02 23:00:00 CET",
+    "due_epoch": 1796248800.0,
+    "armed": "2026-12-02 22:00:00 CET",
+    "armed_epoch": 1796245200.0,
+    "armed_after_the_due_time": false,
+    "max_late_s": 300.0,
+    "max_late_s_default": 300.0,
+    "launcher_command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "launcher_cwd": "manuscript/code/ping",
+    "checks": [
+     {
+      "name": "mains_power",
+      "time": "2026-12-02 23:00:00 CET",
+      "time_epoch": 1796248800.0,
+      "command": "injected",
+      "raw": "Now drawing from 'AC Power'",
+      "ok": true
+     },
+     {
+      "name": "lid_open",
+      "time": "2026-12-02 23:00:00 CET",
+      "time_epoch": 1796248800.0,
+      "command": "injected",
+      "raw": [
+       "\"AppleClamshellState\" = No"
+      ],
+      "states": [
+       "No"
+      ],
+      "ok": true
+     },
+     {
+      "name": "idle_allocation",
+      "time": "2026-12-02 23:00:00 CET",
+      "time_epoch": 1796248800.0,
+      "command": "injected",
+      "pattern": "r1_tdcs",
+      "raw": [],
+      "ok": true
+     },
+     {
+      "name": "launch_gate",
+      "time": "2026-12-02 23:00:00 CET",
+      "time_epoch": 1796248800.0,
+      "ok": true,
+      "problems": [],
+      "command": "injected gate",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "record": "notes/2026-12-01_klaus_gamma_sweep/launch_gate_sweep.json",
+      "record_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "record_time": "2026-12-02 23:00:02 CET",
+      "record_pass_all": true,
+      "record_failed": []
+     }
+    ],
+    "refused": null,
+    "launcher": {
+     "command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "cwd": "manuscript/code/ping",
+     "start": "2026-12-02 23:00:02 CET",
+     "start_epoch": 1796248802.0,
+     "started": false,
+     "note": "dry run: the sequence stops here and nothing is started"
+    },
+    "budget": "the time budget of the release starts at the launcher's block opening; this wrapper opens no ledger and starts no clock of the block",
+    "waited_s": 3600.0,
+    "proceeded": "2026-12-02 23:00:00 CET",
+    "proceeded_epoch": 1796248800.0,
+    "late_by_s": 0.0,
+    "due_time": {
+     "armed": "2026-12-02 22:00:00 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-02 23:00:00 CET",
+     "late_by_s": 0.0,
+     "max_late_s": 300.0,
+     "armed_after_the_due_time": false,
+     "bound_applies": true,
+     "ok": true,
+     "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+    }
+   },
+   "ok": true
+  },
+  "armed_after_the_due_time": {
+   "exit_code": 0,
+   "calls": [
+    "power",
+    "lid",
+    "processes",
+    "gate"
+   ],
+   "sleeps": 0,
+   "waited_s": 0.0,
+   "late_by_s": 7200.0,
+   "max_late_s": 300.0,
+   "due_time": {
+    "armed": "2026-12-03 01:00:00 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-03 01:00:00 CET",
+    "late_by_s": 7200.0,
+    "max_late_s": 300.0,
+    "armed_after_the_due_time": true,
+    "bound_applies": false,
+    "ok": true,
+    "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+   },
+   "jump": null,
+   "evidence_files": 1,
+   "refused": null,
+   "checks": [
+    {
+     "name": "mains_power",
+     "ok": true
+    },
+    {
+     "name": "lid_open",
+     "ok": true
+    },
+    {
+     "name": "idle_allocation",
+     "ok": true
+    },
+    {
+     "name": "launch_gate",
+     "ok": true
+    }
+   ],
+   "launcher": {
+    "command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "cwd": "manuscript/code/ping",
+    "start": "2026-12-03 01:00:02 CET",
+    "start_epoch": 1796256002.0,
+    "started": false,
+    "note": "dry run: the sequence stops here and nothing is started"
+   },
+   "launched": null,
+   "evidence_written_before_the_launch": null,
+   "evidence": {
+    "file": "/var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_timed_launch_wky5x_bv/timed_launch_sweep_20261203_010000.json",
+    "scheduled_command": "timed_launch.py --due 2026-12-02T23:00:00 --release 0123abc --queue-sha ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff --audit notes/audit.json --dry-run",
+    "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+    "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+    "pid": 78352,
+    "phase": "sweep",
+    "release": "0123abc",
+    "queue_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "audit": "notes/audit.json",
+    "dry_run": true,
+    "due": "2026-12-02T23:00:00",
+    "due_local": "2026-12-02 23:00:00 CET",
+    "due_epoch": 1796248800.0,
+    "armed": "2026-12-03 01:00:00 CET",
+    "armed_epoch": 1796256000.0,
+    "armed_after_the_due_time": true,
+    "max_late_s": 300.0,
+    "max_late_s_default": 300.0,
+    "launcher_command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "launcher_cwd": "manuscript/code/ping",
+    "checks": [
+     {
+      "name": "mains_power",
+      "time": "2026-12-03 01:00:00 CET",
+      "time_epoch": 1796256000.0,
+      "command": "injected",
+      "raw": "Now drawing from 'AC Power'",
+      "ok": true
+     },
+     {
+      "name": "lid_open",
+      "time": "2026-12-03 01:00:00 CET",
+      "time_epoch": 1796256000.0,
+      "command": "injected",
+      "raw": [
+       "\"AppleClamshellState\" = No"
+      ],
+      "states": [
+       "No"
+      ],
+      "ok": true
+     },
+     {
+      "name": "idle_allocation",
+      "time": "2026-12-03 01:00:00 CET",
+      "time_epoch": 1796256000.0,
+      "command": "injected",
+      "pattern": "r1_tdcs",
+      "raw": [],
+      "ok": true
+     },
+     {
+      "name": "launch_gate",
+      "time": "2026-12-03 01:00:00 CET",
+      "time_epoch": 1796256000.0,
+      "ok": true,
+      "problems": [],
+      "command": "injected gate",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "record": "notes/2026-12-01_klaus_gamma_sweep/launch_gate_sweep.json",
+      "record_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "record_time": "2026-12-03 01:00:02 CET",
+      "record_pass_all": true,
+      "record_failed": []
+     }
+    ],
+    "refused": null,
+    "launcher": {
+     "command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "cwd": "manuscript/code/ping",
+     "start": "2026-12-03 01:00:02 CET",
+     "start_epoch": 1796256002.0,
+     "started": false,
+     "note": "dry run: the sequence stops here and nothing is started"
+    },
+    "budget": "the time budget of the release starts at the launcher's block opening; this wrapper opens no ledger and starts no clock of the block",
+    "waited_s": 0.0,
+    "proceeded": "2026-12-03 01:00:00 CET",
+    "proceeded_epoch": 1796256000.0,
+    "late_by_s": 7200.0,
+    "due_time": {
+     "armed": "2026-12-03 01:00:00 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-03 01:00:00 CET",
+     "late_by_s": 7200.0,
+     "max_late_s": 300.0,
+     "armed_after_the_due_time": true,
+     "bound_applies": false,
+     "ok": true,
+     "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+    }
+   },
+   "ok": true
+  },
+  "slept_through_the_due_time": {
+   "exit_code": 3,
+   "calls": [],
+   "sleeps": 10,
+   "waited_s": 300.0,
+   "late_by_s": 25500.0,
+   "max_late_s": 300.0,
+   "due_time": {
+    "armed": "2026-12-02 22:00:00 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-03 06:05:00 CET",
+    "late_by_s": 25500.0,
+    "max_late_s": 300.0,
+    "armed_after_the_due_time": false,
+    "bound_applies": true,
+    "ok": false,
+    "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+   },
+   "jump": {
+    "step": 10,
+    "seconds": 28800.0
+   },
+   "evidence_files": 1,
+   "refused": {
+    "condition": "due_time_missed",
+    "time": "2026-12-03 06:05:00 CET",
+    "not_run": [
+     "mains_power",
+     "lid_open",
+     "idle_allocation",
+     "launch_gate"
+    ],
+    "launcher_started": false,
+    "armed": "2026-12-02 22:00:00 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-03 06:05:00 CET",
+    "late_by_s": 25500.0,
+    "max_late_s": 300.0
+   },
+   "checks": [],
+   "launcher": null,
+   "launched": null,
+   "evidence_written_before_the_launch": null,
+   "evidence": {
+    "file": "/var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_timed_launch_yqzp0e4q/timed_launch_sweep_20261202_220000.json",
+    "scheduled_command": "timed_launch.py --due 2026-12-02T23:00:00 --release 0123abc --queue-sha ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff --audit notes/audit.json",
+    "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+    "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+    "pid": 78352,
+    "phase": "sweep",
+    "release": "0123abc",
+    "queue_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "audit": "notes/audit.json",
+    "dry_run": false,
+    "due": "2026-12-02T23:00:00",
+    "due_local": "2026-12-02 23:00:00 CET",
+    "due_epoch": 1796248800.0,
+    "armed": "2026-12-02 22:00:00 CET",
+    "armed_epoch": 1796245200.0,
+    "armed_after_the_due_time": false,
+    "max_late_s": 300.0,
+    "max_late_s_default": 300.0,
+    "launcher_command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "launcher_cwd": "manuscript/code/ping",
+    "checks": [],
+    "refused": {
+     "condition": "due_time_missed",
+     "time": "2026-12-03 06:05:00 CET",
+     "not_run": [
+      "mains_power",
+      "lid_open",
+      "idle_allocation",
+      "launch_gate"
+     ],
+     "launcher_started": false,
+     "armed": "2026-12-02 22:00:00 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-03 06:05:00 CET",
+     "late_by_s": 25500.0,
+     "max_late_s": 300.0
+    },
+    "launcher": null,
+    "budget": "the time budget of the release starts at the launcher's block opening; this wrapper opens no ledger and starts no clock of the block",
+    "waited_s": 300.0,
+    "proceeded": "2026-12-03 06:05:00 CET",
+    "proceeded_epoch": 1796274300.0,
+    "late_by_s": 25500.0,
+    "due_time": {
+     "armed": "2026-12-02 22:00:00 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-03 06:05:00 CET",
+     "late_by_s": 25500.0,
+     "max_late_s": 300.0,
+     "armed_after_the_due_time": false,
+     "bound_applies": true,
+     "ok": false,
+     "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+    }
+   },
+   "ok": true
+  },
+  "woke_just_inside_the_bound": {
+   "exit_code": 0,
+   "calls": [
+    "power",
+    "lid",
+    "processes",
+    "gate"
+   ],
+   "sleeps": 10,
+   "waited_s": 300.0,
+   "late_by_s": 299.0,
+   "max_late_s": 300.0,
+   "due_time": {
+    "armed": "2026-12-02 22:00:00 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-02 23:04:59 CET",
+    "late_by_s": 299.0,
+    "max_late_s": 300.0,
+    "armed_after_the_due_time": false,
+    "bound_applies": true,
+    "ok": true,
+    "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+   },
+   "jump": {
+    "step": 10,
+    "seconds": 3599.0
+   },
+   "evidence_files": 1,
+   "refused": null,
+   "checks": [
+    {
+     "name": "mains_power",
+     "ok": true
+    },
+    {
+     "name": "lid_open",
+     "ok": true
+    },
+    {
+     "name": "idle_allocation",
+     "ok": true
+    },
+    {
+     "name": "launch_gate",
+     "ok": true
+    }
+   ],
+   "launcher": {
+    "command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "cwd": "manuscript/code/ping",
+    "start": "2026-12-02 23:05:01 CET",
+    "start_epoch": 1796249101.0,
+    "started": false,
+    "note": "dry run: the sequence stops here and nothing is started"
+   },
+   "launched": null,
+   "evidence_written_before_the_launch": null,
+   "evidence": {
+    "file": "/var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_timed_launch_fq88_h7d/timed_launch_sweep_20261202_220000.json",
+    "scheduled_command": "timed_launch.py --due 2026-12-02T23:00:00 --release 0123abc --queue-sha ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff --audit notes/audit.json --dry-run",
+    "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+    "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+    "pid": 78352,
+    "phase": "sweep",
+    "release": "0123abc",
+    "queue_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "audit": "notes/audit.json",
+    "dry_run": true,
+    "due": "2026-12-02T23:00:00",
+    "due_local": "2026-12-02 23:00:00 CET",
+    "due_epoch": 1796248800.0,
+    "armed": "2026-12-02 22:00:00 CET",
+    "armed_epoch": 1796245200.0,
+    "armed_after_the_due_time": false,
+    "max_late_s": 300.0,
+    "max_late_s_default": 300.0,
+    "launcher_command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "launcher_cwd": "manuscript/code/ping",
+    "checks": [
+     {
+      "name": "mains_power",
+      "time": "2026-12-02 23:04:59 CET",
+      "time_epoch": 1796249099.0,
+      "command": "injected",
+      "raw": "Now drawing from 'AC Power'",
+      "ok": true
+     },
+     {
+      "name": "lid_open",
+      "time": "2026-12-02 23:04:59 CET",
+      "time_epoch": 1796249099.0,
+      "command": "injected",
+      "raw": [
+       "\"AppleClamshellState\" = No"
+      ],
+      "states": [
+       "No"
+      ],
+      "ok": true
+     },
+     {
+      "name": "idle_allocation",
+      "time": "2026-12-02 23:04:59 CET",
+      "time_epoch": 1796249099.0,
+      "command": "injected",
+      "pattern": "r1_tdcs",
+      "raw": [],
+      "ok": true
+     },
+     {
+      "name": "launch_gate",
+      "time": "2026-12-02 23:04:59 CET",
+      "time_epoch": 1796249099.0,
+      "ok": true,
+      "problems": [],
+      "command": "injected gate",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "record": "notes/2026-12-01_klaus_gamma_sweep/launch_gate_sweep.json",
+      "record_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "record_time": "2026-12-02 23:05:01 CET",
+      "record_pass_all": true,
+      "record_failed": []
+     }
+    ],
+    "refused": null,
+    "launcher": {
+     "command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "cwd": "manuscript/code/ping",
+     "start": "2026-12-02 23:05:01 CET",
+     "start_epoch": 1796249101.0,
+     "started": false,
+     "note": "dry run: the sequence stops here and nothing is started"
+    },
+    "budget": "the time budget of the release starts at the launcher's block opening; this wrapper opens no ledger and starts no clock of the block",
+    "waited_s": 300.0,
+    "proceeded": "2026-12-02 23:04:59 CET",
+    "proceeded_epoch": 1796249099.0,
+    "late_by_s": 299.0,
+    "due_time": {
+     "armed": "2026-12-02 22:00:00 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-02 23:04:59 CET",
+     "late_by_s": 299.0,
+     "max_late_s": 300.0,
+     "armed_after_the_due_time": false,
+     "bound_applies": true,
+     "ok": true,
+     "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+    }
+   },
+   "ok": true
+  },
+  "woke_just_past_the_bound": {
+   "exit_code": 3,
+   "calls": [],
+   "sleeps": 10,
+   "waited_s": 300.0,
+   "late_by_s": 301.0,
+   "max_late_s": 300.0,
+   "due_time": {
+    "armed": "2026-12-02 22:00:00 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-02 23:05:01 CET",
+    "late_by_s": 301.0,
+    "max_late_s": 300.0,
+    "armed_after_the_due_time": false,
+    "bound_applies": true,
+    "ok": false,
+    "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+   },
+   "jump": {
+    "step": 10,
+    "seconds": 3601.0
+   },
+   "evidence_files": 1,
+   "refused": {
+    "condition": "due_time_missed",
+    "time": "2026-12-02 23:05:01 CET",
+    "not_run": [
+     "mains_power",
+     "lid_open",
+     "idle_allocation",
+     "launch_gate"
+    ],
+    "launcher_started": false,
+    "armed": "2026-12-02 22:00:00 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-02 23:05:01 CET",
+    "late_by_s": 301.0,
+    "max_late_s": 300.0
+   },
+   "checks": [],
+   "launcher": null,
+   "launched": null,
+   "evidence_written_before_the_launch": null,
+   "evidence": {
+    "file": "/var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_timed_launch_2g7o7wzj/timed_launch_sweep_20261202_220000.json",
+    "scheduled_command": "timed_launch.py --due 2026-12-02T23:00:00 --release 0123abc --queue-sha ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff --audit notes/audit.json",
+    "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+    "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+    "pid": 78352,
+    "phase": "sweep",
+    "release": "0123abc",
+    "queue_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "audit": "notes/audit.json",
+    "dry_run": false,
+    "due": "2026-12-02T23:00:00",
+    "due_local": "2026-12-02 23:00:00 CET",
+    "due_epoch": 1796248800.0,
+    "armed": "2026-12-02 22:00:00 CET",
+    "armed_epoch": 1796245200.0,
+    "armed_after_the_due_time": false,
+    "max_late_s": 300.0,
+    "max_late_s_default": 300.0,
+    "launcher_command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "launcher_cwd": "manuscript/code/ping",
+    "checks": [],
+    "refused": {
+     "condition": "due_time_missed",
+     "time": "2026-12-02 23:05:01 CET",
+     "not_run": [
+      "mains_power",
+      "lid_open",
+      "idle_allocation",
+      "launch_gate"
+     ],
+     "launcher_started": false,
+     "armed": "2026-12-02 22:00:00 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-02 23:05:01 CET",
+     "late_by_s": 301.0,
+     "max_late_s": 300.0
+    },
+    "launcher": null,
+    "budget": "the time budget of the release starts at the launcher's block opening; this wrapper opens no ledger and starts no clock of the block",
+    "waited_s": 300.0,
+    "proceeded": "2026-12-02 23:05:01 CET",
+    "proceeded_epoch": 1796249101.0,
+    "late_by_s": 301.0,
+    "due_time": {
+     "armed": "2026-12-02 22:00:00 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-02 23:05:01 CET",
+     "late_by_s": 301.0,
+     "max_late_s": 300.0,
+     "armed_after_the_due_time": false,
+     "bound_applies": true,
+     "ok": false,
+     "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+    }
+   },
+   "ok": true
+  },
+  "bound_lowered_by_argument": {
+   "exit_code": 3,
+   "calls": [],
+   "sleeps": 10,
+   "waited_s": 300.0,
+   "late_by_s": 120.0,
+   "max_late_s": 60.0,
+   "due_time": {
+    "armed": "2026-12-02 22:00:00 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-02 23:02:00 CET",
+    "late_by_s": 120.0,
+    "max_late_s": 60.0,
+    "armed_after_the_due_time": false,
+    "bound_applies": true,
+    "ok": false,
+    "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+   },
+   "jump": {
+    "step": 10,
+    "seconds": 3420.0
+   },
+   "evidence_files": 1,
+   "refused": {
+    "condition": "due_time_missed",
+    "time": "2026-12-02 23:02:00 CET",
+    "not_run": [
+     "mains_power",
+     "lid_open",
+     "idle_allocation",
+     "launch_gate"
+    ],
+    "launcher_started": false,
+    "armed": "2026-12-02 22:00:00 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-02 23:02:00 CET",
+    "late_by_s": 120.0,
+    "max_late_s": 60.0
+   },
+   "checks": [],
+   "launcher": null,
+   "launched": null,
+   "evidence_written_before_the_launch": null,
+   "evidence": {
+    "file": "/var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_timed_launch__sors8w1/timed_launch_sweep_20261202_220000.json",
+    "scheduled_command": "timed_launch.py --due 2026-12-02T23:00:00 --release 0123abc --queue-sha ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff --audit notes/audit.json --max-late-s 60",
+    "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+    "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+    "pid": 78352,
+    "phase": "sweep",
+    "release": "0123abc",
+    "queue_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "audit": "notes/audit.json",
+    "dry_run": false,
+    "due": "2026-12-02T23:00:00",
+    "due_local": "2026-12-02 23:00:00 CET",
+    "due_epoch": 1796248800.0,
+    "armed": "2026-12-02 22:00:00 CET",
+    "armed_epoch": 1796245200.0,
+    "armed_after_the_due_time": false,
+    "max_late_s": 60.0,
+    "max_late_s_default": 300.0,
+    "launcher_command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "launcher_cwd": "manuscript/code/ping",
+    "checks": [],
+    "refused": {
+     "condition": "due_time_missed",
+     "time": "2026-12-02 23:02:00 CET",
+     "not_run": [
+      "mains_power",
+      "lid_open",
+      "idle_allocation",
+      "launch_gate"
+     ],
+     "launcher_started": false,
+     "armed": "2026-12-02 22:00:00 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-02 23:02:00 CET",
+     "late_by_s": 120.0,
+     "max_late_s": 60.0
+    },
+    "launcher": null,
+    "budget": "the time budget of the release starts at the launcher's block opening; this wrapper opens no ledger and starts no clock of the block",
+    "waited_s": 300.0,
+    "proceeded": "2026-12-02 23:02:00 CET",
+    "proceeded_epoch": 1796248920.0,
+    "late_by_s": 120.0,
+    "due_time": {
+     "armed": "2026-12-02 22:00:00 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-02 23:02:00 CET",
+     "late_by_s": 120.0,
+     "max_late_s": 60.0,
+     "armed_after_the_due_time": false,
+     "bound_applies": true,
+     "ok": false,
+     "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+    }
+   },
+   "ok": true
+  },
+  "bound_raised_by_argument": {
+   "exit_code": 0,
+   "calls": [
+    "power",
+    "lid",
+    "processes",
+    "gate"
+   ],
+   "sleeps": 10,
+   "waited_s": 300.0,
+   "late_by_s": 600.0,
+   "max_late_s": 900.0,
+   "due_time": {
+    "armed": "2026-12-02 22:00:00 CET",
+    "due": "2026-12-02 23:00:00 CET",
+    "proceeded": "2026-12-02 23:10:00 CET",
+    "late_by_s": 600.0,
+    "max_late_s": 900.0,
+    "armed_after_the_due_time": false,
+    "bound_applies": true,
+    "ok": true,
+    "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+   },
+   "jump": {
+    "step": 10,
+    "seconds": 3900.0
+   },
+   "evidence_files": 1,
+   "refused": null,
+   "checks": [
+    {
+     "name": "mains_power",
+     "ok": true
+    },
+    {
+     "name": "lid_open",
+     "ok": true
+    },
+    {
+     "name": "idle_allocation",
+     "ok": true
+    },
+    {
+     "name": "launch_gate",
+     "ok": true
+    }
+   ],
+   "launcher": {
+    "command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "cwd": "manuscript/code/ping",
+    "start": "2026-12-02 23:10:02 CET",
+    "start_epoch": 1796249402.0,
+    "started": false,
+    "note": "dry run: the sequence stops here and nothing is started"
+   },
+   "launched": null,
+   "evidence_written_before_the_launch": null,
+   "evidence": {
+    "file": "/var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_timed_launch_kbi9bnc_/timed_launch_sweep_20261202_220000.json",
+    "scheduled_command": "timed_launch.py --due 2026-12-02T23:00:00 --release 0123abc --queue-sha ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff --audit notes/audit.json --max-late-s 900 --dry-run",
+    "wrapper": "notes/2026-12-01_klaus_gamma_sweep/timed_launch.py",
+    "wrapper_sha256": "a1e0ac7055286d6f9b6b71c97af4443c7304a1560864a01a7c8dccb142ac7016",
+    "pid": 78352,
+    "phase": "sweep",
+    "release": "0123abc",
+    "queue_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "audit": "notes/audit.json",
+    "dry_run": true,
+    "due": "2026-12-02T23:00:00",
+    "due_local": "2026-12-02 23:00:00 CET",
+    "due_epoch": 1796248800.0,
+    "armed": "2026-12-02 22:00:00 CET",
+    "armed_epoch": 1796245200.0,
+    "armed_after_the_due_time": false,
+    "max_late_s": 900.0,
+    "max_late_s_default": 300.0,
+    "launcher_command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "launcher_cwd": "manuscript/code/ping",
+    "checks": [
+     {
+      "name": "mains_power",
+      "time": "2026-12-02 23:10:00 CET",
+      "time_epoch": 1796249400.0,
+      "command": "injected",
+      "raw": "Now drawing from 'AC Power'",
+      "ok": true
+     },
+     {
+      "name": "lid_open",
+      "time": "2026-12-02 23:10:00 CET",
+      "time_epoch": 1796249400.0,
+      "command": "injected",
+      "raw": [
+       "\"AppleClamshellState\" = No"
+      ],
+      "states": [
+       "No"
+      ],
+      "ok": true
+     },
+     {
+      "name": "idle_allocation",
+      "time": "2026-12-02 23:10:00 CET",
+      "time_epoch": 1796249400.0,
+      "command": "injected",
+      "pattern": "r1_tdcs",
+      "raw": [],
+      "ok": true
+     },
+     {
+      "name": "launch_gate",
+      "time": "2026-12-02 23:10:00 CET",
+      "time_epoch": 1796249400.0,
+      "ok": true,
+      "problems": [],
+      "command": "injected gate",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "record": "notes/2026-12-01_klaus_gamma_sweep/launch_gate_sweep.json",
+      "record_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "record_time": "2026-12-02 23:10:02 CET",
+      "record_pass_all": true,
+      "record_failed": []
+     }
+    ],
+    "refused": null,
+    "launcher": {
+     "command": "caffeinate -i ./manuscript/code/.venv/bin/python r1_tdcssweep_run.py run sweep 0123abc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "cwd": "manuscript/code/ping",
+     "start": "2026-12-02 23:10:02 CET",
+     "start_epoch": 1796249402.0,
+     "started": false,
+     "note": "dry run: the sequence stops here and nothing is started"
+    },
+    "budget": "the time budget of the release starts at the launcher's block opening; this wrapper opens no ledger and starts no clock of the block",
+    "waited_s": 300.0,
+    "proceeded": "2026-12-02 23:10:00 CET",
+    "proceeded_epoch": 1796249400.0,
+    "late_by_s": 600.0,
+    "due_time": {
+     "armed": "2026-12-02 22:00:00 CET",
+     "due": "2026-12-02 23:00:00 CET",
+     "proceeded": "2026-12-02 23:10:00 CET",
+     "late_by_s": 600.0,
+     "max_late_s": 900.0,
+     "armed_after_the_due_time": false,
+     "bound_applies": true,
+     "ok": true,
+     "rule": "armed before the due time, the wrapper refuses if its wait ends more than max_late_s after the due time; armed after the due time, it proceeds at once"
+    }
+   },
+   "ok": true
+  }
+ },
+ "process_classification": {
+  "rows": [
+   [
+    101,
+    "10:00",
+    "/x/.venv/bin/python r1_tdcssweep.py record case.json"
+   ],
+   [
+    102,
+    "10:00",
+    "caffeinate -i ../.venv/bin/python r1_tdcslow_run.py run base abc def"
+   ],
+   [
+    103,
+    "00:01",
+    "/bin/zsh -c cd ping && python r1_tdcssweep.py check sweep"
+   ],
+   [
+    104,
+    "00:01",
+    "pgrep -fl r1_tdcs"
+   ],
+   [
+    105,
+    "02:00",
+    "/x/.venv/bin/python other_job.py"
+   ],
+   [
+    106,
+    "00:05",
+    "/x/.venv/bin/python notes/timed_launch.py --due 2026-12-02T23:00:00"
+   ],
+   [
+    107,
+    "00:05",
+    "/x/Python r1_tdcsup_run.py run pos a b"
+   ]
+  ],
+  "simulation_pids": [
+   101,
+   102,
+   107
+  ],
+  "quoting_only_pids": [
+   103,
+   104
+  ],
+  "own_and_ancestors_left_out": [
+   101,
+   102,
+   107
+  ],
+  "ok": true
+ },
+ "invalid_bound": {
+  "values": {
+   "-1": "refused at arming: --max-late-s must be a finite number of seconds, zero or more; got -1.0",
+   "nan": "refused at arming: --max-late-s must be a finite number of seconds, zero or more; got nan",
+   "inf": "refused at arming: --max-late-s must be a finite number of seconds, zero or more; got inf"
+  },
+  "ok": true
+ },
+ "real_probes": {
+  "readings": {
+   "mains_power": {
+    "command": "pmset -g batt",
+    "raw": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=44236899)\t95%; charging; 0:29 remaining present: true",
+    "ok": true
+   },
+   "lid_open": {
+    "command": "ioreg -r -k AppleClamshellState -d 4",
+    "raw": [
+     "|   \"AppleClamshellState\" = No"
+    ],
+    "states": [
+     "No"
+    ],
+    "ok": true
+   },
+   "idle_allocation": {
+    "command": "ps -axo pid=,etime=,command=",
+    "pattern": "r1_tdcs",
+    "raw": [],
+    "not_simulation_processes": [],
+    "ok": true
+   }
+  },
+  "note": "the three machine probes read once on this machine, as information: they show that the commands run and are parsed here; the idle-allocation reading lists whatever r1_tdcs* process ran at that moment and is no condition of this witness"
+ },
+ "not_exercised": "the real launch gate and the real launcher: the gate needs a release audit, which does not exist before the release, and the launcher starts production",
+ "scope": "injected probe results and an injected clock; no simulation, no launch gate, no launcher, no ledger",
+ "pass_all": true
+}

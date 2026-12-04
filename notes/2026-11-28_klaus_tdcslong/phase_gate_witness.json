@@ -1,0 +1,4017 @@
+{
+ "created": "2026-11-29 14:56:39 CET",
+ "gate": "notes/2026-11-28_klaus_tdcslong/phase_gate.py",
+ "gate_sha256": "5049f31535b99ca41f87cfde37d5d11bc444ec3cbe6cf8b59463ad97b3d971f5",
+ "helpers_sha256": "91ec5255ee20f852808b1d087adc6f0597bf45404c1d907186045ad76525368b",
+ "witness_sha256": "dd4e2c7195ae01b2c596e8db4e4acc728119ee0510eb840dd82fe9dbdf910adf",
+ "conditions": {
+  "run base": [
+   "arguments_valid",
+   "launcher_reads_complete",
+   "audit_usable",
+   "release_is_a_commit",
+   "pins_match",
+   "no_pinned_tracked_file_modified",
+   "queue_is_released",
+   "manifest_pinned",
+   "gate_pinned",
+   "file_gate_clean",
+   "process_listing_known",
+   "no_other_worker",
+   "no_authorization_commit_on_a_first_launch",
+   "audit_is_in_the_release",
+   "no_ledger",
+   "audit_is_for_a_first_launch",
+   "budget_available",
+   "production_scratch_readable",
+   "scratch_entries_allowed",
+   "kept_chains_as_backed_up",
+   "fixture_permissions_withdrawn",
+   "memory",
+   "disk",
+   "mains"
+  ],
+  "run arm": [
+   "arguments_valid",
+   "launcher_reads_complete",
+   "audit_usable",
+   "release_is_a_commit",
+   "pins_match",
+   "no_pinned_tracked_file_modified",
+   "queue_is_released",
+   "manifest_pinned",
+   "gate_pinned",
+   "file_gate_clean",
+   "process_listing_known",
+   "no_other_worker",
+   "no_authorization_commit_on_a_first_launch",
+   "audit_is_in_the_release",
+   "no_ledger",
+   "audit_is_for_a_first_launch",
+   "budget_available",
+   "production_scratch_readable",
+   "scratch_entries_allowed",
+   "kept_chains_as_backed_up",
+   "fixture_permissions_withdrawn",
+   "memory",
+   "disk",
+   "mains",
+   "baselines_admitted",
+   "baseline_block_pinned"
+  ],
+  "resume base": [
+   "arguments_valid",
+   "launcher_reads_complete",
+   "audit_usable",
+   "release_is_a_commit",
+   "pins_match",
+   "no_pinned_tracked_file_modified",
+   "queue_is_released",
+   "manifest_pinned",
+   "gate_pinned",
+   "file_gate_clean",
+   "process_listing_known",
+   "no_other_worker",
+   "authorization_is_a_commit",
+   "authorization_follows_the_release",
+   "audit_is_in_the_authorization_commit",
+   "ledger_resumable",
+   "earlier_attempts_bound_to_this_manifest",
+   "resume_authorized",
+   "budget_available",
+   "production_scratch_readable",
+   "scratch_entries_allowed",
+   "kept_chains_as_backed_up",
+   "fixture_permissions_withdrawn",
+   "memory",
+   "disk",
+   "mains"
+  ],
+  "resume arm": [
+   "arguments_valid",
+   "launcher_reads_complete",
+   "audit_usable",
+   "release_is_a_commit",
+   "pins_match",
+   "no_pinned_tracked_file_modified",
+   "queue_is_released",
+   "manifest_pinned",
+   "gate_pinned",
+   "file_gate_clean",
+   "process_listing_known",
+   "no_other_worker",
+   "authorization_is_a_commit",
+   "authorization_follows_the_release",
+   "audit_is_in_the_authorization_commit",
+   "ledger_resumable",
+   "earlier_attempts_bound_to_this_manifest",
+   "resume_authorized",
+   "budget_available",
+   "production_scratch_readable",
+   "scratch_entries_allowed",
+   "kept_chains_as_backed_up",
+   "fixture_permissions_withdrawn",
+   "memory",
+   "disk",
+   "mains",
+   "baselines_admitted",
+   "baseline_block_pinned"
+  ]
+ },
+ "git_history": {
+  "release_commit": "ec7353c2981eef44c9feff3085ecfeaad8195c49",
+  "authorization_commit": "6df6db297cd4d4115c6d640af4e3360624b9b312",
+  "later_commit": "33cb5b6226bb25ff735157a18eb527aa1f0576cf",
+  "audit_blob_in_release": "84c89f602dc10d1a4062fb0bd198fcf197602270",
+  "audit_blob_in_authorization": "052f0e007b40a37200167782f21ecd036442e35f",
+  "ledger_sha256": "654e07e1ebac8edc39f77fc74111b6e11d2319839f2aff2a876fda4e507e4bde",
+  "conditions_of_the_resume": [
+   "arguments_valid",
+   "launcher_reads_complete",
+   "audit_usable",
+   "release_is_a_commit",
+   "pins_match",
+   "no_pinned_tracked_file_modified",
+   "queue_is_released",
+   "manifest_pinned",
+   "gate_pinned",
+   "file_gate_clean",
+   "process_listing_known",
+   "no_other_worker",
+   "authorization_is_a_commit",
+   "authorization_follows_the_release",
+   "audit_is_in_the_authorization_commit",
+   "ledger_resumable",
+   "earlier_attempts_bound_to_this_manifest",
+   "resume_authorized",
+   "budget_available",
+   "production_scratch_readable",
+   "scratch_entries_allowed",
+   "kept_chains_as_backed_up",
+   "fixture_permissions_withdrawn",
+   "memory",
+   "disk",
+   "mains"
+  ],
+  "reads_of_the_resume": [
+   "ancestry",
+   "audit_in_commit",
+   "audit_on_disk",
+   "authorization_read",
+   "diff",
+   "head_read",
+   "power",
+   "ps",
+   "release_read",
+   "status"
+  ],
+  "preflight_source": "manuscript/code/ping/r1_tdcslong_run.py",
+  "preflight_source_sha256": "4b5d5d41f6daefffcd0f509a02af1e4c19e6ea478940a2e49c4de49db9392afc",
+  "preflight_functions": [
+   "ledger_state",
+   "attempt_lineage",
+   "attempt_budget",
+   "budget_spent",
+   "finite_positive"
+  ],
+  "git_version": "git version 2.50.1 (Apple Git-155)",
+  "scope": "synthetic ledgers written in the row format of the launcher; real Git objects in a temporary repository that is removed; the launcher's preflight and budget functions executed from its source; no record computed"
+ },
+ "rows": [
+  {
+   "group": "binding",
+   "name": "the helper file is the reviewed bench_gate.py",
+   "want": [
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "binding",
+   "name": "the gate names its own path",
+   "want": true,
+   "got": true,
+   "pass_": true
+  },
+  {
+   "group": "scratch",
+   "name": "absent root: no entry, no error",
+   "want": [
+    [],
+    []
+   ],
+   "got": [
+    [],
+    []
+   ],
+   "pass_": true
+  },
+  {
+   "group": "scratch",
+   "name": "an existing, empty root: no entry, no error",
+   "want": [
+    [],
+    []
+   ],
+   "got": [
+    [],
+    []
+   ],
+   "pass_": true
+  },
+  {
+   "group": "scratch",
+   "name": "a record folder with two committed intervals, an empty folder and a file",
+   "want": [
+    [
+     {
+      "name": "empty",
+      "is_dir": true,
+      "files": 0,
+      "bytes": 0,
+      "committed_intervals": null
+     },
+     {
+      "name": "note.txt",
+      "is_dir": false,
+      "files": 1,
+      "bytes": 7,
+      "committed_intervals": null
+     },
+     {
+      "name": "rec",
+      "is_dir": true,
+      "files": 3,
+      "bytes": 35,
+      "committed_intervals": 2
+     }
+    ],
+    []
+   ],
+   "got": [
+    [
+     {
+      "name": "empty",
+      "is_dir": true,
+      "files": 0,
+      "bytes": 0,
+      "committed_intervals": null
+     },
+     {
+      "name": "note.txt",
+      "is_dir": false,
+      "files": 1,
+      "bytes": 7,
+      "committed_intervals": null
+     },
+     {
+      "name": "rec",
+      "is_dir": true,
+      "files": 3,
+      "bytes": 35,
+      "committed_intervals": 2
+     }
+    ],
+    []
+   ],
+   "pass_": true
+  },
+  {
+   "group": "scratch",
+   "name": "a root that cannot be listed is an error, not an empty root",
+   "want": [
+    [],
+    1
+   ],
+   "got": [
+    [],
+    1
+   ],
+   "pass_": true
+  },
+  {
+   "group": "scratch",
+   "name": "a folder that cannot be traversed is an error",
+   "want": [
+    1,
+    1
+   ],
+   "got": [
+    1,
+    1
+   ],
+   "pass_": true
+  },
+  {
+   "group": "scratch",
+   "name": "a file whose size cannot be read is an error",
+   "want": [
+    1,
+    1
+   ],
+   "got": [
+    1,
+    1
+   ],
+   "pass_": true
+  },
+  {
+   "group": "scratch",
+   "name": "a chain folder that cannot be listed is an error",
+   "want": [
+    null,
+    true
+   ],
+   "got": [
+    null,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "chain",
+   "name": "the files of the inventory, and only the entries under this folder are counted",
+   "want": [
+    true,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "got": [
+    true,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "pass_": true
+  },
+  {
+   "group": "chain",
+   "name": "an absent folder is absent, with the count of the inventory",
+   "want": [
+    false,
+    null,
+    2,
+    null,
+    null,
+    null,
+    0
+   ],
+   "got": [
+    false,
+    null,
+    2,
+    null,
+    null,
+    null,
+    0
+   ],
+   "pass_": true
+  },
+  {
+   "group": "chain",
+   "name": "a missing file",
+   "want": [
+    true,
+    1,
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   "got": [
+    true,
+    1,
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   "pass_": true
+  },
+  {
+   "group": "chain",
+   "name": "an additional file",
+   "want": [
+    true,
+    3,
+    2,
+    0,
+    1,
+    0,
+    0
+   ],
+   "got": [
+    true,
+    3,
+    2,
+    0,
+    1,
+    0,
+    0
+   ],
+   "pass_": true
+  },
+  {
+   "group": "chain",
+   "name": "a file of another size",
+   "want": [
+    true,
+    2,
+    2,
+    0,
+    0,
+    1,
+    0
+   ],
+   "got": [
+    true,
+    2,
+    2,
+    0,
+    0,
+    1,
+    0
+   ],
+   "pass_": true
+  },
+  {
+   "group": "chain",
+   "name": "a folder that cannot be traversed is an error",
+   "want": 1,
+   "got": 1,
+   "pass_": true
+  },
+  {
+   "group": "chain",
+   "name": "a sibling folder whose name extends this one is not counted",
+   "want": 0,
+   "got": 0,
+   "pass_": true
+  },
+  {
+   "group": "arguments",
+   "name": "a first launch",
+   "want": [
+    [
+     "run"
+    ],
+    false,
+    null,
+    true
+   ],
+   "got": [
+    [
+     "run"
+    ],
+    false,
+    null,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "arguments",
+   "name": "a continuation attempt with its authorization commit",
+   "want": [
+    [
+     "resume"
+    ],
+    false,
+    "eeeeeee",
+    true
+   ],
+   "got": [
+    [
+     "resume"
+    ],
+    false,
+    "eeeeeee",
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "arguments",
+   "name": "the authorization commit may precede the other arguments",
+   "want": [
+    [
+     "resume"
+    ],
+    true,
+    "eeeeeee",
+    true
+   ],
+   "got": [
+    [
+     "resume"
+    ],
+    true,
+    "eeeeeee",
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "arguments",
+   "name": "a continuation attempt without an authorization commit is unusable",
+   "want": false,
+   "got": false,
+   "pass_": true
+  },
+  {
+   "group": "arguments",
+   "name": "a first launch with an authorization commit is unusable",
+   "want": false,
+   "got": false,
+   "pass_": true
+  },
+  {
+   "group": "arguments",
+   "name": "an authorization commit without its value is unusable",
+   "want": false,
+   "got": false,
+   "pass_": true
+  },
+  {
+   "group": "arguments",
+   "name": "an authorization commit followed by another option is unusable",
+   "want": false,
+   "got": false,
+   "pass_": true
+  },
+  {
+   "group": "arguments",
+   "name": "an authorization commit given twice is unusable",
+   "want": false,
+   "got": false,
+   "pass_": true
+  },
+  {
+   "group": "arguments",
+   "name": "four arguments are unusable",
+   "want": false,
+   "got": false,
+   "pass_": true
+  },
+  {
+   "group": "arguments",
+   "name": "an unknown mode or phase is unusable",
+   "want": [
+    false,
+    false
+   ],
+   "got": [
+    false,
+    false
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git reads",
+   "name": "a first launch binds the audit to the release commit",
+   "want": [
+    "release",
+    true,
+    false,
+    false
+   ],
+   "got": [
+    "release",
+    true,
+    false,
+    false
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git reads",
+   "name": "a continuation attempt binds the audit to the authorization commit and never to the release",
+   "want": [
+    "authorization",
+    true,
+    false
+   ],
+   "got": [
+    "authorization",
+    true,
+    false
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git reads",
+   "name": "a continuation attempt resolves the authorization commit and asks whether the release is its ancestor",
+   "want": [
+    true,
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git reads",
+   "name": "a continuation attempt without an authorization commit has three failed reads and none against the release",
+   "want": [
+    [
+     false,
+     false,
+     false
+    ],
+    false,
+    "authorization"
+   ],
+   "got": [
+    [
+     false,
+     false,
+     false
+    ],
+    false,
+    "authorization"
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git reads",
+   "name": "an authorization commit passed with a first launch does not move the binding from the release",
+   "want": [
+    "release",
+    true,
+    false
+   ],
+   "got": [
+    "release",
+    true,
+    false
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git reads",
+   "name": "without pins the status and difference reads are failed reads",
+   "want": [
+    false,
+    false,
+    false
+   ],
+   "got": [
+    false,
+    false,
+    false
+   ],
+   "pass_": true
+  },
+  {
+   "group": "record",
+   "name": "one record per call, named by attempt and time",
+   "want": "phase_gate_base_attempt1_20261129-150000.json",
+   "got": "phase_gate_base_attempt1_20261129-150000.json",
+   "pass_": true
+  },
+  {
+   "group": "record",
+   "name": "an unknown attempt is named as unknown",
+   "want": "phase_gate_arm_attemptX_20261129-150000.json",
+   "got": "phase_gate_arm_attemptX_20261129-150000.json",
+   "pass_": true
+  },
+  {
+   "group": "record",
+   "name": "a rehearsal has its own file for each phase and mode",
+   "want": [
+    "phase_gate_base_run_rehearsal.json",
+    "phase_gate_base_resume_rehearsal.json"
+   ],
+   "got": [
+    "phase_gate_base_run_rehearsal.json",
+    "phase_gate_base_resume_rehearsal.json"
+   ],
+   "pass_": true
+  },
+  {
+   "group": "exit",
+   "name": "status 0 only for a passing gate that is no rehearsal",
+   "want": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "got": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "valid inputs pass",
+   "want": [
+    true,
+    [],
+    1
+   ],
+   "got": [
+    true,
+    [],
+    1
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run arm",
+   "name": "valid inputs pass",
+   "want": [
+    true,
+    [],
+    1
+   ],
+   "got": [
+    true,
+    [],
+    1
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "valid inputs pass",
+   "want": [
+    true,
+    [],
+    2
+   ],
+   "got": [
+    true,
+    [],
+    2
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume arm",
+   "name": "valid inputs pass",
+   "want": [
+    true,
+    [],
+    2
+   ],
+   "got": [
+    true,
+    [],
+    2
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "process query fails",
+   "want": [
+    false,
+    [
+     "no_other_worker",
+     "process_listing_known"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_other_worker",
+     "process_listing_known"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "process query fails but returns a stale listing",
+   "want": [
+    false,
+    [
+     "no_other_worker",
+     "process_listing_known"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_other_worker",
+     "process_listing_known"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "process listing lacks this process",
+   "want": [
+    false,
+    [
+     "no_other_worker",
+     "process_listing_known"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_other_worker",
+     "process_listing_known"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "a worker in the checked listing",
+   "want": [
+    false,
+    [
+     "no_other_worker"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_other_worker"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "a worker reported by the frozen call only",
+   "want": [
+    false,
+    [
+     "no_other_worker"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_other_worker"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the frozen worker query raised",
+   "want": [
+    false,
+    [
+     "launcher_reads_complete",
+     "no_other_worker"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "launcher_reads_complete",
+     "no_other_worker"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "tracked-status query fails",
+   "want": [
+    false,
+    [
+     "no_pinned_tracked_file_modified"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_pinned_tracked_file_modified"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "a tracked pinned file is modified",
+   "want": [
+    false,
+    [
+     "no_pinned_tracked_file_modified"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_pinned_tracked_file_modified"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "power query fails",
+   "want": [
+    false,
+    [
+     "mains"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "mains"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "power query returns nothing",
+   "want": [
+    false,
+    [
+     "mains"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "mains"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "on battery",
+   "want": [
+    false,
+    [
+     "mains"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "mains"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the release does not resolve",
+   "want": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "HEAD does not resolve",
+   "want": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the release is named HEAD",
+   "want": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the release is named by a branch",
+   "want": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the release is abbreviated to fewer than seven characters",
+   "want": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the name of the release is not the beginning of the resolved commit",
+   "want": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the release is not a string",
+   "want": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "control: the full commit name is accepted as the release",
+   "want": [
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the audit file is not in the tree of the release",
+   "want": [
+    false,
+    [
+     "audit_is_in_the_release"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_is_in_the_release"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the audit on disk differs from the audit of the release",
+   "want": [
+    false,
+    [
+     "audit_is_in_the_release"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_is_in_the_release"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the audit on disk cannot be hashed",
+   "want": [
+    false,
+    [
+     "audit_is_in_the_release"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_is_in_the_release"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "neither audit read succeeds",
+   "want": [
+    false,
+    [
+     "audit_is_in_the_release"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_is_in_the_release"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the audit of a first launch was read against another commit than the release",
+   "want": [
+    false,
+    [
+     "audit_is_in_the_release"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_is_in_the_release"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "an authorization commit is supplied with a first launch",
+   "want": [
+    false,
+    [
+     "no_authorization_commit_on_a_first_launch"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_authorization_commit_on_a_first_launch"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "an authorization commit was resolved for a first launch",
+   "want": [
+    false,
+    [
+     "no_authorization_commit_on_a_first_launch"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_authorization_commit_on_a_first_launch"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "audit pass_all None",
+   "want": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "audit pass_all absent",
+   "want": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "audit pass_all the integer 1",
+   "want": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "audit queue hash absent",
+   "want": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "audit names another queue",
+   "want": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "audit without pins",
+   "want": [
+    false,
+    [
+     "audit_usable",
+     "gate_pinned",
+     "manifest_pinned",
+     "pins_match"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_usable",
+     "gate_pinned",
+     "manifest_pinned",
+     "pins_match"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the audit is not a JSON object",
+   "want": [
+    false,
+    [
+     "audit_usable",
+     "gate_pinned",
+     "manifest_pinned",
+     "pins_match"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_usable",
+     "gate_pinned",
+     "manifest_pinned",
+     "pins_match"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the audit could not be read",
+   "want": [
+    false,
+    [
+     "audit_usable",
+     "gate_pinned",
+     "launcher_reads_complete",
+     "manifest_pinned",
+     "pins_match"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_usable",
+     "gate_pinned",
+     "launcher_reads_complete",
+     "manifest_pinned",
+     "pins_match"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "a pinned file changed on disk",
+   "want": [
+    false,
+    [
+     "pins_match"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "pins_match"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "a pinned file is missing",
+   "want": [
+    false,
+    [
+     "pins_match"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "pins_match"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the manifest is not the pinned one",
+   "want": [
+    false,
+    [
+     "manifest_pinned"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "manifest_pinned"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the manifest is absent",
+   "want": [
+    false,
+    [
+     "launcher_reads_complete",
+     "manifest_pinned"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "launcher_reads_complete",
+     "manifest_pinned"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the manifest is not among the pins",
+   "want": [
+    false,
+    [
+     "manifest_pinned"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "manifest_pinned"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "this gate is not among the pins",
+   "want": [
+    false,
+    [
+     "gate_pinned"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "gate_pinned"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "this gate differs from the pinned gate",
+   "want": [
+    false,
+    [
+     "gate_pinned"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "gate_pinned"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the released queue hash is not that of the queue file",
+   "want": [
+    false,
+    [
+     "audit_usable",
+     "queue_is_released"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_usable",
+     "queue_is_released"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the queue file differs from the manifest",
+   "want": [
+    false,
+    [
+     "queue_is_released"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "queue_is_released"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the queue file is absent",
+   "want": [
+    false,
+    [
+     "queue_is_released"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "queue_is_released"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the launcher's own gate lists a problem",
+   "want": [
+    false,
+    [
+     "file_gate_clean"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "file_gate_clean"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the launcher's own gate raised",
+   "want": [
+    false,
+    [
+     "file_gate_clean",
+     "launcher_reads_complete"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "file_gate_clean",
+     "launcher_reads_complete"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "another read of the launcher raised",
+   "want": [
+    false,
+    [
+     "launcher_reads_complete"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "launcher_reads_complete"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the budget is spent",
+   "want": [
+    false,
+    [
+     "budget_available"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "budget_available"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the launcher reports a budget problem",
+   "want": [
+    false,
+    [
+     "budget_available"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "budget_available"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the budget is unknown",
+   "want": [
+    false,
+    [
+     "budget_available",
+     "launcher_reads_complete"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "budget_available",
+     "launcher_reads_complete"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the budget is not a finite number",
+   "want": [
+    false,
+    [
+     "budget_available"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "budget_available"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the scratch root cannot be read",
+   "want": [
+    false,
+    [
+     "production_scratch_readable",
+     "scratch_entries_allowed"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "production_scratch_readable",
+     "scratch_entries_allowed"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "another folder in the scratch root",
+   "want": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "a file in the scratch root",
+   "want": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "a kept-chain name that is a file",
+   "want": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "scratch_exceptions is not a list of names",
+   "want": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "scratch_exceptions holds a value that is no name",
+   "want": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "an exception that names another entry does not cover a stray folder",
+   "want": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "control: an entry named in scratch_exceptions is accepted and recorded",
+   "want": [
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "control: a file named in scratch_exceptions is accepted",
+   "want": [
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "a kept chain lacks a file of the backup",
+   "want": [
+    false,
+    [
+     "kept_chains_as_backed_up"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "kept_chains_as_backed_up"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "a kept chain holds an additional file",
+   "want": [
+    false,
+    [
+     "kept_chains_as_backed_up"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "kept_chains_as_backed_up"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "a file of a kept chain has another size",
+   "want": [
+    false,
+    [
+     "kept_chains_as_backed_up"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "kept_chains_as_backed_up"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "a kept chain could not be read",
+   "want": [
+    false,
+    [
+     "kept_chains_as_backed_up"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "kept_chains_as_backed_up"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the backup inventory is unreadable",
+   "want": [
+    false,
+    [
+     "kept_chains_as_backed_up",
+     "launcher_reads_complete"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "kept_chains_as_backed_up",
+     "launcher_reads_complete"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the backup inventory records a failed verification",
+   "want": [
+    false,
+    [
+     "kept_chains_as_backed_up"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "kept_chains_as_backed_up"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the backup inventory is not marked complete",
+   "want": [
+    false,
+    [
+     "kept_chains_as_backed_up"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "kept_chains_as_backed_up"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the inventory holds files outside the kept chains",
+   "want": [
+    false,
+    [
+     "kept_chains_as_backed_up"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "kept_chains_as_backed_up"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the inventory holds no file of a kept chain",
+   "want": [
+    false,
+    [
+     "kept_chains_as_backed_up"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "kept_chains_as_backed_up"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the kept chains are unknown",
+   "want": [
+    false,
+    [
+     "kept_chains_as_backed_up",
+     "launcher_reads_complete",
+     "scratch_entries_allowed"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "kept_chains_as_backed_up",
+     "launcher_reads_complete",
+     "scratch_entries_allowed"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "control: a kept chain that is absent is recorded as absent",
+   "want": [
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "control: both kept chains absent and an empty scratch root",
+   "want": [
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "a fixture permission is granted",
+   "want": [
+    false,
+    [
+     "fixture_permissions_withdrawn"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "fixture_permissions_withdrawn"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the fixture permissions are unknown",
+   "want": [
+    false,
+    [
+     "fixture_permissions_withdrawn"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "fixture_permissions_withdrawn"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "memory level below the second-start level",
+   "want": [
+    false,
+    [
+     "memory"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "memory"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "memory level unknown",
+   "want": [
+    false,
+    [
+     "launcher_reads_complete",
+     "memory"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "launcher_reads_complete",
+     "memory"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the manifest declares no second-start level",
+   "want": [
+    false,
+    [
+     "memory"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "memory"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "free disk below the requirement of two workers",
+   "want": [
+    false,
+    [
+     "disk"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "disk"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "free disk unknown",
+   "want": [
+    false,
+    [
+     "disk",
+     "launcher_reads_complete"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "disk",
+     "launcher_reads_complete"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the manifest declares no disk requirement",
+   "want": [
+    false,
+    [
+     "disk"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "disk"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the manifest declares no number of workers",
+   "want": [
+    false,
+    [
+     "disk"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "disk"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "an unknown mode",
+   "want": [
+    false,
+    [
+     "arguments_valid"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "arguments_valid"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "an unknown phase",
+   "want": [
+    false,
+    [
+     "arguments_valid",
+     "baseline_block_pinned",
+     "baselines_admitted"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "arguments_valid",
+     "baseline_block_pinned",
+     "baselines_admitted"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "control: the difference read fails; the gate passes and records the failure",
+   "want": [
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "control: a pinned file differs between the release and HEAD in git; the gate passes and lists it",
+   "want": [
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "control: untracked pinned archives are listed and do not refuse",
+   "want": [
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "a ledger lies in the phase folder",
+   "want": [
+    false,
+    [
+     "no_ledger"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_ledger"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "an earlier attempt of the release",
+   "want": [
+    false,
+    [
+     "no_ledger"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_ledger"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "a ledger problem",
+   "want": [
+    false,
+    [
+     "no_ledger"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_ledger"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the state of the ledger is unknown",
+   "want": [
+    false,
+    [
+     "launcher_reads_complete",
+     "no_ledger"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "launcher_reads_complete",
+     "no_ledger"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the folder of a record of the queue lies in the scratch root",
+   "want": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the audit of a first launch carries a resume authorization",
+   "want": [
+    false,
+    [
+     "audit_is_for_a_first_launch"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_is_for_a_first_launch"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run base",
+   "name": "the audit of a first launch carries a ledger hash",
+   "want": [
+    false,
+    [
+     "audit_is_for_a_first_launch"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_is_for_a_first_launch"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "no authorization commit",
+   "want": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit",
+     "authorization_follows_the_release",
+     "authorization_is_a_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit",
+     "authorization_follows_the_release",
+     "authorization_is_a_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the authorization commit does not resolve",
+   "want": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit",
+     "authorization_follows_the_release",
+     "authorization_is_a_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit",
+     "authorization_follows_the_release",
+     "authorization_is_a_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the authorization commit was not read",
+   "want": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit",
+     "authorization_follows_the_release",
+     "authorization_is_a_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit",
+     "authorization_follows_the_release",
+     "authorization_is_a_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the authorization commit is named HEAD",
+   "want": [
+    false,
+    [
+     "authorization_is_a_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "authorization_is_a_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the authorization commit is named by a branch",
+   "want": [
+    false,
+    [
+     "authorization_is_a_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "authorization_is_a_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the authorization commit is abbreviated to fewer than seven characters",
+   "want": [
+    false,
+    [
+     "authorization_is_a_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "authorization_is_a_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the name of the authorization commit is not the beginning of the resolved commit",
+   "want": [
+    false,
+    [
+     "authorization_is_a_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "authorization_is_a_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the authorization commit is the release commit",
+   "want": [
+    false,
+    [
+     "authorization_follows_the_release"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "authorization_follows_the_release"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the release commit is not an ancestor of the authorization commit",
+   "want": [
+    false,
+    [
+     "authorization_follows_the_release"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "authorization_follows_the_release"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the ancestry read fails",
+   "want": [
+    false,
+    [
+     "authorization_follows_the_release"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "authorization_follows_the_release"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the ancestry was not read",
+   "want": [
+    false,
+    [
+     "authorization_follows_the_release"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "authorization_follows_the_release"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the release does not resolve on a resume",
+   "want": [
+    false,
+    [
+     "authorization_follows_the_release",
+     "release_is_a_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "authorization_follows_the_release",
+     "release_is_a_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the audit file is not in the tree of the authorization commit",
+   "want": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the audit on disk differs from the audit of the authorization commit",
+   "want": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the audit of a resume was read against the release commit",
+   "want": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "control: the full commit name is accepted as the authorization commit",
+   "want": [
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "control: both commits are recorded, and the conditions of a resume hold no binding of the audit to the release",
+   "want": [
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "no ledger to resume",
+   "want": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest",
+     "ledger_resumable",
+     "resume_authorized"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest",
+     "ledger_resumable",
+     "resume_authorized"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "an attempt of the release is not closed",
+   "want": [
+    false,
+    [
+     "ledger_resumable"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "ledger_resumable"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "a completion row outside the attempt lineage",
+   "want": [
+    false,
+    [
+     "ledger_resumable"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "ledger_resumable"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "every record is accepted: nothing is left to run",
+   "want": [
+    false,
+    [
+     "ledger_resumable"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "ledger_resumable"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the queue is unknown",
+   "want": [
+    false,
+    [
+     "launcher_reads_complete",
+     "ledger_resumable"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "launcher_reads_complete",
+     "ledger_resumable"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the state of the ledger is unknown on a resume",
+   "want": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest",
+     "launcher_reads_complete",
+     "ledger_resumable",
+     "resume_authorized"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest",
+     "launcher_reads_complete",
+     "ledger_resumable",
+     "resume_authorized"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "an earlier attempt was opened under another manifest",
+   "want": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "an earlier attempt was opened under another queue hash",
+   "want": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "an earlier attempt was opened under another phase",
+   "want": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "an earlier attempt was opened under other worker pins",
+   "want": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "an earlier attempt was opened under other sources",
+   "want": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "an earlier attempt was opened under another coordinator",
+   "want": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "an earlier attempt was opened under no manifest hash in its row",
+   "want": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the manifest was written again after the first attempt",
+   "want": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest",
+     "manifest_pinned"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest",
+     "manifest_pinned"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the block_open rows do not match the number of attempts",
+   "want": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the ledger rows could not be read",
+   "want": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest",
+     "launcher_reads_complete"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest",
+     "launcher_reads_complete"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the current manifest hash is unknown",
+   "want": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the audit carries no resume authorization",
+   "want": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the audit authorizes the attempt that already ran",
+   "want": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the audit authorizes a later attempt",
+   "want": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the authorized attempt is not an integer",
+   "want": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the authorized attempt is a string",
+   "want": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the audit carries no ledger hash",
+   "want": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the ledger changed after the review of the stop",
+   "want": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the folder of an accepted record lies in the scratch root",
+   "want": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "another folder in the scratch root on a resume",
+   "want": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "the budget of the release is spent by its closed blocks",
+   "want": [
+    false,
+    [
+     "budget_available"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "budget_available"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "a fixture permission is granted on a resume",
+   "want": [
+    false,
+    [
+     "fixture_permissions_withdrawn"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "fixture_permissions_withdrawn"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "control: the folder of a record not yet accepted, with its committed intervals, is accepted",
+   "want": [
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "control: a record not yet accepted that has no scratch folder is accepted",
+   "want": [
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume base",
+   "name": "control: a second stopped attempt is resumed as attempt 3",
+   "want": [
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run arm",
+   "name": "the block of the baselines is not admitted",
+   "want": [
+    false,
+    [
+     "baselines_admitted"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "baselines_admitted"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run arm",
+   "name": "the admission holds fewer records than the queue of the baselines",
+   "want": [
+    false,
+    [
+     "baselines_admitted"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "baselines_admitted"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run arm",
+   "name": "the admission lists no problem list",
+   "want": [
+    false,
+    [
+     "baselines_admitted"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "baselines_admitted"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run arm",
+   "name": "the queue of the baselines is empty",
+   "want": [
+    false,
+    [
+     "baselines_admitted"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "baselines_admitted"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run arm",
+   "name": "the admission of the baselines raised",
+   "want": [
+    false,
+    [
+     "baseline_block_pinned",
+     "baselines_admitted",
+     "launcher_reads_complete"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "baseline_block_pinned",
+     "baselines_admitted",
+     "launcher_reads_complete"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run arm",
+   "name": "the ledger of phase base is not among the pins",
+   "want": [
+    false,
+    [
+     "baseline_block_pinned"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "baseline_block_pinned"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run arm",
+   "name": "the manifest of phase base is not among the pins",
+   "want": [
+    false,
+    [
+     "baseline_block_pinned"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "baseline_block_pinned"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run arm",
+   "name": "the ledger of phase base changed after the audit",
+   "want": [
+    false,
+    [
+     "baseline_block_pinned",
+     "pins_match"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "baseline_block_pinned",
+     "pins_match"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run arm",
+   "name": "the ledger of phase base is absent",
+   "want": [
+    false,
+    [
+     "baseline_block_pinned",
+     "baselines_admitted",
+     "pins_match"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "baseline_block_pinned",
+     "baselines_admitted",
+     "pins_match"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run arm",
+   "name": "the folder of a record of the arm queue lies in the scratch root",
+   "want": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "scratch_entries_allowed"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "run arm",
+   "name": "a ledger lies in the folder of phase arm",
+   "want": [
+    false,
+    [
+     "no_ledger"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_ledger"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume arm",
+   "name": "the baselines are not admitted on a resume of phase arm",
+   "want": [
+    false,
+    [
+     "baselines_admitted"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "baselines_admitted"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "resume arm",
+   "name": "the resume of phase arm is not authorized",
+   "want": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "passes: the audit of the first launch under the release commit, before a ledger exists",
+   "want": [
+    true,
+    [],
+    [
+     true,
+     null,
+     "release",
+     false,
+     1
+    ]
+   ],
+   "got": [
+    true,
+    [],
+    [
+     true,
+     null,
+     "release",
+     false,
+     1
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "the preflight of the launcher on the stopped ledger: one closed attempt, no problem, the accepted record",
+   "want": [
+    1,
+    [],
+    [
+     "rec_a"
+    ]
+   ],
+   "got": [
+    1,
+    [],
+    [
+     "rec_a"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "refuses: a first launch once the ledger exists",
+   "want": [
+    false,
+    [
+     "no_ledger"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_ledger"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "refuses: the audit of the first launch, under the release commit, as the authorization of a resume",
+   "want": [
+    false,
+    [
+     "authorization_follows_the_release",
+     "resume_authorized"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "authorization_follows_the_release",
+     "resume_authorized"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "the release commit does not carry the second audit; the second commit carries both audits",
+   "want": [
+    false,
+    true,
+    true
+   ],
+   "got": [
+    false,
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "passes: the second audit under its own commit permits attempt 2, and the release, queue, manifest and budget spent are those of the first launch",
+   "want": [
+    true,
+    [],
+    [
+     true,
+     true,
+     "authorization",
+     2,
+     [
+      "rec_a"
+     ],
+     2,
+     5000.0,
+     45000.0,
+     true,
+     true,
+     true
+    ]
+   ],
+   "got": [
+    true,
+    [],
+    [
+     true,
+     true,
+     "authorization",
+     2,
+     [
+      "rec_a"
+     ],
+     2,
+     5000.0,
+     45000.0,
+     true,
+     true,
+     true
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "passes: a later commit that carries the same audit unchanged binds it as well",
+   "want": [
+    true,
+    [],
+    [
+     true,
+     2
+    ]
+   ],
+   "got": [
+    true,
+    [],
+    [
+     true,
+     2
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "refuses: the release commit given as the authorization commit of the second audit",
+   "want": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit",
+     "authorization_follows_the_release"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit",
+     "authorization_follows_the_release"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "refuses: the audit of the first launch under the second commit",
+   "want": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "refuses: the authorization commit given as a new simulation release",
+   "want": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest",
+     "ledger_resumable",
+     "resume_authorized"
+    ],
+    [
+     0,
+     true
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "earlier_attempts_bound_to_this_manifest",
+     "ledger_resumable",
+     "resume_authorized"
+    ],
+    [
+     0,
+     true
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "refuses: the audit changed on disk after its commit",
+   "want": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "refuses: an authorization commit that carries another content of the audit",
+   "want": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_is_in_the_authorization_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "passes: the amended audit under the commit that carries it",
+   "want": [
+    true,
+    [],
+    [
+     true,
+     2
+    ]
+   ],
+   "got": [
+    true,
+    [],
+    [
+     true,
+     2
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "refuses: a committed audit that authorizes attempt 3 when attempt 2 is next",
+   "want": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "refuses: a committed audit that authorizes attempt 1, which has run",
+   "want": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "resume_authorized"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "refuses: the ledger changed after its review",
+   "want": [
+    false,
+    [
+     "no_pinned_tracked_file_modified",
+     "pins_match",
+     "resume_authorized"
+    ],
+    []
+   ],
+   "got": [
+    false,
+    [
+     "no_pinned_tracked_file_modified",
+     "pins_match",
+     "resume_authorized"
+    ],
+    []
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "refuses: an open block, although a committed audit names its ledger and attempt 2",
+   "want": [
+    false,
+    [
+     "ledger_resumable"
+    ],
+    [
+     true,
+     1,
+     true,
+     []
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "ledger_resumable"
+    ],
+    [
+     true,
+     1,
+     true,
+     []
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "refuses: a release whose budget the stopped attempt has spent, although the resume is authorized",
+   "want": [
+    false,
+    [
+     "budget_available"
+    ],
+    [
+     true,
+     44000.0,
+     true
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "budget_available"
+    ],
+    [
+     true,
+     44000.0,
+     true
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "refuses: an authorization commit outside the history of the release, although it carries the same audit",
+   "want": [
+    false,
+    [
+     "authorization_follows_the_release"
+    ],
+    [
+     true,
+     true
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "authorization_follows_the_release"
+    ],
+    [
+     true,
+     true
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "passes: the second audit committed at the path of the first",
+   "want": [
+    true,
+    [],
+    [
+     true,
+     true,
+     2
+    ]
+   ],
+   "got": [
+    true,
+    [],
+    [
+     true,
+     true,
+     2
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "passes: a second stop, reviewed in a third commit, is resumed as attempt 3 under the same release with the budget of both attempts spent",
+   "want": [
+    true,
+    [],
+    [
+     true,
+     true,
+     3,
+     [
+      "rec_a",
+      "rec_b"
+     ],
+     9000.0,
+     [
+      1,
+      2
+     ]
+    ]
+   ],
+   "got": [
+    true,
+    [],
+    [
+     true,
+     true,
+     3,
+     [
+      "rec_a",
+      "rec_b"
+     ],
+     9000.0,
+     [
+      1,
+      2
+     ]
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "git history",
+   "name": "refuses: the authorization of attempt 2 presented again after attempt 2 has run",
+   "want": [
+    false,
+    [
+     "pins_match",
+     "resume_authorized"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "pins_match",
+     "resume_authorized"
+    ]
+   ],
+   "pass_": true
+  }
+ ],
+ "n": 216,
+ "passed": 216,
+ "pass_all": true,
+ "groups": {
+  "binding": {
+   "rows": 2,
+   "passed": 2
+  },
+  "scratch": {
+   "rows": 7,
+   "passed": 7
+  },
+  "chain": {
+   "rows": 7,
+   "passed": 7
+  },
+  "arguments": {
+   "rows": 10,
+   "passed": 10
+  },
+  "git reads": {
+   "rows": 6,
+   "passed": 6
+  },
+  "record": {
+   "rows": 3,
+   "passed": 3
+  },
+  "exit": {
+   "rows": 1,
+   "passed": 1
+  },
+  "run base": {
+   "rows": 94,
+   "passed": 94
+  },
+  "run arm": {
+   "rows": 12,
+   "passed": 12
+  },
+  "resume base": {
+   "rows": 49,
+   "passed": 49
+  },
+  "resume arm": {
+   "rows": 3,
+   "passed": 3
+  },
+  "git history": {
+   "rows": 22,
+   "passed": 22
+  }
+ },
+ "kinds": {
+  "valid": 4,
+  "controls": 13,
+  "helper_rows": 36,
+  "git_history_passes": 6,
+  "git_history_refusals": 14,
+  "git_history_facts": 2,
+  "faults": 141
+ },
+ "scope": "mocked reads, and one real Git history in a temporary repository with synthetic ledgers and the launcher's preflight executed from its source; no process query, no simulation module, no record; the live reads of gather() on this repository are exercised only by running the gate itself, as a rehearsal or before a launch"
+}

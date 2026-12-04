@@ -1,0 +1,153 @@
+{
+ "created": "2026-10-23 13:36:20 CEST",
+ "review": "notes/2026-10-23_kaiti_synthesis/noise_implementation_review.md (fcf9b8e)",
+ "launch_state": {
+  "problems": [],
+  "pass_": true
+ },
+ "changed_source_pin": {
+  "problems": [
+   "pin changed: manuscript/code/ping/r1_slcal.py",
+   "checks ran on sources that differ from the manifest pins",
+   "fixture ran on sources that differ from the manifest pins"
+  ],
+  "pass_": true
+ },
+ "changed_driver": {
+  "problems": [
+   "driver differs from the manifest"
+  ],
+  "pass_": true
+ },
+ "unpinned_source": {
+  "problems": [
+   "unpinned source: manuscript/code/ping/extra_source.py"
+  ],
+  "pass_": true
+ },
+ "record_identity": {
+  "s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms": {
+   "saved_record_accepted": true,
+   "problems": [],
+   "refusals": {
+    "wrong_release": {
+     "refused": true,
+     "problems": [
+      "identity release: archived 'fixture', submitted 'incorrect-release-witness'",
+      "archived case differs from the submitted case in ['release']"
+     ]
+    },
+    "wrong_case_id": {
+     "refused": true,
+     "problems": [
+      "result id differs from the submitted case",
+      "archive missing"
+     ]
+    },
+    "wrong_seed": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['noise', 'seed']",
+      "PING model, seed or arm differs"
+     ]
+    },
+    "wrong_initial_state": {
+     "refused": true,
+     "problems": [
+      "identity x0_sha: archived '0dcdf0eafdd6efe68adbdec34fd3c4180bce76af0f3975eaec3da6a1db6083f3', submitted '0000000000000000000000000000000000000000000000000000000000000000'",
+      "archived case differs from the submitted case in ['x0_sha']"
+     ]
+    },
+    "wrong_block_settings": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['windows']"
+     ]
+    }
+   },
+   "pass_": true
+  },
+  "slcal_minus_seed5201": {
+   "saved_record_accepted": true,
+   "problems": [],
+   "refusals": {
+    "wrong_release": {
+     "refused": true,
+     "problems": [
+      "identity release: archived 'fixture', submitted 'incorrect-release-witness'",
+      "archived case differs from the submitted case in ['release']"
+     ]
+    },
+    "wrong_case_id": {
+     "refused": true,
+     "problems": [
+      "result id differs from the submitted case"
+     ]
+    },
+    "wrong_seed": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['noise_seed', 'realization']",
+      "SL branch, seed or initial state differs"
+     ]
+    },
+    "wrong_initial_state": {
+     "refused": true,
+     "problems": [
+      "identity x0_sha: archived 'd47a640e06c353c26809d8a30a4882dbe4759435b3d488c7d96da68b7bd83673', submitted '0000000000000000000000000000000000000000000000000000000000000000'",
+      "archived case differs from the submitted case in ['z0_sha']",
+      "SL branch, seed or initial state differs"
+     ]
+    },
+    "wrong_block_settings": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['windows']"
+     ]
+    }
+   },
+   "pass_": true
+  }
+ },
+ "duplicate_launch": {
+  "same_release_refused": true,
+  "other_release_allowed": true,
+  "pass_": true
+ },
+ "scratch_sentinel": {
+  "root": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noiseens_fixture",
+  "before": [],
+  "detected": [
+   "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noiseens_fixture/slcal_minus_seed5201_sentinel.dat"
+  ],
+  "after": [],
+  "pass_": true
+ },
+ "monitor": {
+  "selected": {
+   "ping": 45.0,
+   "sl": 40.0
+  },
+  "expected": {
+   "ping": 45.0,
+   "sl": 40.0
+  },
+  "restored_after_calls": true,
+  "exception_propagated": true,
+  "restored_after_exception": true,
+  "limit_stop": {
+   "breach": "rss 0.4 GB above the ceiling",
+   "rss_gb": 0.413925376,
+   "ceiling_gb": 0.05,
+   "code": -15,
+   "pass_": true
+  },
+  "deadline_stop": {
+   "breach": "shared deadline reached",
+   "code": -15,
+   "pass_": true
+  },
+  "pass_": true
+ },
+ "pass_all": true
+}

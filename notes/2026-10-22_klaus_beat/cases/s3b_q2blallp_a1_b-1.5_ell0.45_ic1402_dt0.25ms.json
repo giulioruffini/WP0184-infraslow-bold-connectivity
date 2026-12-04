@@ -1,0 +1,158 @@
+{
+ "stage": "3b",
+ "kind": "autonomous",
+ "alpha": 1,
+ "beta_over_H": -1.5,
+ "beta": -9.583107410332383,
+ "beta_H": 6.388738273554922,
+ "ell": 0.45,
+ "G": 324.0117481858343,
+ "ic": 1402,
+ "ic_set": null,
+ "dt": 0.00025,
+ "T": 2400.0,
+ "I": 373.635114375929,
+ "m": 0.532879117091436,
+ "m_provenance": "T05 complete-cycle mean (qualified)",
+ "windows": [
+  [
+   400.0,
+   1400.0
+  ],
+  [
+   1400.0,
+   2400.0
+  ]
+ ],
+ "norm": [
+  400.0,
+  2400.0
+ ],
+ "id": "s3b_q2blallp_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+ "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+ "chart_sha": "933cb51545f70caa7278724da2f96bbf756cd8e7700ed15335bd1b703ccb9505",
+ "p_sha": "934bebf502c8143251dd3b3066123ffcce4c9b2cdc8640b03178cacbc6656c61",
+ "input_convention": "general: p_i = I + beta eta_i + (1 - alpha) G m k_i; I_phys = I + beta eta_i - alpha G m k_i (r1_variants.inputs_general)",
+ "compensation": "full compensation (alpha 1)",
+ "I_phys_min": 66.64001042755535,
+ "I_phys_max": 339.97949981378554,
+ "I_phys_negative_nodes": 0,
+ "I_init_min": 359.69123294038445,
+ "I_init_max": 402.67487589059465,
+ "delivered_reference_min": 359.69123294038445,
+ "delivered_reference_max": 402.67487589059465,
+ "delivered_reference_sd": 8.726777154520214,
+ "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+ "release": "ecd6fba",
+ "status": "ok",
+ "variant": "q2blallp",
+ "variant_desc": "phase control L4 A: one 40.3-Hz all-pass section (g = 2 pi 10) after L4; gradual onset",
+ "spec": "e4ab181",
+ "spec_notes": [
+  "notes/2026-10-22_kaiti_beating/spec.md"
+ ],
+ "task": "beating block: carrier leakage and the low-pass ISO residual",
+ "filter": {
+  "arm": "lallp",
+  "kind": 4,
+  "n_states": 6,
+  "pole_hz": 5.0,
+  "wc_rad_s": 31.41592653589793,
+  "f0_hz": 40.3,
+  "w0_rad_s": 253.2123678793373,
+  "gamma_rad_s": 62.83185307179586,
+  "sections": "four low-pass sections dq/dt = wc (v - q), output q; then kind 4 one all-pass, kind 5 two notch second-order sections q' = z, z' = w0^2 (v - q) - g z, output v - 2 g z / w0^2 (all-pass) or v - g z / w0^2 (notch)",
+  "initialization": "low-pass states at d(0); each second-order section at q = d(0), z = 0",
+  "clocks": "physical seconds",
+  "integration": "joint RK4 with the neural states at all four stages",
+  "replay_of": null
+ },
+ "onset": {
+  "shadow_end": 400.0,
+  "ramp_end": 600.0,
+  "t_total": 3000.0,
+  "t_retain0": 600.0,
+  "ramp": "a(t) = (1 - cos(pi (t - shadow_end)/(ramp_end - shadow_end)))/2 at every RK4 stage; 0 before, 1 after",
+  "delivered": "(1 - a) d + a F[d], d = r - m; native: d exactly; filter states integrate with input d from t = 0",
+  "windows_abs": [
+   [
+    1000.0,
+    2000.0
+   ],
+   [
+    2000.0,
+    3000.0
+   ]
+  ],
+  "norm_abs": [
+   1000.0,
+   3000.0
+  ],
+  "time_convention": "T, windows and norm in this case are relative to t_retain0 (the retained segment); absolute time = relative + t_retain0"
+ },
+ "fast_measurement": {
+  "record": "float64 post-step delivered deviation y over the retained interval (measurement only)",
+  "welch_s": 4.0,
+  "overlap": 0.5,
+  "window": "periodic Hann",
+  "detrend": "constant",
+  "scaling": "one-sided density (DC and Nyquist single weight)",
+  "bands_hz": [
+   [
+    1.0,
+    10.0
+   ],
+   [
+    10.0,
+    25.0
+   ],
+   [
+    25.0,
+    60.0
+   ],
+   [
+    60.0,
+    120.0
+   ],
+   [
+    120.0,
+    200.0
+   ],
+   [
+    37.3,
+    43.3
+   ]
+  ],
+  "signals": [
+   "rate (raw P2 sender rate)",
+   "y",
+   "C = G W y"
+  ]
+ },
+ "id_prefix": "q2b",
+ "block": "fit_q2beat",
+ "demod": {
+  "f0_hz": 40.3,
+  "rate_hz": 20.0,
+  "pass_hz": 3.0,
+  "stop_hz": 8.0,
+  "att_design_db": 184.0,
+  "att_required_db": 180.0,
+  "decimation": [
+   20,
+   10
+  ],
+  "diag_windows_abs": [
+   [
+    1002.0,
+    1998.0
+   ],
+   [
+    2002.0,
+    2998.0
+   ]
+  ],
+  "guard_s": 2.0,
+  "signals": "a = 2 LP[(r - <r>) e^{-i w0 t}], c = 2 LP[(C - <C>) e^{-i w0 t}], s = LP[r - <r>]; C = G W y from the raw delivered deviation before the observation filter"
+ }
+}

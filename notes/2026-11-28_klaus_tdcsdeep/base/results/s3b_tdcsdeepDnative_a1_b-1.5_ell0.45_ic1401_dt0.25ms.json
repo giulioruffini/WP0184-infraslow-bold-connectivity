@@ -1,0 +1,367 @@
+{
+ "status": "ok",
+ "id": "s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+ "arm": "native",
+ "branch": "plus",
+ "witnesses": {
+  "archive_identity": true,
+  "component_closure": true,
+  "fixed_normalization": true,
+  "bypass": true,
+  "delivery": true
+ },
+ "retention": {
+  "retired": true
+ },
+ "timings_s": {
+  "integration": 283.424516916275,
+  "carrier": 77.39069294929504,
+  "fast_spectra": 26.051872730255127,
+  "analysis": 320.57125186920166,
+  "component_bold": 39.181188106536865
+ },
+ "wall_s": 794.9508280754089,
+ "archive_bytes": 60111607,
+ "scratch_bytes": 22041600000,
+ "peak_rss_bytes": 25794822144,
+ "rss_after_phase_bytes": {
+  "integration": 10046504960,
+  "carrier": 21069955072,
+  "fast_spectra": 21069955072,
+  "analysis": 25794822144,
+  "component_bold": 25794822144,
+  "export": 25794822144
+ },
+ "rss_now_gb": {
+  "integration": 8.516517888,
+  "carrier": 20.726874112,
+  "fast_spectra": 11.155750912,
+  "analysis": 15.096692736,
+  "component_bold": 13.597966336,
+  "export": 14.062977024
+ },
+ "n_steps": 12000000,
+ "npz_sha256": "7d24b394ab5e6b083201bbc7f82d2b2562cdf8ae62e630a2ad617cac5383482e",
+ "c_witness": {
+  "n_samples": 240,
+  "max_abs_err": 2.3092638912203256e-14,
+  "max_abs_C": 44.72149234670402,
+  "bound_max": 0.0,
+  "within_bound": true,
+  "y_quant_max": 0.0,
+  "y_quant_median": 0.0
+ },
+ "bypass_witness": {
+  "samples": 9600000,
+  "nontarget_mismatch": 0,
+  "target_mismatch": 0,
+  "target_delivered_min": 0.0456117491571969,
+  "filtered": false,
+  "pass_": true
+ },
+ "fixed_normalization": {
+  "nodes": 82,
+  "unassessed_reference_nodes": 0,
+  "cn_mu_equal": true,
+  "cn_status_ok": true,
+  "pass_": true
+ },
+ "component_bold_closure": {
+  "waveform_max_rel": 4.8809722001162934e-14,
+  "windows": [
+   {
+    "window": [
+     400.0,
+     1400.0
+    ],
+    "cov_rel_frobenius": 8.50198966293175e-15,
+    "coef_max_abs_rel": 2.1825897772351593e-14
+   },
+   {
+    "window": [
+     1400.0,
+     2400.0
+    ],
+    "cov_rel_frobenius": 7.913123682550291e-15,
+    "coef_max_abs_rel": 1.9733516141586096e-14
+   }
+  ],
+  "nodes": 82,
+  "tol": 1e-09,
+  "pass_": true,
+  "pass": true
+ },
+ "native_reference": {
+  "archive": "notes/2026-10-22_klaus_natc/records/s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms.npz",
+  "npz_sha256": "0e72935a7e0b0a9a067f0b148bdcbd1205e2ee7cfea1d65ff4a33e1c117fb03b",
+  "id": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+  "assessed_nodes": 82
+ },
+ "negative_delivered_rate_samples": {
+  "total": 0,
+  "onset_phase": 0,
+  "retained": 0,
+  "per_window": [
+   0,
+   0,
+   0
+  ],
+  "stage_onset": 0,
+  "stage_retained": 0
+ },
+ "delivered_min": {
+  "min": 0.0456117491571969,
+  "target": 0.0456117491571969,
+  "n_negative_nodes": 0
+ },
+ "onset_delivered_min": 0.0494999165255936,
+ "stage_delivered_min": {
+  "onset": 0.049467330126426845,
+  "retained": 0.045564820307815834
+ },
+ "bold_unassessed_nodes": 0,
+ "physical_ok_nodes": 82,
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMBA_NUM_THREADS": "1",
+  "numba_get_num_threads": 1
+ },
+ "raw_sources": [
+  {
+   "path": "s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms_r.dat",
+   "bytes": 3148800000,
+   "sha256": "d1481d84bb149d215dceb1c7c3232bc91bb95c3adf9fa46be97cf985f0e3c27e"
+  },
+  {
+   "path": "s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms_zp.dat",
+   "bytes": 3148800000,
+   "sha256": "5ec752b72aa9364e9aab8dd35833689e157167fd653663e391275b6dc7a8dafe"
+  },
+  {
+   "path": "s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms_raw.dat",
+   "bytes": 6297600000,
+   "sha256": "cafafa4aad77203d5ef00fca17aa0e06c77f4fd907672b155eb8c52cea48767f"
+  },
+  {
+   "path": "s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms_c.dat",
+   "bytes": 3148800000,
+   "sha256": "506bfea3579f5480313216eefc8f5f3923d416dc2ca84e26dd357af9f1925194"
+  },
+  {
+   "path": "s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms_y.dat",
+   "bytes": 6297600000,
+   "sha256": "304a47547c0cae229d069df2e1ba5f8285d1b4c17eb6b14eb97c6d24f43bb85f"
+  }
+ ],
+ "tonic": {
+  "target": 25,
+  "p_target_native": 364.5889893412162,
+  "dp_per_s": 61.53846153846154,
+  "p_target": 426.1274508796777,
+  "mv_equivalent": 2.0,
+  "others_unchanged": true,
+  "native_p_sha": "934bebf502c8143251dd3b3066123ffcce4c9b2cdc8640b03178cacbc6656c61",
+  "case_p_sha": "934bebf502c8143251dd3b3066123ffcce4c9b2cdc8640b03178cacbc6656c61",
+  "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+  "case_x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f"
+ },
+ "diagnostic_export": {
+  "file": "demod/s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms.npz",
+  "sidecar": "demod/s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms.json",
+  "sha256": "3b2be7705b5a198634dae47d3301508c9227d6748cd33f14aea3aeffef14c9ff",
+  "bytes": 189124298,
+  "record_npz_sha256": "7d24b394ab5e6b083201bbc7f82d2b2562cdf8ae62e630a2ad617cac5383482e",
+  "sidecar_sha256": "6f865a913df9fcf269a5fca3b3d8b4fe43dfdedc56b6a38357005c225efb1285",
+  "checks": {
+   "n_samples": 47950,
+   "t0": 601.26275,
+   "t1": 2998.71275,
+   "dt_s": 0.049999999999954525,
+   "taps": [
+    261,
+    493
+   ],
+   "taps_equal_production_design": true,
+   "compact_fields_bitwise_equal_archive": 67,
+   "compact_fields": [
+    "beat_coh_imp_s",
+    "beat_coh_imp_s_status",
+    "beat_coh_rep_s",
+    "beat_coh_rep_s_status",
+    "beat_fa",
+    "beat_fa_status",
+    "beat_fc",
+    "beat_fc_status",
+    "beat_iso_imp",
+    "beat_iso_imp_status",
+    "beat_iso_pneg",
+    "beat_iso_pneg_status",
+    "beat_iso_ppos",
+    "beat_iso_ppos_status",
+    "beat_iso_rep",
+    "beat_iso_rep_status",
+    "beat_iso_s",
+    "beat_iso_sC",
+    "beat_iso_sC_status",
+    "beat_iso_s_status",
+    "beat_iso_x",
+    "beat_iso_x_status",
+    "beat_pa",
+    "beat_pa_status",
+    "beat_pc",
+    "beat_pc_status",
+    "beat_x_imp_s",
+    "beat_x_imp_s_status",
+    "beat_x_rep_s",
+    "beat_x_rep_s_status",
+    "blk_f",
+    "blk_f_slope",
+    "blk_f_slope_status",
+    "blk_f_status",
+    "blk_inc_f_t",
+    "blk_inc_f_t_status",
+    "blk_inc_rel_t",
+    "blk_low",
+    "blk_low_status",
+    "blk_rel",
+    "car_amp",
+    "car_amp_cv",
+    "car_amp_cv_status",
+    "car_amp_status",
+    "car_f",
+    "car_f_slope",
+    "car_f_slope_status",
+    "car_f_status",
+    "car_kur_rel",
+    "car_kur_rel_status",
+    "car_low",
+    "car_low_status",
+    "car_plv_t",
+    "car_plv_t_status",
+    "car_rel",
+    "car_slips",
+    "car_valid",
+    "inc_f",
+    "inc_f_slope",
+    "inc_f_slope_status",
+    "inc_f_status",
+    "inc_low",
+    "inc_low_status",
+    "inc_rel",
+    "tgt_a",
+    "tgt_c",
+    "tgt_demod_t"
+   ],
+   "provenance_fields_equal_sidecar": [
+    "f0_hz",
+    "rate_hz",
+    "n",
+    "t0",
+    "response",
+    "windows",
+    "blocks",
+    "n_per_window"
+   ],
+   "target_traces_bitwise": true,
+   "diag_windows_abs": [
+    [
+     1002.0,
+     1998.0
+    ],
+    [
+     2002.0,
+     2998.0
+    ]
+   ],
+   "guard_s": 2.0,
+   "read_back_bitwise_equal_captured": true
+  },
+  "cost": {
+   "write_s": 0.0821840763092041,
+   "check_s": 2.0761210918426514,
+   "rss_before_gb": 14.063337472,
+   "rss_after_gb": 14.719401984,
+   "process_peak_rss_bytes": 25794822144,
+   "bytes": 189124298
+  }
+ },
+ "shadow_state": {
+  "t": 400.0,
+  "step": 1600000,
+  "chain_sha256": "f66b8852d0238e813ecea2e435d29ab9a30bfcc19b82dd363c7030c23bc3fe59",
+  "links": 401,
+  "state_sha256": "1a50ed4373125049e29909094928da1266c595fa8d65c0eda869b5224a47516d",
+  "at": "end of the shadow interval, before the first step of the ramp; the chain covers the first state the worker saw and every chunk end up to it"
+ },
+ "kernel_boundary": {
+  "par_target": 426.1274508796777,
+  "field_target_mv": 0.0,
+  "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+  "par_others_sha": "0ddcc918eaa3a6d968f135a9750bb3301356e03ea8555f565d9afbd38442a857",
+  "filter_init_expected": true,
+  "chunks": 3000
+ },
+ "stage_inputs": {
+  "file": "stage/s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms.npz",
+  "sidecar": "stage/s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms.json",
+  "sha256": "421497270880ce8bde4539c9bb58b1d208845aa3985b6196d5e29ea96f199348",
+  "bytes": 480315450,
+  "record_npz_sha256": "7d24b394ab5e6b083201bbc7f82d2b2562cdf8ae62e630a2ad617cac5383482e",
+  "sidecar_sha256": "7488f9b2c0974831821aa959b21caeefd6de13e0f5e86d701cadbde1ce0f564c",
+  "checks": {
+   "steps": 12000000,
+   "chunks": 3000,
+   "par_t": 426.1274508796777,
+   "u_t": 0.0,
+   "v_init": -0.014501944988791246,
+   "replay_bitwise": {
+    "x_end": true,
+    "fst_end": true,
+    "fc_end": true,
+    "raw": true,
+    "r": true,
+    "c": true
+   },
+   "replay_hashes": {
+    "raw": "b023f59bc7fde7084e750cba32e2d42e263dc3730e36fc7cf2ba621f3a986eb9",
+    "r": "99a772bee42858fb28daeb61a1da6e8cdead56300405f19cee524c12ebb41f9e",
+    "c": "5075163ce169fd28c70231d89c5dddfa14ddd520ce4f85a42e6210c17b3e3ba7"
+   },
+   "archive_bitwise": {
+    "final": true,
+    "filter_final": true,
+    "fc_final": true,
+    "filter_init": true
+   },
+   "rate_window_bitwise": [
+    true,
+    true
+   ],
+   "delivered_mean_max_rel_dev": 1.1102230246251565e-15,
+   "delivered_mean_target": [
+    423.4931991636692,
+    423.50832985751276,
+    423.5007645105907
+   ],
+   "tonic_dp_per_s": 61.53846153846154,
+   "read_back_bitwise_equal_captured": true
+  },
+  "closed_loop_series_sha256": {
+   "raw": "b023f59bc7fde7084e750cba32e2d42e263dc3730e36fc7cf2ba621f3a986eb9",
+   "r": "99a772bee42858fb28daeb61a1da6e8cdead56300405f19cee524c12ebb41f9e",
+   "c": "5075163ce169fd28c70231d89c5dddfa14ddd520ce4f85a42e6210c17b3e3ba7"
+  },
+  "cost": {
+   "write_s": 0.19566583633422852,
+   "check_s": 2.2504069805145264,
+   "rss_before_gb": 14.719451136,
+   "rss_after_gb": 16.603201536,
+   "process_peak_rss_bytes": 25794822144,
+   "bytes": 480315450,
+   "capture_bytes": 672000000
+  }
+ }
+}

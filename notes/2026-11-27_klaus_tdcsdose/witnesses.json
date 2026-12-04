@@ -1,0 +1,287 @@
+{
+ "created": "2026-11-27 19:30:53 CET",
+ "launch_state": {
+  "problems": [],
+  "pass_": true
+ },
+ "changed_pin": {
+  "problems": [
+   "pin changed: manuscript/code/ping/r1_q2natc.py",
+   "checks ran on sources that differ from the manifest pins",
+   "fixture ran on sources that differ from the manifest pins"
+  ],
+  "pass_": true
+ },
+ "changed_driver": {
+  "problems": [
+   "driver differs from the manifest"
+  ],
+  "pass_": true
+ },
+ "changed_accepted_driver": {
+  "problems": [
+   "accepted driver r1_tdcs.py differs from release bc0c9ba"
+  ],
+  "pass_": true
+ },
+ "changed_report": {
+  "problems": [
+   "report pin changed: manuscript/code/ping/r1_tdcsdose_report.py"
+  ],
+  "pass_": true
+ },
+ "changed_runtime": {
+  "problems": [
+   "runtime configuration differs from the manifest"
+  ],
+  "pass_": true
+ },
+ "unpinned_source": {
+  "problems": [
+   "unpinned source: manuscript/code/ping/extra.py"
+  ],
+  "pass_": true
+ },
+ "duplicate_launch": {
+  "pass_": true
+ },
+ "record_identity_and_archive_cross_checks": {
+  "s3b_tdcsdoseneg050_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+   "saved_accepted": true,
+   "problems": [],
+   "refused": {
+    "wrong_release": true,
+    "wrong_id": true,
+    "wrong_realization": true,
+    "wrong_initial_state": true,
+    "wrong_windows": true,
+    "wrong_dose": true,
+    "wrong_target": true,
+    "wrong_native_reference": true,
+    "result_physical_count": true,
+    "result_negative_total": true,
+    "result_delivered_min": true
+   },
+   "pass_": true
+  },
+  "s3b_tdcsdoseneg050_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+   "saved_accepted": true,
+   "problems": [],
+   "refused": {
+    "wrong_release": true,
+    "wrong_id": true,
+    "wrong_realization": true,
+    "wrong_initial_state": true,
+    "wrong_windows": true,
+    "wrong_dose": true,
+    "wrong_target": true,
+    "wrong_native_reference": true,
+    "result_physical_count": true,
+    "result_negative_total": true,
+    "result_delivered_min": true
+   },
+   "pass_": true
+  },
+  "s3b_tdcsdosepol100_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+   "saved_accepted": true,
+   "problems": [],
+   "refused": {
+    "wrong_release": true,
+    "wrong_id": true,
+    "wrong_realization": true,
+    "wrong_initial_state": true,
+    "wrong_windows": true,
+    "wrong_dose": true,
+    "wrong_target": true,
+    "wrong_native_reference": true,
+    "result_physical_count": true,
+    "result_negative_total": true,
+    "result_delivered_min": true
+   },
+   "pass_": true
+  },
+  "s3b_tdcsdosepol100_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+   "saved_accepted": true,
+   "problems": [],
+   "refused": {
+    "wrong_release": true,
+    "wrong_id": true,
+    "wrong_realization": true,
+    "wrong_initial_state": true,
+    "wrong_windows": true,
+    "wrong_dose": true,
+    "wrong_target": true,
+    "wrong_native_reference": true,
+    "result_physical_count": true,
+    "result_negative_total": true,
+    "result_delivered_min": true
+   },
+   "pass_": true
+  }
+ },
+ "coordinator": {
+  "concurrency_and_stagger": {
+   "max_concurrent": 2,
+   "start_gaps_s": [
+    1.024958848953247,
+    2.047780990600586,
+    1.0225651264190674
+   ],
+   "overlaps": 3,
+   "pass_": true
+  },
+  "second_start_memory_gate": {
+   "max_concurrent": 1,
+   "deferred": 2,
+   "pass_": true
+  },
+  "no_worker_low_memory_refused": {
+   "stop": "memory level 10.0 unreadable or below 15: start refused",
+   "kinds": {
+    "a": "job_skipped",
+    "b": "job_skipped"
+   },
+   "pass_": true
+  },
+  "no_worker_unreadable_memory_refused": {
+   "stop": "memory level None unreadable or below 15: start refused",
+   "kinds": {
+    "a": "job_skipped",
+    "b": "job_skipped"
+   },
+   "pass_": true
+  },
+  "runtime_memory_guard": {
+   "stop": "memory level 10 below 15",
+   "resource": "memory level 10 below 15",
+   "kinds": {
+    "r": "job_failed",
+    "s": "job_skipped"
+   },
+   "elapsed_s": 0.6160509586334229,
+   "pass_": true
+  },
+  "runtime_memory_unreadable": {
+   "stop": "monitor failure: memory level unreadable",
+   "kinds": {
+    "r": "job_failed"
+   },
+   "elapsed_s": 0.615347146987915,
+   "pass_": true
+  },
+  "live_rss_unreadable": {
+   "stop": "monitor failure: RSS of live worker r unreadable",
+   "kinds": {
+    "r": "job_failed"
+   },
+   "elapsed_s": 0.20944809913635254,
+   "pass_": true
+  },
+  "worker_rss_ceiling": {
+   "stop": "rss 50.0 GB above the 45.0 GB worker ceiling",
+   "kinds": {
+    "r": "job_failed"
+   },
+   "elapsed_s": 0.20813608169555664,
+   "pass_": true
+  },
+  "combined_rss_ceiling": {
+   "stop": "combined worker RSS 80.0 GB above the 70.0 GB ceiling",
+   "kinds": {
+    "p": "job_failed",
+    "q": "job_failed"
+   },
+   "max_concurrent": 2,
+   "sum_peak": 80.0,
+   "elapsed_s": 0.41669511795043945,
+   "pass_": true
+  },
+  "normal_failure_running_completes": {
+   "kinds": {
+    "s1": "job_failed",
+    "s2": "job_skipped",
+    "s3": "job_skipped",
+    "s0": "job_done"
+   },
+   "stop": "stopped after s1: exit 1, breach None",
+   "resource": null,
+   "pass_": true
+  },
+  "stop_gate_race": {
+   "kinds": {
+    "A": "job_failed",
+    "B": "job_skipped"
+   },
+   "starts": [
+    "A"
+   ],
+   "pass_": true
+  },
+  "acceptance_exception": {
+   "kinds": {
+    "X": "job_failed",
+    "Y": "job_skipped"
+   },
+   "stop": "stopped after X: acceptance raised ValueError('malformed result')",
+   "elapsed_s": 0.6147801876068115,
+   "pass_": true
+  },
+  "acceptance_malformed_return": {
+   "kinds": {
+    "X": "job_failed"
+   },
+   "stop": "stopped after X: acceptance returned 'not a tuple'",
+   "pass_": true
+  },
+  "deadline_active_workers": {
+   "kinds": {
+    "p": "job_failed",
+    "q": "job_failed"
+   },
+   "stop": "shared deadline reached",
+   "elapsed_s": 3.2656400203704834,
+   "rows": [
+    {
+     "kind": "job_failed",
+     "job": "p",
+     "code": -15,
+     "breach": "shared deadline reached",
+     "time": 1795804278.579602
+    },
+    {
+     "kind": "job_failed",
+     "job": "q",
+     "code": -15,
+     "breach": "shared deadline reached",
+     "time": 1795804278.5796108
+    }
+   ],
+   "pass_": true
+  },
+  "acceptance_hang_deadline": {
+   "kinds": {
+    "h": "job_failed"
+   },
+   "stop": "stopped after h: acceptance not completed by the shared deadline",
+   "elapsed_s": 4.059212923049927,
+   "pass_": true
+  },
+  "launch_failure": {
+   "kinds": {
+    "z": "job_failed",
+    "y": "job_skipped"
+   },
+   "stop": "launch failed for z: FileNotFoundError(2, 'No such file or directory')",
+   "pass_": true
+  },
+  "gate_refusal": {
+   "kinds": {
+    "g1": "job_skipped",
+    "g0": "job_done"
+   },
+   "stop": "deadline",
+   "pass_": true
+  }
+ },
+ "pass_all": true
+}

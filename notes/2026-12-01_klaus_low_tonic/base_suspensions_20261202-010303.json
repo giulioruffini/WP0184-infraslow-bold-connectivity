@@ -1,0 +1,115 @@
+{
+ "created": "2026-12-02 01:03:04 CET",
+ "phase": "base",
+ "release": "723d989",
+ "excerpt": "base_power_log_20261202-010303.txt",
+ "excerpt_sha256": "e8720f0bca71a43de070df17243415813950e48e550fdaa9759d180158cc22c3",
+ "closed_lid_intervals": [
+  {
+   "interval": 1,
+   "start": "2026-12-01T13:08:00+01:00",
+   "end": "2026-12-01T15:13:18+01:00",
+   "length_s": 7518,
+   "asleep_s": 7354,
+   "dark_wake_s": 164,
+   "sleep_entries": 11,
+   "records": []
+  },
+  {
+   "interval": 2,
+   "start": "2026-12-01T15:13:51+01:00",
+   "end": "2026-12-01T15:16:00+01:00",
+   "length_s": 129,
+   "asleep_s": 129,
+   "dark_wake_s": 0,
+   "sleep_entries": 1,
+   "records": []
+  },
+  {
+   "interval": 3,
+   "start": "2026-12-01T15:58:06+01:00",
+   "end": "2026-12-01T16:38:11+01:00",
+   "length_s": 2405,
+   "asleep_s": 2370,
+   "dark_wake_s": 35,
+   "sleep_entries": 3,
+   "records": []
+  }
+ ],
+ "closed_lid_total_s": 10052,
+ "asleep_total_s": 9853,
+ "interval_still_open": null,
+ "on_battery_intervals": [
+  {
+   "start": "2026-12-01T09:20:27+01:00",
+   "end": "2026-12-01T10:05:23+01:00",
+   "length_s": 2696
+  },
+  {
+   "start": "2026-12-01T10:42:23+01:00",
+   "end": "2026-12-01T11:03:42+01:00",
+   "length_s": 1279
+  },
+  {
+   "start": "2026-12-01T13:07:57+01:00",
+   "end": "2026-12-01T16:38:11+01:00",
+   "length_s": 12614
+  }
+ ],
+ "on_battery_since": null,
+ "last_source_line": {
+  "time": "2026-12-01T16:38:11+01:00",
+  "source": "AC"
+ },
+ "records_accepted": 8,
+ "records_spanning_a_closed_lid_interval": 0,
+ "wall_s_all": {
+  "n": 8,
+  "min": 2459.1,
+  "median": 2483.1,
+  "max": 2593.8
+ },
+ "wall_s_not_spanning": {
+  "n": 8,
+  "min": 2459.1,
+  "median": 2483.1,
+  "max": 2593.8
+ },
+ "block_folder": "notes/2026-12-01_klaus_low_tonic/base",
+ "ledger_sha256": "14a65bbb84cdb53a364ca2c4f0b9b94af665647c1f6a3f500b6996e7084d1221",
+ "script_sha256": "883181295cc425d98894916d3aea30f8d58c0f0f9fea22fea396b6b6486c0e31",
+ "excerpt_captured": "2026-12-02 01:03:04 CET",
+ "excerpt_lines": 45,
+ "excerpt_first_line": "2026-12-01T09:13:41+01:00",
+ "excerpt_last_line": "2026-12-01T16:38:11+01:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "release": "723d989",
+   "opened": "2026-12-01T22:09:35+01:00",
+   "closed": "2026-12-02T01:01:42+01:00",
+   "is_closed": true,
+   "stopped": null,
+   "wall_s": 10327.3,
+   "read_to": "2026-12-02T01:01:42+01:00",
+   "lines_inside": {
+    "Sleep": 0,
+    "Wake": 0,
+    "DarkWake": 0
+   },
+   "asleep_inside_s": 0
+  }
+ ],
+ "block_closed": true,
+ "lines_inside_the_block": {
+  "Sleep": 0,
+  "Wake": 0,
+  "DarkWake": 0
+ },
+ "sleep_entries_overlapping_the_block": [],
+ "sleep_reasons": {},
+ "asleep_inside_the_block_s": 0,
+ "records_spanning_a_sleep_entry": [],
+ "records_started": 8,
+ "statement": "Block `notes/2026-12-01_klaus_low_tonic/base` of release 723d989: 1 attempt, attempt 1 opened 2026-12-01T22:09:35+01:00 and closed 2026-12-02T01:01:42+01:00. The excerpt of the power log (`base_power_log_20261202-010303.txt`, 45 lines from 2026-12-01T09:13:41+01:00 to 2026-12-01T16:38:11+01:00, captured 2026-12-02 01:03:04 CET) holds, inside the block, 0 lines of kind Sleep, 0 of kind Wake and 0 of kind DarkWake. No Sleep entry overlaps the block, so no time asleep falls inside it, and none of its 8 started records spans one. The excerpt shows battery power from 2026-12-01T09:20:27+01:00 to 2026-12-01T10:05:23+01:00; from 2026-12-01T10:42:23+01:00 to 2026-12-01T11:03:42+01:00; from 2026-12-01T13:07:57+01:00 to 2026-12-01T16:38:11+01:00."
+}

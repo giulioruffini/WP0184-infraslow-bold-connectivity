@@ -1,0 +1,1243 @@
+{
+ "created": "2026-12-01 18:12:24 CET",
+ "script_sha256": "d41d32058944854eee4d7ecd0b49e181adae1fefbe49001efd61a19830557ba2",
+ "pinned_report_sha256": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1",
+ "sources": {
+  "manuscript/code/ping/r1_tdcslong.py": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+  "manuscript/code/ping/r1_tdcslow_check.py": "15b2bcb34dce7d71a560d134ab461cb2910f8e3c78684dd69a5f5b5ae28e1fda",
+  "manuscript/code/ping/r1_tdcslow_run.py": "13e3ae4aff00912634572f09cece9c5895f6d0c93d482a59180e6b07cda6376a",
+  "manuscript/code/ping/r1_tdcslong_report.py": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1",
+  "manuscript/code/ping/r1_tdcslow_report.py": "d41d32058944854eee4d7ecd0b49e181adae1fefbe49001efd61a19830557ba2",
+  "manuscript/code/ping/r1_tdcslow.py": "ae8244622c04084df8f12e810ad6ed5576e0528f25ffe8b02a8471abd3339f44"
+ },
+ "configuration_sha256": "d6baa14df2cd93eddc60375a8274e08d2d738805f8fc0c1e521232677da56bdc",
+ "agreement_tolerance": 1e-12,
+ "checks": {
+  "resolved": {
+   "against_the_reference_calculator": {
+    "power_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_lowered": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 1.6653345369377348e-16,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_original": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_lowered": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 5.551115123125783e-17,
+     "standard_error": 1.491862189340054e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_original": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 1.196959198423997e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 2.2898349882893854e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "positive_log_power_lowered": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "positive_power_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    }
+   },
+   "aggregation": {
+    "trajectory_fc_lowered": 0.0,
+    "trajectory_fc_original": 0.0,
+    "bootstrap_indices_equal": true,
+    "rms_edge_standard_error": 6.938893903907228e-18
+   },
+   "against_the_separate_recomputation": {
+    "power_interaction": {
+     "per_key": 2.7755575615628914e-15,
+     "mean": 2.220446049250313e-16,
+     "ci95": 1.3322676295501878e-15,
+     "standard_error": 2.706168622523819e-16,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_lowered": {
+     "per_key": 2.546574062733953e-15,
+     "mean": 1.1102230246251565e-16,
+     "ci95": 1.222980050563649e-15,
+     "standard_error": 3.0531133177191805e-16,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_original": {
+     "per_key": 1.3322676295501878e-15,
+     "mean": 1.1102230246251565e-16,
+     "ci95": 4.440892098500626e-16,
+     "standard_error": 2.0816681711721685e-17,
+     "unassessed_keys_equal": true
+    },
+    "positive_log_power_lowered": {
+     "per_key": 3.1363800445660672e-15,
+     "mean": 3.885780586188048e-16,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 1.5265566588595902e-16,
+     "unassessed_keys_equal": true
+    },
+    "positive_log_power_original": {
+     "per_key": 2.040034807748725e-15,
+     "mean": 8.326672684688674e-17,
+     "ci95": 4.996003610813204e-16,
+     "standard_error": 7.979727989493313e-17,
+     "unassessed_keys_equal": true
+    },
+    "positive_power_interaction": {
+     "per_key": 3.4139358007223564e-15,
+     "mean": 4.440892098500626e-16,
+     "ci95": 1.887379141862766e-15,
+     "standard_error": 2.2898349882893854e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_lowered": {
+     "per_key": 1.1102230246251565e-16,
+     "mean": 5.551115123125783e-17,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 1.0408340855860843e-17,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_original": {
+     "per_key": 1.6653345369377348e-16,
+     "mean": 5.551115123125783e-17,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 1.0408340855860843e-17,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_interaction": {
+     "per_key": 2.220446049250313e-16,
+     "mean": 5.551115123125783e-17,
+     "ci95": 6.938893903907228e-17,
+     "standard_error": 1.3877787807814457e-17,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_interaction": {
+     "per_key": 1.0408340855860843e-17,
+     "mean": 0.0,
+     "ci95": 8.673617379884035e-19,
+     "standard_error": 1.3010426069826053e-18,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_lowered": {
+     "per_key": 1.734723475976807e-17,
+     "mean": 0.0,
+     "ci95": 6.938893903907228e-18,
+     "standard_error": 8.673617379884035e-19,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_original": {
+     "per_key": 1.214306433183765e-17,
+     "mean": 5.204170427930421e-18,
+     "ci95": 5.204170427930421e-18,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    }
+   },
+   "endpoints_compared": {
+    "reference_calculator": 9,
+    "separate_recomputation": 12
+   },
+   "largest_abs_difference": 3.4139358007223564e-15,
+   "pass_": true,
+   "dimensions": {
+    "lowered": [
+     8,
+     3,
+     10,
+     82,
+     82
+    ],
+    "original": [
+     8,
+     3,
+     10,
+     82,
+     82
+    ]
+   },
+   "power_interaction": {
+    "mean": 0.4143128916218122,
+    "ci95": [
+     0.34071179909937005,
+     0.48220521686563433
+    ]
+   },
+   "fc_row_mean_interaction": {
+    "mean": -0.010353752245440974,
+    "ci95": [
+     -0.01601835540642233,
+     -0.005052303924478858
+    ]
+   },
+   "rms_edge_standard_error": 0.019958210763671297,
+   "assessment": {
+    "power_interaction": {
+     "assessed": true,
+     "unassessed_keys": [],
+     "unresolved_target_by_key": {}
+    },
+    "positive_log_power_lowered": {
+     "assessed": true,
+     "unassessed_keys": [],
+     "unresolved_target_by_key": {}
+    },
+    "positive_power_interaction": {
+     "assessed": true,
+     "unassessed_keys": [],
+     "unresolved_target_by_key": {}
+    },
+    "fc_row_interaction": {
+     "assessed": true,
+     "edges": 81,
+     "edges_with_an_unassessed_key": 0,
+     "unassessed_keys": [],
+     "by_key": {}
+    }
+   }
+  },
+  "unresolved_edge_in_the_lowered_state": {
+   "against_the_reference_calculator": {
+    "power_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_lowered": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 1.6653345369377348e-16,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_original": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_lowered": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 5.551115123125783e-17,
+     "standard_error": 1.491862189340054e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_original": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 1.196959198423997e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 2.2898349882893854e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "positive_log_power_lowered": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "positive_power_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    }
+   },
+   "aggregation": {
+    "trajectory_fc_lowered": 0.0,
+    "trajectory_fc_original": 0.0,
+    "bootstrap_indices_equal": true,
+    "rms_edge_standard_error": 0.0
+   },
+   "against_the_separate_recomputation": {
+    "power_interaction": {
+     "per_key": 2.7755575615628914e-15,
+     "mean": 2.220446049250313e-16,
+     "ci95": 1.3322676295501878e-15,
+     "standard_error": 2.706168622523819e-16,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_lowered": {
+     "per_key": 2.546574062733953e-15,
+     "mean": 1.1102230246251565e-16,
+     "ci95": 1.222980050563649e-15,
+     "standard_error": 3.0531133177191805e-16,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_original": {
+     "per_key": 1.3322676295501878e-15,
+     "mean": 1.1102230246251565e-16,
+     "ci95": 4.440892098500626e-16,
+     "standard_error": 2.0816681711721685e-17,
+     "unassessed_keys_equal": true
+    },
+    "positive_log_power_lowered": {
+     "per_key": 3.1363800445660672e-15,
+     "mean": 3.885780586188048e-16,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 1.5265566588595902e-16,
+     "unassessed_keys_equal": true
+    },
+    "positive_log_power_original": {
+     "per_key": 2.040034807748725e-15,
+     "mean": 8.326672684688674e-17,
+     "ci95": 4.996003610813204e-16,
+     "standard_error": 7.979727989493313e-17,
+     "unassessed_keys_equal": true
+    },
+    "positive_power_interaction": {
+     "per_key": 3.4139358007223564e-15,
+     "mean": 4.440892098500626e-16,
+     "ci95": 1.887379141862766e-15,
+     "standard_error": 2.2898349882893854e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_lowered": {
+     "per_key": 1.1102230246251565e-16,
+     "mean": 5.551115123125783e-17,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 1.0408340855860843e-17,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_original": {
+     "per_key": 1.6653345369377348e-16,
+     "mean": 5.551115123125783e-17,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 1.0408340855860843e-17,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_interaction": {
+     "per_key": 2.220446049250313e-16,
+     "mean": 5.551115123125783e-17,
+     "ci95": 6.938893903907228e-17,
+     "standard_error": 1.3877787807814457e-17,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_interaction": {
+     "per_key": 1.0408340855860843e-17,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_lowered": {
+     "per_key": 1.734723475976807e-17,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_original": {
+     "per_key": 1.214306433183765e-17,
+     "mean": 5.204170427930421e-18,
+     "ci95": 5.204170427930421e-18,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    }
+   },
+   "endpoints_compared": {
+    "reference_calculator": 9,
+    "separate_recomputation": 12
+   },
+   "largest_abs_difference": 3.4139358007223564e-15,
+   "pass_": true,
+   "power_interaction_assessed": true,
+   "row_mean_unassessed": true,
+   "edges_assessed": 80,
+   "edges_unassessed": 1,
+   "unassessed_keys_of_that_edge": 1,
+   "original_polarity_map_assessed": true,
+   "rms_edge_standard_error_unassessed": true,
+   "assessment": {
+    "assessed": false,
+    "edges": 81,
+    "edges_with_an_unassessed_key": 1,
+    "unassessed_keys": [
+     1405
+    ],
+    "by_key": {
+     "1405": {
+      "edges_unassessed": 1,
+      "unresolved_parcels": {
+       "lowered pol050": [],
+       "lowered neg050": [
+        7
+       ],
+       "original pol050": [],
+       "original neg050": []
+      }
+     }
+    }
+   }
+  },
+  "unresolved_baseline_of_the_original_state": {
+   "against_the_reference_calculator": {
+    "power_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_lowered": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_original": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_lowered": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 5.551115123125783e-17,
+     "standard_error": 1.491862189340054e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_original": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 1.196959198423997e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 2.2898349882893854e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "positive_log_power_lowered": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "positive_power_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    }
+   },
+   "aggregation": {
+    "trajectory_fc_lowered": 0.0,
+    "trajectory_fc_original": 0.0,
+    "bootstrap_indices_equal": true,
+    "rms_edge_standard_error": 6.938893903907228e-18
+   },
+   "against_the_separate_recomputation": {
+    "power_interaction": {
+     "per_key": 2.7755575615628914e-15,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_lowered": {
+     "per_key": 2.546574062733953e-15,
+     "mean": 1.1102230246251565e-16,
+     "ci95": 1.222980050563649e-15,
+     "standard_error": 3.0531133177191805e-16,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_original": {
+     "per_key": 1.3322676295501878e-15,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "positive_log_power_lowered": {
+     "per_key": 3.1363800445660672e-15,
+     "mean": 3.885780586188048e-16,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 1.5265566588595902e-16,
+     "unassessed_keys_equal": true
+    },
+    "positive_log_power_original": {
+     "per_key": 2.040034807748725e-15,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "positive_power_interaction": {
+     "per_key": 2.942091015256665e-15,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_lowered": {
+     "per_key": 1.1102230246251565e-16,
+     "mean": 5.551115123125783e-17,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 1.0408340855860843e-17,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_original": {
+     "per_key": 1.6653345369377348e-16,
+     "mean": 5.551115123125783e-17,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 1.0408340855860843e-17,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_interaction": {
+     "per_key": 2.220446049250313e-16,
+     "mean": 5.551115123125783e-17,
+     "ci95": 6.938893903907228e-17,
+     "standard_error": 1.3877787807814457e-17,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_interaction": {
+     "per_key": 1.0408340855860843e-17,
+     "mean": 0.0,
+     "ci95": 8.673617379884035e-19,
+     "standard_error": 1.3010426069826053e-18,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_lowered": {
+     "per_key": 1.734723475976807e-17,
+     "mean": 0.0,
+     "ci95": 6.938893903907228e-18,
+     "standard_error": 8.673617379884035e-19,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_original": {
+     "per_key": 1.214306433183765e-17,
+     "mean": 5.204170427930421e-18,
+     "ci95": 5.204170427930421e-18,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    }
+   },
+   "endpoints_compared": {
+    "reference_calculator": 9,
+    "separate_recomputation": 12
+   },
+   "largest_abs_difference": 3.1363800445660672e-15,
+   "pass_": true,
+   "power_interaction_unassessed": true,
+   "unassessed_keys": 1,
+   "value_of_that_key_is_nan": true,
+   "other_keys_kept": 7,
+   "lowered_negative_response_assessed": true,
+   "lowered_positive_response_assessed": true,
+   "positive_interaction_unassessed": true,
+   "absolute_powers_kept": true,
+   "fc_edges_assessed": 81,
+   "assessment": {
+    "assessed": false,
+    "unassessed_keys": [
+     1408
+    ],
+    "unresolved_target_by_key": {
+     "1408": [
+      "original baseline"
+     ]
+    }
+   }
+  },
+  "unresolved_target_in_a_positive_arm_of_the_lowered_state": {
+   "against_the_reference_calculator": {
+    "power_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_lowered": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 1.6653345369377348e-16,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_original": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_lowered": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_original": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 1.196959198423997e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "positive_log_power_lowered": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "positive_power_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    }
+   },
+   "aggregation": {
+    "trajectory_fc_lowered": 0.0,
+    "trajectory_fc_original": 0.0,
+    "bootstrap_indices_equal": true,
+    "rms_edge_standard_error": 0.0
+   },
+   "against_the_separate_recomputation": {
+    "power_interaction": {
+     "per_key": 2.7755575615628914e-15,
+     "mean": 2.220446049250313e-16,
+     "ci95": 1.3322676295501878e-15,
+     "standard_error": 2.706168622523819e-16,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_lowered": {
+     "per_key": 2.546574062733953e-15,
+     "mean": 1.1102230246251565e-16,
+     "ci95": 1.222980050563649e-15,
+     "standard_error": 3.0531133177191805e-16,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_original": {
+     "per_key": 1.3322676295501878e-15,
+     "mean": 1.1102230246251565e-16,
+     "ci95": 4.440892098500626e-16,
+     "standard_error": 2.0816681711721685e-17,
+     "unassessed_keys_equal": true
+    },
+    "positive_log_power_lowered": {
+     "per_key": 2.886579864025407e-15,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "positive_log_power_original": {
+     "per_key": 2.040034807748725e-15,
+     "mean": 8.326672684688674e-17,
+     "ci95": 4.996003610813204e-16,
+     "standard_error": 7.979727989493313e-17,
+     "unassessed_keys_equal": true
+    },
+    "positive_power_interaction": {
+     "per_key": 3.4139358007223564e-15,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_lowered": {
+     "per_key": 1.1102230246251565e-16,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_original": {
+     "per_key": 1.6653345369377348e-16,
+     "mean": 5.551115123125783e-17,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 1.0408340855860843e-17,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_interaction": {
+     "per_key": 2.220446049250313e-16,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_interaction": {
+     "per_key": 9.540979117872439e-18,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_lowered": {
+     "per_key": 1.3877787807814457e-17,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_original": {
+     "per_key": 1.214306433183765e-17,
+     "mean": 5.204170427930421e-18,
+     "ci95": 5.204170427930421e-18,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    }
+   },
+   "endpoints_compared": {
+    "reference_calculator": 9,
+    "separate_recomputation": 12
+   },
+   "largest_abs_difference": 3.4139358007223564e-15,
+   "pass_": true,
+   "positive_response_unassessed": true,
+   "power_interaction_assessed": true,
+   "edges_unassessed": 81,
+   "keys_unassessed_per_edge": 1,
+   "original_polarity_map_assessed": true,
+   "assessment": {
+    "assessed": false,
+    "unassessed_keys": [
+     1410
+    ],
+    "unresolved_target_by_key": {
+     "1410": [
+      "lowered field arm"
+     ]
+    }
+   }
+  },
+  "unresolved_target_in_a_negative_arm_of_the_original_state": {
+   "against_the_reference_calculator": {
+    "power_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_lowered": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_original": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_lowered": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 5.551115123125783e-17,
+     "standard_error": 1.491862189340054e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_original": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "positive_log_power_lowered": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "positive_power_interaction": {
+     "per_key": 0.0,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    }
+   },
+   "aggregation": {
+    "trajectory_fc_lowered": 0.0,
+    "trajectory_fc_original": 0.0,
+    "bootstrap_indices_equal": true,
+    "rms_edge_standard_error": 0.0
+   },
+   "against_the_separate_recomputation": {
+    "power_interaction": {
+     "per_key": 2.7755575615628914e-15,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_lowered": {
+     "per_key": 2.546574062733953e-15,
+     "mean": 1.1102230246251565e-16,
+     "ci95": 1.222980050563649e-15,
+     "standard_error": 3.0531133177191805e-16,
+     "unassessed_keys_equal": true
+    },
+    "negative_log_power_original": {
+     "per_key": 1.3322676295501878e-15,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "positive_log_power_lowered": {
+     "per_key": 3.1363800445660672e-15,
+     "mean": 3.885780586188048e-16,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 1.5265566588595902e-16,
+     "unassessed_keys_equal": true
+    },
+    "positive_log_power_original": {
+     "per_key": 2.040034807748725e-15,
+     "mean": 8.326672684688674e-17,
+     "ci95": 4.996003610813204e-16,
+     "standard_error": 7.979727989493313e-17,
+     "unassessed_keys_equal": true
+    },
+    "positive_power_interaction": {
+     "per_key": 3.4139358007223564e-15,
+     "mean": 4.440892098500626e-16,
+     "ci95": 1.887379141862766e-15,
+     "standard_error": 2.2898349882893854e-16,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_lowered": {
+     "per_key": 1.1102230246251565e-16,
+     "mean": 5.551115123125783e-17,
+     "ci95": 1.1102230246251565e-16,
+     "standard_error": 1.0408340855860843e-17,
+     "unassessed_keys_equal": true
+    },
+    "fc_polarity_original": {
+     "per_key": 1.6653345369377348e-16,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_interaction": {
+     "per_key": 2.220446049250313e-16,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_interaction": {
+     "per_key": 1.0408340855860843e-17,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_lowered": {
+     "per_key": 1.734723475976807e-17,
+     "mean": 0.0,
+     "ci95": 6.938893903907228e-18,
+     "standard_error": 8.673617379884035e-19,
+     "unassessed_keys_equal": true
+    },
+    "fc_row_mean_original": {
+     "per_key": 1.214306433183765e-17,
+     "mean": 0.0,
+     "ci95": 0.0,
+     "standard_error": 0.0,
+     "unassessed_keys_equal": true
+    }
+   },
+   "endpoints_compared": {
+    "reference_calculator": 9,
+    "separate_recomputation": 12
+   },
+   "largest_abs_difference": 3.4139358007223564e-15,
+   "pass_": true,
+   "power_interaction_unassessed": true,
+   "fc_row_unassessed_edges": 81,
+   "lowered_negative_response_assessed": true,
+   "lowered_polarity_map_assessed": true,
+   "positive_interaction_assessed": true,
+   "assessment": {
+    "assessed": false,
+    "unassessed_keys": [
+     1407
+    ],
+    "unresolved_target_by_key": {
+     "1407": [
+      "original field arm"
+     ]
+    }
+   }
+  },
+  "secondary_rate_power_under_its_own_mask": {
+   "rate_interaction_unassessed": true,
+   "rate_unassessed_keys": 1,
+   "drive_interaction_assessed": true,
+   "bold_endpoints_unchanged": true,
+   "secondary_endpoints": [
+    "secondary_drive_negative_log_power_lowered",
+    "secondary_drive_negative_log_power_original",
+    "secondary_drive_positive_log_power_lowered",
+    "secondary_drive_positive_log_power_original",
+    "secondary_drive_positive_power_interaction",
+    "secondary_drive_power_interaction",
+    "secondary_own_negative_log_power_lowered",
+    "secondary_own_negative_log_power_original",
+    "secondary_own_positive_log_power_lowered",
+    "secondary_own_positive_log_power_original",
+    "secondary_own_positive_power_interaction",
+    "secondary_own_power_interaction",
+    "secondary_rate_negative_log_power_lowered",
+    "secondary_rate_negative_log_power_original",
+    "secondary_rate_positive_log_power_lowered",
+    "secondary_rate_positive_log_power_original",
+    "secondary_rate_positive_power_interaction",
+    "secondary_rate_power_interaction"
+   ],
+   "pass_": true
+  },
+  "definitions": {
+   "covariance_average_minus_mean_window_fc_max": 0.023515990223657617,
+   "log_of_means_minus_mean_of_logs_max": 0.04428367229547464,
+   "fc_diagonal_is_one": true,
+   "sign": {
+    "rule": "lowered tonic state minus original tonic state",
+    "power_interaction_is_lowered_minus_original": true,
+    "fc_interaction_is_lowered_minus_original": true
+   },
+   "pass_": true
+  },
+  "refusals": {
+   "two_states_stacked_into_one_design": {
+    "refused": true,
+    "reason": "A one-state design is required: the two tonic states are never stacked into one design",
+    "ok": true
+   },
+   "one_state_as_both_operands": {
+    "refused": true,
+    "reason": "The two designs carry one state label: an operand is never compared with itself",
+    "ok": true
+   },
+   "seven_keys": {
+    "refused": true,
+    "reason": "All 8 complete keys are required; 7 supplied",
+    "ok": true
+   },
+   "keys_in_another_order_in_the_original_state": {
+    "refused": true,
+    "reason": "The two tonic states do not hold the same keys, arms and parcels in the same order",
+    "ok": true
+   },
+   "arms_in_another_order_in_the_original_state": {
+    "refused": true,
+    "reason": "The two tonic states do not hold the same keys, arms and parcels in the same order",
+    "ok": true
+   },
+   "nonfinite_covariance": {
+    "refused": true,
+    "reason": "Nonfinite covariance or a resolution mask of another shape: an undefined value is never replaced",
+    "ok": true
+   },
+   "nine_windows_of_power": {
+    "refused": true,
+    "reason": "Window powers of signal bold do not match the design, or are nonfinite or negative",
+    "ok": true
+   },
+   "pairing": {
+    "identity_and_tonic_state_only": [],
+    "another_initial_vector": [
+     "x0_sha"
+    ],
+    "another_schedule": [
+     "onset"
+    ],
+    "another_field": [
+     "field.u_mv"
+    ],
+    "a_kept_chain_alone": [],
+    "another_checkpoint_interval": [
+     "continuation"
+    ],
+    "another_tonic_target": [
+     "field.tonic.target"
+    ],
+    "ok": true
+   },
+   "pass_": true
+  },
+  "original_tonic_operands_from_the_accepted_archives": {
+   "admitted": {
+    "folder": "notes/2026-11-28_klaus_tdcslong",
+    "block": "fit_tdcslong",
+    "state": "T0",
+    "configuration_sha256": "e6321338b5154f01998bfb1b1298afb6d76e0fbf36a1cbf9a713084a780a5b05",
+    "records_admitted": 72,
+    "records_selected": 24,
+    "releases": {
+     "base": "7c1d707",
+     "arm": "d579085"
+    },
+    "manifest_sha256": {
+     "base": "a3e42dc0f01483462a67f26c115d1dbc3087c32704a96f0958e71815860c7fa3",
+     "arm": "7286d54dd3698733e2f48fe386ca645739fdf2461ff6bb645cc4f5ef39113a18"
+    },
+    "ledger_sha256": {
+     "base": "36abe964eee3ece50c3119c40a3f1ee8cea1e5fe0b038edee35e05d570aae5fe",
+     "arm": "a336d5eb381142a87fe61a6acf330bc49ec04c02bc6941f952585c9bc6ad2e15"
+    },
+    "worker_pins_sha256": "2da230602d86abc971b83e76b00c8d9cdf3a5aeb6b50650571eafe5b5d5da0b3",
+    "pinned_report_sha256": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1",
+    "archives": 24,
+    "wall_s": 2.4197192192077637
+   },
+   "completed_report": {
+    "file": "notes/2026-11-28_klaus_tdcslong/confirmation_report.json",
+    "sha256": "45c9b631aa38ee046687b519db4f3e0f92309e35c6735bd71fa9526fa368140a",
+    "state": "T0",
+    "script_sha256": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1"
+   },
+   "values": {
+    "keys": [
+     1405,
+     1406,
+     1407,
+     1408,
+     1409,
+     1410,
+     1411,
+     1412
+    ],
+    "negative_log_power": [
+     -0.7950650930061478,
+     -0.9203681728234514,
+     -0.9332923232390975,
+     -0.8761899778824507,
+     -0.9075579406522039,
+     -0.8007103614657609,
+     -0.8051720866201961,
+     -0.8532864898388368
+    ],
+    "positive_log_power": [
+     0.6127025960333121,
+     0.4486678980668408,
+     0.48576562072641494,
+     0.4047822913319763,
+     0.6649732519774965,
+     0.6173956063284578,
+     0.6170017870102349,
+     0.5118676462160927
+    ],
+    "polarity_row_mean": [
+     -0.0510949632648025,
+     -0.03947842807140461,
+     -0.04778076002489603,
+     -0.06672825999307187,
+     -0.05198376163000635,
+     -0.06500700026998561,
+     -0.05600722339313089,
+     -0.03891506670164113
+    ],
+    "polarity_row_edges": 81,
+    "unresolved_trajectories_at_target": 0,
+    "unresolved_parcels": 0
+   },
+   "largest_abs_difference_from_the_completed_report": {
+    "negative_log_power": 0.0,
+    "positive_log_power": 0.0,
+    "polarity_row": 0.0,
+    "polarity_row_mean": 0.0,
+    "rate_negative_log_power": 0.0,
+    "rate_positive_log_power": 0.0,
+    "drive_negative_log_power": 0.0,
+    "drive_positive_log_power": 0.0,
+    "trajectory_power": 0.0,
+    "trajectory_fc": 0.0
+   },
+   "exactly_equal": true,
+   "tolerance": 1e-12,
+   "altered_configurations": {
+    "another_hash_of_a_field_archive": {
+     "refused": true,
+     "reason": "Original-tonic operands: s3b_tdcslongT0neg050_a1_b-1.5_ell0.45_ic1405_dt0.25ms is not the archive, key, state, arm and initial vector that the configuration names",
+     "ok": true
+    },
+    "another_hash_of_a_baseline_archive": {
+     "refused": true,
+     "reason": "Original-tonic operands: s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms is not the archive, key, state, arm and initial vector that the configuration names",
+     "ok": true
+    },
+    "another_hash_of_the_pinned_means": {
+     "refused": true,
+     "reason": "Original-tonic operands: the pinned means of s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms are of another SHA-256",
+     "ok": true
+    },
+    "another_hash_of_a_submitted_case": {
+     "refused": true,
+     "reason": "Original-tonic operands: the submitted case or the result of s3b_tdcslongT0pol050_a1_b-1.5_ell0.45_ic1405_dt0.25ms is of another SHA-256",
+     "ok": true
+    },
+    "another_hash_of_the_base_ledger": {
+     "refused": true,
+     "reason": "Original-tonic operands: ledger.json of phase base of the completed study is absent or of another SHA-256",
+     "ok": true
+    },
+    "another_hash_of_the_arm_manifest": {
+     "refused": true,
+     "reason": "Original-tonic operands: manifest.json of phase arm of the completed study is absent or of another SHA-256",
+     "ok": true
+    },
+    "another_hash_of_the_completed_configuration": {
+     "refused": true,
+     "reason": "Original-tonic operands: the configuration of the completed study is absent or of another SHA-256",
+     "ok": true
+    },
+    "a_cell_of_another_tonic_state": {
+     "refused": true,
+     "reason": "Original-tonic operands: s3b_tdcslongT1neg050_a1_b-1.5_ell0.45_ic1405_dt0.25ms is not the archive, key, state, arm and initial vector that the configuration names",
+     "ok": true
+    },
+    "another_reference_state": {
+     "refused": true,
+     "reason": "Original-tonic operands: s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms is not the archive, key, state, arm and initial vector that the configuration names",
+     "ok": true
+    },
+    "another_block_name_for_the_completed_study": {
+     "refused": true,
+     "reason": "Phase base: the manifest belongs to another kind, block or phase",
+     "ok": true
+    },
+    "keys_in_another_order": {
+     "refused": true,
+     "reason": "Original-tonic operands: the configuration does not name one cell for every key and arm, in the order of its keys",
+     "ok": true
+    },
+    "another_initial_vector_for_a_key": {
+     "refused": true,
+     "reason": "Original-tonic operands: s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms is not the archive, key, state, arm and initial vector that the configuration names",
+     "ok": true
+    },
+    "ok": true
+   },
+   "pass_": true
+  }
+ },
+ "calculators": {
+  "reference_calculator": {
+   "file": "notes/2026-11-28_kaiti_tdcs_state/confirmation_estimands.py",
+   "sha256": "3458a8ca8e1bbfd6584213b9ddac4549f28ea0c0d21c3b9e5a7968e9cd17bdb0",
+   "role": "Kaiti's calculator of the completed study, called for comparison only, on a two-state array in which every cell is itself"
+  },
+  "separate_recomputation": {
+   "file": "notes/2026-12-01_klaus_low_tonic/extension_recompute.py",
+   "sha256": "c1733fccd06c8a5bcbb35f5cac3b487443ffae92b7c233ab0675388f97a2dbfd",
+   "role": "second route written apart from this script, by the same author; called for comparison only"
+  }
+ },
+ "scope": "no record of the extension is read; the witnesses on saved witness and fixture records are in --witness",
+ "wall_s": 5.121748924255371,
+ "pass_all": true
+}

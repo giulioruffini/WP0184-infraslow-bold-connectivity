@@ -1,0 +1,53 @@
+{
+ "created": "2026-12-01 17:54:40 CET",
+ "script_sha256": "479e09ecbafcfc0b254f629c40fed1adc04f9077557a9552cb5ac8a33ece75f2",
+ "report_sha256": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1",
+ "function": "r1_tdcslong_report.admit_phase",
+ "block": "fit_tdcslow",
+ "phase": "base",
+ "source_lines": [
+  240,
+  261
+ ],
+ "statements": 21,
+ "omitted": "the assignment of the ledger rows; an empty list is passed",
+ "queue_sha256": "b4b8a8630b2e55d47997ae8b8478fc3d24ed032b259bd08ec0b13b245e09f75d",
+ "manifest_sha256": "a501fccca7a0cda346dfba551f6fc4a0e090edd1f6ee9408943b4ef9e08c882a",
+ "base_queue_sha256": "b4b8a8630b2e55d47997ae8b8478fc3d24ed032b259bd08ec0b13b245e09f75d",
+ "configuration_sha256": "d6baa14df2cd93eddc60375a8274e08d2d738805f8fc0c1e521232677da56bdc",
+ "declared_records": 8,
+ "queue_records": 8,
+ "live": {
+  "admitted": true,
+  "refusal": null
+ },
+ "controls": [
+  {
+   "control": "two records of the queue exchanged",
+   "must_refuse_with": "in its order",
+   "refusal": "Phase base: the queue does not hold exactly the cases that the configuration declares, in its order",
+   "pass_": true
+  },
+  {
+   "control": "a record with another tonic increment",
+   "must_refuse_with": "does not carry the key, tonic state and initial vector",
+   "refusal": "Phase base: case s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms does not carry the key, tonic state and initial vector that the configuration declares",
+   "pass_": true
+  },
+  {
+   "control": "a record with another key outside the declared variation",
+   "must_refuse_with": "is not the baseline case that the configuration declares by hash",
+   "refusal": "Phase base: case s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms is not the baseline case that the configuration declares by hash",
+   "pass_": true
+  },
+  {
+   "control": "a record with a field",
+   "must_refuse_with": "is not the baseline case that the configuration declares by hash",
+   "refusal": "Phase base: case s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms is not the baseline case that the configuration declares by hash",
+   "pass_": true
+  }
+ ],
+ "phase_folder_unchanged": true,
+ "pass_all": true,
+ "scope": "the rules of admit_phase on the manifest and the queue; its rules on the ledger and on the records are evaluated at the closure"
+}

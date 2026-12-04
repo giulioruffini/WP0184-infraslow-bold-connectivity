@@ -1,0 +1,72 @@
+{
+ "stage": "3b",
+ "kind": "autonomous",
+ "alpha": 1,
+ "beta_over_H": -1.5,
+ "beta": -9.583107410332383,
+ "beta_H": 6.388738273554922,
+ "ell": 0.0,
+ "G": 0.0,
+ "ic": 1401,
+ "ic_set": null,
+ "dt": 0.00025,
+ "T": 2400.0,
+ "I": 373.635114375929,
+ "m": 0.532879117091436,
+ "m_provenance": "T05 complete-cycle mean (qualified)",
+ "windows": [
+  [
+   400.0,
+   1400.0
+  ],
+  [
+   1400.0,
+   2400.0
+  ]
+ ],
+ "norm": [
+  400.0,
+  2400.0
+ ],
+ "id": "s3b_q2isomean_a1_b-1.5_ell0_ic1401_dt0.25ms",
+ "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+ "chart_sha": "933cb51545f70caa7278724da2f96bbf756cd8e7700ed15335bd1b703ccb9505",
+ "p_sha": "934bebf502c8143251dd3b3066123ffcce4c9b2cdc8640b03178cacbc6656c61",
+ "input_convention": "general: p_i = I + beta eta_i + (1 - alpha) G m k_i; I_phys = I + beta eta_i - alpha G m k_i (r1_variants.inputs_general)",
+ "compensation": "full compensation (alpha 1)",
+ "I_phys_min": 359.69123294038445,
+ "I_phys_max": 402.67487589059465,
+ "I_phys_negative_nodes": 0,
+ "I_init_min": 359.69123294038445,
+ "I_init_max": 402.67487589059465,
+ "delivered_reference_min": 359.69123294038445,
+ "delivered_reference_max": 402.67487589059465,
+ "delivered_reference_sd": 8.726777154520214,
+ "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+ "release": null,
+ "status": "ok",
+ "variant": "q2isomean",
+ "variant_desc": "A-mean: zero dynamic coupling, constant input delivered_mean[2]_i of the paired T13 native record (p_i + mean C_i over [400, 2400))",
+ "release_note": null,
+ "spec": "82aff90",
+ "spec_note": "notes/2026-10-22_kaiti_fast_input/proposal.md",
+ "task": "Q2 test A",
+ "G_dynamic": 0.0,
+ "G_reference": 324.0117481858343,
+ "input_mode": "mean",
+ "u_applied_sha": "df77be2d70b899f3970a074410eabca995b0f6e014b777d15de31edf594585ed",
+ "u_applied_file": "notes/2026-10-22_klaus_iso/inputs/u_mean_ic1401.npy",
+ "native_comparator": {
+  "id": "s3b_q2native_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+  "archive": "notes/2026-10-21_klaus_q2/records/s3b_q2native_a1_b-1.5_ell0.45_ic1401_dt0.25ms.npz",
+  "npz_sha256": "1967855907a0cf82593e9791c7d539a361aa8b1bdfb0fef749b81d6b7680e65e",
+  "source_array": "delivered_mean[2] (mean of u = p + C over [400, 2400))"
+ },
+ "filter": {
+  "arm": "native",
+  "nsec": 0,
+  "cmul": 0.0,
+  "applied_to": "none: the dynamic network term is zero (G_dynamic = 0); no interparcel signal is delivered"
+ },
+ "observation": "X_i = 270 r_i + u_i (no counterfactual network input)"
+}

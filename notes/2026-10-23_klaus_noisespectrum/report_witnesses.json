@@ -1,0 +1,79 @@
+{
+ "created": "2026-10-23 18:41:33 CEST",
+ "consistent_block_admitted": {
+  "refused": false,
+  "admitted": 2,
+  "pass_": true
+ },
+ "undeclared_result_refused": {
+  "refused": true,
+  "error": "report refused:\nundeclared result file s3b_q2shpnoise_undeclared.json",
+  "pass_": true
+ },
+ "missing_completion_refused": {
+  "refused": true,
+  "error": "report refused:\ns3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: no job_done row for release fixture",
+  "pass_": true
+ },
+ "failed_witness_refused": {
+  "refused": true,
+  "error": "report refused:\ns3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: observation witness failed",
+  "pass_": true
+ },
+ "nan_refused": {
+  "refused": true,
+  "error": "nonfinite coefficients or power: ../../../../../var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/nsrep_witness_v0mmy37g/tmpwhvdel9g/records/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.npz",
+  "pass_": true
+ },
+ "mutated_archived_cutoff_refused": {
+  "refused": true,
+  "error": "report refused:\ns3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: archived case differs from the submitted case in ['noise_filter']; PING model, seed, transmission arm or external-noise filter differs",
+  "pass_": true
+ },
+ "mutated_archived_window_refused": {
+  "refused": true,
+  "error": "report refused:\ns3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: archived case differs from the submitted case in ['windows']",
+  "pass_": true
+ },
+ "mutated_archived_sos_refused": {
+  "refused": true,
+  "error": "report refused:\ns3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: archived case differs from the submitted case in ['noise_filter']; PING model, seed, transmission arm or external-noise filter differs",
+  "pass_": true
+ },
+ "retention_false_refused": {
+  "refused": true,
+  "error": "report refused:\ns3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: scratch not retired",
+  "pass_": true
+ },
+ "estimator_tones": {
+  "rows": [
+   {
+    "frequency_hz": 0.1004,
+    "exact_hann_iso_power": 0.28776741791500005,
+    "coarse_estimate": 4.629099504016378e-07,
+    "exact_over_estimate": 621648.8059185644
+   },
+   {
+    "frequency_hz": 0.101,
+    "exact_hann_iso_power": 0.08333333333333169,
+    "coarse_estimate": 4.629099504016378e-07,
+    "exact_over_estimate": 180020.61364424895
+   },
+   {
+    "frequency_hz": 0.105,
+    "exact_hann_iso_power": 1.143852710508954e-32,
+    "coarse_estimate": 4.629099504016378e-07,
+    "exact_over_estimate": 2.471004802373561e-26
+   },
+   {
+    "frequency_hz": 0.2,
+    "exact_hann_iso_power": 2.5644031463039668e-33,
+    "coarse_estimate": 4.629099504016378e-07,
+    "exact_over_estimate": 5.5397451363467035e-27
+   }
+  ],
+  "statement": "near the band edge (0.1004, 0.101 Hz) the exact Hann ISO power exceeds the coarse estimate by five to six orders of magnitude (near-edge main-lobe spill omitted: the estimate is not conservative); for tones exactly on a bin (0.105, 0.2 Hz) the periodic Hann leaks nothing into the band and the estimate overstates; the estimate is therefore not an error bound in either direction and stays outside the resolution decision",
+  "pass_": true
+ },
+ "pass_all": true
+}

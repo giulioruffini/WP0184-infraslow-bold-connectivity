@@ -1,0 +1,941 @@
+{
+ "created": "2026-11-28 21:43:36 CET",
+ "gate": "notes/2026-11-28_klaus_tdcslong/bench_gate.py",
+ "gate_sha256": "91ec5255ee20f852808b1d087adc6f0597bf45404c1d907186045ad76525368b",
+ "witness_sha256": "080903980ad68b6f5dd070455633980dd6ff35da94fe5a8cfe26e1b4e9025866",
+ "rows": [
+  {
+   "group": "read",
+   "name": "exit status 0 is ok",
+   "want": true,
+   "got": true,
+   "pass_": true
+  },
+  {
+   "group": "read",
+   "name": "nonzero exit status is not ok",
+   "want": false,
+   "got": false,
+   "pass_": true
+  },
+  {
+   "group": "read",
+   "name": "nonzero exit status with output is not ok",
+   "want": false,
+   "got": false,
+   "pass_": true
+  },
+  {
+   "group": "read",
+   "name": "a timeout is not ok",
+   "want": false,
+   "got": false,
+   "pass_": true
+  },
+  {
+   "group": "read",
+   "name": "a missing command is not ok",
+   "want": false,
+   "got": false,
+   "pass_": true
+  },
+  {
+   "group": "listing",
+   "name": "failed query is unknown",
+   "want": null,
+   "got": null,
+   "pass_": true
+  },
+  {
+   "group": "listing",
+   "name": "failed query with stale output is unknown",
+   "want": null,
+   "got": null,
+   "pass_": true
+  },
+  {
+   "group": "listing",
+   "name": "empty output is unknown",
+   "want": null,
+   "got": null,
+   "pass_": true
+  },
+  {
+   "group": "listing",
+   "name": "unparsable output is unknown",
+   "want": null,
+   "got": null,
+   "pass_": true
+  },
+  {
+   "group": "listing",
+   "name": "a listing without this process is unknown",
+   "want": null,
+   "got": null,
+   "pass_": true
+  },
+  {
+   "group": "listing",
+   "name": "quiet machine: no worker; this process and its shell are not workers",
+   "want": [],
+   "got": [],
+   "pass_": true
+  },
+  {
+   "group": "listing",
+   "name": "a python process naming r1_ is a worker",
+   "want": [
+    700
+   ],
+   "got": [
+    700
+   ],
+   "pass_": true
+  },
+  {
+   "group": "listing",
+   "name": "a python process above 5 GB is a worker",
+   "want": [
+    710
+   ],
+   "got": [
+    710
+   ],
+   "pass_": true
+  },
+  {
+   "group": "listing",
+   "name": "any process naming r1_tdcs is a worker",
+   "want": [
+    720
+   ],
+   "got": [
+    720
+   ],
+   "pass_": true
+  },
+  {
+   "group": "listing",
+   "name": "a foreign shell naming python and r1_ is a worker",
+   "want": [
+    730
+   ],
+   "got": [
+    730
+   ],
+   "pass_": true
+  },
+  {
+   "group": "listing",
+   "name": "a caffeinate holder alone is not a worker",
+   "want": [],
+   "got": [],
+   "pass_": true
+  },
+  {
+   "group": "scratch",
+   "name": "absent root: no file, no error",
+   "want": [
+    0,
+    []
+   ],
+   "got": [
+    0,
+    []
+   ],
+   "pass_": true
+  },
+  {
+   "group": "scratch",
+   "name": "three files counted",
+   "want": [
+    3,
+    []
+   ],
+   "got": [
+    3,
+    []
+   ],
+   "pass_": true
+  },
+  {
+   "group": "scratch",
+   "name": "a traversal error is reported, not counted as empty",
+   "want": [
+    0,
+    1
+   ],
+   "got": [
+    0,
+    1
+   ],
+   "pass_": true
+  },
+  {
+   "group": "audit",
+   "name": "valid audit",
+   "want": [],
+   "got": [],
+   "pass_": true
+  },
+  {
+   "group": "audit",
+   "name": "pass_all absent is refused",
+   "want": true,
+   "got": true,
+   "pass_": true
+  },
+  {
+   "group": "audit",
+   "name": "pass_all None is refused",
+   "want": true,
+   "got": true,
+   "pass_": true
+  },
+  {
+   "group": "audit",
+   "name": "pass_all the string true is refused",
+   "want": true,
+   "got": true,
+   "pass_": true
+  },
+  {
+   "group": "audit",
+   "name": "pass_all the integer 1 is refused",
+   "want": true,
+   "got": true,
+   "pass_": true
+  },
+  {
+   "group": "audit",
+   "name": "pass_all False is refused",
+   "want": true,
+   "got": true,
+   "pass_": true
+  },
+  {
+   "group": "audit",
+   "name": "queue hash absent is refused",
+   "want": true,
+   "got": true,
+   "pass_": true
+  },
+  {
+   "group": "audit",
+   "name": "queue hash None is refused",
+   "want": true,
+   "got": true,
+   "pass_": true
+  },
+  {
+   "group": "audit",
+   "name": "another queue hash is refused",
+   "want": true,
+   "got": true,
+   "pass_": true
+  },
+  {
+   "group": "audit",
+   "name": "no pins is refused",
+   "want": true,
+   "got": true,
+   "pass_": true
+  },
+  {
+   "group": "audit",
+   "name": "pins not a map is refused",
+   "want": true,
+   "got": true,
+   "pass_": true
+  },
+  {
+   "group": "audit",
+   "name": "a pin that is not a SHA-256 is refused",
+   "want": true,
+   "got": true,
+   "pass_": true
+  },
+  {
+   "group": "audit",
+   "name": "audit not an object is refused",
+   "want": true,
+   "got": true,
+   "pass_": true
+  },
+  {
+   "group": "audit",
+   "name": "a released queue hash that is not a SHA-256 is refused",
+   "want": true,
+   "got": true,
+   "pass_": true
+  },
+  {
+   "group": "revision",
+   "name": "failed lookup resolves to nothing",
+   "want": null,
+   "got": null,
+   "pass_": true
+  },
+  {
+   "group": "revision",
+   "name": "failed lookup with output resolves to nothing",
+   "want": null,
+   "got": null,
+   "pass_": true
+  },
+  {
+   "group": "revision",
+   "name": "empty output resolves to nothing",
+   "want": null,
+   "got": null,
+   "pass_": true
+  },
+  {
+   "group": "revision",
+   "name": "an abbreviated name in the output resolves to nothing",
+   "want": null,
+   "got": null,
+   "pass_": true
+  },
+  {
+   "group": "revision",
+   "name": "a full commit name resolves",
+   "want": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "got": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "valid inputs pass",
+   "want": [
+    true,
+    []
+   ],
+   "got": [
+    true,
+    []
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "process query fails",
+   "want": [
+    false,
+    [
+     "no_other_worker",
+     "process_listing_known"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_other_worker",
+     "process_listing_known"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "process query fails but returns a stale listing",
+   "want": [
+    false,
+    [
+     "no_other_worker",
+     "process_listing_known"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_other_worker",
+     "process_listing_known"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "process query returns nothing",
+   "want": [
+    false,
+    [
+     "no_other_worker",
+     "process_listing_known"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_other_worker",
+     "process_listing_known"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "process listing lacks this process",
+   "want": [
+    false,
+    [
+     "no_other_worker",
+     "process_listing_known"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_other_worker",
+     "process_listing_known"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "a worker in the checked listing",
+   "want": [
+    false,
+    [
+     "no_other_worker"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_other_worker"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "a worker reported by the frozen call only",
+   "want": [
+    false,
+    [
+     "no_other_worker"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_other_worker"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "tracked-status query fails",
+   "want": [
+    false,
+    [
+     "no_pinned_tracked_file_modified"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_pinned_tracked_file_modified"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "a tracked pinned file is modified",
+   "want": [
+    false,
+    [
+     "no_pinned_tracked_file_modified"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_pinned_tracked_file_modified"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "power query fails",
+   "want": [
+    false,
+    [
+     "mains"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "mains"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "power query returns nothing",
+   "want": [
+    false,
+    [
+     "mains"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "mains"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "on battery",
+   "want": [
+    false,
+    [
+     "mains"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "mains"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "the release does not resolve",
+   "want": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "HEAD does not resolve",
+   "want": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "release_is_a_commit"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "audit pass_all None",
+   "want": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "audit pass_all absent",
+   "want": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "audit queue hash absent",
+   "want": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "audit names another queue",
+   "want": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_usable"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "audit without pins",
+   "want": [
+    false,
+    [
+     "audit_usable",
+     "manifest_pinned",
+     "pins_match"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_usable",
+     "manifest_pinned",
+     "pins_match"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "a pinned file changed on disk",
+   "want": [
+    false,
+    [
+     "pins_match"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "pins_match"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "a pinned file is missing",
+   "want": [
+    false,
+    [
+     "pins_match"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "pins_match"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "the manifest is not the pinned one",
+   "want": [
+    false,
+    [
+     "manifest_pinned"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "manifest_pinned"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "the released queue hash is not that of the queue file",
+   "want": [
+    false,
+    [
+     "audit_usable",
+     "queue_is_released"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "audit_usable",
+     "queue_is_released"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "the queue file differs from the manifest",
+   "want": [
+    false,
+    [
+     "queue_is_released"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "queue_is_released"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "the launcher's own gate lists a problem",
+   "want": [
+    false,
+    [
+     "file_gate_clean"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "file_gate_clean"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "an earlier attempt of the release",
+   "want": [
+    false,
+    [
+     "no_earlier_attempt"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_earlier_attempt"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "a ledger problem",
+   "want": [
+    false,
+    [
+     "no_earlier_attempt"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "no_earlier_attempt"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "the budget is spent",
+   "want": [
+    false,
+    [
+     "budget_available"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "budget_available"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "scratch traversal error",
+   "want": [
+    false,
+    [
+     "production_scratch_empty",
+     "production_scratch_readable"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "production_scratch_empty",
+     "production_scratch_readable"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "files in the scratch root",
+   "want": [
+    false,
+    [
+     "production_scratch_empty"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "production_scratch_empty"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "a fixture permission is granted",
+   "want": [
+    false,
+    [
+     "fixture_permissions_withdrawn"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "fixture_permissions_withdrawn"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "memory level below the second-start level",
+   "want": [
+    false,
+    [
+     "memory"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "memory"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "memory level unknown",
+   "want": [
+    false,
+    [
+     "memory"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "memory"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "free disk below the requirement of two workers",
+   "want": [
+    false,
+    [
+     "disk"
+    ]
+   ],
+   "got": [
+    false,
+    [
+     "disk"
+    ]
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "control: the difference read fails; the gate passes and records the failure",
+   "want": [
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "control: a pinned file differs between the release and HEAD in git; the gate passes and lists it",
+   "want": [
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true
+   ],
+   "pass_": true
+  },
+  {
+   "group": "whole",
+   "name": "control: untracked pinned archives are listed and do not refuse",
+   "want": [
+    true,
+    true
+   ],
+   "got": [
+    true,
+    true
+   ],
+   "pass_": true
+  }
+ ],
+ "n": 75,
+ "passed": 75,
+ "pass_all": true,
+ "scope": "mocked reads only: no process query, no git call, no simulation module; the live reads of gather() are exercised only by running the gate itself"
+}

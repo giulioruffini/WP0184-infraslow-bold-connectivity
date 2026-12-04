@@ -1,0 +1,246 @@
+{
+ "status": "ok",
+ "id": "slcal_plus_ic1401",
+ "branch": "plus",
+ "kappa": 0.02209708691207961,
+ "model_class": "calibrated signed-amplitude SL surrogate",
+ "physical_interpretation": {
+  "X1": "mathematical surrogate observation: r1 negative in the retained interval",
+  "X2": "r2 within [0, R_MAX]; the network input r1 is signed (negative samples)"
+ },
+ "run_s": 115.34171199798584,
+ "observe_s": 85.50465989112854,
+ "full_s": 301.21561074256897,
+ "light_s": 305.5063889026642,
+ "wall_s": 827.3115341663361,
+ "rss_after_phase_bytes": {
+  "integration": 359415808,
+  "observe": 480657408,
+  "before_X1": 6893797376,
+  "X1_analyze": 24324521984,
+  "X1_spectra": 24324521984,
+  "X1": 27362754560,
+  "light_X1_light": 27362754560,
+  "light_X2_local": 27362754560,
+  "light_X2_reconstructed": 27362754560,
+  "light_envelope": 27362754560,
+  "light": 27362754560,
+  "peak_sampled": 27362754560
+ },
+ "peak_rss_bytes": 27362754560,
+ "disk": {
+  "free_start_gb": 137.088557056,
+  "scratch_gb": 40.9344,
+  "free_after_observe_gb": 96.648667136
+ },
+ "npz_sha256": "41103178f3c1827709498083d4c4d3d20b2ed1a7af43e5a3add8312e9a3eab71",
+ "archive": "notes/2026-10-22_klaus_slcal/records/slcal_plus_ic1401_X1.npz",
+ "component_bold_closure": {
+  "waveform_max_rel": 4.565076005805666e-14,
+  "windows": [
+   {
+    "window": [
+     400.0,
+     1400.0
+    ],
+    "cov_rel_frobenius": 2.5200679244104956e-11,
+    "coef_max_abs_rel": 1.5135440043547434e-11
+   },
+   {
+    "window": [
+     1400.0,
+     2400.0
+    ],
+    "cov_rel_frobenius": 2.454147013442782e-11,
+    "coef_max_abs_rel": 1.778234586842922e-11
+   }
+  ],
+  "nodes": 82,
+  "tol": 1e-09,
+  "pass": true
+ },
+ "light": {
+  "X1_light": {
+   "file": "notes/2026-10-22_klaus_slcal/light/slcal_plus_ic1401_X1_light.npz",
+   "sha256": "7f4a5d00f0012ba1fe8c666ed0d74a2dbbc2fc3b57c2938277199b06df7a91b1",
+   "bold_power_median": [
+    9.316434184575138e-18,
+    9.078207472618629e-18
+   ],
+   "rate_power_median": [
+    1.49160667834572e-15,
+    1.4141677551036037e-15
+   ],
+   "unassessed": 0,
+   "cn_available": 82,
+   "component_bold_closure": null,
+   "component_attribution": "not computed for this observation"
+  },
+  "X2_local": {
+   "file": "notes/2026-10-22_klaus_slcal/light/slcal_plus_ic1401_X2_local.npz",
+   "sha256": "0ba05dac7b1c56e56825579a3e4462c08d0abc840d85c85a2ef63638117bb830",
+   "bold_power_median": [
+    4.5367164744666166e-11,
+    4.78877362444371e-11
+   ],
+   "rate_power_median": [
+    7.277663782324604e-09,
+    7.536032715206527e-09
+   ],
+   "unassessed": 0,
+   "cn_available": 82,
+   "component_bold_closure": {
+    "waveform_max_rel": 2.1335497883699928e-14,
+    "windows": [
+     {
+      "window": [
+       400.0,
+       1400.0
+      ],
+      "cov_rel_frobenius": 1.4833781192959198e-14,
+      "coef_max_abs_rel": 9.97944256293977e-15
+     },
+     {
+      "window": [
+       1400.0,
+       2400.0
+      ],
+      "cov_rel_frobenius": 1.4184704968648269e-14,
+      "coef_max_abs_rel": 1.29963625897298e-14
+     }
+    ],
+    "nodes": 82,
+    "tol": 1e-09,
+    "pass": true
+   },
+   "component_attribution": "available"
+  },
+  "X2_reconstructed": {
+   "file": "notes/2026-10-22_klaus_slcal/light/slcal_plus_ic1401_X2_reconstructed.npz",
+   "sha256": "8ec9070d10c53a5166858c4375cbd2d49adf0d896e5622eff0d1bce14c94a924",
+   "bold_power_median": [
+    4.526749235573138e-11,
+    4.776113077781528e-11
+   ],
+   "rate_power_median": [
+    7.277663782324604e-09,
+    7.536032715206527e-09
+   ],
+   "unassessed": 0,
+   "cn_available": 82,
+   "component_bold_closure": {
+    "waveform_max_rel": 2.1704332426094867e-14,
+    "windows": [
+     {
+      "window": [
+       400.0,
+       1400.0
+      ],
+      "cov_rel_frobenius": 1.36706361876689e-14,
+      "coef_max_abs_rel": 1.0859304129177876e-14
+     },
+     {
+      "window": [
+       1400.0,
+       2400.0
+      ],
+      "cov_rel_frobenius": 1.382465762113093e-14,
+      "coef_max_abs_rel": 1.1110727106913092e-14
+     }
+    ],
+    "nodes": 82,
+    "tol": 1e-09,
+    "pass": true
+   },
+   "component_attribution": "available"
+  },
+  "envelope": {
+   "file": "notes/2026-10-22_klaus_slcal/light/slcal_plus_ic1401_envelope.npz",
+   "sha256": "8b7bd49c683f13ebf7d11d77f2f0302a6aa547a8641165f8c80d2dfc7d8e226a",
+   "bold_power_median": [
+    6.209992738029754e-06,
+    5.999244391351106e-06
+   ],
+   "rate_power_median": [
+    258028.884402274,
+    245807.25271105854
+   ],
+   "unassessed": 0,
+   "cn_available": 0,
+   "component_bold_closure": null,
+   "component_attribution": "not computed for this observation"
+  }
+ },
+ "light_vs_full": {
+  "coef_max_rel": 0.0,
+  "power_max_rel": 0.0,
+  "bold_mu_equal": true,
+  "status_equal": true,
+  "pass": true
+ },
+ "physical": {
+  "r1_negative": 6101342,
+  "r1_over": 0,
+  "r1_min": -0.08820041140038137,
+  "r1_max": 1.215715326746984,
+  "r2_negative": 0,
+  "r2_over": 0,
+  "r2_min": 0.015602138713560292,
+  "r2_max": 1.3659638153763627,
+  "per_window_r1_negative": [
+   2542929,
+   2541656,
+   5084585
+  ],
+  "per_window_r2_negative": [
+   0,
+   0,
+   0
+  ],
+  "per_window_r2_min": [
+   0.015602138713560292,
+   0.01637452999832656,
+   0.015602138713560292
+  ]
+ },
+ "native_normalization": {
+  "source": "notes/2026-10-22_klaus_natc/records/s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms.npz",
+  "sha256": "0e72935a7e0b0a9a067f0b148bdcbd1205e2ee7cfea1d65ff4a33e1c117fb03b"
+ },
+ "zdata": {
+  "z_1ms": "notes/2026-10-22_klaus_slcal/zdata/slcal_plus_ic1401_z1ms.npy",
+  "z_1ms_sha256": "0d8145bcff33042d1fe65255283e7ab2b38156c312196cdedc0543aabf1a280b",
+  "xi": null,
+  "xi_sha256": null,
+  "verified_against_scratch": true
+ },
+ "acceptance": {
+  "x1_component_closure": true,
+  "x1_light_vs_full": true,
+  "saved_zdata_verified": true,
+  "pass": true
+ },
+ "deleted": [
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_slcal/slcal_plus_ic1401_r1.dat",
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_slcal/slcal_plus_ic1401_c1.dat",
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_slcal/slcal_plus_ic1401_zp.dat",
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_slcal/slcal_plus_ic1401_raw.dat",
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_slcal/slcal_plus_ic1401_x.dat",
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_slcal/slcal_plus_ic1401_z.dat",
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_slcal/slcal_plus_ic1401_r2.dat",
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_slcal/slcal_plus_ic1401_c2.dat",
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_slcal/slcal_plus_ic1401_e.dat"
+ ],
+ "scratch_kept": null,
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMBA_NUM_THREADS": "1",
+  "numba_get_num_threads": 1
+ },
+ "resumed_from": null,
+ "source_validation": null,
+ "io_reference": null
+}

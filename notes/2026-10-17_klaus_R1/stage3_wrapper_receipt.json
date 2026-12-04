@@ -1,0 +1,100 @@
+{
+  "status": "ok",
+  "error": null,
+  "approval_path": "./notes/2026-10-17_kaiti_campaign_review/R1_stage3_acceptance_v2.json",
+  "approval_sha256": "919307a8e02cca4fa95323a25917c611758956f67b08672b43a2cee7047b488b",
+  "wrapper_sha256": "6798edc5448540c24d7145d34d132fcf93757ecf6f0ff75689145dd2ff9e509b",
+  "competition": {
+    "command": "ps -axo pid=,ppid=,command=",
+    "competing_launchers": [],
+    "own_pid": 91346,
+    "ancestor_pids": [
+      1,
+      764,
+      27000,
+      27001,
+      27086,
+      91342,
+      91344
+    ],
+    "excluded_matching_pids": [
+      91342,
+      91344,
+      91346
+    ]
+  },
+  "git_head": "fcc11490107dc4f5f175abda88003b4a75ae2145",
+  "ping_tree_clean": true,
+  "admission": {
+    "processing_s": 16065.755856175232,
+    "active_elapsed_s": 14177.95398721695,
+    "output_bytes": 3056090197.0,
+    "stage3_cap_reserved_s": 7000.0
+  },
+  "carry_forward": {
+    "processing_s": 2346.3539872169495,
+    "active_elapsed_s": 2346.3539872169495,
+    "output_bytes": 306090197.0,
+    "basis": "Closed attempt-1 cumulative ledger, including every earlier accepted charge. Stage-2 ledger remains the immutable predecessor checked by the wrapper.",
+    "closed_attempt1_ledger_path": "notes/2026-10-17_klaus_R1/stage3_attempt1/R1_stage3_processing_ledger.json",
+    "closed_attempt1_ledger_sha256": "5fa2d0f21d623f0f21269c076b770b49ce46ed8d478906a357f3e0356ec7e0f4",
+    "closed_attempt1_totals": {
+      "processing_s": 2336.3539872169495,
+      "active_elapsed_s": 2336.3539872169495,
+      "output_bytes": 306003597.0
+    },
+    "repair_review_audit_and_reproduction_charge_s": 10.0,
+    "extra_files": {
+      "notes/2026-10-17_kaiti_campaign_review/R1_stage3_manifest_audit.json": {
+        "bytes": 3443,
+        "sha256": "3b98393b8f606fa2ccb098f9759a1857c2bfdb1a928a3f0f80de4624b4df552b"
+      },
+      "notes/2026-10-17_kaiti_campaign_review/R1_stage3_acceptance_v2_review.md": {
+        "bytes": 3825,
+        "sha256": "78d1d17b0f7f19066ad80490708220020a2530de82f10c88ae119c1a60098151"
+      },
+      "notes/2026-10-17_klaus_R1/stage3_attempt1/PRESERVATION.json": {
+        "bytes": 1406,
+        "sha256": "7c76a155d970bebe11f7316bac5a0f70c96ad7006a2238665e5e7a3535a0b810"
+      },
+      "notes/2026-10-17_kaiti_campaign_review/R1_stage3_manifest_audit.py": {
+        "bytes": 7531,
+        "sha256": "627a08317998dba2334d8dafe0496945b76c3756886db4106bfc57080946090b"
+      },
+      "notes/2026-10-17_kaiti_campaign_review/R1_stage3_manifest_audit.log": {
+        "bytes": 105,
+        "sha256": "cb90a9364a29349e868289d93251ed031b4a82ad24f530674e8ecdaacfc859c3"
+      },
+      "notes/2026-10-17_klaus_R1/stage3_launch_attempts.md": {
+        "bytes": 4754,
+        "sha256": "995ad695079ada976721b6d20b749ffdc18d5661440c610a1855e6609489a32b"
+      }
+    },
+    "remaining_note_reservation_bytes": 65536
+  },
+  "global_caps": {
+    "processing_s": 21600,
+    "elapsed_s": 14400,
+    "summary_reserve_s": 1800,
+    "rss_bytes": 36000000000.0,
+    "output_bytes": 8000000000.0,
+    "scratch_bytes": 24000000000.0,
+    "workers": 2
+  },
+  "effective_driver_caps": {
+    "processing_s": 11146.35398721695,
+    "elapsed_s": 11146.35398721695,
+    "summary_reserve_s": 1800,
+    "rss_bytes": 36000000000.0,
+    "output_bytes": 8000000000.0,
+    "scratch_bytes": 24000000000.0,
+    "workers": 2
+  },
+  "wall_before_closure_s": 3951.824935913086,
+  "live_scratch_bytes": 0,
+  "cost_note": "Partial permanent outputs, receipt bytes and wrapper time are charged; scratch is reported separately. Stage-2 ledger unchanged.",
+  "autonomous_pair_outcomes": 24,
+  "control_pair_outcomes": 8,
+  "subcritical_return_outcomes": 8,
+  "later_stages_released": false
+}

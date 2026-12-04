@@ -1,0 +1,1521 @@
+{
+ "created": "2026-11-28 17:10:45 CET",
+ "phase": "arm",
+ "launcher_sha256": "6f7198b3a96541cd009d4a585ba141e6c9745931a18f04622bebf308eafe420a",
+ "coordinator_sha256": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff",
+ "launch_state": {
+  "problems": [],
+  "pass_": true
+ },
+ "changed_pin": {
+  "problems": [
+   "pin changed: manuscript/code/ping/r1_q2natc.py",
+   "checks ran on sources that differ from the manifest pins",
+   "fixture ran on sources that differ from the manifest pins"
+  ],
+  "pass_": true
+ },
+ "changed_worker_driver": {
+  "problems": [
+   "worker driver r1_tdcsdeep.py differs from the manifest",
+   "checks ran on sources that differ from the manifest pins",
+   "fixture ran on sources that differ from the manifest pins"
+  ],
+  "pass_": true
+ },
+ "changed_launcher": {
+  "problems": [
+   "launcher differs from the manifest"
+  ],
+  "pass_": true
+ },
+ "changed_coordinator": {
+  "problems": [
+   "coordinator r1_tdcsdose_run.py differs from the reviewed coordinator"
+  ],
+  "pass_": true
+ },
+ "changed_frozen_worker": {
+  "problems": [
+   "frozen source changed: manuscript/code/ping/r1_tdcsdose.py"
+  ],
+  "pass_": true
+ },
+ "changed_report": {
+  "problems": [
+   "report pin changed: manuscript/code/ping/r1_tdcsdeep_report.py",
+   "report witnesses missing, failed or run on another report script"
+  ],
+  "pass_": true
+ },
+ "report_without_fixture_records": {
+  "problems": [
+   "report witnesses did not admit the exports and stage files of this fixture"
+  ],
+  "pass_": true
+ },
+ "report_on_other_exports": {
+  "problems": [
+   "report witnesses did not admit the exports and stage files of this fixture"
+  ],
+  "pass_": true
+ },
+ "report_without_manifest_admission": {
+  "problems": [
+   "report witnesses did not pass the frozen admission on this manifest and queue"
+  ],
+  "pass_": true
+ },
+ "report_on_other_manifest": {
+  "problems": [
+   "report witnesses did not pass the frozen admission on this manifest and queue"
+  ],
+  "pass_": true
+ },
+ "changed_runtime": {
+  "problems": [
+   "runtime configuration differs from the manifest"
+  ],
+  "pass_": true
+ },
+ "manifest_of_the_other_phase": {
+  "problems": [
+   "manifest belongs to another phase or block"
+  ],
+  "pass_": true
+ },
+ "unpinned_source": {
+  "problems": [
+   "unpinned source: manuscript/code/ping/extra.py"
+  ],
+  "pass_": true
+ },
+ "witnesses_bound_to_launcher": {
+  "problems": [
+   "launcher differs from the manifest",
+   "coordinator witnesses missing, failed or run on another launcher or coordinator"
+  ],
+  "pass_": true
+ },
+ "duplicate_launch": {
+  "pass_": true
+ },
+ "arm_cases_from_accepted_baselines": {
+  "differences_from_the_fixture_arm_cases": {
+   "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [
+    "native_reference.rule",
+    "release"
+   ],
+   "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [
+    "native_reference.rule",
+    "release"
+   ]
+  },
+  "references": {
+   "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms": "s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+   "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1401_dt0.25ms": "s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms"
+  },
+  "note": "arm_cases, which plan arm uses, applied to the fixture folder: it reads the accepted D baselines there and must rebuild the fixture's arm cases, apart from the release and the wording of the reference rule",
+  "pass_": true
+ },
+ "worker_driver_unchanged": {
+  "sha256": "4504818f23a9ca427dae732bc7a32d443cc540b09235897b41dd8fbc7b0a00e4",
+  "checks_driver": "4504818f23a9ca427dae732bc7a32d443cc540b09235897b41dd8fbc7b0a00e4",
+  "fixture_driver": "4504818f23a9ca427dae732bc7a32d443cc540b09235897b41dd8fbc7b0a00e4",
+  "checks_pins_current": true,
+  "fixture_pins_current": true,
+  "pass_": true
+ },
+ "coordinator_unchanged": {
+  "file": "manuscript/code/ping/r1_tdcsdose_run.py",
+  "sha256": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff",
+  "reviewed_sha256": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff",
+  "accepted_witnesses": "notes/2026-11-27_klaus_tdcsdose/run_witnesses.json",
+  "accepted_witnesses_sha256": "d4e18b8aa109ce748f947266244b6309727fd72c1064aceb5e53a63f4bdcb8fc",
+  "accepted_witnesses_launcher": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff",
+  "schedule_defaults": {
+   "workers": 2,
+   "stagger_s": 300.0,
+   "mem_start2": 35,
+   "mem_run": 15,
+   "worker_ceiling_gb": 45.0,
+   "sum_ceiling_gb": 70.0,
+   "poll_s": 0.5,
+   "kill_wait_s": 60.0,
+   "accept_grace_s": 120.0,
+   "gate_timeout_s": 120.0
+  },
+  "pass_": true
+ },
+ "coordinator_17": {
+  "concurrency_and_stagger": {
+   "max_concurrent": 2,
+   "start_gaps_s": [
+    1.2567241191864014,
+    2.0621390342712402,
+    1.2659308910369873
+   ],
+   "overlaps": 3,
+   "pass_": true
+  },
+  "second_start_memory_gate": {
+   "max_concurrent": 1,
+   "deferred": 2,
+   "pass_": true
+  },
+  "no_worker_low_memory_refused": {
+   "stop": "memory level 10.0 unreadable or below 15: start refused",
+   "kinds": {
+    "a": "job_skipped",
+    "b": "job_skipped"
+   },
+   "pass_": true
+  },
+  "no_worker_unreadable_memory_refused": {
+   "stop": "memory level None unreadable or below 15: start refused",
+   "kinds": {
+    "a": "job_skipped",
+    "b": "job_skipped"
+   },
+   "pass_": true
+  },
+  "runtime_memory_guard": {
+   "stop": "memory level 10 below 15",
+   "resource": "memory level 10 below 15",
+   "kinds": {
+    "r": "job_failed",
+    "s": "job_skipped"
+   },
+   "elapsed_s": 0.6196198463439941,
+   "pass_": true
+  },
+  "runtime_memory_unreadable": {
+   "stop": "monitor failure: memory level unreadable",
+   "kinds": {
+    "r": "job_failed"
+   },
+   "elapsed_s": 0.630605936050415,
+   "pass_": true
+  },
+  "live_rss_unreadable": {
+   "stop": "monitor failure: RSS of live worker r unreadable",
+   "kinds": {
+    "r": "job_failed"
+   },
+   "elapsed_s": 0.42350220680236816,
+   "pass_": true
+  },
+  "worker_rss_ceiling": {
+   "stop": "rss 50.0 GB above the 45.0 GB worker ceiling",
+   "kinds": {
+    "r": "job_failed"
+   },
+   "elapsed_s": 0.4277029037475586,
+   "pass_": true
+  },
+  "combined_rss_ceiling": {
+   "stop": "combined worker RSS 80.0 GB above the 70.0 GB ceiling",
+   "kinds": {
+    "p": "job_failed",
+    "q": "job_failed"
+   },
+   "max_concurrent": 2,
+   "sum_peak": 80.0,
+   "elapsed_s": 0.8479070663452148,
+   "pass_": true
+  },
+  "normal_failure_running_completes": {
+   "kinds": {
+    "s1": "job_failed",
+    "s2": "job_skipped",
+    "s3": "job_skipped",
+    "s0": "job_done"
+   },
+   "stop": "stopped after s1: exit 1, breach None",
+   "resource": null,
+   "pass_": true
+  },
+  "stop_gate_race": {
+   "kinds": {
+    "A": "job_failed",
+    "B": "job_skipped"
+   },
+   "starts": [
+    "A"
+   ],
+   "pass_": true
+  },
+  "acceptance_exception": {
+   "kinds": {
+    "X": "job_failed",
+    "Y": "job_skipped"
+   },
+   "stop": "stopped after X: acceptance raised ValueError('malformed result')",
+   "elapsed_s": 0.8408970832824707,
+   "pass_": true
+  },
+  "acceptance_malformed_return": {
+   "kinds": {
+    "X": "job_failed"
+   },
+   "stop": "stopped after X: acceptance returned 'not a tuple'",
+   "pass_": true
+  },
+  "deadline_active_workers": {
+   "kinds": {
+    "p": "job_failed",
+    "q": "job_failed"
+   },
+   "stop": "shared deadline reached",
+   "elapsed_s": 3.307537078857422,
+   "rows": [
+    {
+     "kind": "job_failed",
+     "job": "p",
+     "code": -15,
+     "breach": "shared deadline reached",
+     "time": 1795882273.644685
+    },
+    {
+     "kind": "job_failed",
+     "job": "q",
+     "code": -15,
+     "breach": "shared deadline reached",
+     "time": 1795882273.644702
+    }
+   ],
+   "pass_": true
+  },
+  "acceptance_hang_deadline": {
+   "kinds": {
+    "h": "job_failed"
+   },
+   "stop": "stopped after h: acceptance not completed by the shared deadline",
+   "elapsed_s": 4.131438970565796,
+   "pass_": true
+  },
+  "launch_failure": {
+   "kinds": {
+    "z": "job_failed",
+    "y": "job_skipped"
+   },
+   "stop": "launch failed for z: FileNotFoundError(2, 'No such file or directory')",
+   "pass_": true
+  },
+  "gate_refusal": {
+   "kinds": {
+    "g1": "job_skipped",
+    "g0": "job_done"
+   },
+   "stop": "deadline",
+   "pass_": true
+  }
+ },
+ "gate_and_failure": {
+  "throwing_gate_live_child": {
+   "kinds": {
+    "M": "job_skipped",
+    "N": "job_skipped",
+    "L": "job_failed"
+   },
+   "stop": "coordinator failure: gate raised OSError('source pin unreadable')",
+   "elapsed_s": 1.0509910583496094,
+   "children_dead": true,
+   "last_row": {
+    "kind": "block_done",
+    "block": "witness",
+    "release": "w",
+    "wall_s": 1.0508904457092285,
+    "stopped": "coordinator failure: gate raised OSError('source pin unreadable')",
+    "resource_stop": "coordinator failure: gate raised OSError('source pin unreadable')",
+    "coordinator_error": null,
+    "max_concurrent": 1,
+    "deferred_by_memory": 0,
+    "sum_rss_peak_gb": 0.1,
+    "memory_level_min": 90.0,
+    "samples": 4,
+    "max_sample_gap_s": 0.4185500144958496,
+    "ledger_errors": null,
+    "free_gb": 708.278747136,
+    "time": 1795882280.285536
+   },
+   "breach": [
+    "coordinator failure: gate raised OSError('source pin unreadable')"
+   ],
+   "pass_": true
+  },
+  "throwing_gate_no_child": {
+   "kinds": {
+    "A": "job_skipped",
+    "B": "job_skipped"
+   },
+   "stop": "coordinator failure: gate raised OSError('source pin unreadable')",
+   "pass_": true
+  },
+  "hanging_gate_live_child": {
+   "kinds": {
+    "M": "job_skipped",
+    "L": "job_failed"
+   },
+   "stop": "coordinator failure: gate not completed in 2 s",
+   "elapsed_s": 2.50250506401062,
+   "children_dead": true,
+   "pass_": true
+  },
+  "monitor_active_during_gate": {
+   "samples_during_gate": 14,
+   "gate_s": 3.0060200691223145,
+   "max_sample_gap_s": 0.21038103103637695,
+   "kinds": {
+    "M": "job_done",
+    "L": "job_done"
+   },
+   "starts": [
+    "L",
+    "M"
+   ],
+   "pass_": true
+  },
+  "ledger_failure_live_child": {
+   "kinds": {
+    "L": "job_failed",
+    "P": "job_skipped"
+   },
+   "stop": "coordinator failure: OSError('ledger write failed')",
+   "error": "coordinator failure: OSError('ledger write failed')",
+   "elapsed_s": 1.0591270923614502,
+   "children_dead": true,
+   "last_row": "block_done",
+   "pass_": true
+  },
+  "interrupt_live_child": {
+   "kinds": {
+    "L": "job_failed",
+    "Q": "job_skipped"
+   },
+   "stop": "coordinator failure: KeyboardInterrupt()",
+   "interrupted": true,
+   "children_dead": true,
+   "elapsed_s": 0.8330931663513184,
+   "pass_": true
+  },
+  "conditions_reread_after_gate": {
+   "kinds": {
+    "A": "job_done",
+    "B": "job_done",
+    "C": "job_done"
+   },
+   "max_concurrent": 1,
+   "deferred": 2,
+   "elapsed_s": 8.279937982559204,
+   "pass_": true
+  }
+ },
+ "acceptance_and_identity": {
+  "s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+   "state": "D",
+   "saved_accepted": true,
+   "problems": [],
+   "refusals": {
+    "export_missing": {
+     "refused": true,
+     "problems": [
+      "diagnostic export or its sidecar is missing"
+     ]
+    },
+    "export_corrupt_byte": {
+     "refused": true,
+     "problems": [
+      "diagnostic export hash differs between file, result and sidecar"
+     ]
+    },
+    "result_without_export": {
+     "refused": true,
+     "problems": [
+      "result carries no diagnostic export"
+     ]
+    },
+    "export_bound_to_another_archive": {
+     "refused": true,
+     "problems": [
+      "diagnostic export is bound to another archive"
+     ]
+    },
+    "rehashed_envelope_of_another_parcel": {
+     "refused": true,
+     "problems": [
+      "compact diagnostics recomputed from the export differ from the record archive: ['beat_coh_imp_s', 'beat_coh_rep_s', 'beat_iso_imp', 'beat_iso_pneg', 'beat_iso_ppos', 'beat_iso_rep', 'beat_pa', 'beat_x_imp_s', 'beat_x_rep_s', 'blk_f', 'car_a"
+     ]
+    },
+    "rehashed_slow_rate": {
+     "refused": true,
+     "problems": [
+      "compact diagnostics recomputed from the export differ from the record archive: ['beat_coh_imp_s', 'beat_coh_rep_s', 'beat_iso_s', 'beat_iso_x', 'beat_x_imp_s', 'beat_x_rep_s']"
+     ]
+    },
+    "rehashed_target_trace_outside_windows": {
+     "refused": true,
+     "problems": [
+      "compact diagnostics recomputed from the export differ from the record archive: ['tgt_a']"
+     ]
+    },
+    "rehashed_export_nonfinite": {
+     "refused": true,
+     "problems": [
+      "nonfinite values in sC"
+     ]
+    },
+    "result_without_tonic_record": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged",
+      "native input or initial vector of the worker differs from the case hashes",
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector",
+      "tonic input of the stage file differs from the result"
+     ]
+    },
+    "result_other_tonic_input": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged",
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector",
+      "tonic input of the stage file differs from the result"
+     ]
+    },
+    "result_other_increment": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged"
+     ]
+    },
+    "result_changed_other_inputs": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged"
+     ]
+    },
+    "kernel_integrated_native_input": {
+     "refused": true,
+     "problems": [
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector"
+     ]
+    },
+    "kernel_other_initial_vector": {
+     "refused": true,
+     "problems": [
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector"
+     ]
+    },
+    "kernel_other_field": {
+     "refused": true,
+     "problems": [
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector"
+     ]
+    },
+    "result_without_shadow_chain": {
+     "refused": true,
+     "problems": [
+      "result carries no shadow-state chain at the end of the shadow interval"
+     ]
+    },
+    "stage_missing": {
+     "refused": true,
+     "problems": [
+      "stage file or its sidecar is missing"
+     ]
+    },
+    "stage_corrupt_byte": {
+     "refused": true,
+     "problems": [
+      "stage file hash differs between file, result and sidecar"
+     ]
+    },
+    "result_without_stage_inputs": {
+     "refused": true,
+     "problems": [
+      "result carries no stage inputs"
+     ]
+    },
+    "stage_bound_to_another_archive": {
+     "refused": true,
+     "problems": [
+      "stage file is bound to another archive"
+     ]
+    },
+    "rehashed_stage_input_1e-6": {
+     "refused": true,
+     "problems": [
+      "self-replay differs from the closed-loop record in x_end",
+      "self-replay differs from the closed-loop record in fst_end",
+      "self-replay differs from the closed-loop record in raw",
+      "self-replay differs from the closed-loop record in r",
+      "window statistics of the replayed target rate differ from the archive"
+     ]
+    },
+    "rehashed_post_step_input_1e-6": {
+     "refused": true,
+     "problems": [
+      "self-replay differs from the closed-loop record in fc_end",
+      "self-replay differs from the closed-loop record in c"
+     ]
+    },
+    "rehashed_last_stage_input": {
+     "refused": true,
+     "problems": [
+      "self-replay differs from the closed-loop record in x_end"
+     ]
+    },
+    "rehashed_tonic_input_1e-9": {
+     "refused": true,
+     "problems": [
+      "self-replay differs from the closed-loop record in x_end",
+      "self-replay differs from the closed-loop record in fst_end",
+      "self-replay differs from the closed-loop record in raw",
+      "self-replay differs from the closed-loop record in r",
+      "window statistics of the replayed target rate differ from the archive",
+      "mean delivered input of the archive differs from tonic input plus retained incoming input by 1.01e-09"
+     ]
+    },
+    "rehashed_native_tonic_input": {
+     "refused": true,
+     "problems": [
+      "self-replay differs from the closed-loop record in x_end",
+      "self-replay differs from the closed-loop record in fst_end",
+      "self-replay differs from the closed-loop record in raw",
+      "self-replay differs from the closed-loop record in r",
+      "window statistics of the replayed target rate differ from the archive",
+      "mean delivered input of the archive differs from tonic input plus retained incoming input by 1.45e-01"
+     ]
+    },
+    "rehashed_initial_state": {
+     "refused": true,
+     "problems": [
+      "self-replay differs from the closed-loop record in x_end",
+      "self-replay differs from the closed-loop record in raw",
+      "self-replay differs from the closed-loop record in r",
+      "state of the stage file differs from the archive in filter_init"
+     ]
+    },
+    "rehashed_other_field": {
+     "refused": true,
+     "problems": [
+      "field of the stage file differs from the case"
+     ]
+    },
+    "rehashed_truncated": {
+     "refused": true,
+     "problems": [
+      "v: shape (1199996, 5) dtype float64, expected (1200000, 5) float64"
+     ]
+    },
+    "rehashed_stage_wrong_dtype": {
+     "refused": true,
+     "problems": [
+      "v: shape (1200000, 5) dtype float32, expected (1200000, 5) float64"
+     ]
+    },
+    "rehashed_stage_nonfinite": {
+     "refused": true,
+     "problems": [
+      "nonfinite values in v"
+     ]
+    },
+    "rehashed_missing_chunk": {
+     "refused": true,
+     "problems": [
+      "chunk list is not complete and contiguous from t = 0"
+     ]
+    },
+    "sidecar_other_series_hash": {
+     "refused": true,
+     "problems": [
+      "self-replay differs from the closed-loop record in raw"
+     ]
+    }
+   },
+   "identity_refusals": {
+    "wrong_release": {
+     "refused": true,
+     "problems": [
+      "identity release: archived 'fixture', submitted 'witness'",
+      "archived case differs from the submitted case in ['release']"
+     ]
+    },
+    "wrong_id": {
+     "refused": true,
+     "problems": [
+      "result id differs from the submitted case",
+      "archive missing"
+     ]
+    },
+    "wrong_realization": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['ic']"
+     ]
+    },
+    "wrong_initial_state": {
+     "refused": true,
+     "problems": [
+      "identity x0_sha: archived 'b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833', submitted '0000000000000000000000000000000000000000000000000000000000000000'",
+      "archived case differs from the submitted case in ['x0_sha']"
+     ]
+    },
+    "wrong_windows": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['windows']"
+     ]
+    },
+    "wrong_arm": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field', 'filter']"
+     ]
+    },
+    "wrong_target": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field']"
+     ]
+    },
+    "wrong_native_reference": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['native_reference']"
+     ]
+    },
+    "no_declared_export": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['demod']"
+     ]
+    },
+    "no_tonic_declaration": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field']"
+     ]
+    },
+    "other_declared_increment": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field']"
+     ]
+    },
+    "result_physical_count": {
+     "refused": true,
+     "problems": [
+      "result physical_ok_nodes 81 differs from archive 82"
+     ]
+    },
+    "result_negative_total": {
+     "refused": true,
+     "problems": [
+      "result negative_total 2 differs from archive 0"
+     ]
+    },
+    "result_delivered_min": {
+     "refused": true,
+     "problems": [
+      "result delivered_min 0.5 differs from archive 0.050401658265810834"
+     ]
+    },
+    "failed_closure_witness": {
+     "refused": true,
+     "problems": [
+      "witnesses failed: {'archive_identity': True, 'component_closure': False, 'fixed_normalization': True, 'bypass': True, 'delivery': True}"
+     ]
+    }
+   },
+   "refused_by_content": {
+    "rehashed_envelope_of_another_parcel": true,
+    "rehashed_slow_rate": true,
+    "result_other_tonic_input": true,
+    "kernel_integrated_native_input": true,
+    "rehashed_stage_input_1e-6": true,
+    "rehashed_post_step_input_1e-6": true,
+    "rehashed_tonic_input_1e-9": true,
+    "rehashed_initial_state": true,
+    "sidecar_other_series_hash": true,
+    "rehashed_last_stage_input": true
+   },
+   "pass_": true
+  },
+  "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+   "state": "D_minus1",
+   "saved_accepted": true,
+   "problems": [],
+   "refusals": {
+    "export_missing": {
+     "refused": true,
+     "problems": [
+      "diagnostic export or its sidecar is missing"
+     ]
+    },
+    "export_corrupt_byte": {
+     "refused": true,
+     "problems": [
+      "diagnostic export hash differs between file, result and sidecar"
+     ]
+    },
+    "result_without_export": {
+     "refused": true,
+     "problems": [
+      "result carries no diagnostic export"
+     ]
+    },
+    "export_bound_to_another_archive": {
+     "refused": true,
+     "problems": [
+      "diagnostic export is bound to another archive"
+     ]
+    },
+    "rehashed_envelope_of_another_parcel": {
+     "refused": true,
+     "problems": [
+      "compact diagnostics recomputed from the export differ from the record archive: ['beat_coh_imp_s', 'beat_coh_rep_s', 'beat_iso_imp', 'beat_iso_pneg', 'beat_iso_ppos', 'beat_iso_rep', 'beat_pa', 'beat_x_imp_s', 'beat_x_rep_s', 'blk_f', 'car_a"
+     ]
+    },
+    "rehashed_slow_rate": {
+     "refused": true,
+     "problems": [
+      "compact diagnostics recomputed from the export differ from the record archive: ['beat_coh_imp_s', 'beat_coh_rep_s', 'beat_iso_s', 'beat_iso_x', 'beat_x_imp_s', 'beat_x_rep_s']"
+     ]
+    },
+    "rehashed_target_trace_outside_windows": {
+     "refused": true,
+     "problems": [
+      "compact diagnostics recomputed from the export differ from the record archive: ['tgt_a']"
+     ]
+    },
+    "rehashed_export_nonfinite": {
+     "refused": true,
+     "problems": [
+      "nonfinite values in sC"
+     ]
+    },
+    "result_without_tonic_record": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged",
+      "native input or initial vector of the worker differs from the case hashes",
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector"
+     ]
+    },
+    "result_other_tonic_input": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged",
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector"
+     ]
+    },
+    "result_other_increment": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged"
+     ]
+    },
+    "result_changed_other_inputs": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged"
+     ]
+    },
+    "kernel_integrated_native_input": {
+     "refused": true,
+     "problems": [
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector"
+     ]
+    },
+    "kernel_other_initial_vector": {
+     "refused": true,
+     "problems": [
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector"
+     ]
+    },
+    "kernel_other_field": {
+     "refused": true,
+     "problems": [
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector"
+     ]
+    },
+    "result_without_shadow_chain": {
+     "refused": true,
+     "problems": [
+      "result carries no shadow-state chain at the end of the shadow interval",
+      "shadow-state chain of the arm differs from that of its baseline"
+     ]
+    },
+    "shadow_chain_differs_from_baseline": {
+     "refused": true,
+     "problems": [
+      "shadow-state chain of the arm differs from that of its baseline"
+     ]
+    },
+    "shadow_state_differs_from_baseline": {
+     "refused": true,
+     "problems": [
+      "shadow-state chain of the arm differs from that of its baseline"
+     ]
+    }
+   },
+   "identity_refusals": {
+    "wrong_release": {
+     "refused": true,
+     "problems": [
+      "identity release: archived 'fixture', submitted 'witness'",
+      "archived case differs from the submitted case in ['release']"
+     ]
+    },
+    "wrong_id": {
+     "refused": true,
+     "problems": [
+      "result id differs from the submitted case",
+      "archive missing"
+     ]
+    },
+    "wrong_realization": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['ic']"
+     ]
+    },
+    "wrong_initial_state": {
+     "refused": true,
+     "problems": [
+      "identity x0_sha: archived 'b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833', submitted '0000000000000000000000000000000000000000000000000000000000000000'",
+      "archived case differs from the submitted case in ['x0_sha']"
+     ]
+    },
+    "wrong_windows": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['windows']"
+     ]
+    },
+    "wrong_arm": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field', 'filter']"
+     ]
+    },
+    "wrong_target": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field']"
+     ]
+    },
+    "wrong_native_reference": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['native_reference']"
+     ]
+    },
+    "no_declared_export": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['demod']"
+     ]
+    },
+    "no_tonic_declaration": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field']"
+     ]
+    },
+    "other_declared_increment": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field']"
+     ]
+    },
+    "result_physical_count": {
+     "refused": true,
+     "problems": [
+      "result physical_ok_nodes 81 differs from archive 82"
+     ]
+    },
+    "result_negative_total": {
+     "refused": true,
+     "problems": [
+      "result negative_total 2 differs from archive 0"
+     ]
+    },
+    "result_delivered_min": {
+     "refused": true,
+     "problems": [
+      "result delivered_min 0.5 differs from archive 0.08139862773152007"
+     ]
+    },
+    "failed_closure_witness": {
+     "refused": true,
+     "problems": [
+      "witnesses failed: {'archive_identity': True, 'component_closure': False, 'fixed_normalization': True, 'bypass': True, 'delivery': True}"
+     ]
+    }
+   },
+   "refused_by_content": {
+    "rehashed_envelope_of_another_parcel": true,
+    "rehashed_slow_rate": true,
+    "result_other_tonic_input": true,
+    "kernel_integrated_native_input": true,
+    "shadow_chain_differs_from_baseline": true
+   },
+   "pass_": true
+  },
+  "s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+   "state": "D",
+   "saved_accepted": true,
+   "problems": [],
+   "refusals": {
+    "export_missing": {
+     "refused": true,
+     "problems": [
+      "diagnostic export or its sidecar is missing"
+     ]
+    },
+    "export_corrupt_byte": {
+     "refused": true,
+     "problems": [
+      "diagnostic export hash differs between file, result and sidecar"
+     ]
+    },
+    "result_without_export": {
+     "refused": true,
+     "problems": [
+      "result carries no diagnostic export"
+     ]
+    },
+    "export_bound_to_another_archive": {
+     "refused": true,
+     "problems": [
+      "diagnostic export is bound to another archive"
+     ]
+    },
+    "rehashed_envelope_of_another_parcel": {
+     "refused": true,
+     "problems": [
+      "compact diagnostics recomputed from the export differ from the record archive: ['beat_coh_imp_s', 'beat_coh_rep_s', 'beat_iso_imp', 'beat_iso_pneg', 'beat_iso_ppos', 'beat_iso_rep', 'beat_pa', 'beat_x_imp_s', 'beat_x_rep_s', 'blk_f', 'car_a"
+     ]
+    },
+    "rehashed_slow_rate": {
+     "refused": true,
+     "problems": [
+      "compact diagnostics recomputed from the export differ from the record archive: ['beat_coh_imp_s', 'beat_coh_rep_s', 'beat_iso_s', 'beat_iso_x', 'beat_x_imp_s', 'beat_x_rep_s']"
+     ]
+    },
+    "rehashed_target_trace_outside_windows": {
+     "refused": true,
+     "problems": [
+      "compact diagnostics recomputed from the export differ from the record archive: ['tgt_a']"
+     ]
+    },
+    "rehashed_export_nonfinite": {
+     "refused": true,
+     "problems": [
+      "nonfinite values in sC"
+     ]
+    },
+    "result_without_tonic_record": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged",
+      "native input or initial vector of the worker differs from the case hashes",
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector",
+      "tonic input of the stage file differs from the result"
+     ]
+    },
+    "result_other_tonic_input": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged",
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector",
+      "tonic input of the stage file differs from the result"
+     ]
+    },
+    "result_other_increment": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged"
+     ]
+    },
+    "result_changed_other_inputs": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged"
+     ]
+    },
+    "kernel_integrated_native_input": {
+     "refused": true,
+     "problems": [
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector"
+     ]
+    },
+    "kernel_other_initial_vector": {
+     "refused": true,
+     "problems": [
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector"
+     ]
+    },
+    "kernel_other_field": {
+     "refused": true,
+     "problems": [
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector"
+     ]
+    },
+    "result_without_shadow_chain": {
+     "refused": true,
+     "problems": [
+      "result carries no shadow-state chain at the end of the shadow interval"
+     ]
+    },
+    "stage_missing": {
+     "refused": true,
+     "problems": [
+      "stage file or its sidecar is missing"
+     ]
+    },
+    "stage_corrupt_byte": {
+     "refused": true,
+     "problems": [
+      "stage file hash differs between file, result and sidecar"
+     ]
+    },
+    "result_without_stage_inputs": {
+     "refused": true,
+     "problems": [
+      "result carries no stage inputs"
+     ]
+    },
+    "stage_bound_to_another_archive": {
+     "refused": true,
+     "problems": [
+      "stage file is bound to another archive"
+     ]
+    },
+    "rehashed_stage_input_1e-6": {
+     "refused": true,
+     "problems": [
+      "self-replay differs from the closed-loop record in fst_end",
+      "self-replay differs from the closed-loop record in raw",
+      "self-replay differs from the closed-loop record in r",
+      "window statistics of the replayed target rate differ from the archive"
+     ]
+    },
+    "rehashed_post_step_input_1e-6": {
+     "refused": true,
+     "problems": [
+      "self-replay differs from the closed-loop record in fc_end",
+      "self-replay differs from the closed-loop record in c"
+     ]
+    },
+    "rehashed_last_stage_input": {
+     "refused": true,
+     "problems": [
+      "self-replay differs from the closed-loop record in x_end"
+     ]
+    },
+    "rehashed_tonic_input_1e-9": {
+     "refused": true,
+     "problems": [
+      "self-replay differs from the closed-loop record in x_end",
+      "self-replay differs from the closed-loop record in fst_end",
+      "self-replay differs from the closed-loop record in raw",
+      "self-replay differs from the closed-loop record in r",
+      "window statistics of the replayed target rate differ from the archive",
+      "mean delivered input of the archive differs from tonic input plus retained incoming input by 1.01e-09"
+     ]
+    },
+    "rehashed_native_tonic_input": {
+     "refused": true,
+     "problems": [
+      "self-replay differs from the closed-loop record in x_end",
+      "self-replay differs from the closed-loop record in fst_end",
+      "self-replay differs from the closed-loop record in raw",
+      "self-replay differs from the closed-loop record in r",
+      "window statistics of the replayed target rate differ from the archive",
+      "mean delivered input of the archive differs from tonic input plus retained incoming input by 1.45e-01"
+     ]
+    },
+    "rehashed_initial_state": {
+     "refused": true,
+     "problems": [
+      "self-replay differs from the closed-loop record in x_end",
+      "self-replay differs from the closed-loop record in fst_end",
+      "self-replay differs from the closed-loop record in raw",
+      "self-replay differs from the closed-loop record in r",
+      "state of the stage file differs from the archive in filter_init"
+     ]
+    },
+    "rehashed_other_field": {
+     "refused": true,
+     "problems": [
+      "field of the stage file differs from the case"
+     ]
+    },
+    "rehashed_truncated": {
+     "refused": true,
+     "problems": [
+      "v: shape (1199996, 5) dtype float64, expected (1200000, 5) float64"
+     ]
+    },
+    "rehashed_stage_wrong_dtype": {
+     "refused": true,
+     "problems": [
+      "v: shape (1200000, 5) dtype float32, expected (1200000, 5) float64"
+     ]
+    },
+    "rehashed_stage_nonfinite": {
+     "refused": true,
+     "problems": [
+      "nonfinite values in v"
+     ]
+    },
+    "rehashed_missing_chunk": {
+     "refused": true,
+     "problems": [
+      "chunk list is not complete and contiguous from t = 0"
+     ]
+    },
+    "sidecar_other_series_hash": {
+     "refused": true,
+     "problems": [
+      "self-replay differs from the closed-loop record in raw"
+     ]
+    }
+   },
+   "identity_refusals": {
+    "wrong_release": {
+     "refused": true,
+     "problems": [
+      "identity release: archived 'fixture', submitted 'witness'",
+      "archived case differs from the submitted case in ['release']"
+     ]
+    },
+    "wrong_id": {
+     "refused": true,
+     "problems": [
+      "result id differs from the submitted case",
+      "archive missing"
+     ]
+    },
+    "wrong_realization": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['ic']"
+     ]
+    },
+    "wrong_initial_state": {
+     "refused": true,
+     "problems": [
+      "identity x0_sha: archived 'e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f', submitted '0000000000000000000000000000000000000000000000000000000000000000'",
+      "archived case differs from the submitted case in ['x0_sha']"
+     ]
+    },
+    "wrong_windows": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['windows']"
+     ]
+    },
+    "wrong_arm": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field', 'filter']"
+     ]
+    },
+    "wrong_target": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field']"
+     ]
+    },
+    "wrong_native_reference": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['native_reference']"
+     ]
+    },
+    "no_declared_export": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['demod']"
+     ]
+    },
+    "no_tonic_declaration": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field']"
+     ]
+    },
+    "other_declared_increment": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field']"
+     ]
+    },
+    "result_physical_count": {
+     "refused": true,
+     "problems": [
+      "result physical_ok_nodes 81 differs from archive 82"
+     ]
+    },
+    "result_negative_total": {
+     "refused": true,
+     "problems": [
+      "result negative_total 2 differs from archive 0"
+     ]
+    },
+    "result_delivered_min": {
+     "refused": true,
+     "problems": [
+      "result delivered_min 0.5 differs from archive 0.050121777801478695"
+     ]
+    },
+    "failed_closure_witness": {
+     "refused": true,
+     "problems": [
+      "witnesses failed: {'archive_identity': True, 'component_closure': False, 'fixed_normalization': True, 'bypass': True, 'delivery': True}"
+     ]
+    }
+   },
+   "refused_by_content": {
+    "rehashed_envelope_of_another_parcel": true,
+    "rehashed_slow_rate": true,
+    "result_other_tonic_input": true,
+    "kernel_integrated_native_input": true,
+    "rehashed_stage_input_1e-6": true,
+    "rehashed_post_step_input_1e-6": true,
+    "rehashed_tonic_input_1e-9": true,
+    "rehashed_initial_state": true,
+    "sidecar_other_series_hash": true,
+    "rehashed_last_stage_input": true
+   },
+   "pass_": true
+  },
+  "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+   "state": "D_minus1",
+   "saved_accepted": true,
+   "problems": [],
+   "refusals": {
+    "export_missing": {
+     "refused": true,
+     "problems": [
+      "diagnostic export or its sidecar is missing"
+     ]
+    },
+    "export_corrupt_byte": {
+     "refused": true,
+     "problems": [
+      "diagnostic export hash differs between file, result and sidecar"
+     ]
+    },
+    "result_without_export": {
+     "refused": true,
+     "problems": [
+      "result carries no diagnostic export"
+     ]
+    },
+    "export_bound_to_another_archive": {
+     "refused": true,
+     "problems": [
+      "diagnostic export is bound to another archive"
+     ]
+    },
+    "rehashed_envelope_of_another_parcel": {
+     "refused": true,
+     "problems": [
+      "compact diagnostics recomputed from the export differ from the record archive: ['beat_coh_imp_s', 'beat_coh_rep_s', 'beat_iso_imp', 'beat_iso_pneg', 'beat_iso_ppos', 'beat_iso_rep', 'beat_pa', 'beat_x_imp_s', 'beat_x_rep_s', 'blk_f', 'car_a"
+     ]
+    },
+    "rehashed_slow_rate": {
+     "refused": true,
+     "problems": [
+      "compact diagnostics recomputed from the export differ from the record archive: ['beat_coh_imp_s', 'beat_coh_rep_s', 'beat_iso_s', 'beat_iso_x', 'beat_x_imp_s', 'beat_x_rep_s']"
+     ]
+    },
+    "rehashed_target_trace_outside_windows": {
+     "refused": true,
+     "problems": [
+      "compact diagnostics recomputed from the export differ from the record archive: ['tgt_a']"
+     ]
+    },
+    "rehashed_export_nonfinite": {
+     "refused": true,
+     "problems": [
+      "nonfinite values in sC"
+     ]
+    },
+    "result_without_tonic_record": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged",
+      "native input or initial vector of the worker differs from the case hashes",
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector"
+     ]
+    },
+    "result_other_tonic_input": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged",
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector"
+     ]
+    },
+    "result_other_increment": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged"
+     ]
+    },
+    "result_changed_other_inputs": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged"
+     ]
+    },
+    "kernel_integrated_native_input": {
+     "refused": true,
+     "problems": [
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector"
+     ]
+    },
+    "kernel_other_initial_vector": {
+     "refused": true,
+     "problems": [
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector"
+     ]
+    },
+    "kernel_other_field": {
+     "refused": true,
+     "problems": [
+      "the kernel did not integrate the declared tonic input, field and accepted initial vector"
+     ]
+    },
+    "result_without_shadow_chain": {
+     "refused": true,
+     "problems": [
+      "result carries no shadow-state chain at the end of the shadow interval",
+      "shadow-state chain of the arm differs from that of its baseline"
+     ]
+    },
+    "shadow_chain_differs_from_baseline": {
+     "refused": true,
+     "problems": [
+      "shadow-state chain of the arm differs from that of its baseline"
+     ]
+    },
+    "shadow_state_differs_from_baseline": {
+     "refused": true,
+     "problems": [
+      "shadow-state chain of the arm differs from that of its baseline"
+     ]
+    }
+   },
+   "identity_refusals": {
+    "wrong_release": {
+     "refused": true,
+     "problems": [
+      "identity release: archived 'fixture', submitted 'witness'",
+      "archived case differs from the submitted case in ['release']"
+     ]
+    },
+    "wrong_id": {
+     "refused": true,
+     "problems": [
+      "result id differs from the submitted case",
+      "archive missing"
+     ]
+    },
+    "wrong_realization": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['ic']"
+     ]
+    },
+    "wrong_initial_state": {
+     "refused": true,
+     "problems": [
+      "identity x0_sha: archived 'e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f', submitted '0000000000000000000000000000000000000000000000000000000000000000'",
+      "archived case differs from the submitted case in ['x0_sha']"
+     ]
+    },
+    "wrong_windows": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['windows']"
+     ]
+    },
+    "wrong_arm": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field', 'filter']"
+     ]
+    },
+    "wrong_target": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field']"
+     ]
+    },
+    "wrong_native_reference": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['native_reference']"
+     ]
+    },
+    "no_declared_export": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['demod']"
+     ]
+    },
+    "no_tonic_declaration": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field']"
+     ]
+    },
+    "other_declared_increment": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field']"
+     ]
+    },
+    "result_physical_count": {
+     "refused": true,
+     "problems": [
+      "result physical_ok_nodes 81 differs from archive 82"
+     ]
+    },
+    "result_negative_total": {
+     "refused": true,
+     "problems": [
+      "result negative_total 2 differs from archive 0"
+     ]
+    },
+    "result_delivered_min": {
+     "refused": true,
+     "problems": [
+      "result delivered_min 0.5 differs from archive 0.0809466239543169"
+     ]
+    },
+    "failed_closure_witness": {
+     "refused": true,
+     "problems": [
+      "witnesses failed: {'archive_identity': True, 'component_closure': False, 'fixed_normalization': True, 'bypass': True, 'delivery': True}"
+     ]
+    }
+   },
+   "refused_by_content": {
+    "rehashed_envelope_of_another_parcel": true,
+    "rehashed_slow_rate": true,
+    "result_other_tonic_input": true,
+    "kernel_integrated_native_input": true,
+    "shadow_chain_differs_from_baseline": true
+   },
+   "pass_": true
+  }
+ },
+ "pass_all": true
+}

@@ -1,0 +1,50 @@
+{
+ "status": "ok",
+ "id": "s3b_q2isominusref_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms",
+ "mode": "ref",
+ "seed": 4101,
+ "run_s": 105.09826397895813,
+ "analysis_s": 186.68669199943542,
+ "wall_s": 306.4275403022766,
+ "archive_bytes": 53149492,
+ "scratch_bytes": 13776000000,
+ "peak_rss_bytes": 32267812864,
+ "n_steps": 8400000,
+ "npz_sha256": "d61a98fdf4f13babad9db01b15c2b55633aa40fa58e1b7459655d602e022dd07",
+ "isolation": {
+  "input_mean_max_rel_err": 9.657159207368367e-13,
+  "accumulator_rms_max": 0.0005115962737329174,
+  "note": "the accumulator holds p + G W (r - m) without the noise; at G = 0 it is u; the rms is cancellation in sum(u^2)/n - mean^2 (physical value 0)"
+ },
+ "component_bold_closure": {
+  "waveform_max_rel": 1.6739637678509708e-14,
+  "windows": [
+   {
+    "window": [
+     100.0,
+     1100.0
+    ],
+    "cov_rel_frobenius": 5.772270422125587e-15,
+    "coef_max_abs_rel": 6.086307678515441e-15
+   },
+   {
+    "window": [
+     1100.0,
+     2100.0
+    ],
+    "cov_rel_frobenius": 5.808618421883105e-15,
+    "coef_max_abs_rel": 5.7015405167303544e-15
+   }
+  ]
+ },
+ "bold_unassessed_nodes": 0,
+ "physical_ok_nodes": 82,
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMBA_NUM_THREADS": "1",
+  "numba_get_num_threads": 1
+ }
+}

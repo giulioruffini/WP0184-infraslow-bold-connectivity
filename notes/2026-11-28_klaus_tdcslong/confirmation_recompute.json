@@ -1,0 +1,104 @@
+{
+ "report": "confirmation_report.json",
+ "report_sha256": "45c9b631aa38ee046687b519db4f3e0f92309e35c6735bd71fa9526fa368140a",
+ "script_sha256": "74b3fc80c0354a9861ebe84702f8b8c7b5f685ee12c14661926e1cd9ee13f717",
+ "archives": 72,
+ "archives_sha256": "bb3f03391d45cb2166ba2dd2c8767b4a30e26f54576a8f6056aafcda430c00ea",
+ "index_sha256": "6d7db086a14f3add4746f3d945f8697740034ffbe9260bce549b49b342c155e4",
+ "index_sha256_equals_report": true,
+ "comparison": {
+  "negative_log_power_by_state": {
+   "values": 24,
+   "per_key_max_abs_difference": 3.552713678800501e-15,
+   "mean_max_abs_difference": 4.440892098500626e-16,
+   "ci95_max_abs_difference": 4.440892098500626e-16,
+   "standard_error_max_abs_difference": 6.938893903907228e-17
+  },
+  "positive_log_power_by_state": {
+   "values": 24,
+   "per_key_max_abs_difference": 3.552713678800501e-15,
+   "mean_max_abs_difference": 8.881784197001252e-16,
+   "ci95_max_abs_difference": 4.440892098500626e-16,
+   "standard_error_max_abs_difference": 7.979727989493313e-17
+  },
+  "power_interaction": {
+   "values": 8,
+   "per_key_max_abs_difference": 3.552713678800501e-15,
+   "mean_max_abs_difference": 4.440892098500626e-16,
+   "ci95_max_abs_difference": 8.881784197001252e-16,
+   "standard_error_max_abs_difference": 1.1102230246251565e-16
+  },
+  "power_interaction_intermediate": {
+   "values": 8,
+   "per_key_max_abs_difference": 3.552713678800501e-15,
+   "mean_max_abs_difference": 4.440892098500626e-16,
+   "ci95_max_abs_difference": 1.3322676295501878e-15,
+   "standard_error_max_abs_difference": 1.5265566588595902e-16
+  },
+  "fc_contrast_by_state": {
+   "values": 1944,
+   "per_key_max_abs_difference": 0.0,
+   "mean_max_abs_difference": 2.7755575615628914e-17,
+   "ci95_max_abs_difference": 5.551115123125783e-17,
+   "standard_error_max_abs_difference": 2.1163626406917047e-16
+  },
+  "fc_row_interaction": {
+   "values": 648,
+   "per_key_max_abs_difference": 0.0,
+   "mean_max_abs_difference": 0.0,
+   "ci95_max_abs_difference": 5.551115123125783e-17,
+   "standard_error_max_abs_difference": 2.6020852139652106e-16
+  },
+  "fc_row_interaction_intermediate": {
+   "values": 648,
+   "per_key_max_abs_difference": 0.0,
+   "mean_max_abs_difference": 0.0,
+   "ci95_max_abs_difference": 5.551115123125783e-17,
+   "standard_error_max_abs_difference": 1.6653345369377348e-16
+  },
+  "fc_row_mean_interaction": {
+   "values": 8,
+   "per_key_max_abs_difference": 0.0,
+   "mean_max_abs_difference": 0.0,
+   "ci95_max_abs_difference": 0.0,
+   "standard_error_max_abs_difference": 0.0
+  },
+  "fc_row_mean_by_state": {
+   "values": 24,
+   "per_key_max_abs_difference": 0.0,
+   "mean_max_abs_difference": 6.938893903907228e-18,
+   "ci95_max_abs_difference": 6.938893903907228e-18,
+   "standard_error_max_abs_difference": 1.9949319973733282e-17
+  }
+ },
+ "largest_absolute_difference": 3.552713678800501e-15,
+ "recomputed": {
+  "power_interaction": {
+   "mean": 1.1462285866589808,
+   "per_key": [
+    1.0867538919634292,
+    1.2078067229804468,
+    1.2731212751464653,
+    1.1508042202383209,
+    1.2081747713548836,
+    1.0870721583124023,
+    0.9703522636446742,
+    1.1857433896312237
+   ]
+  },
+  "fc_row_mean_interaction": {
+   "mean": 0.0011175862753396272,
+   "per_key": [
+    -0.005923381644465354,
+    0.005447766254557035,
+    -0.024563967174254558,
+    0.011349866020172125,
+    0.003984194220078981,
+    0.012326363032848096,
+    0.009352055884756735,
+    -0.0030322063909760445
+   ]
+  }
+ },
+ "scope": "arithmetic of nine endpoints from the archived window covariances and powers; admission, resolution and the secondary rate, drive, own-normalization, whole-network and mean-window endpoints are not recomputed here"
+}

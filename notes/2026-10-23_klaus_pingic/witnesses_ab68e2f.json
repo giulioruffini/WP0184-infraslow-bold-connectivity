@@ -1,0 +1,126 @@
+{
+ "created": "2026-10-23 18:52:21 CEST",
+ "launch_state": {
+  "problems": [],
+  "pass_": true
+ },
+ "changed_source_pin": {
+  "problems": [
+   "pin changed: manuscript/code/ping/r1_q2noisyf.py",
+   "checks ran on sources that differ from the manifest pins",
+   "fixture ran on sources that differ from the manifest pins"
+  ],
+  "pass_": true
+ },
+ "changed_driver": {
+  "problems": [
+   "driver differs from the manifest"
+  ],
+  "pass_": true
+ },
+ "changed_queue_case": {
+  "problems": [
+   "queue differs from the rebuilt cases"
+  ],
+  "pass_": true
+ },
+ "record_identity": {
+  "saved_record_accepted": true,
+  "problems": [],
+  "refusals": {
+   "wrong_release": {
+    "refused": true,
+    "problems": [
+     "identity release: archived 'fixture', submitted 'incorrect-release-witness'",
+     "archived case differs from the submitted case in ['release']"
+    ]
+   },
+   "wrong_case_id": {
+    "refused": true,
+    "problems": [
+     "result id differs from the submitted case",
+     "archive missing"
+    ]
+   },
+   "wrong_seed": {
+    "refused": true,
+    "problems": [
+     "archived case differs from the submitted case in ['noise', 'seed']",
+     "PING model, seed, transmission arm or initial state differs"
+    ]
+   },
+   "wrong_equilibrium_hash": {
+    "refused": true,
+    "problems": [
+     "identity x0_sha: archived '0dcdf0eafdd6efe68adbdec34fd3c4180bce76af0f3975eaec3da6a1db6083f3', submitted '0000000000000000000000000000000000000000000000000000000000000000'",
+     "archived case differs from the submitted case in ['x0_sha']"
+    ]
+   },
+   "wrong_block_settings": {
+    "refused": true,
+    "problems": [
+     "archived case differs from the submitted case in ['windows']"
+    ]
+   },
+   "wrong_state_hash": {
+    "refused": true,
+    "problems": [
+     "identity initial_state_sha: archived 'ace3d1cac46ccafcf2eda710f34e2e538b7c0fa16fbc7f04d28fec809f63037b', submitted '0000000000000000000000000000000000000000000000000000000000000000'",
+     "archived case differs from the submitted case in ['initial_state']",
+     "PING model, seed, transmission arm or initial state differs",
+     "archived x_init does not hash to the pinned initial state"
+    ]
+   },
+   "wrong_state_source": {
+    "refused": true,
+    "problems": [
+     "archived case differs from the submitted case in ['initial_state']",
+     "PING model, seed, transmission arm or initial state differs"
+    ]
+   },
+   "wrong_state_kind": {
+    "refused": true,
+    "problems": [
+     "archived case differs from the submitted case in ['initial_state']",
+     "PING model, seed, transmission arm or initial state differs"
+    ]
+   }
+  },
+  "failed_startup_witness_refused": true,
+  "failed_state_check_refused": true,
+  "retention_false_refused": true,
+  "pass_": true
+ },
+ "duplicate_launch": {
+  "same_release_refused": true,
+  "other_release_allowed": true,
+  "pass_": true
+ },
+ "scratch_sentinel": {
+  "root": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_pingic_fixture",
+  "before": [],
+  "detected": [
+   "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_pingic_fixture/s3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_sentinel.dat"
+  ],
+  "after": [],
+  "pass_": true
+ },
+ "monitor": {
+  "limit_stop": {
+   "breach": "rss 0.4 GB above the ceiling",
+   "rss_gb": 0.413925376,
+   "ceiling_gb": 0.05,
+   "code": -15,
+   "pass_": true
+  },
+  "deadline_stop": {
+   "breach": "shared deadline reached",
+   "code": -15,
+   "pass_": true
+  },
+  "ceiling_restored": true,
+  "production_ceiling_gb": 45.0,
+  "pass_": true
+ },
+ "pass_all": true
+}

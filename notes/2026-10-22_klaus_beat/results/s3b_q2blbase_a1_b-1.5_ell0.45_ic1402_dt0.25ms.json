@@ -1,0 +1,127 @@
+{
+ "status": "ok",
+ "id": "s3b_q2blbase_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+ "arm": "lbase",
+ "run_s": 282.67635703086853,
+ "demod_s": 51.143839836120605,
+ "fast_s": 22.29106116294861,
+ "analysis_s": 270.55495619773865,
+ "wall_s": 666.7725651264191,
+ "archive_bytes": 56015316,
+ "scratch_bytes": 22041600000,
+ "peak_rss_bytes": 34387640320,
+ "rss_after_phase_bytes": {
+  "integration": 22248456192,
+  "demod": 27553792000,
+  "fast_spectra": 27803762688,
+  "analysis": 34387640320,
+  "export": 34387640320
+ },
+ "scratch_provenance": {
+  "y": {
+   "dtype": "float64",
+   "shape": [
+    82,
+    9600000
+   ],
+   "clock": "post-step values at the 0.25-ms integration step, sample k at retained time (k + 1) dt",
+   "bytes": 6297600000,
+   "content": "delivered deviation y_j = (1 - a) d_j + a F[d_j] (native: d_j), measurement only"
+  }
+ },
+ "n_steps": 12000000,
+ "npz_sha256": "0cdd21bb8c483aa8394c6513631039729e55992592212abfe126852f1a9a6169",
+ "c_witness": {
+  "n_samples": 240,
+  "max_abs_err": 1.3322676295501878e-15,
+  "max_abs_C": 3.0684759904165593,
+  "bound_max": 0.0,
+  "within_bound": true,
+  "y_quant_max": 0.0,
+  "y_quant_median": 0.0
+ },
+ "bold_unassessed_nodes": 0,
+ "physical_ok_nodes": 82,
+ "carrier_assessed": 164,
+ "negative_delivered_rate_samples": {
+  "total": 0,
+  "onset_phase": 0,
+  "retained": 0,
+  "per_window": [
+   0,
+   0,
+   0
+  ]
+ },
+ "delivered_min": {
+  "min": 0.5031972907158946,
+  "median": 0.5312077502708551,
+  "n_negative_nodes": 0
+ },
+ "common_normalization": true,
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMBA_NUM_THREADS": "1",
+  "numba_get_num_threads": 1
+ },
+ "signal_export": {
+  "bold_mu_equals_archive": true,
+  "bold_status_equals_archive": true,
+  "n_unassessed_nodes": 0
+ },
+ "demod": {
+  "file": "notes/2026-10-22_klaus_beat/demod/s3b_q2blbase_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz",
+  "sha256": "ae5a01fa0acc1e0f8b57df1e850d6ab674573be8d898734c79a9aad768aaa818",
+  "response": {
+   "pass_err_max": 1.6803528568587467e-09,
+   "stop_amp_max": 7.837076360732696e-10,
+   "stop_db": 182.11691843306497,
+   "len_A": 261,
+   "len_B": 493,
+   "half_support_s": 1.2625,
+   "pass_hz": 3.0,
+   "stop_hz": 8.0
+  },
+  "sensitivity": {
+   "nodes": [
+    0,
+    48,
+    61,
+    0
+   ],
+   "alt_response": {
+    "pass_err_max": 2.091239403867462e-09,
+    "stop_amp_max": 1.117504886011475e-09,
+    "stop_db": 179.0350113869508,
+    "len_A": 261,
+    "len_B": 615,
+    "half_support_s": 1.5675,
+    "pass_hz": 3.0,
+    "stop_hz": 7.0
+   },
+   "max_rel_change": {
+    "pa": 6.926641038518255e-09,
+    "pc": 6.081121885159746e-06,
+    "iso_rep": 3.266116998412727e-06,
+    "iso_imp": 3.255920250744282e-06,
+    "iso_s": 2.7702571826493383e-06,
+    "iso_ppos": 2.2016952931913636e-06,
+    "iso_pneg": 1.3314908964279226e-06
+   }
+  }
+ },
+ "onset_delivered_min": 0.08069919121340141,
+ "window_delivered_min": [
+  0.5032034554331098,
+  0.5031972907158946
+ ],
+ "s_iso_over_slow_spectra_rate": {
+  "median": 0.9999996789015047,
+  "min": 0.9959180116684804,
+  "max": 1.0381127732378466,
+  "note": "ISO power of s (20 Hz, guarded window) over the production 0.01-0.1-Hz rate power (5-Hz filtered rate, full window)"
+ }
+}

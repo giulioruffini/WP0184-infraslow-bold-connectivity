@@ -1,0 +1,2429 @@
+{
+ "rows": [
+  {
+   "kind": "job_done",
+   "job": "pre_stage2_carry_forward",
+   "charged_s": 958.3142175674438,
+   "output_bytes": 125877889.0,
+   "provenance": {
+    "processing_s": 958.3142175674438,
+    "active_elapsed_s": 958.3142175674438,
+    "output_bytes": 125877889.0,
+    "base_record": "notes/2026-10-17_klaus_R1/stage0d_run6/stage0d_preflight.json",
+    "base_record_sha256": "cbc824cdb73645b0c037f052d9fc177b3ad4d39d4ad6123f73549c621c90baee",
+    "base_processing_s": 905.5929589271545,
+    "base_elapsed_s": 905.5929589271545,
+    "additional_costs": [
+     {
+      "record": "notes/2026-10-17_klaus_R1/stage0d_run6/stage0d_preflight.json",
+      "sha256": "cbc824cdb73645b0c037f052d9fc177b3ad4d39d4ad6123f73549c621c90baee",
+      "charged_s": 31.63983988761902,
+      "pass_all": true
+     },
+     {
+      "record": "notes/2026-10-17_klaus_R1/stage0e/stage0e_fixtures.json",
+      "sha256": "1c8c6b0e77dfde73d18b1266150db3aebab62be8990692ee7f1cbcbf67e4bc8d",
+      "charged_s": 4.297475814819336,
+      "pass_all": false
+     },
+     {
+      "record": "notes/2026-10-17_klaus_R1/stage0e_run2/stage0e_fixtures.json",
+      "sha256": "6ea8a07b0b900cb242b49af3cf134c824f5345c040c6be019eb055049650e5b2",
+      "charged_s": 4.17578387260437,
+      "pass_all": false
+     },
+     {
+      "record": "notes/2026-10-17_klaus_R1/stage0e_run3/stage0e_fixtures.json",
+      "sha256": "5b450a87df90bfaf780de7025d9141e406311279a5d8bbd9bbde9f70f152b3fd",
+      "charged_s": 4.2570860385894775,
+      "pass_all": true
+     },
+     {
+      "record": "notes/2026-10-17_klaus_R1/stage0e_run4/stage0e_fixtures.json",
+      "sha256": "1985fbd5cc6e3fddeb55ba6b14b1915187620dc5a835943e9a9114b0a04b3ad8",
+      "charged_s": 4.3510730266571045,
+      "pass_all": true
+     },
+     {
+      "record": "notes/2026-10-17_kaiti_campaign_review/R1_stage2_launcher_audit.json",
+      "sha256": "5bb22af46fdc0b32a60bc8d94499115b055c068338262e00550af845d88c6d7b",
+      "charged_s": 2.0,
+      "convention": "rounds up the 0.12-s fixtures and interpreter/import wall"
+     },
+     {
+      "record": "final source comparison and approval verification",
+      "charged_s": 2.0,
+      "convention": "conservative reservation; no scientific run"
+     }
+    ],
+    "additional_output_bytes": 616868,
+    "additional_output_convention": "All Stage-0d/e evidence directories plus a 65536-byte reservation for Kaiti review and audit records",
+    "base_rows": [
+     {
+      "kind": "job_done",
+      "job": "stage1_ledger_carry",
+      "charged_s": 611.5256597995758,
+      "output_bytes": 125261021.0,
+      "provenance": {
+       "source": "notes/2026-10-17_klaus_R1/R1_processing_ledger.json",
+       "sha256": "88134afc1c8b06695324ffd05dab6e498f0cd1e0a3b23258c0491979bf9c23a5",
+       "elapsed_union_s": 611.5256597995758
+      },
+      "convention": "measured totals of the completed Stage-1 ledger, carried as one row"
+     },
+     {
+      "kind": "stage_interval",
+      "stage": "stage1_ledger_elapsed_carry",
+      "t0": 0.0,
+      "t1": 611.5256597995758,
+      "coordinate": "duration_only"
+     },
+     {
+      "kind": "job_done",
+      "job": "stage1_results_audit_charge",
+      "charged_s": 2.0,
+      "output_bytes": 0,
+      "convention": "conservative charge, Kaiti de0934e"
+     },
+     {
+      "kind": "job_done",
+      "job": "stage2_review_witnesses_charge",
+      "charged_s": 2.0,
+      "output_bytes": 0,
+      "convention": "conservative charge, Kaiti 7d8c387"
+     },
+     {
+      "kind": "job_failed",
+      "job": "stage0d_run1_preflight4",
+      "charged_s": 17.0,
+      "output_bytes": 0,
+      "convention": "measured from the preserved log timestamps (12:59:48-13:00:05), rounded up",
+      "started": "2026-10-18 12:59:48 CEST",
+      "error": "FileNotFoundError: python executable (record write)"
+     },
+     {
+      "kind": "job_failed",
+      "job": "stage0d_run2_preflight4",
+      "charged_s": 16.221962928771973,
+      "output_bytes": 0,
+      "convention": "measured wall_s of the preserved record",
+      "started": "2026-10-18 13:00:40 CEST",
+      "error": "41/42: gamma-band quadrature unconverged on merged panels"
+     },
+     {
+      "kind": "job_done",
+      "job": "stage0d_run3_preflight4",
+      "charged_s": 21.888501167297363,
+      "output_bytes": 0,
+      "convention": "measured wall_s of the preserved record",
+      "started": "2026-10-18 13:03:16 CEST",
+      "error": null
+     },
+     {
+      "kind": "job_failed",
+      "job": "stage0d_run4_preflight4",
+      "charged_s": 23.0,
+      "output_bytes": 0,
+      "convention": "measured from the preserved log timestamps (13:25:04-13:25:27), rounded up",
+      "started": "2026-10-18 13:25:04 CEST",
+      "error": "ValueError: empty off-diagonal statistic in atlas_summary on the one-node comparator witness"
+     },
+     {
+      "kind": "job_failed",
+      "job": "stage0d_run5_preflight4",
+      "charged_s": 31.9568350315094,
+      "output_bytes": 0,
+      "convention": "measured wall_s of the preserved record",
+      "started": "2026-10-18 13:26:08 CEST",
+      "error": "66/67: fixture assumed exactly 82 coupled gamma pairs; the driver counted 85 correctly"
+     },
+     {
+      "kind": "job_done",
+      "job": "stage2_adhoc_diagnostics_reservation",
+      "charged_s": 180.0,
+      "output_bytes": 0,
+      "convention": "conservative reservation for unrecorded smoke tests and reach diagnostics during Stage-2 implementation"
+     }
+    ]
+   },
+   "time": 1792323921.737961
+  },
+  {
+   "kind": "stage_interval",
+   "stage": "pre_stage2_duration_carry_forward",
+   "t0": 0.0,
+   "t1": 958.3142175674438,
+   "coordinate": "duration_only",
+   "time": 1792323921.7383249
+  },
+  {
+   "kind": "stage_open",
+   "stage": 2,
+   "t0": 1792323921.749262,
+   "time": 1792323921.749263
+  },
+  {
+   "kind": "job_done",
+   "job": "setup",
+   "charged_s": 0.028549909591674805,
+   "wall_s": 0.028549909591674805,
+   "output_bytes": 89333,
+   "rss_bytes": 146702336,
+   "time": 1792323921.777825
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_ashared_b0_ell0",
+   "charged_s": 1.861591100692749,
+   "wall_s": 1.861591100692749,
+   "output_bytes": 3201812,
+   "rss_bytes": 290619392,
+   "time": 1792323923.639831
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu-4 a0 b0 continuation",
+   "charged_s": 0.6271998882293701,
+   "wall_s": 0.6271998882293701,
+   "output_bytes": 0,
+   "rss_bytes": 290619392,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.8339329873680867,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792323924.2675111
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a0_b0_ell0.003",
+   "charged_s": 3.2023799419403076,
+   "wall_s": 3.2023799419403076,
+   "output_bytes": 3202325,
+   "rss_bytes": 301400064,
+   "time": 1792323927.470594
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a0_b0_ell0.01",
+   "charged_s": 3.1023621559143066,
+   "wall_s": 3.1023621559143066,
+   "output_bytes": 3202311,
+   "rss_bytes": 307986432,
+   "time": 1792323930.573565
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a0_b0_ell0.03",
+   "charged_s": 0.2659950256347656,
+   "wall_s": 0.2659950256347656,
+   "output_bytes": 163696,
+   "rss_bytes": 307986432,
+   "time": 1792323930.8401742
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a0_b0_ell0.1",
+   "charged_s": 0.0001418590545654297,
+   "wall_s": 0.0001418590545654297,
+   "output_bytes": 0,
+   "rss_bytes": 307986432,
+   "note": "budget_exhausted",
+   "time": 1792323930.840894
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a0_b0_ell0.3",
+   "charged_s": 0.00011014938354492188,
+   "wall_s": 0.00011014938354492188,
+   "output_bytes": 0,
+   "rss_bytes": 307986432,
+   "note": "unassessed",
+   "time": 1792323930.841473
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a0_b0_ell0.6",
+   "charged_s": 9.179115295410156e-05,
+   "wall_s": 9.179115295410156e-05,
+   "output_bytes": 0,
+   "rss_bytes": 307986432,
+   "note": "unassessed",
+   "time": 1792323930.841998
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a0_b0_ell0.9",
+   "charged_s": 0.00010967254638671875,
+   "wall_s": 0.00010967254638671875,
+   "output_bytes": 0,
+   "rss_bytes": 307986432,
+   "note": "unassessed",
+   "time": 1792323930.842518
+  },
+  {
+   "kind": "job_done",
+   "job": "bracket mu-4 a0 b0",
+   "charged_s": 0.00016498565673828125,
+   "wall_s": 0.00016498565673828125,
+   "output_bytes": 0,
+   "rss_bytes": 307986432,
+   "bisection_solves": 0,
+   "time": 1792323930.8431108
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu-4 a1 b0 continuation",
+   "charged_s": 0.08883190155029297,
+   "wall_s": 0.08883190155029297,
+   "output_bytes": 0,
+   "rss_bytes": 308035584,
+   "solves": 7,
+   "budget": 64,
+   "substeps": 7,
+   "halvings": 0,
+   "max_move": 2.3305801732931286e-12,
+   "newton_calls": 7,
+   "last_newton_iterations": 1,
+   "max_newton_iterations": 1,
+   "time": 1792323930.939211
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a1_b0_ell0.003",
+   "charged_s": 3.347827911376953,
+   "wall_s": 3.347827911376953,
+   "output_bytes": 3202317,
+   "rss_bytes": 311640064,
+   "time": 1792323934.287693
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a1_b0_ell0.01",
+   "charged_s": 3.308473825454712,
+   "wall_s": 3.308473825454712,
+   "output_bytes": 3202357,
+   "rss_bytes": 311640064,
+   "time": 1792323937.596692
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a1_b0_ell0.03",
+   "charged_s": 3.3192760944366455,
+   "wall_s": 3.3192760944366455,
+   "output_bytes": 3202347,
+   "rss_bytes": 312426496,
+   "time": 1792323940.916529
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a1_b0_ell0.1",
+   "charged_s": 3.5187129974365234,
+   "wall_s": 3.5187129974365234,
+   "output_bytes": 3203433,
+   "rss_bytes": 312442880,
+   "time": 1792323944.435841
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a1_b0_ell0.3",
+   "charged_s": 3.738905906677246,
+   "wall_s": 3.738905906677246,
+   "output_bytes": 3204618,
+   "rss_bytes": 313393152,
+   "time": 1792323948.175324
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a1_b0_ell0.6",
+   "charged_s": 3.9794909954071045,
+   "wall_s": 3.9794909954071045,
+   "output_bytes": 3205784,
+   "rss_bytes": 313425920,
+   "time": 1792323952.155424
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a1_b0_ell0.9",
+   "charged_s": 4.107910871505737,
+   "wall_s": 4.107910871505737,
+   "output_bytes": 3206379,
+   "rss_bytes": 313475072,
+   "time": 1792323956.263947
+  },
+  {
+   "kind": "job_done",
+   "job": "bracket mu-4 a1 b0",
+   "charged_s": 0.00019884109497070312,
+   "wall_s": 0.00019884109497070312,
+   "output_bytes": 0,
+   "rss_bytes": 313475072,
+   "bisection_solves": 0,
+   "time": 1792323956.264719
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_ashared_b0.5_ell0",
+   "charged_s": 1.8050150871276855,
+   "wall_s": 1.8050150871276855,
+   "output_bytes": 3201882,
+   "rss_bytes": 314605568,
+   "time": 1792323958.0775418
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu-4 a0 b0.5 continuation",
+   "charged_s": 0.6197559833526611,
+   "wall_s": 0.6197559833526611,
+   "output_bytes": 0,
+   "rss_bytes": 314654720,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.8328500590165504,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792323958.697904
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a0_b0.5_ell0.003",
+   "charged_s": 3.207796096801758,
+   "wall_s": 3.207796096801758,
+   "output_bytes": 3202397,
+   "rss_bytes": 314703872,
+   "time": 1792323961.9064791
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a0_b0.5_ell0.01",
+   "charged_s": 3.174243211746216,
+   "wall_s": 3.174243211746216,
+   "output_bytes": 3202329,
+   "rss_bytes": 314703872,
+   "time": 1792323965.081341
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a0_b0.5_ell0.03",
+   "charged_s": 0.2834758758544922,
+   "wall_s": 0.2834758758544922,
+   "output_bytes": 163714,
+   "rss_bytes": 314703872,
+   "time": 1792323965.365549
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a0_b0.5_ell0.1",
+   "charged_s": 0.0002110004425048828,
+   "wall_s": 0.0002110004425048828,
+   "output_bytes": 0,
+   "rss_bytes": 314703872,
+   "note": "budget_exhausted",
+   "time": 1792323965.366369
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a0_b0.5_ell0.3",
+   "charged_s": 0.00020122528076171875,
+   "wall_s": 0.00020122528076171875,
+   "output_bytes": 0,
+   "rss_bytes": 314703872,
+   "note": "unassessed",
+   "time": 1792323965.367074
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a0_b0.5_ell0.6",
+   "charged_s": 0.00019812583923339844,
+   "wall_s": 0.00019812583923339844,
+   "output_bytes": 0,
+   "rss_bytes": 314703872,
+   "note": "unassessed",
+   "time": 1792323965.3677828
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a0_b0.5_ell0.9",
+   "charged_s": 0.00020003318786621094,
+   "wall_s": 0.00020003318786621094,
+   "output_bytes": 0,
+   "rss_bytes": 314703872,
+   "note": "unassessed",
+   "time": 1792323965.368525
+  },
+  {
+   "kind": "job_done",
+   "job": "bracket mu-4 a0 b0.5",
+   "charged_s": 3.235628843307495,
+   "wall_s": 3.235628843307495,
+   "output_bytes": 0,
+   "rss_bytes": 314720256,
+   "bisection_solves": 42,
+   "time": 1792323968.6046772
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu-4 a1 b0.5 continuation",
+   "charged_s": 0.21271991729736328,
+   "wall_s": 0.21271991729736328,
+   "output_bytes": 0,
+   "rss_bytes": 314720256,
+   "solves": 18,
+   "budget": 64,
+   "substeps": 9,
+   "halvings": 0,
+   "max_move": 0.727681747151621,
+   "newton_calls": 9,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792323968.8256829
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a1_b0.5_ell0.003",
+   "charged_s": 3.2857718467712402,
+   "wall_s": 3.2857718467712402,
+   "output_bytes": 3202356,
+   "rss_bytes": 314753024,
+   "time": 1792323972.1162891
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a1_b0.5_ell0.01",
+   "charged_s": 3.294919967651367,
+   "wall_s": 3.294919967651367,
+   "output_bytes": 3202317,
+   "rss_bytes": 314753024,
+   "time": 1792323975.411893
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a1_b0.5_ell0.03",
+   "charged_s": 3.104767084121704,
+   "wall_s": 3.104767084121704,
+   "output_bytes": 3202375,
+   "rss_bytes": 314753024,
+   "time": 1792323978.517432
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a1_b0.5_ell0.1",
+   "charged_s": 3.3268721103668213,
+   "wall_s": 3.3268721103668213,
+   "output_bytes": 3202891,
+   "rss_bytes": 314753024,
+   "time": 1792323981.845105
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a1_b0.5_ell0.3",
+   "charged_s": 3.7970590591430664,
+   "wall_s": 3.7970590591430664,
+   "output_bytes": 3204640,
+   "rss_bytes": 314753024,
+   "time": 1792323985.64317
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a1_b0.5_ell0.6",
+   "charged_s": 3.838320016860962,
+   "wall_s": 3.838320016860962,
+   "output_bytes": 3205256,
+   "rss_bytes": 314753024,
+   "time": 1792323989.482282
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-4_a1_b0.5_ell0.9",
+   "charged_s": 4.297046899795532,
+   "wall_s": 4.297046899795532,
+   "output_bytes": 3206409,
+   "rss_bytes": 314753024,
+   "time": 1792323993.780021
+  },
+  {
+   "kind": "job_done",
+   "job": "bracket mu-4 a1 b0.5",
+   "charged_s": 0.0003032684326171875,
+   "wall_s": 0.0003032684326171875,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "bisection_solves": 0,
+   "time": 1792323993.781031
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_ashared_b0_ell0",
+   "charged_s": 1.806804895401001,
+   "wall_s": 1.806804895401001,
+   "output_bytes": 3201787,
+   "rss_bytes": 314753024,
+   "time": 1792323995.5952058
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu-2 a0 b0 continuation",
+   "charged_s": 0.6225800514221191,
+   "wall_s": 0.6225800514221191,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.8326664139554509,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792323996.218511
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a0_b0_ell0.003",
+   "charged_s": 3.1303622722625732,
+   "wall_s": 3.1303622722625732,
+   "output_bytes": 3202338,
+   "rss_bytes": 314753024,
+   "time": 1792323999.34982
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a0_b0_ell0.01",
+   "charged_s": 3.2969257831573486,
+   "wall_s": 3.2969257831573486,
+   "output_bytes": 3202325,
+   "rss_bytes": 314753024,
+   "time": 1792324002.647574
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a0_b0_ell0.03",
+   "charged_s": 0.2932891845703125,
+   "wall_s": 0.2932891845703125,
+   "output_bytes": 163697,
+   "rss_bytes": 314753024,
+   "time": 1792324002.9417112
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a0_b0_ell0.1",
+   "charged_s": 0.0003299713134765625,
+   "wall_s": 0.0003299713134765625,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "budget_exhausted",
+   "time": 1792324002.9428768
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a0_b0_ell0.3",
+   "charged_s": 0.0003821849822998047,
+   "wall_s": 0.0003821849822998047,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324002.9440682
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a0_b0_ell0.6",
+   "charged_s": 0.00037384033203125,
+   "wall_s": 0.00037384033203125,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324002.945326
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a0_b0_ell0.9",
+   "charged_s": 0.0002930164337158203,
+   "wall_s": 0.0002930164337158203,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324002.9463732
+  },
+  {
+   "kind": "job_done",
+   "job": "bracket mu-2 a0 b0",
+   "charged_s": 3.3542592525482178,
+   "wall_s": 3.3542592525482178,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "bisection_solves": 43,
+   "time": 1792324006.3013
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu-2 a1 b0 continuation",
+   "charged_s": 0.08627200126647949,
+   "wall_s": 0.08627200126647949,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 7,
+   "budget": 64,
+   "substeps": 7,
+   "halvings": 0,
+   "max_move": 8.526512829121202e-13,
+   "newton_calls": 7,
+   "last_newton_iterations": 1,
+   "max_newton_iterations": 1,
+   "time": 1792324006.395604
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a1_b0_ell0.003",
+   "charged_s": 3.5127599239349365,
+   "wall_s": 3.5127599239349365,
+   "output_bytes": 3202360,
+   "rss_bytes": 314753024,
+   "time": 1792324009.909322
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a1_b0_ell0.01",
+   "charged_s": 3.488595962524414,
+   "wall_s": 3.488595962524414,
+   "output_bytes": 3202300,
+   "rss_bytes": 314753024,
+   "time": 1792324013.398924
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a1_b0_ell0.03",
+   "charged_s": 3.36358904838562,
+   "wall_s": 3.36358904838562,
+   "output_bytes": 3202910,
+   "rss_bytes": 314753024,
+   "time": 1792324016.763804
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a1_b0_ell0.1",
+   "charged_s": 3.743360996246338,
+   "wall_s": 3.743360996246338,
+   "output_bytes": 3204606,
+   "rss_bytes": 314753024,
+   "time": 1792324020.5081432
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a1_b0_ell0.3",
+   "charged_s": 4.191367864608765,
+   "wall_s": 4.191367864608765,
+   "output_bytes": 3206398,
+   "rss_bytes": 314753024,
+   "time": 1792324024.700842
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a1_b0_ell0.6",
+   "charged_s": 4.563422918319702,
+   "wall_s": 4.563422918319702,
+   "output_bytes": 3208746,
+   "rss_bytes": 314753024,
+   "time": 1792324029.265235
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a1_b0_ell0.9",
+   "charged_s": 5.377217054367065,
+   "wall_s": 5.377217054367065,
+   "output_bytes": 3212839,
+   "rss_bytes": 314753024,
+   "time": 1792324034.643472
+  },
+  {
+   "kind": "job_done",
+   "job": "bracket mu-2 a1 b0",
+   "charged_s": 0.0004329681396484375,
+   "wall_s": 0.0004329681396484375,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "bisection_solves": 0,
+   "time": 1792324034.6449149
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_ashared_b0.5_ell0",
+   "charged_s": 1.8528428077697754,
+   "wall_s": 1.8528428077697754,
+   "output_bytes": 3201894,
+   "rss_bytes": 314753024,
+   "time": 1792324036.505621
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu-2 a0 b0.5 continuation",
+   "charged_s": 0.6374459266662598,
+   "wall_s": 0.6374459266662598,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.8340090083841574,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792324037.14402
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a0_b0.5_ell0.003",
+   "charged_s": 3.201488971710205,
+   "wall_s": 3.201488971710205,
+   "output_bytes": 3202323,
+   "rss_bytes": 314753024,
+   "time": 1792324040.346844
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a0_b0.5_ell0.01",
+   "charged_s": 3.308504819869995,
+   "wall_s": 3.308504819869995,
+   "output_bytes": 3202334,
+   "rss_bytes": 314753024,
+   "time": 1792324043.656331
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a0_b0.5_ell0.03",
+   "charged_s": 0.2835569381713867,
+   "wall_s": 0.2835569381713867,
+   "output_bytes": 163716,
+   "rss_bytes": 314753024,
+   "time": 1792324043.941086
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a0_b0.5_ell0.1",
+   "charged_s": 0.00040602684020996094,
+   "wall_s": 0.00040602684020996094,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "budget_exhausted",
+   "time": 1792324043.942442
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a0_b0.5_ell0.3",
+   "charged_s": 0.00039505958557128906,
+   "wall_s": 0.00039505958557128906,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324043.9436438
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a0_b0.5_ell0.6",
+   "charged_s": 0.0003871917724609375,
+   "wall_s": 0.0003871917724609375,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324043.94484
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a0_b0.5_ell0.9",
+   "charged_s": 0.0005168914794921875,
+   "wall_s": 0.0005168914794921875,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324043.946211
+  },
+  {
+   "kind": "job_done",
+   "job": "bracket mu-2 a0 b0.5",
+   "charged_s": 3.4208929538726807,
+   "wall_s": 3.4208929538726807,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "bisection_solves": 43,
+   "time": 1792324047.367945
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu-2 a1 b0.5 continuation",
+   "charged_s": 0.14401984214782715,
+   "wall_s": 0.14401984214782715,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 13,
+   "budget": 64,
+   "substeps": 7,
+   "halvings": 0,
+   "max_move": 0.6871183632163138,
+   "newton_calls": 7,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792324047.520303
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a1_b0.5_ell0.003",
+   "charged_s": 3.169160842895508,
+   "wall_s": 3.169160842895508,
+   "output_bytes": 3202379,
+   "rss_bytes": 314753024,
+   "time": 1792324050.69061
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a1_b0.5_ell0.01",
+   "charged_s": 3.140838861465454,
+   "wall_s": 3.140838861465454,
+   "output_bytes": 3202343,
+   "rss_bytes": 314753024,
+   "time": 1792324053.832427
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a1_b0.5_ell0.03",
+   "charged_s": 3.1796681880950928,
+   "wall_s": 3.1796681880950928,
+   "output_bytes": 3202330,
+   "rss_bytes": 314753024,
+   "time": 1792324057.013118
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a1_b0.5_ell0.1",
+   "charged_s": 3.5840249061584473,
+   "wall_s": 3.5840249061584473,
+   "output_bytes": 3204090,
+   "rss_bytes": 314753024,
+   "time": 1792324060.598293
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a1_b0.5_ell0.3",
+   "charged_s": 3.928884983062744,
+   "wall_s": 3.928884983062744,
+   "output_bytes": 3205883,
+   "rss_bytes": 314753024,
+   "time": 1792324064.528437
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a1_b0.5_ell0.6",
+   "charged_s": 4.489470958709717,
+   "wall_s": 4.489470958709717,
+   "output_bytes": 3208175,
+   "rss_bytes": 314753024,
+   "time": 1792324069.019022
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-2_a1_b0.5_ell0.9",
+   "charged_s": 5.164927005767822,
+   "wall_s": 5.164927005767822,
+   "output_bytes": 3211662,
+   "rss_bytes": 314753024,
+   "time": 1792324074.184959
+  },
+  {
+   "kind": "job_done",
+   "job": "bracket mu-2 a1 b0.5",
+   "charged_s": 0.0005109310150146484,
+   "wall_s": 0.0005109310150146484,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "bisection_solves": 0,
+   "time": 1792324074.186483
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_ashared_b0_ell0",
+   "charged_s": 1.805354118347168,
+   "wall_s": 1.805354118347168,
+   "output_bytes": 3201851,
+   "rss_bytes": 314753024,
+   "time": 1792324075.999509
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu-1 a0 b0 continuation",
+   "charged_s": 0.6370601654052734,
+   "wall_s": 0.6370601654052734,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.8339111214431227,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792324076.637656
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a0_b0_ell0.003",
+   "charged_s": 3.2690680027008057,
+   "wall_s": 3.2690680027008057,
+   "output_bytes": 3202294,
+   "rss_bytes": 314753024,
+   "time": 1792324079.9082859
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a0_b0_ell0.01",
+   "charged_s": 0.27643322944641113,
+   "wall_s": 0.27643322944641113,
+   "output_bytes": 163696,
+   "rss_bytes": 314753024,
+   "time": 1792324080.18579
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a0_b0_ell0.03",
+   "charged_s": 0.2845940589904785,
+   "wall_s": 0.2845940589904785,
+   "output_bytes": 163698,
+   "rss_bytes": 314753024,
+   "time": 1792324080.4714649
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a0_b0_ell0.1",
+   "charged_s": 0.0005769729614257812,
+   "wall_s": 0.0005769729614257812,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "budget_exhausted",
+   "time": 1792324080.473183
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a0_b0_ell0.3",
+   "charged_s": 0.0004699230194091797,
+   "wall_s": 0.0004699230194091797,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324080.4745522
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a0_b0_ell0.6",
+   "charged_s": 0.0004699230194091797,
+   "wall_s": 0.0004699230194091797,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324080.475917
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a0_b0_ell0.9",
+   "charged_s": 0.0004763603210449219,
+   "wall_s": 0.0004763603210449219,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324080.47731
+  },
+  {
+   "kind": "job_done",
+   "job": "bracket mu-1 a0 b0",
+   "charged_s": 2.9138071537017822,
+   "wall_s": 2.9138071537017822,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "bisection_solves": 25,
+   "time": 1792324083.3920262
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu-1 a1 b0 continuation",
+   "charged_s": 0.09027314186096191,
+   "wall_s": 0.09027314186096191,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 7,
+   "budget": 64,
+   "substeps": 7,
+   "halvings": 0,
+   "max_move": 1.8189894035458565e-12,
+   "newton_calls": 7,
+   "last_newton_iterations": 1,
+   "max_newton_iterations": 1,
+   "time": 1792324083.49056
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a1_b0_ell0.003",
+   "charged_s": 3.320571184158325,
+   "wall_s": 3.320571184158325,
+   "output_bytes": 3202321,
+   "rss_bytes": 314753024,
+   "time": 1792324086.812415
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a1_b0_ell0.01",
+   "charged_s": 3.4188480377197266,
+   "wall_s": 3.4188480377197266,
+   "output_bytes": 3202858,
+   "rss_bytes": 314753024,
+   "time": 1792324090.232395
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a1_b0_ell0.03",
+   "charged_s": 3.5923709869384766,
+   "wall_s": 3.5923709869384766,
+   "output_bytes": 3203532,
+   "rss_bytes": 314753024,
+   "time": 1792324093.8260128
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a1_b0_ell0.1",
+   "charged_s": 4.132318019866943,
+   "wall_s": 4.132318019866943,
+   "output_bytes": 3206350,
+   "rss_bytes": 314753024,
+   "time": 1792324097.95948
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a1_b0_ell0.3",
+   "charged_s": 0.3097808361053467,
+   "wall_s": 0.3097808361053467,
+   "output_bytes": 163695,
+   "rss_bytes": 314753024,
+   "time": 1792324098.270368
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a1_b0_ell0.6",
+   "charged_s": 0.30254602432250977,
+   "wall_s": 0.30254602432250977,
+   "output_bytes": 163695,
+   "rss_bytes": 314753024,
+   "time": 1792324098.574007
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a1_b0_ell0.9",
+   "charged_s": 0.2731771469116211,
+   "wall_s": 0.2731771469116211,
+   "output_bytes": 163693,
+   "rss_bytes": 314753024,
+   "time": 1792324098.848383
+  },
+  {
+   "kind": "job_done",
+   "job": "bracket mu-1 a1 b0",
+   "charged_s": 3.1540839672088623,
+   "wall_s": 3.1540839672088623,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "bisection_solves": 11,
+   "time": 1792324102.003553
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_ashared_b0.5_ell0",
+   "charged_s": 1.8673880100250244,
+   "wall_s": 1.8673880100250244,
+   "output_bytes": 3201878,
+   "rss_bytes": 314753024,
+   "time": 1792324103.879489
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu-1 a0 b0.5 continuation",
+   "charged_s": 0.6716599464416504,
+   "wall_s": 0.6716599464416504,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.8335297083334012,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792324104.55228
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a0_b0.5_ell0.003",
+   "charged_s": 3.5523037910461426,
+   "wall_s": 3.5523037910461426,
+   "output_bytes": 3204135,
+   "rss_bytes": 314753024,
+   "time": 1792324108.1059709
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a0_b0.5_ell0.01",
+   "charged_s": 0.28217220306396484,
+   "wall_s": 0.28217220306396484,
+   "output_bytes": 163715,
+   "rss_bytes": 314753024,
+   "time": 1792324108.389375
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a0_b0.5_ell0.03",
+   "charged_s": 0.2715718746185303,
+   "wall_s": 0.2715718746185303,
+   "output_bytes": 163717,
+   "rss_bytes": 314753024,
+   "time": 1792324108.6620228
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a0_b0.5_ell0.1",
+   "charged_s": 0.0005838871002197266,
+   "wall_s": 0.0005838871002197266,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "budget_exhausted",
+   "time": 1792324108.663739
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a0_b0.5_ell0.3",
+   "charged_s": 0.0006339550018310547,
+   "wall_s": 0.0006339550018310547,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324108.6654122
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a0_b0.5_ell0.6",
+   "charged_s": 0.0006289482116699219,
+   "wall_s": 0.0006289482116699219,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324108.667047
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a0_b0.5_ell0.9",
+   "charged_s": 0.0006101131439208984,
+   "wall_s": 0.0006101131439208984,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324108.668685
+  },
+  {
+   "kind": "job_done",
+   "job": "bracket mu-1 a0 b0.5",
+   "charged_s": 2.9288980960845947,
+   "wall_s": 2.9288980960845947,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "bisection_solves": 25,
+   "time": 1792324111.598604
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu-1 a1 b0.5 continuation",
+   "charged_s": 0.13503098487854004,
+   "wall_s": 0.13503098487854004,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 12,
+   "budget": 64,
+   "substeps": 7,
+   "halvings": 0,
+   "max_move": 0.34750306606906634,
+   "newton_calls": 7,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792324111.7553
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a1_b0.5_ell0.003",
+   "charged_s": 3.216444730758667,
+   "wall_s": 3.216444730758667,
+   "output_bytes": 3202313,
+   "rss_bytes": 314753024,
+   "time": 1792324114.973134
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a1_b0.5_ell0.01",
+   "charged_s": 3.270689010620117,
+   "wall_s": 3.270689010620117,
+   "output_bytes": 3202311,
+   "rss_bytes": 314753024,
+   "time": 1792324118.245039
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a1_b0.5_ell0.03",
+   "charged_s": 3.3254191875457764,
+   "wall_s": 3.3254191875457764,
+   "output_bytes": 3202915,
+   "rss_bytes": 314753024,
+   "time": 1792324121.571746
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a1_b0.5_ell0.1",
+   "charged_s": 4.022248268127441,
+   "wall_s": 4.022248268127441,
+   "output_bytes": 3205830,
+   "rss_bytes": 314753024,
+   "time": 1792324125.595217
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a1_b0.5_ell0.3",
+   "charged_s": 0.28106188774108887,
+   "wall_s": 0.28106188774108887,
+   "output_bytes": 163714,
+   "rss_bytes": 314753024,
+   "time": 1792324125.877555
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a1_b0.5_ell0.6",
+   "charged_s": 0.27150630950927734,
+   "wall_s": 0.27150630950927734,
+   "output_bytes": 163714,
+   "rss_bytes": 314753024,
+   "time": 1792324126.150346
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu-1_a1_b0.5_ell0.9",
+   "charged_s": 0.27046990394592285,
+   "wall_s": 0.27046990394592285,
+   "output_bytes": 163712,
+   "rss_bytes": 314753024,
+   "time": 1792324126.4220212
+  },
+  {
+   "kind": "job_done",
+   "job": "bracket mu-1 a1 b0.5",
+   "charged_s": 3.2122628688812256,
+   "wall_s": 3.2122628688812256,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "bisection_solves": 15,
+   "time": 1792324129.63568
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_ashared_b0_ell0",
+   "charged_s": 0.16435790061950684,
+   "wall_s": 0.16435790061950684,
+   "output_bytes": 163686,
+   "rss_bytes": 314753024,
+   "time": 1792324129.808656
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu+1 a0 b0 continuation",
+   "charged_s": 0.6282570362091064,
+   "wall_s": 0.6282570362091064,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.8333472862185545,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792324130.4382951
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a0_b0_ell0.003",
+   "charged_s": 0.2844998836517334,
+   "wall_s": 0.2844998836517334,
+   "output_bytes": 163711,
+   "rss_bytes": 314753024,
+   "time": 1792324130.724295
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a0_b0_ell0.01",
+   "charged_s": 0.27466893196105957,
+   "wall_s": 0.27466893196105957,
+   "output_bytes": 163708,
+   "rss_bytes": 314753024,
+   "time": 1792324131.000233
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a0_b0_ell0.03",
+   "charged_s": 0.2856748104095459,
+   "wall_s": 0.2856748104095459,
+   "output_bytes": 163708,
+   "rss_bytes": 314753024,
+   "time": 1792324131.287306
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a0_b0_ell0.1",
+   "charged_s": 0.0007069110870361328,
+   "wall_s": 0.0007069110870361328,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "budget_exhausted",
+   "time": 1792324131.289403
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a0_b0_ell0.3",
+   "charged_s": 0.0006437301635742188,
+   "wall_s": 0.0006437301635742188,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324131.291191
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a0_b0_ell0.6",
+   "charged_s": 0.0007889270782470703,
+   "wall_s": 0.0007889270782470703,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324131.293207
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a0_b0_ell0.9",
+   "charged_s": 0.0009572505950927734,
+   "wall_s": 0.0009572505950927734,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324131.295593
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu+1 a1 b0 continuation",
+   "charged_s": 0.6394498348236084,
+   "wall_s": 0.6394498348236084,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.9611597258071924,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792324131.942855
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a1_b0_ell0.003",
+   "charged_s": 0.2892789840698242,
+   "wall_s": 0.2892789840698242,
+   "output_bytes": 163711,
+   "rss_bytes": 314753024,
+   "time": 1792324132.2337222
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a1_b0_ell0.01",
+   "charged_s": 0.28791189193725586,
+   "wall_s": 0.28791189193725586,
+   "output_bytes": 163708,
+   "rss_bytes": 314753024,
+   "time": 1792324132.523026
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a1_b0_ell0.03",
+   "charged_s": 0.2891981601715088,
+   "wall_s": 0.2891981601715088,
+   "output_bytes": 163708,
+   "rss_bytes": 314753024,
+   "time": 1792324132.813619
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a1_b0_ell0.1",
+   "charged_s": 0.29010605812072754,
+   "wall_s": 0.29010605812072754,
+   "output_bytes": 163705,
+   "rss_bytes": 314753024,
+   "time": 1792324133.105101
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a1_b0_ell0.3",
+   "charged_s": 0.28227996826171875,
+   "wall_s": 0.28227996826171875,
+   "output_bytes": 163705,
+   "rss_bytes": 314753024,
+   "time": 1792324133.388772
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a1_b0_ell0.6",
+   "charged_s": 0.2879791259765625,
+   "wall_s": 0.2879791259765625,
+   "output_bytes": 163705,
+   "rss_bytes": 314753024,
+   "time": 1792324133.6780648
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a1_b0_ell0.9",
+   "charged_s": 0.0006971359252929688,
+   "wall_s": 0.0006971359252929688,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "budget_exhausted",
+   "time": 1792324133.680052
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_ashared_b0.5_ell0",
+   "charged_s": 0.1699211597442627,
+   "wall_s": 0.1699211597442627,
+   "output_bytes": 163705,
+   "rss_bytes": 314753024,
+   "time": 1792324133.857802
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu+1 a0 b0.5 continuation",
+   "charged_s": 0.6475870609283447,
+   "wall_s": 0.6475870609283447,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.8331631511333057,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792324134.506836
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a0_b0.5_ell0.003",
+   "charged_s": 0.2783629894256592,
+   "wall_s": 0.2783629894256592,
+   "output_bytes": 163730,
+   "rss_bytes": 314753024,
+   "time": 1792324134.786732
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a0_b0.5_ell0.01",
+   "charged_s": 0.27892398834228516,
+   "wall_s": 0.27892398834228516,
+   "output_bytes": 163727,
+   "rss_bytes": 314753024,
+   "time": 1792324135.067109
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a0_b0.5_ell0.03",
+   "charged_s": 0.283153772354126,
+   "wall_s": 0.283153772354126,
+   "output_bytes": 163727,
+   "rss_bytes": 314753024,
+   "time": 1792324135.351826
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a0_b0.5_ell0.1",
+   "charged_s": 0.0007338523864746094,
+   "wall_s": 0.0007338523864746094,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "budget_exhausted",
+   "time": 1792324135.3539178
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a0_b0.5_ell0.3",
+   "charged_s": 0.000701904296875,
+   "wall_s": 0.000701904296875,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324135.355881
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a0_b0.5_ell0.6",
+   "charged_s": 0.0008270740509033203,
+   "wall_s": 0.0008270740509033203,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324135.35793
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a0_b0.5_ell0.9",
+   "charged_s": 0.0010941028594970703,
+   "wall_s": 0.0010941028594970703,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324135.360487
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu+1 a1 b0.5 continuation",
+   "charged_s": 0.6312868595123291,
+   "wall_s": 0.6312868595123291,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.9781042519440462,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792324135.999562
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a1_b0.5_ell0.003",
+   "charged_s": 0.27415013313293457,
+   "wall_s": 0.27415013313293457,
+   "output_bytes": 163730,
+   "rss_bytes": 314753024,
+   "time": 1792324136.275233
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a1_b0.5_ell0.01",
+   "charged_s": 0.28004002571105957,
+   "wall_s": 0.28004002571105957,
+   "output_bytes": 163727,
+   "rss_bytes": 314753024,
+   "time": 1792324136.5567071
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a1_b0.5_ell0.03",
+   "charged_s": 0.27696704864501953,
+   "wall_s": 0.27696704864501953,
+   "output_bytes": 163727,
+   "rss_bytes": 314753024,
+   "time": 1792324136.835149
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a1_b0.5_ell0.1",
+   "charged_s": 0.2933468818664551,
+   "wall_s": 0.2933468818664551,
+   "output_bytes": 163724,
+   "rss_bytes": 314753024,
+   "time": 1792324137.129945
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a1_b0.5_ell0.3",
+   "charged_s": 0.28029394149780273,
+   "wall_s": 0.28029394149780273,
+   "output_bytes": 163724,
+   "rss_bytes": 314753024,
+   "time": 1792324137.41169
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a1_b0.5_ell0.6",
+   "charged_s": 0.2815392017364502,
+   "wall_s": 0.2815392017364502,
+   "output_bytes": 163724,
+   "rss_bytes": 314753024,
+   "time": 1792324137.694775
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+1_a1_b0.5_ell0.9",
+   "charged_s": 0.0007429122924804688,
+   "wall_s": 0.0007429122924804688,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "budget_exhausted",
+   "time": 1792324137.696962
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_ashared_b0_ell0",
+   "charged_s": 0.16957688331604004,
+   "wall_s": 0.16957688331604004,
+   "output_bytes": 163675,
+   "rss_bytes": 314753024,
+   "time": 1792324137.874631
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu+2 a0 b0 continuation",
+   "charged_s": 0.6726899147033691,
+   "wall_s": 0.6726899147033691,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.8331557127193037,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792324138.548822
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a0_b0_ell0.003",
+   "charged_s": 0.283632755279541,
+   "wall_s": 0.283632755279541,
+   "output_bytes": 163698,
+   "rss_bytes": 314753024,
+   "time": 1792324138.8341398
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a0_b0_ell0.01",
+   "charged_s": 0.2834489345550537,
+   "wall_s": 0.2834489345550537,
+   "output_bytes": 163697,
+   "rss_bytes": 314753024,
+   "time": 1792324139.119214
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a0_b0_ell0.03",
+   "charged_s": 0.27828192710876465,
+   "wall_s": 0.27828192710876465,
+   "output_bytes": 163699,
+   "rss_bytes": 314753024,
+   "time": 1792324139.399379
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a0_b0_ell0.1",
+   "charged_s": 0.0007648468017578125,
+   "wall_s": 0.0007648468017578125,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "budget_exhausted",
+   "time": 1792324139.401679
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a0_b0_ell0.3",
+   "charged_s": 0.0007331371307373047,
+   "wall_s": 0.0007331371307373047,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324139.403766
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a0_b0_ell0.6",
+   "charged_s": 0.0007500648498535156,
+   "wall_s": 0.0007500648498535156,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324139.405835
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a0_b0_ell0.9",
+   "charged_s": 0.0007338523864746094,
+   "wall_s": 0.0007338523864746094,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324139.407895
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu+2 a1 b0 continuation",
+   "charged_s": 0.6357853412628174,
+   "wall_s": 0.6357853412628174,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.8835483337837218,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792324140.051799
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a1_b0_ell0.003",
+   "charged_s": 0.28282713890075684,
+   "wall_s": 0.28282713890075684,
+   "output_bytes": 163698,
+   "rss_bytes": 314753024,
+   "time": 1792324140.336357
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a1_b0_ell0.01",
+   "charged_s": 0.274183988571167,
+   "wall_s": 0.274183988571167,
+   "output_bytes": 163697,
+   "rss_bytes": 314753024,
+   "time": 1792324140.6120589
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a1_b0_ell0.03",
+   "charged_s": 0.28303003311157227,
+   "wall_s": 0.28303003311157227,
+   "output_bytes": 163699,
+   "rss_bytes": 314753024,
+   "time": 1792324140.8967528
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a1_b0_ell0.1",
+   "charged_s": 0.29456496238708496,
+   "wall_s": 0.29456496238708496,
+   "output_bytes": 163690,
+   "rss_bytes": 314753024,
+   "time": 1792324141.192818
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a1_b0_ell0.3",
+   "charged_s": 0.2743217945098877,
+   "wall_s": 0.2743217945098877,
+   "output_bytes": 163696,
+   "rss_bytes": 314753024,
+   "time": 1792324141.468948
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a1_b0_ell0.6",
+   "charged_s": 0.28830695152282715,
+   "wall_s": 0.28830695152282715,
+   "output_bytes": 163696,
+   "rss_bytes": 314753024,
+   "time": 1792324141.75885
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a1_b0_ell0.9",
+   "charged_s": 0.0008330345153808594,
+   "wall_s": 0.0008330345153808594,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "budget_exhausted",
+   "time": 1792324141.761321
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_ashared_b0.5_ell0",
+   "charged_s": 0.16948819160461426,
+   "wall_s": 0.16948819160461426,
+   "output_bytes": 163692,
+   "rss_bytes": 314753024,
+   "time": 1792324141.938775
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu+2 a0 b0.5 continuation",
+   "charged_s": 0.6422059535980225,
+   "wall_s": 0.6422059535980225,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.8327859448827439,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792324142.5825238
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a0_b0.5_ell0.003",
+   "charged_s": 0.28215599060058594,
+   "wall_s": 0.28215599060058594,
+   "output_bytes": 163715,
+   "rss_bytes": 314753024,
+   "time": 1792324142.866444
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a0_b0.5_ell0.01",
+   "charged_s": 0.27557802200317383,
+   "wall_s": 0.27557802200317383,
+   "output_bytes": 163714,
+   "rss_bytes": 314753024,
+   "time": 1792324143.143564
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a0_b0.5_ell0.03",
+   "charged_s": 0.2896549701690674,
+   "wall_s": 0.2896549701690674,
+   "output_bytes": 163716,
+   "rss_bytes": 314753024,
+   "time": 1792324143.434937
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a0_b0.5_ell0.1",
+   "charged_s": 0.0009169578552246094,
+   "wall_s": 0.0009169578552246094,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "budget_exhausted",
+   "time": 1792324143.437696
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a0_b0.5_ell0.3",
+   "charged_s": 0.0008330345153808594,
+   "wall_s": 0.0008330345153808594,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324143.440046
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a0_b0.5_ell0.6",
+   "charged_s": 0.0009472370147705078,
+   "wall_s": 0.0009472370147705078,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324143.442473
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a0_b0.5_ell0.9",
+   "charged_s": 0.0008280277252197266,
+   "wall_s": 0.0008280277252197266,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324143.444854
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu+2 a1 b0.5 continuation",
+   "charged_s": 0.6769709587097168,
+   "wall_s": 0.6769709587097168,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.8794079805293791,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792324144.130186
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a1_b0.5_ell0.003",
+   "charged_s": 0.302501916885376,
+   "wall_s": 0.302501916885376,
+   "output_bytes": 163715,
+   "rss_bytes": 314753024,
+   "time": 1792324144.434585
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a1_b0.5_ell0.01",
+   "charged_s": 0.27767229080200195,
+   "wall_s": 0.27767229080200195,
+   "output_bytes": 163714,
+   "rss_bytes": 314753024,
+   "time": 1792324144.713921
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a1_b0.5_ell0.03",
+   "charged_s": 0.2782559394836426,
+   "wall_s": 0.2782559394836426,
+   "output_bytes": 163716,
+   "rss_bytes": 314753024,
+   "time": 1792324144.9938219
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a1_b0.5_ell0.1",
+   "charged_s": 0.2747063636779785,
+   "wall_s": 0.2747063636779785,
+   "output_bytes": 163707,
+   "rss_bytes": 314753024,
+   "time": 1792324145.270231
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a1_b0.5_ell0.3",
+   "charged_s": 0.2828660011291504,
+   "wall_s": 0.2828660011291504,
+   "output_bytes": 163713,
+   "rss_bytes": 314753024,
+   "time": 1792324145.5549061
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a1_b0.5_ell0.6",
+   "charged_s": 0.28656792640686035,
+   "wall_s": 0.28656792640686035,
+   "output_bytes": 163713,
+   "rss_bytes": 314753024,
+   "time": 1792324145.843195
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+2_a1_b0.5_ell0.9",
+   "charged_s": 0.0008866786956787109,
+   "wall_s": 0.0008866786956787109,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "budget_exhausted",
+   "time": 1792324145.845742
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_ashared_b0_ell0",
+   "charged_s": 0.17576003074645996,
+   "wall_s": 0.17576003074645996,
+   "output_bytes": 163682,
+   "rss_bytes": 314753024,
+   "time": 1792324146.031148
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu+4 a0 b0 continuation",
+   "charged_s": 0.6505618095397949,
+   "wall_s": 0.6505618095397949,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.8335639524487419,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792324146.683367
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a0_b0_ell0.003",
+   "charged_s": 0.28876495361328125,
+   "wall_s": 0.28876495361328125,
+   "output_bytes": 163707,
+   "rss_bytes": 314753024,
+   "time": 1792324146.974533
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a0_b0_ell0.01",
+   "charged_s": 0.2726118564605713,
+   "wall_s": 0.2726118564605713,
+   "output_bytes": 163706,
+   "rss_bytes": 314753024,
+   "time": 1792324147.248943
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a0_b0_ell0.03",
+   "charged_s": 0.2804551124572754,
+   "wall_s": 0.2804551124572754,
+   "output_bytes": 163704,
+   "rss_bytes": 314753024,
+   "time": 1792324147.531151
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a0_b0_ell0.1",
+   "charged_s": 0.000926971435546875,
+   "wall_s": 0.000926971435546875,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "budget_exhausted",
+   "time": 1792324147.5339031
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a0_b0_ell0.3",
+   "charged_s": 0.0008070468902587891,
+   "wall_s": 0.0008070468902587891,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324147.536274
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a0_b0_ell0.6",
+   "charged_s": 0.0009229183197021484,
+   "wall_s": 0.0009229183197021484,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324147.538701
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a0_b0_ell0.9",
+   "charged_s": 0.0008208751678466797,
+   "wall_s": 0.0008208751678466797,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324147.541054
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu+4 a1 b0 continuation",
+   "charged_s": 0.6251697540283203,
+   "wall_s": 0.6251697540283203,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.8607620805623242,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792324148.1751099
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a1_b0_ell0.003",
+   "charged_s": 0.2833096981048584,
+   "wall_s": 0.2833096981048584,
+   "output_bytes": 163707,
+   "rss_bytes": 314753024,
+   "time": 1792324148.460439
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a1_b0_ell0.01",
+   "charged_s": 0.28000521659851074,
+   "wall_s": 0.28000521659851074,
+   "output_bytes": 163706,
+   "rss_bytes": 314753024,
+   "time": 1792324148.742242
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a1_b0_ell0.03",
+   "charged_s": 0.2866051197052002,
+   "wall_s": 0.2866051197052002,
+   "output_bytes": 163704,
+   "rss_bytes": 314753024,
+   "time": 1792324149.030551
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a1_b0_ell0.1",
+   "charged_s": 0.28019022941589355,
+   "wall_s": 0.28019022941589355,
+   "output_bytes": 163701,
+   "rss_bytes": 314753024,
+   "time": 1792324149.312653
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a1_b0_ell0.3",
+   "charged_s": 0.2918717861175537,
+   "wall_s": 0.2918717861175537,
+   "output_bytes": 163701,
+   "rss_bytes": 314753024,
+   "time": 1792324149.6062982
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a1_b0_ell0.6",
+   "charged_s": 0.2885701656341553,
+   "wall_s": 0.2885701656341553,
+   "output_bytes": 163699,
+   "rss_bytes": 314753024,
+   "time": 1792324149.896627
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a1_b0_ell0.9",
+   "charged_s": 0.0008876323699951172,
+   "wall_s": 0.0008876323699951172,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "budget_exhausted",
+   "time": 1792324149.899385
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_ashared_b0.5_ell0",
+   "charged_s": 0.17164182662963867,
+   "wall_s": 0.17164182662963867,
+   "output_bytes": 163700,
+   "rss_bytes": 314753024,
+   "time": 1792324150.0792692
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu+4 a0 b0.5 continuation",
+   "charged_s": 0.6235921382904053,
+   "wall_s": 0.6235921382904053,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.8336515320549438,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792324150.704641
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a0_b0.5_ell0.003",
+   "charged_s": 0.2724480628967285,
+   "wall_s": 0.2724480628967285,
+   "output_bytes": 163725,
+   "rss_bytes": 314753024,
+   "time": 1792324150.9790561
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a0_b0.5_ell0.01",
+   "charged_s": 0.2803671360015869,
+   "wall_s": 0.2803671360015869,
+   "output_bytes": 163724,
+   "rss_bytes": 314753024,
+   "time": 1792324151.261315
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a0_b0.5_ell0.03",
+   "charged_s": 0.26605796813964844,
+   "wall_s": 0.26605796813964844,
+   "output_bytes": 163722,
+   "rss_bytes": 314753024,
+   "time": 1792324151.529259
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a0_b0.5_ell0.1",
+   "charged_s": 0.0008761882781982422,
+   "wall_s": 0.0008761882781982422,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "budget_exhausted",
+   "time": 1792324151.531927
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a0_b0.5_ell0.3",
+   "charged_s": 0.0008559226989746094,
+   "wall_s": 0.0008559226989746094,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324151.534431
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a0_b0.5_ell0.6",
+   "charged_s": 0.0009791851043701172,
+   "wall_s": 0.0009791851043701172,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324151.5370219
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a0_b0.5_ell0.9",
+   "charged_s": 0.0008471012115478516,
+   "wall_s": 0.0008471012115478516,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "unassessed",
+   "time": 1792324151.539496
+  },
+  {
+   "kind": "job_done",
+   "job": "branch mu+4 a1 b0.5 continuation",
+   "charged_s": 0.6207618713378906,
+   "wall_s": 0.6207618713378906,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "solves": 64,
+   "budget": 64,
+   "substeps": 32,
+   "halvings": 0,
+   "max_move": 0.8709293881614144,
+   "newton_calls": 32,
+   "last_newton_iterations": 2,
+   "max_newton_iterations": 2,
+   "time": 1792324152.168247
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a1_b0.5_ell0.003",
+   "charged_s": 0.28349781036376953,
+   "wall_s": 0.28349781036376953,
+   "output_bytes": 163725,
+   "rss_bytes": 314753024,
+   "time": 1792324152.4539
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a1_b0.5_ell0.01",
+   "charged_s": 0.2721688747406006,
+   "wall_s": 0.2721688747406006,
+   "output_bytes": 163724,
+   "rss_bytes": 314753024,
+   "time": 1792324152.72792
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a1_b0.5_ell0.03",
+   "charged_s": 0.2760300636291504,
+   "wall_s": 0.2760300636291504,
+   "output_bytes": 163722,
+   "rss_bytes": 314753024,
+   "time": 1792324153.00585
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a1_b0.5_ell0.1",
+   "charged_s": 0.2775590419769287,
+   "wall_s": 0.2775590419769287,
+   "output_bytes": 163719,
+   "rss_bytes": 314753024,
+   "time": 1792324153.2852638
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a1_b0.5_ell0.3",
+   "charged_s": 0.2742760181427002,
+   "wall_s": 0.2742760181427002,
+   "output_bytes": 163719,
+   "rss_bytes": 314753024,
+   "time": 1792324153.5615098
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a1_b0.5_ell0.6",
+   "charged_s": 0.2811472415924072,
+   "wall_s": 0.2811472415924072,
+   "output_bytes": 163717,
+   "rss_bytes": 314753024,
+   "time": 1792324153.844588
+  },
+  {
+   "kind": "job_done",
+   "job": "s2_mu+4_a1_b0.5_ell0.9",
+   "charged_s": 0.0009272098541259766,
+   "wall_s": 0.0009272098541259766,
+   "output_bytes": 0,
+   "rss_bytes": 314753024,
+   "note": "budget_exhausted",
+   "time": 1792324153.847425
+  },
+  {
+   "kind": "job_done",
+   "job": "decision",
+   "charged_s": 0.03283214569091797,
+   "wall_s": 0.03283214569091797,
+   "output_bytes": 859167,
+   "rss_bytes": 314753024,
+   "time": 1792324153.8885162
+  },
+  {
+   "kind": "job_done",
+   "job": "stage2_overhead",
+   "charged_s": 0.45406651496887207,
+   "wall_s": 0.0,
+   "output_bytes": 0,
+   "time": 1792324153.890326
+  },
+  {
+   "kind": "stage_interval",
+   "stage": 2,
+   "t0": 1792323921.749262,
+   "t1": 1792324153.890325,
+   "status": "ok",
+   "error": null,
+   "time": 1792324153.8920362
+  },
+  {
+   "kind": "job_done",
+   "job": "stage2_closure_bytes",
+   "charged_s": 0.0,
+   "wall_s": 0.0,
+   "output_bytes": 8865,
+   "note": "closing record and any uncharged partial files",
+   "time": 1792324153.894891
+  },
+  {
+   "kind": "job_done",
+   "job": "stage2_wrapper_closure",
+   "charged_s": 0.8936562538146973,
+   "output_bytes": 6655.0,
+   "error": null,
+   "rss_bytes": 314753024,
+   "time": 1792324153.905653
+  },
+  {
+   "kind": "stage_interval",
+   "stage": "stage2_wrapper",
+   "t0": 1792323920.8699899,
+   "t1": 1792324153.904709,
+   "status": "ok",
+   "time": 1792324153.907368
+  }
+ ]
+}

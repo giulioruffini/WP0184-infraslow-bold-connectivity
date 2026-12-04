@@ -1,0 +1,259 @@
+{
+ "created": "2026-10-22 12:40:33 CEST",
+ "spec": "f6f084c",
+ "timing": {
+  "eig_schur_s": 1.108618974685669,
+  "homological_s": 14.117877006530762,
+  "svd_s": 1.8202381134033203,
+  "total_s": 18.207922220230103
+ },
+ "structure_checks": {
+  "B_vs_node_derivatives_rel": 1.0943118868792908e-16,
+  "C_vs_node_derivatives_rel": 1.6695940052945592e-16,
+  "B_vs_native_second_difference_rel": 2.6758051969543946e-07,
+  "equilibrium_residual": 8.661448054734565e-10
+ },
+ "basis": {
+  "n_unstable": 164,
+  "n_pos": 82,
+  "cond_retained_V": 28.754934221899056,
+  "PE_minus_I": 1.1209034268911936e-11,
+  "JE_minus_ELam": 1.814753548899806e-14,
+  "PJ_minus_LamP": 2.2819066538602014e-14,
+  "QJ_minus_JQ": 5.332392454400531e-15,
+  "stable_max_real": -124.00091886928655,
+  "stable_min_real": -405.9506064137884,
+  "lam_real": [
+   1.443178279813778,
+   8.537515092578538
+  ],
+  "lam_hz": [
+   30.77720629271815,
+   42.613641922865675
+  ]
+ },
+ "homological": {
+  "n_pairs_zz": 3403,
+  "n_pairs_zzbar": 6724,
+  "residual_rel_zz_max": 1.2760416007515675e-12,
+  "residual_rel_zzbar_max": 5.301731748872388e-12,
+  "PH_max_rel": 3.0726450629306625e-10,
+  "min_abs_denominator": 126.88727542891411,
+  "storage_MB": 132.86624,
+  "residual_check_s": 0.6419899463653564
+ },
+ "transformed_field_defect": {
+  "quadratic_graph": [
+   {
+    "direction": 0,
+    "defect_max": [
+     2.435315060722587e-09,
+     2.329025456049294e-06,
+     0.0023288961845082667,
+     2.3275611607568862
+    ],
+    "ratio_per_decade": [
+     956.3548854981599,
+     999.9444954366251,
+     999.426756864363
+    ]
+   },
+   {
+    "direction": 1,
+    "defect_max": [
+     9.047514959448222e-10,
+     2.7124783130716423e-07,
+     0.00027055136115450296,
+     0.2706395717482337
+    ],
+    "ratio_per_decade": [
+     299.80368368874935,
+     997.4323475719422,
+     1000.3260401032704
+    ]
+   },
+   {
+    "direction": 2,
+    "defect_max": [
+     1.9862227418343537e-09,
+     1.944999539205128e-06,
+     0.0019450556791298368,
+     1.94394745509544
+    ],
+    "ratio_per_decade": [
+     979.2454281380574,
+     1000.0288637213415,
+     999.4302353159924
+    ]
+   }
+  ],
+  "linear_chart_only": [
+   {
+    "defect_max": [
+     6.963961141659425e-05,
+     0.006964236397883017,
+     0.6966463968829828,
+     69.88783699094307
+    ],
+    "ratio_per_decade": [
+     100.00395258126794,
+     100.03198586061048,
+     100.32038822513609
+    ]
+   }
+  ],
+  "note": "exact-by-construction central difference for D Phi (Phi is quadratic); ratio 1000 per decade = O(eps^3)"
+ },
+ "compression": {
+  "singular_values_head": [
+   0.0013943147332767794,
+   0.0012717300377553574,
+   0.0012648001142801055,
+   0.0012414083218224617,
+   0.0012264848809671308,
+   0.001203557014197804,
+   0.0011907396530626624,
+   0.0011834061853301066,
+   0.0011731900117378838,
+   0.001165130836891155
+  ],
+  "sv_ratio_10_40_160_400": [
+   0.829831865433327,
+   0.7374735874537826,
+   0.04195052154538941,
+   3.377394486590659e-15
+  ],
+  "rows": [
+   {
+    "rank": 10,
+    "relative_frobenius_error": 0.909868322443906,
+    "defect_max": [
+     3.1119594350426105e-05,
+     0.0031120294231063994,
+     0.31126462608099814
+    ],
+    "ratio_per_decade": [
+     100.00224900308793,
+     100.01982107556574
+    ],
+    "eval_ms": 0.1509380340576172
+   },
+   {
+    "rank": 40,
+    "relative_frobenius_error": 0.6555644574305616,
+    "defect_max": [
+     1.5230123516507543e-05,
+     0.0015229906000566729,
+     0.1522741385451809
+    ],
+    "ratio_per_decade": [
+     99.99857180448616,
+     99.98363649750337
+    ],
+    "eval_ms": 0.11179924011230469
+   },
+   {
+    "rank": 160,
+    "relative_frobenius_error": 0.011886790888228409,
+    "defect_max": [
+     2.303807347003861e-06,
+     0.00023038486674842318,
+     0.023032682296118878
+    ],
+    "ratio_per_decade": [
+     100.0017935736,
+     99.97480572918977
+    ],
+    "eval_ms": 0.45052051544189453
+   },
+   {
+    "rank": 400,
+    "relative_frobenius_error": 3.0514160468029583e-15,
+    "defect_max": [
+     8.677125684641851e-10,
+     2.9885268304497004e-07,
+     0.0002981938196739975
+    ],
+    "ratio_per_decade": [
+     344.4143762650883,
+     997.7953573504528
+    ],
+    "eval_ms": 1.3822221755981445
+   }
+  ],
+  "full_H2_eval_ms": 2.371490001678467,
+  "g2_eval_ms_numpy": 0.051370859146118164,
+  "extrapolated_hours_per_2400s": {
+   "g2_4_stages": 0.5479558308919271,
+   "full_H2_every_1ms": 1.5809933344523113,
+   "rate_H2_every_0p5ms": 0.17610549926757812
+  },
+  "note": "numpy timings on one core including Python overhead; a compiled kernel would be faster for g2 (two 82x164 and one 164x82 products plus node-wise products)",
+  "rate_projected_H2_eval_ms": 0.1320791244506836
+ },
+ "mode_frequencies": {
+  "range_hz": [
+   30.77720629271815,
+   42.613641922865675
+  ],
+  "mean_adjacent_spacing_hz": 0.14612883494009288,
+  "median_adjacent_spacing_hz": 0.03290002975841588,
+  "pairs_with_difference_below_0p1hz": 180,
+  "pairs_0p01_to_0p1hz": 163,
+  "pairs_total": 3321,
+  "note": "zeta_a conj(zeta_b) terms of H2 oscillate at f_a - f_b (linear-mode frequencies; nonlinear frequencies differ)"
+ },
+ "native_probes": {
+  "ic1401_initial": {
+   "zeta_abs_median": 333.2750424528744,
+   "stable_part_rel": 0.1647852679559395,
+   "graph_residual_rel": 0.07174085869933015,
+   "h2_rel": 0.15567251645416535,
+   "lam_zeta_median": 83265.30139954772,
+   "g2_median": 10784.26901448939,
+   "g3_median": 921.5315968882007,
+   "Re_lam_zeta_median": 916.3949046286441,
+   "projected_native_drift_vs_reduced_rel": 0.019720784172488216,
+   "projected_native_drift_vs_linear_rel": 0.17620207279629777
+  },
+  "ic1401_final_2400s": {
+   "zeta_abs_median": 163.26336729720035,
+   "stable_part_rel": 0.16749636870590107,
+   "graph_residual_rel": 0.04994866788677783,
+   "h2_rel": 0.14899412858333144,
+   "lam_zeta_median": 40860.14062379397,
+   "g2_median": 8666.980754563574,
+   "g3_median": 444.62944687079096,
+   "Re_lam_zeta_median": 453.45165956932203,
+   "projected_native_drift_vs_reduced_rel": 0.008956736750803954,
+   "projected_native_drift_vs_linear_rel": 0.11456210442677116
+  },
+  "ic1402_initial": {
+   "zeta_abs_median": 293.5714984188258,
+   "stable_part_rel": 0.1882335205745373,
+   "graph_residual_rel": 0.09222314715806515,
+   "h2_rel": 0.1502644659593108,
+   "lam_zeta_median": 74683.9203868868,
+   "g2_median": 10227.160445735146,
+   "g3_median": 864.6222919404884,
+   "Re_lam_zeta_median": 774.2513847921564,
+   "projected_native_drift_vs_reduced_rel": 0.015281751047718093,
+   "projected_native_drift_vs_linear_rel": 0.11722151647361875
+  },
+  "ic1402_final_2400s": {
+   "zeta_abs_median": 168.15021538783844,
+   "stable_part_rel": 0.15616248641209696,
+   "graph_residual_rel": 0.04916063911747069,
+   "h2_rel": 0.14006285759620402,
+   "lam_zeta_median": 43276.02752138919,
+   "g2_median": 9625.31572030179,
+   "g3_median": 497.96941031148503,
+   "Re_lam_zeta_median": 425.2938691028978,
+   "projected_native_drift_vs_reduced_rel": 0.010607556209092085,
+   "projected_native_drift_vs_linear_rel": 0.17302524725053986
+  },
+  "note": "zeta = P_c (x - xbar); stable_part_rel = |Q (x - xbar)| / |x - xbar|; graph_residual_rel = |Q (x - xbar) - H2(zeta)| / |x - xbar|; sizes are phase-retained actual values at the probe"
+ },
+ "observation": "r_j(zeta) = rbar_j + a_j . [2 Re(V zeta) + H2(zeta)]_j + (1/2) S''_j (L0 [2 Re(V zeta)]_j)^2 + O(|zeta|^3); drive X_i = 270 r_i + p_i + G sum_j W_ij (r_j - m) to the same order",
+ "peak_rss_gb": 1.517699072
+}

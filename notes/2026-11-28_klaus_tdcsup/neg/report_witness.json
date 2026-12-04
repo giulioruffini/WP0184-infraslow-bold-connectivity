@@ -1,0 +1,4611 @@
+{
+  "phase": "neg",
+  "script_sha256": "1fa94cc15bb519756994dffb54b688d69474c54099cd6b6c3c915ce2f9c14442",
+  "frozen_report_scripts": {
+    "manuscript/code/ping/r1_tdcsdose_report.py": "0ad6efe834a101885caa246a34a74116a194ce15ad1364051b4a00b2ed96c9c1",
+    "manuscript/code/ping/r1_tdcs_report.py": "7c5efece4a5b44bf1e604210242c18e43d220f50dc9c37f16726bbfb725ea51a"
+  },
+  "assignments": {
+    "BLOCK": "fit_tdcsup",
+    "REPORT_FILES": [
+      "manuscript/code/ping/r1_tdcsup_report.py",
+      "manuscript/code/ping/r1_tdcsdose_report.py",
+      "manuscript/code/ping/r1_tdcs_report.py"
+    ],
+    "DOSES": [
+      [
+        "neg100",
+        -1.0
+      ]
+    ]
+  },
+  "kept_functions": [
+    {
+      "source": "manuscript/code/ping/r1_tdcsbrk_report.py",
+      "sha256": "c6cf569eb70b65ec0ad3f1b9c5754ba73dd8efecc5f203aa4a55a4f8c7191cb0",
+      "textually_equal": {
+        "band_power": true,
+        "export_stats": true,
+        "export_admission": true,
+        "covariance_terms": true,
+        "covariance_contrast": true
+      }
+    },
+    {
+      "source": "manuscript/code/ping/r1_tdcsdeep_report.py",
+      "sha256": "c321532dda29fbb96b5bf2628ae73f02147afeec68e80bbee2182a1755452f87",
+      "textually_equal": {
+        "retained_mask": true,
+        "python_chunk": true,
+        "stage_admission": true,
+        "shadow_admission": true,
+        "delivered_identity": true,
+        "block_means": true,
+        "settling": true
+      }
+    }
+  ],
+  "tonic_state": {
+    "g_per_mv": 30.76923076923077,
+    "I_H_upper_per_s": 3605.8904706387198,
+    "C_ref_per_s": -4.1228628863382255,
+    "p_native_per_s": 364.5889893412162,
+    "distance_mv": 2.2,
+    "p_u_per_s": 3542.3210258327504,
+    "dp_per_s": 3177.732036491534,
+    "mv_equivalent": 103.27629118597486,
+    "constants": {
+      "a3": 100.0,
+      "A3": 3.25,
+      "J3": 1.0
+    },
+    "rule": "p_U = I_H,upper - g x 2.2 mV - C_ref with g = a3 / (A3 J3) from nodes.py and I_H,upper, C_ref from the pinned isolated-parcel reference; dp = p_U - p_native",
+    "reference": {
+      "file": "notes/2026-11-28_klaus_tdcs_state/local_cycles.json",
+      "sha256": "3f75a4da2bdf6b2eec22e9b4e0f46696d1f7e6a2c72709279ef83d97196853d9"
+    },
+    "spectral_rules": {
+      "f_upper_hz": 74.0,
+      "passband_hz": [
+        71.0,
+        77.0
+      ],
+      "line_bands_hz": {
+        "lower": [
+          35.0,
+          48.0
+        ],
+        "upper": [
+          65.0,
+          80.0
+        ]
+      },
+      "line_half_width_hz": 0.5,
+      "prominence_exclusion_hz": 1.0,
+      "prominence_min": 10.0,
+      "segment_s": 8.0,
+      "stored_hz": [
+        10.0,
+        130.0
+      ],
+      "tie_rtol": 1e-12,
+      "input_passband_hz": [
+        71.0,
+        77.0
+      ],
+      "input_prominence_min": 10.0,
+      "low_amplitude_fraction_max": 0.01,
+      "tolerances": {
+        "statistics_rtol": 1e-09,
+        "frequency_hz": 1e-09,
+        "low_amplitude_fraction": 1e-12,
+        "locking_magnitude": 1e-09,
+        "locking_lag_rad": 1e-09
+      },
+      "rate_rule": "the upper-carrier statistics of the rate in a window are read only where the largest line of the target's rate spectrum in the upper band lies inside the passband with at least the minimum prominence",
+      "input_rule": "the phase of the incoming input is read only where the largest line of the target's incoming-input spectrum in the upper band lies inside its passband with at least its minimum prominence and its demodulate is reliable by the production carrier rule",
+      "locking_rule": "the locking of rate to input is reported only where both rules hold; otherwise it is unassessed; it does not establish forcing",
+      "validity_rule": "finite samples, a positive finite median amplitude and a finite nonzero summed increment; otherwise the frequency and the low-amplitude fraction are unavailable and the demodulate is not reliable"
+    }
+  },
+  "carrier_rule": {
+    "frozen_estimator": {
+      "source": "manuscript/code/ping/r1_slcal.py",
+      "sha256": "4cb2e2d2552fb2c0b4634bf1c8053da23fa368d581b063c1d7eed8b3e13e74ac",
+      "carrier_constant_source": "manuscript/code/ping/r1_q2natc.py",
+      "carrier_constant_sha256": "12c7b12f94689b4758b0b5fb3a7e64cb614986193041be47c2c8255c9180de8d",
+      "amp_rule": 0.01,
+      "f0_hz": 40.8,
+      "executed": "from its source text; the driver module is not imported"
+    },
+    "demodulates": {
+      "tone": {
+        "frozen": {
+          "f_hz": 74.5,
+          "low_fraction": 0.0,
+          "reliable": true,
+          "valid": true
+        },
+        "report": {
+          "rate_f_hz": 74.5,
+          "low_fraction": 0.0,
+          "reliable": true,
+          "valid": true,
+          "envelope_mean": 0.29999999999999993,
+          "envelope_cv": 2.054401786089552e-16,
+          "slips": 0,
+          "locking_plv": 1.0,
+          "locking_lag_rad": 1.6745790803786271e-19
+        },
+        "incoming_role_equal": true,
+        "equal": true
+      },
+      "tone_in_an_empty_window": {
+        "frozen": {
+          "f_hz": null,
+          "low_fraction": null,
+          "reliable": false,
+          "valid": false
+        },
+        "report": {
+          "rate_f_hz": null,
+          "low_fraction": null,
+          "reliable": false,
+          "valid": false,
+          "envelope_mean": null,
+          "envelope_cv": null,
+          "slips": 0,
+          "locking_plv": null,
+          "locking_lag_rad": null
+        },
+        "incoming_role_equal": true,
+        "equal": true
+      },
+      "zero": {
+        "frozen": {
+          "f_hz": null,
+          "low_fraction": null,
+          "reliable": false,
+          "valid": false
+        },
+        "report": {
+          "rate_f_hz": null,
+          "low_fraction": null,
+          "reliable": false,
+          "valid": false,
+          "envelope_mean": 0.0,
+          "envelope_cv": null,
+          "slips": 0,
+          "locking_plv": null,
+          "locking_lag_rad": null
+        },
+        "incoming_role_equal": true,
+        "equal": true
+      },
+      "weak_tone": {
+        "frozen": {
+          "f_hz": 74.5,
+          "low_fraction": 0.0,
+          "reliable": true,
+          "valid": true
+        },
+        "report": {
+          "rate_f_hz": 74.5,
+          "low_fraction": 0.0,
+          "reliable": true,
+          "valid": true,
+          "envelope_mean": 2.9999999999999993e-13,
+          "envelope_cv": 2.0677774890572907e-16,
+          "slips": 0,
+          "locking_plv": 1.0,
+          "locking_lag_rad": -6.177748034002041e-19
+        },
+        "incoming_role_equal": true,
+        "equal": true
+      },
+      "increment_underflows": {
+        "frozen": {
+          "f_hz": null,
+          "low_fraction": 0.0,
+          "reliable": false,
+          "valid": true
+        },
+        "report": {
+          "rate_f_hz": null,
+          "low_fraction": 0.0,
+          "reliable": false,
+          "valid": true,
+          "envelope_mean": 2.9999999999999997e-201,
+          "envelope_cv": 0.0,
+          "slips": 18,
+          "locking_plv": 1.0,
+          "locking_lag_rad": 7.3930258785096375e-19
+        },
+        "incoming_role_equal": true,
+        "equal": true
+      },
+      "deep_amplitude_nulls": {
+        "frozen": {
+          "f_hz": 74.5,
+          "low_fraction": 0.04986149584487535,
+          "reliable": false,
+          "valid": true
+        },
+        "report": {
+          "rate_f_hz": 74.5,
+          "low_fraction": 0.04986149584487535,
+          "reliable": false,
+          "valid": true,
+          "envelope_mean": 0.17970853690190625,
+          "envelope_cv": 0.5020947915620212,
+          "slips": 0,
+          "locking_plv": 1.0,
+          "locking_lag_rad": -3.894889673793405e-19
+        },
+        "incoming_role_equal": true,
+        "equal": true
+      },
+      "zero_increment": {
+        "frozen": {
+          "f_hz": null,
+          "low_fraction": 0.0,
+          "reliable": false,
+          "valid": true
+        },
+        "report": {
+          "rate_f_hz": null,
+          "low_fraction": 0.0,
+          "reliable": false,
+          "valid": true,
+          "envelope_mean": 1.0,
+          "envelope_cv": 0.0,
+          "slips": 0,
+          "locking_plv": 1.0,
+          "locking_lag_rad": 0.0
+        },
+        "incoming_role_equal": true,
+        "equal": true
+      },
+      "zero_in_most_samples": {
+        "frozen": {
+          "f_hz": null,
+          "low_fraction": null,
+          "reliable": false,
+          "valid": false
+        },
+        "report": {
+          "rate_f_hz": null,
+          "low_fraction": null,
+          "reliable": false,
+          "valid": false,
+          "envelope_mean": 0.11966759002770083,
+          "envelope_cv": 1.2275766552213527,
+          "slips": 36,
+          "locking_plv": null,
+          "locking_lag_rad": null
+        },
+        "incoming_role_equal": true,
+        "equal": true
+      },
+      "zero_in_one_sample": {
+        "frozen": {
+          "f_hz": 74.5,
+          "low_fraction": 0.002770083102493075,
+          "reliable": true,
+          "valid": true
+        },
+        "report": {
+          "rate_f_hz": 74.5,
+          "low_fraction": 0.002770083102493075,
+          "reliable": true,
+          "valid": true,
+          "envelope_mean": 0.29916897506925205,
+          "envelope_cv": 0.05270462766947299,
+          "slips": 1,
+          "locking_plv": null,
+          "locking_lag_rad": null
+        },
+        "incoming_role_equal": true,
+        "equal": true
+      },
+      "nonfinite_nan": {
+        "frozen": {
+          "f_hz": null,
+          "low_fraction": null,
+          "reliable": false,
+          "valid": false
+        },
+        "report": {
+          "rate_f_hz": null,
+          "low_fraction": null,
+          "reliable": false,
+          "valid": false,
+          "envelope_mean": null,
+          "envelope_cv": null,
+          "slips": 0,
+          "locking_plv": null,
+          "locking_lag_rad": null
+        },
+        "incoming_role_equal": true,
+        "equal": true
+      },
+      "nonfinite_inf": {
+        "frozen": {
+          "f_hz": null,
+          "low_fraction": null,
+          "reliable": false,
+          "valid": false
+        },
+        "report": {
+          "rate_f_hz": null,
+          "low_fraction": null,
+          "reliable": false,
+          "valid": false,
+          "envelope_mean": null,
+          "envelope_cv": null,
+          "slips": 2,
+          "locking_plv": null,
+          "locking_lag_rad": null
+        },
+        "incoming_role_equal": true,
+        "equal": true
+      }
+    },
+    "densities": {
+      "zero": {
+        "band_power": 0.0,
+        "line_power": 0.0,
+        "prominence_available": false,
+        "at_band_edge": true
+      },
+      "weak_flat": {
+        "band_power": 1.5125e-299,
+        "line_power": 1.125e-300,
+        "prominence": 1.0,
+        "at_band_edge": true
+      },
+      "line_at_74p5": {
+        "f_hz": 74.5,
+        "prominence": 1000001.0,
+        "at_band_edge": false
+      },
+      "largest_bin_at_the_band_edge": {
+        "f_hz": 80.0,
+        "at_band_edge": true
+      }
+    },
+    "comparisons": {
+      "equal_zeros": 0.0,
+      "unavailable_on_both_sides": null,
+      "equal_zeros_absolute": 0.0,
+      "arrays_of_zeros_and_unavailable": 0.0,
+      "sidecar_unavailable_only": "Availability of the witness value differs between the sidecar and the recomputation",
+      "recomputation_unavailable_only": "Availability of the witness value differs between the sidecar and the recomputation",
+      "values_differ": "The witness value recomputed from the spectral file differs from the sidecar",
+      "zero_against_nonzero": "The witness value recomputed from the spectral file differs from the sidecar",
+      "array_availability_differs": "Availability of the witness array differs between the sidecar and the recomputation"
+    },
+    "cases": 11,
+    "all_equal": true,
+    "scope": "pure functions on synthetic arrays; no model trajectory. Each demodulate is given to the rate role and to the incoming role"
+  },
+  "frozen_admission_rules": {
+    "status": "pass",
+    "consistent_two_worker_block_admitted": true,
+    "refusal_witnesses": {
+      "wrong_release": "ValueError: Release/block boundary mismatch",
+      "incomplete_block": "ValueError: Exactly one block opening and completion required",
+      "stopped_block": "ValueError: Stopped/incomplete block cannot be reported as complete",
+      "skipped_job": "ValueError: Failed/skipped jobs in complete report",
+      "start_order_differs": "ValueError: Starts do not follow the declared queue order",
+      "completion_before_start": "ValueError: Job completion precedes submission",
+      "ledger_worker_count": "ValueError: Ledger worker count differs from the manifest",
+      "failed_worker": "ValueError: Worker id/status invalid",
+      "negative_delivery": "ValueError: Physical or delivery acceptance failed: result negative_total 3 differs from archive 0",
+      "nonphysical_nodes": "ValueError: Physical or delivery acceptance failed: result physical_ok_nodes 81 differs from archive 82",
+      "submitted_dose_differs_from_queue": "ValueError: Submitted case differs from queue/release/start hash",
+      "dose_not_in_table": "ValueError: Queued IC/arm/dose order differs from the dose table",
+      "native_not_block_n": "ValueError: Native reference differs from the matched block-N native",
+      "wrong_report_pin": "ValueError: Report pins differ from this report",
+      "wrong_accepted_driver_pin": "ValueError: Source pin differs: manuscript/code/ping/r1_tdcs.py",
+      "missing_checks": "ValueError: checks did not pass on the release pins",
+      "wrong_archive_hash": "ValueError: Archive hashes differ",
+      "undeclared_result": "ValueError: Undeclared or missing results",
+      "consistent_wrong_target": "ValueError: Branch/block/target/filter differs",
+      "consistent_wrong_windows": "ValueError: Windows, normalization, length or onset differ",
+      "consistent_wrong_onset": "ValueError: Windows, normalization, length or onset differ",
+      "consistent_filter_arm": "ValueError: Branch/block/target/filter differs",
+      "concurrency_above_declared": "ValueError: 2 concurrent jobs exceed the declared 1",
+      "undeclared_job_start": "ValueError: Starts do not follow the declared queue order",
+      "nonphysical_node_in_archive": "ValueError: Physical or delivery acceptance failed: 81 of 82 nodes physical in the archive",
+      "stage_negative_delivery_in_archive": "ValueError: Physical or delivery acceptance failed: archive stage_neg_retained nonzero",
+      "nonpositive_delivered_minimum_in_archive": "ValueError: Physical or delivery acceptance failed: archive dmin_retained not finite and positive",
+      "archived_dose_differs": "ValueError: Archived field amplitude differs",
+      "result_differs_from_archive": "ValueError: Physical or delivery acceptance failed: result delivered_min 0.5 differs from archive 0.0762739919134745"
+    },
+    "scope": "Temporary metadata around saved native arrays; no simulations, no intervention evidence"
+  },
+  "summary_rules_reused": {
+    "file": "notes/2026-11-27_klaus_tdcsdose/report_witness.json",
+    "sha256": "1fa46a3b1c022f53e9f240e66768c53085dbc83a8f50e3af3eaad251b40cc304",
+    "script_sha256": "0ad6efe834a101885caa246a34a74116a194ce15ad1364051b4a00b2ed96c9c1",
+    "status": "pass",
+    "note": "the IC-estimate, regime-label and cross-IC rules of r1_tdcsdose_report are dose-independent code of the frozen script; its own witnesses name the dose-sweep arms and are not rerun here"
+  },
+  "fixture_records": {
+    "status": "pass",
+    "folder": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_tdcsup",
+    "fixture_pins_equal_current_sources": true,
+    "records": [
+      {
+        "id": "s3b_tdcsupNnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+        "kind": "untreated_native",
+        "ic": 1402,
+        "arm": "native",
+        "u_mv": 0.0,
+        "tonic": false,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "7c55f794ffff1c0d7454a2585edaf9f62e9e379c9eb380785353091bbeeeaed4"
+      },
+      {
+        "id": "s3b_tdcsupNnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+        "kind": "untreated_native",
+        "ic": 1401,
+        "arm": "native",
+        "u_mv": 0.0,
+        "tonic": false,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "ddc759749a19abbbcfc305668d9bdaba86544ea245d3a8c9797b103597b8ae2a"
+      },
+      {
+        "id": "s3b_tdcsupUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+        "kind": "U",
+        "ic": 1402,
+        "arm": "native",
+        "u_mv": 0.0,
+        "tonic": true,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "8d4bcfe37c237b22a38b6fc17b349cffdca86866e24ae990e0c3942fad1414fc",
+        "tonic_admission": {
+          "target": 25,
+          "p_target_native": 364.5889893412162,
+          "dp_per_s": 3177.732036491534,
+          "p_target": 3542.3210258327504,
+          "p_u_per_s": 3542.3210258327504,
+          "mv_equivalent": 103.27629118597486,
+          "kernel_par_target": 3542.3210258327504,
+          "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+          "reference_tonic": null
+        },
+        "export_sha256": "db67f0efcaa05fa6ecaaa3575f4bc6be9b957047704a4f7fb92dbfad724f936a",
+        "export_bytes": 18743498,
+        "export_max_dev": {
+          "car_amp": 0.0,
+          "car_amp_cv": 0.0,
+          "car_slips": 0,
+          "beat_pa": 3.4416913763379853e-15,
+          "beat_pc": 3.552713678800501e-15,
+          "beat_iso_s": 4.440892098500626e-16,
+          "beat_iso_sC": 4.440892098500626e-16
+        },
+        "target_traces_bitwise": true,
+        "spectra_sha256": "e500ad9198bc8ed2c0df26c86bd5b0eee0e2db12f5f40274c22eadda1bf16120",
+        "spectra_bytes": 2721558,
+        "spectra_admission": {
+          "tie": {
+            "f0_hz": 40.8,
+            "nodes": [
+              25
+            ],
+            "a_bitwise": true,
+            "c_bitwise": true,
+            "t_bitwise": true,
+            "means_bitwise": true,
+            "a_max_rel": 0.0,
+            "c_max_rel": 0.0,
+            "rtol": 1e-12,
+            "pass_": true
+          },
+          "summary_max_rel_dev": {
+            "f_hz": 0.0,
+            "line_power": 0.0,
+            "band_power": 1.0395315787192085e-15,
+            "prominence": 0.0,
+            "low_fraction": 0.0,
+            "rate_f_hz": 1.4210854715202004e-14,
+            "envelope_mean": 0.0,
+            "envelope_cv": 0.0,
+            "incoming_f_hz": 1.4210854715202004e-14,
+            "incoming_envelope_mean": 0.0,
+            "locking_plv": 1.1102230246251565e-16,
+            "locking_lag_rad": 0.0
+          },
+          "archived_band_consistency": {
+            "rate 10-25 Hz": {
+              "target": [
+                0.18762199145634473,
+                0.35201947007160517
+              ],
+              "all_parcels_median": 0.28643765902431534,
+              "all_parcels_max": 0.4830668240706384
+            },
+            "rate 25-60 Hz": {
+              "target": [
+                0.005302499231834679,
+                0.011428483238040466
+              ],
+              "all_parcels_median": 0.0021906659100521253,
+              "all_parcels_max": 0.016139747528854054
+            },
+            "rate 60-120 Hz": {
+              "target": [
+                0.00020561132221708078,
+                0.00029685553844449597
+              ],
+              "all_parcels_median": 0.004875574965882035,
+              "all_parcels_max": 0.03357015971192456
+            },
+            "incoming 10-25 Hz": {
+              "target": [
+                0.1382021718690455,
+                0.3146925232528147
+              ],
+              "all_parcels_median": 0.26218966120608256,
+              "all_parcels_max": 0.4203649033529465
+            },
+            "incoming 25-60 Hz": {
+              "target": [
+                0.005883657289793343,
+                0.011298042069863845
+              ],
+              "all_parcels_median": 0.011374723938250675,
+              "all_parcels_max": 0.048079127517411835
+            },
+            "incoming 60-120 Hz": {
+              "target": [
+                0.014888217118042224,
+                0.02800293537979004
+              ],
+              "all_parcels_median": 0.014173938104570016,
+              "all_parcels_max": 0.060959493934356734
+            }
+          },
+          "applicability": [
+            true,
+            true
+          ],
+          "input_applicability": [
+            true,
+            true
+          ],
+          "locking_assessed": [
+            true,
+            true
+          ],
+          "upper_carrier_compared": [
+            {
+              "rate": true,
+              "input": true,
+              "locking": true
+            },
+            {
+              "rate": true,
+              "input": true,
+              "locking": true
+            }
+          ],
+          "segments": [
+            24,
+            24
+          ],
+          "bins": 961,
+          "windows": [
+            {
+              "window": 1,
+              "applicable": true,
+              "label": "upper line in the passband",
+              "upper_carrier": {
+                "valid": true,
+                "f_hz": 74.54085338077992,
+                "envelope_mean": 0.3089808996662755,
+                "envelope_cv": 0.017388994383105687,
+                "slips": 0,
+                "low_fraction": 0.0,
+                "reliable": true
+              },
+              "upper_carrier_status": "read",
+              "input": {
+                "applicable": true,
+                "line_in_passband": true,
+                "valid": true,
+                "reliable": true,
+                "low_fraction": 0.0,
+                "f_hz": 74.64531729835606,
+                "envelope_mean": 0.8763374287329238,
+                "status": "read"
+              },
+              "locking": {
+                "assessed": true,
+                "plv": 0.9912799646877147,
+                "lag_rad": 2.029581388389757,
+                "status": "assessed",
+                "note": "phase consistency of the two demodulates; it does not establish forcing"
+              },
+              "rate_lower": {
+                "f_hz": 42.099782948918765,
+                "line_power": 0.0003114436095801362,
+                "band_power": 0.0003970680214873126,
+                "prominence": 7091.634976948875,
+                "at_band_edge": false
+              },
+              "rate_upper": {
+                "f_hz": 74.54287745095505,
+                "line_power": 0.047677257703859915,
+                "band_power": 0.04769300253182404,
+                "prominence": 924146.3391972511,
+                "at_band_edge": false
+              },
+              "incoming_lower": {
+                "f_hz": 42.09916580598464,
+                "line_power": 145.02652529501967,
+                "band_power": 186.200842756623,
+                "prominence": 8082.412879256536,
+                "at_band_edge": false
+              },
+              "incoming_upper": {
+                "f_hz": 74.54288792437397,
+                "line_power": 0.3769246291511075,
+                "band_power": 0.41699983246451794,
+                "prominence": 303650.1889284345,
+                "at_band_edge": false
+              },
+              "other_parcels": {
+                "with_an_upper_line_in_the_passband": 19,
+                "upper_line_prominence": {
+                  "n": 81,
+                  "median": 55965.26269169079,
+                  "q1": 36732.26385269091,
+                  "q3": 96684.49202743931,
+                  "min": 9011.45829559066,
+                  "max": 2494526.4746388793
+                },
+                "upper_line_power": {
+                  "n": 81,
+                  "median": 4.007968390085533e-05,
+                  "q1": 8.86526226989666e-06,
+                  "q3": 6.73317092961936e-05,
+                  "min": 1.6634790747777261e-06,
+                  "max": 0.00018650580378395555
+                },
+                "lower_line_hz": {
+                  "n": 81,
+                  "median": 42.096007998416844,
+                  "q1": 41.668014677707234,
+                  "q3": 42.209088638997805,
+                  "min": 40.309047015126126,
+                  "max": 42.23339591994029
+                },
+                "lower_line_prominence": {
+                  "n": 81,
+                  "median": 18143.81918374525,
+                  "q1": 10535.09319227769,
+                  "q3": 64725.10818454391,
+                  "min": 4352.8376933292775,
+                  "max": 327412.92729861394
+                },
+                "lower_line_power": {
+                  "n": 81,
+                  "median": 0.16459424565116737,
+                  "q1": 0.0962257774616951,
+                  "q3": 0.2685528501404699,
+                  "min": 0.011128761226622682,
+                  "max": 0.4778335357842821
+                }
+              }
+            },
+            {
+              "window": 2,
+              "applicable": true,
+              "label": "upper line in the passband",
+              "upper_carrier": {
+                "valid": true,
+                "f_hz": 74.54229075497294,
+                "envelope_mean": 0.30834162442475854,
+                "envelope_cv": 0.018433773510624,
+                "slips": 0,
+                "low_fraction": 0.0,
+                "reliable": true
+              },
+              "upper_carrier_status": "read",
+              "input": {
+                "applicable": true,
+                "line_in_passband": true,
+                "valid": true,
+                "reliable": true,
+                "low_fraction": 0.0,
+                "f_hz": 74.66296091339959,
+                "envelope_mean": 0.880358584128192,
+                "status": "read"
+              },
+              "locking": {
+                "assessed": true,
+                "plv": 0.9899449248666032,
+                "lag_rad": 2.026191087982205,
+                "status": "assessed",
+                "note": "phase consistency of the two demodulates; it does not establish forcing"
+              },
+              "rate_lower": {
+                "f_hz": 42.116277125712834,
+                "line_power": 0.0003255377590543089,
+                "band_power": 0.00040307843195061917,
+                "prominence": 7600.743847873189,
+                "at_band_edge": false
+              },
+              "rate_upper": {
+                "f_hz": 74.54419690509256,
+                "line_power": 0.04756110759012978,
+                "band_power": 0.04757573960016349,
+                "prominence": 1015298.9094408309,
+                "at_band_edge": false
+              },
+              "incoming_lower": {
+                "f_hz": 42.1158248972989,
+                "line_power": 151.7146002346429,
+                "band_power": 189.00452101894913,
+                "prominence": 7673.545919261986,
+                "at_band_edge": false
+              },
+              "incoming_upper": {
+                "f_hz": 74.54429301672951,
+                "line_power": 0.379695346154538,
+                "band_power": 0.42641680632318135,
+                "prominence": 304327.9563769775,
+                "at_band_edge": false
+              },
+              "other_parcels": {
+                "with_an_upper_line_in_the_passband": 19,
+                "upper_line_prominence": {
+                  "n": 81,
+                  "median": 61257.89727652996,
+                  "q1": 33997.33557089868,
+                  "q3": 103549.22963249165,
+                  "min": 11888.776449004527,
+                  "max": 1195015.3598089092
+                },
+                "upper_line_power": {
+                  "n": 81,
+                  "median": 3.7554912417475816e-05,
+                  "q1": 1.0283108887955941e-05,
+                  "q3": 6.779507123483364e-05,
+                  "min": 2.039246316279919e-06,
+                  "max": 0.00022964593445167712
+                },
+                "lower_line_hz": {
+                  "n": 81,
+                  "median": 42.087657667394616,
+                  "q1": 41.705396524673475,
+                  "q3": 42.17150385299857,
+                  "min": 40.71621852091785,
+                  "max": 42.2180212941527
+                },
+                "lower_line_prominence": {
+                  "n": 81,
+                  "median": 23413.842911200274,
+                  "q1": 10208.328977507656,
+                  "q3": 80407.98800369112,
+                  "min": 5226.609845649107,
+                  "max": 317674.96006189595
+                },
+                "lower_line_power": {
+                  "n": 81,
+                  "median": 0.1627657325906222,
+                  "q1": 0.09729486388417857,
+                  "q3": 0.2704619415673494,
+                  "min": 0.010028226974300669,
+                  "max": 0.47930139020684415
+                }
+              }
+            }
+          ]
+        },
+        "stage_sha256": "2b7c9ef32457f63a8258a43a9db7cd8cb56e9212678dc42a6f4a88d36d0d4938",
+        "stage_bytes": 48034650,
+        "stage_admission": {
+          "steps": 1200000,
+          "chunks": 300,
+          "par_t": 3542.3210258327504,
+          "delivered_mean_max_rel_dev": 3.1086244689504383e-15,
+          "exported_mean_incoming_rel_dev": 0.0,
+          "independent_chunk_replay": {
+            "chunks": 300,
+            "steps": 1200000,
+            "all_bitwise": true,
+            "max_abs": 0.0,
+            "whole_record": true,
+            "seconds": 6.854780912399292
+          },
+          "independent_chunks_replayed": 300,
+          "post_step_equals_next_first_stage_at_every_step": true,
+          "worker_self_replay": {
+            "x_end": true,
+            "fst_end": true,
+            "fc_end": true,
+            "raw": true,
+            "r": true,
+            "c": true
+          }
+        }
+      },
+      {
+        "id": "s3b_tdcsupUnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+        "kind": "U",
+        "ic": 1401,
+        "arm": "native",
+        "u_mv": 0.0,
+        "tonic": true,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "91835aec0425009ee5457cc74ddcc2b45ed8fe5478357c2b0b101859c3a74fc9",
+        "tonic_admission": {
+          "target": 25,
+          "p_target_native": 364.5889893412162,
+          "dp_per_s": 3177.732036491534,
+          "p_target": 3542.3210258327504,
+          "p_u_per_s": 3542.3210258327504,
+          "mv_equivalent": 103.27629118597486,
+          "kernel_par_target": 3542.3210258327504,
+          "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+          "reference_tonic": null
+        },
+        "export_sha256": "d00e9cebdb8576382b92713ecb4b4ba1bd4dc83ac92ed43bcf86a9e1405b5eac",
+        "export_bytes": 18743498,
+        "export_max_dev": {
+          "car_amp": 0.0,
+          "car_amp_cv": 0.0,
+          "car_slips": 0,
+          "beat_pa": 3.1086244689504383e-15,
+          "beat_pc": 3.9968028886505635e-15,
+          "beat_iso_s": 4.440892098500626e-16,
+          "beat_iso_sC": 4.440892098500626e-16
+        },
+        "target_traces_bitwise": true,
+        "spectra_sha256": "b16887aabd48685de71a71952c20881ef217e3ea84e0399d7a7f90ff666db574",
+        "spectra_bytes": 2721558,
+        "spectra_admission": {
+          "tie": {
+            "f0_hz": 40.8,
+            "nodes": [
+              25
+            ],
+            "a_bitwise": true,
+            "c_bitwise": true,
+            "t_bitwise": true,
+            "means_bitwise": true,
+            "a_max_rel": 0.0,
+            "c_max_rel": 0.0,
+            "rtol": 1e-12,
+            "pass_": true
+          },
+          "summary_max_rel_dev": {
+            "f_hz": 0.0,
+            "line_power": 0.0,
+            "band_power": 1.081726238897033e-15,
+            "prominence": 0.0,
+            "low_fraction": 0.0,
+            "rate_f_hz": 0.0,
+            "envelope_mean": 0.0,
+            "envelope_cv": 0.0,
+            "incoming_f_hz": 0.0,
+            "incoming_envelope_mean": 0.0,
+            "locking_plv": 1.1102230246251565e-16,
+            "locking_lag_rad": 0.0
+          },
+          "archived_band_consistency": {
+            "rate 10-25 Hz": {
+              "target": [
+                0.2649679481025461,
+                0.26006013385071314
+              ],
+              "all_parcels_median": 0.25914290388832956,
+              "all_parcels_max": 0.48130475737676426
+            },
+            "rate 25-60 Hz": {
+              "target": [
+                0.017598527828118438,
+                0.03749756730220433
+              ],
+              "all_parcels_median": 0.0021716486925728584,
+              "all_parcels_max": 0.03749756730220433
+            },
+            "rate 60-120 Hz": {
+              "target": [
+                0.0001822385217564726,
+                0.00015557083686068562
+              ],
+              "all_parcels_median": 0.004552588801419011,
+              "all_parcels_max": 0.028093885259754536
+            },
+            "incoming 10-25 Hz": {
+              "target": [
+                0.22288821401712822,
+                0.2219736597824742
+              ],
+              "all_parcels_median": 0.23338457323876105,
+              "all_parcels_max": 0.3514474979715976
+            },
+            "incoming 25-60 Hz": {
+              "target": [
+                0.018780579370859862,
+                0.037641559651241385
+              ],
+              "all_parcels_median": 0.011177286687435894,
+              "all_parcels_max": 0.04530383922463255
+            },
+            "incoming 60-120 Hz": {
+              "target": [
+                0.01365950774052238,
+                0.0022202861490809855
+              ],
+              "all_parcels_median": 0.011831126817562876,
+              "all_parcels_max": 0.05842263186702534
+            }
+          },
+          "applicability": [
+            true,
+            true
+          ],
+          "input_applicability": [
+            true,
+            true
+          ],
+          "locking_assessed": [
+            true,
+            true
+          ],
+          "upper_carrier_compared": [
+            {
+              "rate": true,
+              "input": true,
+              "locking": true
+            },
+            {
+              "rate": true,
+              "input": true,
+              "locking": true
+            }
+          ],
+          "segments": [
+            24,
+            24
+          ],
+          "bins": 961,
+          "windows": [
+            {
+              "window": 1,
+              "applicable": true,
+              "label": "upper line in the passband",
+              "upper_carrier": {
+                "valid": true,
+                "f_hz": 74.54142863250595,
+                "envelope_mean": 0.30846003396283855,
+                "envelope_cv": 0.017191471660446152,
+                "slips": 0,
+                "low_fraction": 0.0,
+                "reliable": true
+              },
+              "upper_carrier_status": "read",
+              "input": {
+                "applicable": true,
+                "line_in_passband": true,
+                "valid": true,
+                "reliable": true,
+                "low_fraction": 0.0,
+                "f_hz": 74.68668420494069,
+                "envelope_mean": 0.8787151249530075,
+                "status": "read"
+              },
+              "locking": {
+                "assessed": true,
+                "plv": 0.9875666593018215,
+                "lag_rad": 2.025246335795693,
+                "status": "assessed",
+                "note": "phase consistency of the two demodulates; it does not establish forcing"
+              },
+              "rate_lower": {
+                "f_hz": 42.09595362311914,
+                "line_power": 0.00032632937851114006,
+                "band_power": 0.0004032767884204649,
+                "prominence": 8055.319659108215,
+                "at_band_edge": false
+              },
+              "rate_upper": {
+                "f_hz": 74.54344151600584,
+                "line_power": 0.047562967559325944,
+                "band_power": 0.04757823294773593,
+                "prominence": 745617.240170523,
+                "at_band_edge": false
+              },
+              "incoming_lower": {
+                "f_hz": 42.09620253819358,
+                "line_power": 151.89041517224527,
+                "band_power": 188.86901742261438,
+                "prominence": 7978.939811843176,
+                "at_band_edge": false
+              },
+              "incoming_upper": {
+                "f_hz": 74.54348099723344,
+                "line_power": 0.3771606153605197,
+                "band_power": 0.4273942776548919,
+                "prominence": 367265.2725824154,
+                "at_band_edge": false
+              },
+              "other_parcels": {
+                "with_an_upper_line_in_the_passband": 19,
+                "upper_line_prominence": {
+                  "n": 81,
+                  "median": 57002.543655434245,
+                  "q1": 38588.28220090523,
+                  "q3": 102454.66233309689,
+                  "min": 6322.692004225599,
+                  "max": 1600767.1188645905
+                },
+                "upper_line_power": {
+                  "n": 81,
+                  "median": 3.791925564798634e-05,
+                  "q1": 9.071058907661079e-06,
+                  "q3": 6.834064093520548e-05,
+                  "min": 2.0393129130328025e-06,
+                  "max": 0.00024057985965264894
+                },
+                "lower_line_hz": {
+                  "n": 81,
+                  "median": 42.06741666232579,
+                  "q1": 41.61165744352273,
+                  "q3": 42.19953974371121,
+                  "min": 40.133370857144754,
+                  "max": 42.22233295521158
+                },
+                "lower_line_prominence": {
+                  "n": 81,
+                  "median": 22379.582833534423,
+                  "q1": 11009.850263428107,
+                  "q3": 67324.81209049765,
+                  "min": 4602.1023085467905,
+                  "max": 294027.0425717724
+                },
+                "lower_line_power": {
+                  "n": 81,
+                  "median": 0.1646852299416161,
+                  "q1": 0.09752620266933103,
+                  "q3": 0.27460980317813405,
+                  "min": 0.008871867519150603,
+                  "max": 0.4771596450580361
+                }
+              }
+            },
+            {
+              "window": 2,
+              "applicable": true,
+              "label": "upper line in the passband",
+              "upper_carrier": {
+                "valid": true,
+                "f_hz": 74.5411871870073,
+                "envelope_mean": 0.3073844627948,
+                "envelope_cv": 0.01852837627862482,
+                "slips": 0,
+                "low_fraction": 0.0,
+                "reliable": true
+              },
+              "upper_carrier_status": "read",
+              "input": {
+                "applicable": true,
+                "line_in_passband": true,
+                "valid": true,
+                "reliable": true,
+                "low_fraction": 0.0005208333333333333,
+                "f_hz": 74.67240887927707,
+                "envelope_mean": 0.8737374748508936,
+                "status": "read"
+              },
+              "locking": {
+                "assessed": true,
+                "plv": 0.988625754184194,
+                "lag_rad": 2.0270713138222014,
+                "status": "assessed",
+                "note": "phase consistency of the two demodulates; it does not establish forcing"
+              },
+              "rate_lower": {
+                "f_hz": 42.08637842710963,
+                "line_power": 0.00029491504957634474,
+                "band_power": 0.0003933120845028352,
+                "prominence": 8567.847020679603,
+                "at_band_edge": false
+              },
+              "rate_upper": {
+                "f_hz": 74.54340674021657,
+                "line_power": 0.04722031039967603,
+                "band_power": 0.04723987698455247,
+                "prominence": 892024.810361922,
+                "at_band_edge": false
+              },
+              "incoming_lower": {
+                "f_hz": 42.08619581373439,
+                "line_power": 137.97286088004114,
+                "band_power": 185.25095344786166,
+                "prominence": 8892.60771275319,
+                "at_band_edge": false
+              },
+              "incoming_upper": {
+                "f_hz": 74.54342567106237,
+                "line_power": 0.37326511581760885,
+                "band_power": 0.42383358660343645,
+                "prominence": 308761.46288967953,
+                "at_band_edge": false
+              },
+              "other_parcels": {
+                "with_an_upper_line_in_the_passband": 18,
+                "upper_line_prominence": {
+                  "n": 81,
+                  "median": 56561.53871691149,
+                  "q1": 34038.45470352335,
+                  "q3": 80940.40727551568,
+                  "min": 4127.598561787321,
+                  "max": 2623437.673448957
+                },
+                "upper_line_power": {
+                  "n": 81,
+                  "median": 3.3848126669143794e-05,
+                  "q1": 1.238445539081594e-05,
+                  "q3": 6.14953549266346e-05,
+                  "min": 1.6415007750214397e-06,
+                  "max": 0.00021576294467931195
+                },
+                "lower_line_hz": {
+                  "n": 81,
+                  "median": 42.07876436594385,
+                  "q1": 41.69415720332685,
+                  "q3": 42.20868897776548,
+                  "min": 40.41267968818221,
+                  "max": 42.242211692032285
+                },
+                "lower_line_prominence": {
+                  "n": 81,
+                  "median": 22738.49474796102,
+                  "q1": 10954.298416150184,
+                  "q3": 78891.77531150235,
+                  "min": 4343.445772190182,
+                  "max": 331653.7540490716
+                },
+                "lower_line_power": {
+                  "n": 81,
+                  "median": 0.16109206401918885,
+                  "q1": 0.09073332944435371,
+                  "q3": 0.2661880113619881,
+                  "min": 0.010911194147198634,
+                  "max": 0.4784598289068978
+                }
+              }
+            }
+          ]
+        },
+        "stage_sha256": "51075f7b84abe214dd7ef24831dfc2fab4c510864bce1c4dee8eaa01221ae4f1",
+        "stage_bytes": 48034650,
+        "stage_admission": {
+          "steps": 1200000,
+          "chunks": 300,
+          "par_t": 3542.3210258327504,
+          "delivered_mean_max_rel_dev": 1.887379141862766e-15,
+          "exported_mean_incoming_rel_dev": 0.0,
+          "independent_chunk_replay": {
+            "chunks": 300,
+            "steps": 1200000,
+            "all_bitwise": true,
+            "max_abs": 0.0,
+            "whole_record": true,
+            "seconds": 6.879826784133911
+          },
+          "independent_chunks_replayed": 300,
+          "post_step_equals_next_first_stage_at_every_step": true,
+          "worker_self_replay": {
+            "x_end": true,
+            "fst_end": true,
+            "fc_end": true,
+            "raw": true,
+            "r": true,
+            "c": true
+          }
+        }
+      },
+      {
+        "id": "s3b_tdcsupUneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+        "kind": "U_minus1",
+        "ic": 1402,
+        "arm": "neg100",
+        "u_mv": -1.0,
+        "tonic": true,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "10e40e4bf60039255d56bf6df973ad564721879d2788689e805efab3ebee3d4d",
+        "tonic_admission": {
+          "target": 25,
+          "p_target_native": 364.5889893412162,
+          "dp_per_s": 3177.732036491534,
+          "p_target": 3542.3210258327504,
+          "p_u_per_s": 3542.3210258327504,
+          "mv_equivalent": 103.27629118597486,
+          "kernel_par_target": 3542.3210258327504,
+          "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+          "reference_tonic": 3177.732036491534
+        },
+        "export_sha256": "8ccb69036c8a79d374687aba3397180dc9230ebd2016d3f59e0eeaf6110c15a7",
+        "export_bytes": 18743498,
+        "export_max_dev": {
+          "car_amp": 0.0,
+          "car_amp_cv": 0.0,
+          "car_slips": 0,
+          "beat_pa": 3.3306690738754696e-15,
+          "beat_pc": 3.3306690738754696e-15,
+          "beat_iso_s": 5.551115123125783e-16,
+          "beat_iso_sC": 5.551115123125783e-16
+        },
+        "target_traces_bitwise": true,
+        "spectra_sha256": "9d89d56ad66e1ab9097517c9f470250a5e29023cafce1c7af187b003a13b3dfa",
+        "spectra_bytes": 2721558,
+        "spectra_admission": {
+          "tie": {
+            "f0_hz": 40.8,
+            "nodes": [
+              25
+            ],
+            "a_bitwise": true,
+            "c_bitwise": true,
+            "t_bitwise": true,
+            "means_bitwise": true,
+            "a_max_rel": 0.0,
+            "c_max_rel": 0.0,
+            "rtol": 1e-12,
+            "pass_": true
+          },
+          "summary_max_rel_dev": {
+            "f_hz": 0.0,
+            "line_power": 0.0,
+            "band_power": 1.1806155958716602e-15,
+            "prominence": 0.0,
+            "low_fraction": 0.0,
+            "rate_f_hz": 0.0,
+            "envelope_mean": 0.0,
+            "envelope_cv": 0.0,
+            "incoming_f_hz": 1.4210854715202004e-14,
+            "incoming_envelope_mean": 0.0,
+            "locking_plv": 0.0,
+            "locking_lag_rad": 0.0
+          },
+          "archived_band_consistency": {
+            "rate 10-25 Hz": {
+              "target": [
+                0.06280572991796629,
+                0.002425937042075166
+              ],
+              "all_parcels_median": 0.052060533921472696,
+              "all_parcels_max": 0.28966165809656863
+            },
+            "rate 25-60 Hz": {
+              "target": [
+                0.007588142548433874,
+                0.009836737778910587
+              ],
+              "all_parcels_median": 0.0019047664870928682,
+              "all_parcels_max": 0.02299305529680662
+            },
+            "rate 60-120 Hz": {
+              "target": [
+                0.00027889618738452526,
+                0.0002745049049461823
+              ],
+              "all_parcels_median": 0.004239951284040033,
+              "all_parcels_max": 0.04621965004496942
+            },
+            "incoming 10-25 Hz": {
+              "target": [
+                0.04086057397337295,
+                0.00014308429944787093
+              ],
+              "all_parcels_median": 0.024178640558096876,
+              "all_parcels_max": 0.08160914962870991
+            },
+            "incoming 25-60 Hz": {
+              "target": [
+                0.007106090471649784,
+                0.00916215013346422
+              ],
+              "all_parcels_median": 0.010813936285488657,
+              "all_parcels_max": 0.044119052978966344
+            },
+            "incoming 60-120 Hz": {
+              "target": [
+                0.03668751011965132,
+                0.022764141153073902
+              ],
+              "all_parcels_median": 0.013473932544185052,
+              "all_parcels_max": 0.053868023366951845
+            }
+          },
+          "applicability": [
+            true,
+            true
+          ],
+          "input_applicability": [
+            true,
+            true
+          ],
+          "locking_assessed": [
+            true,
+            true
+          ],
+          "upper_carrier_compared": [
+            {
+              "rate": true,
+              "input": true,
+              "locking": true
+            },
+            {
+              "rate": true,
+              "input": true,
+              "locking": true
+            }
+          ],
+          "segments": [
+            24,
+            24
+          ],
+          "bins": 961,
+          "windows": [
+            {
+              "window": 1,
+              "applicable": true,
+              "label": "upper line in the passband",
+              "upper_carrier": {
+                "valid": true,
+                "f_hz": 74.04707349572064,
+                "envelope_mean": 0.5623819779351371,
+                "envelope_cv": 0.006135873967318826,
+                "slips": 0,
+                "low_fraction": 0.0,
+                "reliable": true
+              },
+              "upper_carrier_status": "read",
+              "input": {
+                "applicable": true,
+                "line_in_passband": true,
+                "valid": true,
+                "reliable": true,
+                "low_fraction": 0.0,
+                "f_hz": 74.09318720319246,
+                "envelope_mean": 1.5273745059920378,
+                "status": "read"
+              },
+              "locking": {
+                "assessed": true,
+                "plv": 0.9960413717756738,
+                "lag_rad": 2.0564129981792183,
+                "status": "assessed",
+                "note": "phase consistency of the two demodulates; it does not establish forcing"
+              },
+              "rate_lower": {
+                "f_hz": 42.052528961581004,
+                "line_power": 0.00042419237106492303,
+                "band_power": 0.0005123684774423697,
+                "prominence": 5995.030774146258,
+                "at_band_edge": false
+              },
+              "rate_upper": {
+                "f_hz": 74.04858516589117,
+                "line_power": 0.1581543315005997,
+                "band_power": 0.1581763399408393,
+                "prominence": 2742247.979353206,
+                "at_band_edge": false
+              },
+              "incoming_lower": {
+                "f_hz": 42.05043852348687,
+                "line_power": 181.08080054023182,
+                "band_power": 219.9927568887552,
+                "prominence": 6263.310690192742,
+                "at_band_edge": false
+              },
+              "incoming_upper": {
+                "f_hz": 74.04859739217378,
+                "line_power": 1.1577108095398607,
+                "band_power": 1.2108309820757575,
+                "prominence": 253604.41972499285,
+                "at_band_edge": false
+              },
+              "other_parcels": {
+                "with_an_upper_line_in_the_passband": 25,
+                "upper_line_prominence": {
+                  "n": 81,
+                  "median": 13412.966141589633,
+                  "q1": 8548.936513992374,
+                  "q3": 23336.933339560674,
+                  "min": 542.0855465737282,
+                  "max": 193899.72655475826
+                },
+                "upper_line_power": {
+                  "n": 81,
+                  "median": 4.442885020233653e-05,
+                  "q1": 1.1356611883878954e-05,
+                  "q3": 7.59327168569602e-05,
+                  "min": 2.4922919709983818e-06,
+                  "max": 0.00030855102170222667
+                },
+                "lower_line_hz": {
+                  "n": 81,
+                  "median": 42.08124115836048,
+                  "q1": 41.569480597739165,
+                  "q3": 42.221445453036466,
+                  "min": 40.25276138357571,
+                  "max": 42.23810159574216
+                },
+                "lower_line_prominence": {
+                  "n": 81,
+                  "median": 24693.000287783765,
+                  "q1": 9309.642358489715,
+                  "q3": 59340.67047954465,
+                  "min": 3924.8204167396043,
+                  "max": 383348.164941429
+                },
+                "lower_line_power": {
+                  "n": 81,
+                  "median": 0.17340094108692705,
+                  "q1": 0.09391918174837159,
+                  "q3": 0.267105596407726,
+                  "min": 0.009850671467112753,
+                  "max": 0.47154664400918245
+                }
+              }
+            },
+            {
+              "window": 2,
+              "applicable": true,
+              "label": "upper line in the passband",
+              "upper_carrier": {
+                "valid": true,
+                "f_hz": 74.04848081188983,
+                "envelope_mean": 0.5622022227157228,
+                "envelope_cv": 0.005654665028935915,
+                "slips": 0,
+                "low_fraction": 0.0,
+                "reliable": true
+              },
+              "upper_carrier_status": "read",
+              "input": {
+                "applicable": true,
+                "line_in_passband": true,
+                "valid": true,
+                "reliable": true,
+                "low_fraction": 0.0,
+                "f_hz": 74.08223955337583,
+                "envelope_mean": 1.5259527939441049,
+                "status": "read"
+              },
+              "locking": {
+                "assessed": true,
+                "plv": 0.9971972796027451,
+                "lag_rad": 2.0537195418600116,
+                "status": "assessed",
+                "note": "phase consistency of the two demodulates; it does not establish forcing"
+              },
+              "rate_lower": {
+                "f_hz": 42.11198110865084,
+                "line_power": 0.00034643128019384666,
+                "band_power": 0.00043225267962477236,
+                "prominence": 9896.921943726753,
+                "at_band_edge": false
+              },
+              "rate_upper": {
+                "f_hz": 74.05016056531619,
+                "line_power": 0.1580273053380485,
+                "band_power": 0.15804626496339885,
+                "prominence": 3505317.0598476273,
+                "at_band_edge": false
+              },
+              "incoming_lower": {
+                "f_hz": 42.11182546350496,
+                "line_power": 147.63141580288246,
+                "band_power": 185.4938615148332,
+                "prominence": 8449.137280781362,
+                "at_band_edge": false
+              },
+              "incoming_upper": {
+                "f_hz": 74.05027726448687,
+                "line_power": 1.157426473935684,
+                "band_power": 1.1963753932427603,
+                "prominence": 238046.08390538482,
+                "at_band_edge": false
+              },
+              "other_parcels": {
+                "with_an_upper_line_in_the_passband": 25,
+                "upper_line_prominence": {
+                  "n": 81,
+                  "median": 14877.12459504248,
+                  "q1": 10684.253954635738,
+                  "q3": 23547.969852075745,
+                  "min": 1265.4917347435119,
+                  "max": 164662.35235985974
+                },
+                "upper_line_power": {
+                  "n": 81,
+                  "median": 3.832492015815823e-05,
+                  "q1": 1.1115779220904853e-05,
+                  "q3": 7.19240807279403e-05,
+                  "min": 3.015654129877103e-06,
+                  "max": 0.00016878160189601527
+                },
+                "lower_line_hz": {
+                  "n": 81,
+                  "median": 42.099509634319915,
+                  "q1": 41.648675899154235,
+                  "q3": 42.18790312178081,
+                  "min": 40.63962450176585,
+                  "max": 42.2202488195164
+                },
+                "lower_line_prominence": {
+                  "n": 81,
+                  "median": 21955.575963077452,
+                  "q1": 10386.112958714839,
+                  "q3": 71988.46803944353,
+                  "min": 3604.645988302202,
+                  "max": 306549.9268319959
+                },
+                "lower_line_power": {
+                  "n": 81,
+                  "median": 0.1698548429902789,
+                  "q1": 0.09078315518787351,
+                  "q3": 0.27045499421157226,
+                  "min": 0.010301611381158655,
+                  "max": 0.46944318058452394
+                }
+              }
+            }
+          ]
+        },
+        "shadow_admission": {
+          "chain_sha256": "914b5c9c3078b49ee867fcb032516fa267c3af19282eb5d973ee58e17e165279",
+          "links": 41,
+          "t": 40.0,
+          "segments": 4,
+          "onset_diagnostics_bitwise": {
+            "onset_t": true,
+            "onset_rate_mean": true,
+            "onset_env_mean": true,
+            "onset_neg": true,
+            "onset_stage_neg": true
+          },
+          "field_zero_in_shadow": true,
+          "initial_rates_equal": true,
+          "differs_after_onset": true
+        }
+      },
+      {
+        "id": "s3b_tdcsupUneg100_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+        "kind": "U_minus1",
+        "ic": 1401,
+        "arm": "neg100",
+        "u_mv": -1.0,
+        "tonic": true,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "5c705691fc9460848f04deb6d791c688d8df0688d015adc70d4f937ea99a50b0",
+        "tonic_admission": {
+          "target": 25,
+          "p_target_native": 364.5889893412162,
+          "dp_per_s": 3177.732036491534,
+          "p_target": 3542.3210258327504,
+          "p_u_per_s": 3542.3210258327504,
+          "mv_equivalent": 103.27629118597486,
+          "kernel_par_target": 3542.3210258327504,
+          "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+          "reference_tonic": 3177.732036491534
+        },
+        "export_sha256": "2143a53665d3217876933e0f80e2a3eec808b0dabbd70f21a911278ad4e347f2",
+        "export_bytes": 18743498,
+        "export_max_dev": {
+          "car_amp": 0.0,
+          "car_amp_cv": 0.0,
+          "car_slips": 0,
+          "beat_pa": 3.774758283725532e-15,
+          "beat_pc": 3.552713678800501e-15,
+          "beat_iso_s": 4.440892098500626e-16,
+          "beat_iso_sC": 4.440892098500626e-16
+        },
+        "target_traces_bitwise": true,
+        "spectra_sha256": "a77f676ca4c3244a0f3ca652c18dd984d68fbab78fc8021e773efcbe353f4312",
+        "spectra_bytes": 2721558,
+        "spectra_admission": {
+          "tie": {
+            "f0_hz": 40.8,
+            "nodes": [
+              25
+            ],
+            "a_bitwise": true,
+            "c_bitwise": true,
+            "t_bitwise": true,
+            "means_bitwise": true,
+            "a_max_rel": 0.0,
+            "c_max_rel": 0.0,
+            "rtol": 1e-12,
+            "pass_": true
+          },
+          "summary_max_rel_dev": {
+            "f_hz": 0.0,
+            "line_power": 0.0,
+            "band_power": 1.088157062077908e-15,
+            "prominence": 0.0,
+            "low_fraction": 0.0,
+            "rate_f_hz": 0.0,
+            "envelope_mean": 0.0,
+            "envelope_cv": 0.0,
+            "incoming_f_hz": 1.4210854715202004e-14,
+            "incoming_envelope_mean": 0.0,
+            "locking_plv": 1.1102230246251565e-16,
+            "locking_lag_rad": 0.0
+          },
+          "archived_band_consistency": {
+            "rate 10-25 Hz": {
+              "target": [
+                0.03936694581772349,
+                0.03385725670286521
+              ],
+              "all_parcels_median": 0.06858660249524601,
+              "all_parcels_max": 0.2637265157372698
+            },
+            "rate 25-60 Hz": {
+              "target": [
+                0.004886870891537276,
+                0.0014168107617009706
+              ],
+              "all_parcels_median": 0.002389880844829384,
+              "all_parcels_max": 0.018857227812444144
+            },
+            "rate 60-120 Hz": {
+              "target": [
+                0.0001752606684138902,
+                6.409079922531369e-05
+              ],
+              "all_parcels_median": 0.004584600985574838,
+              "all_parcels_max": 0.037090664241353544
+            },
+            "incoming 10-25 Hz": {
+              "target": [
+                0.02002857027528493,
+                0.014472255645273324
+              ],
+              "all_parcels_median": 0.02397210638197328,
+              "all_parcels_max": 0.08716749816195268
+            },
+            "incoming 25-60 Hz": {
+              "target": [
+                0.004344565803417355,
+                0.0011688007936887512
+              ],
+              "all_parcels_median": 0.010606600044060499,
+              "all_parcels_max": 0.07138244010593009
+            },
+            "incoming 60-120 Hz": {
+              "target": [
+                0.012796894642246093,
+                0.009085839115074212
+              ],
+              "all_parcels_median": 0.012498103447297793,
+              "all_parcels_max": 0.0536651465733613
+            }
+          },
+          "applicability": [
+            true,
+            true
+          ],
+          "input_applicability": [
+            true,
+            true
+          ],
+          "locking_assessed": [
+            true,
+            true
+          ],
+          "upper_carrier_compared": [
+            {
+              "rate": true,
+              "input": true,
+              "locking": true
+            },
+            {
+              "rate": true,
+              "input": true,
+              "locking": true
+            }
+          ],
+          "segments": [
+            24,
+            24
+          ],
+          "bins": 961,
+          "windows": [
+            {
+              "window": 1,
+              "applicable": true,
+              "label": "upper line in the passband",
+              "upper_carrier": {
+                "valid": true,
+                "f_hz": 74.04848941532431,
+                "envelope_mean": 0.5624643735205325,
+                "envelope_cv": 0.0056839992136184896,
+                "slips": 0,
+                "low_fraction": 0.0,
+                "reliable": true
+              },
+              "upper_carrier_status": "read",
+              "input": {
+                "applicable": true,
+                "line_in_passband": true,
+                "valid": true,
+                "reliable": true,
+                "low_fraction": 0.0,
+                "f_hz": 74.08639115018714,
+                "envelope_mean": 1.5275055585682111,
+                "status": "read"
+              },
+              "locking": {
+                "assessed": true,
+                "plv": 0.9968912730465964,
+                "lag_rad": 2.0548419825575626,
+                "status": "assessed",
+                "note": "phase consistency of the two demodulates; it does not establish forcing"
+              },
+              "rate_lower": {
+                "f_hz": 42.09366146246514,
+                "line_power": 0.00030439644667439573,
+                "band_power": 0.00039610002956290825,
+                "prominence": 5822.365318921191,
+                "at_band_edge": false
+              },
+              "rate_upper": {
+                "f_hz": 74.05013301875088,
+                "line_power": 0.15818611233969526,
+                "band_power": 0.15820488085558698,
+                "prominence": 2976441.8555155518,
+                "at_band_edge": false
+              },
+              "incoming_lower": {
+                "f_hz": 42.09297662908974,
+                "line_power": 130.44046257903466,
+                "band_power": 170.96850022170813,
+                "prominence": 5705.946024057049,
+                "at_band_edge": false
+              },
+              "incoming_upper": {
+                "f_hz": 74.05034368255436,
+                "line_power": 1.1587689617719963,
+                "band_power": 1.2071102308585495,
+                "prominence": 250253.44664883945,
+                "at_band_edge": false
+              },
+              "other_parcels": {
+                "with_an_upper_line_in_the_passband": 24,
+                "upper_line_prominence": {
+                  "n": 81,
+                  "median": 16575.785817119984,
+                  "q1": 8949.687955922402,
+                  "q3": 24126.41468923425,
+                  "min": 1768.7116687992548,
+                  "max": 175881.11293508817
+                },
+                "upper_line_power": {
+                  "n": 81,
+                  "median": 3.246641994282867e-05,
+                  "q1": 1.3768656404589037e-05,
+                  "q3": 6.545543822024704e-05,
+                  "min": 5.63166604448763e-06,
+                  "max": 0.00023162086053603838
+                },
+                "lower_line_hz": {
+                  "n": 81,
+                  "median": 42.095177242207264,
+                  "q1": 41.68132935394767,
+                  "q3": 42.203596067486316,
+                  "min": 40.60462530657817,
+                  "max": 42.22173988360338
+                },
+                "lower_line_prominence": {
+                  "n": 81,
+                  "median": 23291.167050263655,
+                  "q1": 10630.71304412283,
+                  "q3": 71695.97852150416,
+                  "min": 4332.109543642511,
+                  "max": 310094.1676965966
+                },
+                "lower_line_power": {
+                  "n": 81,
+                  "median": 0.16309940708389523,
+                  "q1": 0.09369831031309842,
+                  "q3": 0.2708620247026677,
+                  "min": 0.009298371132238425,
+                  "max": 0.46958590219626095
+                }
+              }
+            },
+            {
+              "window": 2,
+              "applicable": true,
+              "label": "upper line in the passband",
+              "upper_carrier": {
+                "valid": true,
+                "f_hz": 74.0495159550198,
+                "envelope_mean": 0.5619305288319368,
+                "envelope_cv": 0.005978960578006178,
+                "slips": 0,
+                "low_fraction": 0.0,
+                "reliable": true
+              },
+              "upper_carrier_status": "read",
+              "input": {
+                "applicable": true,
+                "line_in_passband": true,
+                "valid": true,
+                "reliable": true,
+                "low_fraction": 0.0,
+                "f_hz": 74.07818881664382,
+                "envelope_mean": 1.531231065051165,
+                "status": "read"
+              },
+              "locking": {
+                "assessed": true,
+                "plv": 0.9975703635624058,
+                "lag_rad": 2.0510738845867245,
+                "status": "assessed",
+                "note": "phase consistency of the two demodulates; it does not establish forcing"
+              },
+              "rate_lower": {
+                "f_hz": 42.08915244108344,
+                "line_power": 0.00033483136411053703,
+                "band_power": 0.00042552851327748426,
+                "prominence": 10043.15174276715,
+                "at_band_edge": false
+              },
+              "rate_upper": {
+                "f_hz": 74.0511549144317,
+                "line_power": 0.15790333714850893,
+                "band_power": 0.1579223730570611,
+                "prominence": 4045656.404664903,
+                "at_band_edge": false
+              },
+              "incoming_lower": {
+                "f_hz": 42.088875667247144,
+                "line_power": 143.1422489883874,
+                "band_power": 183.29894268555734,
+                "prominence": 9874.73578949945,
+                "at_band_edge": false
+              },
+              "incoming_upper": {
+                "f_hz": 74.05100818644252,
+                "line_power": 1.1689444309558308,
+                "band_power": 1.2051997339170815,
+                "prominence": 262563.16569441214,
+                "at_band_edge": false
+              },
+              "other_parcels": {
+                "with_an_upper_line_in_the_passband": 24,
+                "upper_line_prominence": {
+                  "n": 81,
+                  "median": 15490.176386978892,
+                  "q1": 11788.370184865304,
+                  "q3": 26511.311407508594,
+                  "min": 1892.9492592964664,
+                  "max": 279343.9302482383
+                },
+                "upper_line_power": {
+                  "n": 81,
+                  "median": 3.668567638701762e-05,
+                  "q1": 1.3983700435321277e-05,
+                  "q3": 6.628960527528779e-05,
+                  "min": 2.408266236844014e-06,
+                  "max": 0.00015382146383394147
+                },
+                "lower_line_hz": {
+                  "n": 81,
+                  "median": 42.0912496946625,
+                  "q1": 41.63545211407474,
+                  "q3": 42.186657445045434,
+                  "min": 40.110571688727305,
+                  "max": 42.214165498938705
+                },
+                "lower_line_prominence": {
+                  "n": 81,
+                  "median": 25085.732631951618,
+                  "q1": 11697.670676368512,
+                  "q3": 84677.39118989056,
+                  "min": 4605.434670542825,
+                  "max": 319705.6532970509
+                },
+                "lower_line_power": {
+                  "n": 81,
+                  "median": 0.16564555357472516,
+                  "q1": 0.09577943731925177,
+                  "q3": 0.26994093276411274,
+                  "min": 0.008650676339313797,
+                  "max": 0.47284659764639647
+                }
+              }
+            }
+          ]
+        },
+        "shadow_admission": {
+          "chain_sha256": "ac92e8b8513c200530c8cd291bdf07e57b94ed300d02ade40b7e88ca3c5e6e57",
+          "links": 41,
+          "t": 40.0,
+          "segments": 4,
+          "onset_diagnostics_bitwise": {
+            "onset_t": true,
+            "onset_rate_mean": true,
+            "onset_env_mean": true,
+            "onset_neg": true,
+            "onset_stage_neg": true
+          },
+          "field_zero_in_shadow": true,
+          "initial_rates_equal": true,
+          "differs_after_onset": true
+        }
+      },
+      {
+        "id": "s3b_tdcsupUpos100_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+        "kind": "U_plus1",
+        "ic": 1402,
+        "arm": "pos100",
+        "u_mv": 1.0,
+        "tonic": true,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "fef8cb3ce8b62bfdd88942912cb26cf42ecb1c741f22db425459806357fa9a0a",
+        "tonic_admission": {
+          "target": 25,
+          "p_target_native": 364.5889893412162,
+          "dp_per_s": 3177.732036491534,
+          "p_target": 3542.3210258327504,
+          "p_u_per_s": 3542.3210258327504,
+          "mv_equivalent": 103.27629118597486,
+          "kernel_par_target": 3542.3210258327504,
+          "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+          "reference_tonic": 3177.732036491534
+        },
+        "export_sha256": "83cd802bd7ac43aab880a8e15384d04d9d2c04b93c9065670b7ce26d53fcd303",
+        "export_bytes": 18743498,
+        "export_max_dev": {
+          "car_amp": 0.0,
+          "car_amp_cv": 0.0,
+          "car_slips": 0,
+          "beat_pa": 3.552713678800501e-15,
+          "beat_pc": 3.774758283725532e-15,
+          "beat_iso_s": 4.440892098500626e-16,
+          "beat_iso_sC": 4.440892098500626e-16
+        },
+        "target_traces_bitwise": true,
+        "spectra_sha256": "55b778ce362254610ecefe06cfca4014c50b415f357a6385d3372c45bd460f61",
+        "spectra_bytes": 2721558,
+        "spectra_admission": {
+          "tie": {
+            "f0_hz": 40.8,
+            "nodes": [
+              25
+            ],
+            "a_bitwise": true,
+            "c_bitwise": true,
+            "t_bitwise": true,
+            "means_bitwise": true,
+            "a_max_rel": 0.0,
+            "c_max_rel": 0.0,
+            "rtol": 1e-12,
+            "pass_": true
+          },
+          "summary_max_rel_dev": {
+            "f_hz": 0.0,
+            "line_power": 0.0,
+            "band_power": 1.2301974685884017e-15,
+            "prominence": 0.0,
+            "low_fraction": 0.0
+          },
+          "archived_band_consistency": {
+            "rate 10-25 Hz": {
+              "target": [
+                0.04173268479468717,
+                0.07455587688470833
+              ],
+              "all_parcels_median": 0.1731019169742279,
+              "all_parcels_max": 0.7924710359748777
+            },
+            "rate 25-60 Hz": {
+              "target": [
+                0.0020759762795674597,
+                0.01564382653190921
+              ],
+              "all_parcels_median": 0.0023222824315221047,
+              "all_parcels_max": 0.017533047310712035
+            },
+            "rate 60-120 Hz": {
+              "target": [
+                0.011454181559435006,
+                0.01668528652707224
+              ],
+              "all_parcels_median": 0.005254599361916856,
+              "all_parcels_max": 0.028754747145465664
+            },
+            "incoming 10-25 Hz": {
+              "target": [
+                0.13498686630068046,
+                0.026585895810858462
+              ],
+              "all_parcels_median": 0.09946724725066358,
+              "all_parcels_max": 0.3405876398512151
+            },
+            "incoming 25-60 Hz": {
+              "target": [
+                0.0012431450740136851,
+                0.014098860124560408
+              ],
+              "all_parcels_median": 0.012517922578387242,
+              "all_parcels_max": 0.058906827703379516
+            },
+            "incoming 60-120 Hz": {
+              "target": [
+                0.01156273638697769,
+                0.011163249405179543
+              ],
+              "all_parcels_median": 0.012575000985325935,
+              "all_parcels_max": 0.05106143445938027
+            }
+          },
+          "applicability": [
+            false,
+            false
+          ],
+          "input_applicability": [
+            false,
+            false
+          ],
+          "locking_assessed": [
+            false,
+            false
+          ],
+          "upper_carrier_compared": [
+            {
+              "rate": false,
+              "input": false,
+              "locking": false
+            },
+            {
+              "rate": false,
+              "input": false,
+              "locking": false
+            }
+          ],
+          "segments": [
+            24,
+            24
+          ],
+          "bins": 961,
+          "windows": [
+            {
+              "window": 1,
+              "applicable": false,
+              "label": "no upper line in the passband",
+              "upper_carrier": null,
+              "upper_carrier_status": "unavailable: no upper line of the rate in the passband",
+              "input": {
+                "applicable": false,
+                "line_in_passband": false,
+                "valid": true,
+                "reliable": false,
+                "low_fraction": 0.019270833333333334,
+                "f_hz": null,
+                "envelope_mean": null,
+                "status": "unassessed: no upper line of the incoming input in its passband"
+              },
+              "locking": {
+                "assessed": false,
+                "plv": null,
+                "lag_rad": null,
+                "status": "unassessed: the rate has no upper line in the passband",
+                "note": "phase consistency of the two demodulates; it does not establish forcing"
+              },
+              "rate_lower": {
+                "f_hz": 42.07312016319928,
+                "line_power": 0.0003087342059375961,
+                "band_power": 0.0003865499036694749,
+                "prominence": 5644.4044715489945,
+                "at_band_edge": false
+              },
+              "rate_upper": {
+                "f_hz": 79.7414775039124,
+                "line_power": 2.521234298535529e-06,
+                "band_power": 2.5619627136171503e-06,
+                "prominence": 16508.217639326806,
+                "at_band_edge": false
+              },
+              "incoming_lower": {
+                "f_hz": 42.07208301799981,
+                "line_power": 148.75159190592444,
+                "band_power": 187.07285703889156,
+                "prominence": 4884.541927731766,
+                "at_band_edge": false
+              },
+              "incoming_upper": {
+                "f_hz": 79.74967140559492,
+                "line_power": 0.08442176028389808,
+                "band_power": 0.06089242631297468,
+                "prominence": 100726.18394859416,
+                "at_band_edge": false
+              },
+              "other_parcels": {
+                "with_an_upper_line_in_the_passband": 0,
+                "upper_line_prominence": {
+                  "n": 81,
+                  "median": 272649.0671587762,
+                  "q1": 93752.29110816415,
+                  "q3": 814527.1932658929,
+                  "min": 16383.937838830721,
+                  "max": 14880801.62314208
+                },
+                "upper_line_power": {
+                  "n": 81,
+                  "median": 4.241963328621133e-05,
+                  "q1": 1.2075284100467263e-05,
+                  "q3": 7.148840080505567e-05,
+                  "min": 2.1410022630370193e-06,
+                  "max": 0.00019070315800898916
+                },
+                "lower_line_hz": {
+                  "n": 81,
+                  "median": 42.08747199078186,
+                  "q1": 41.718853537227226,
+                  "q3": 42.225060467412746,
+                  "min": 40.186141666127725,
+                  "max": 42.246448003190444
+                },
+                "lower_line_prominence": {
+                  "n": 81,
+                  "median": 21870.659737585967,
+                  "q1": 10257.288330846226,
+                  "q3": 63662.635251170585,
+                  "min": 3457.4720159528506,
+                  "max": 354396.4643924329
+                },
+                "lower_line_power": {
+                  "n": 81,
+                  "median": 0.17177025352954994,
+                  "q1": 0.0947584630449519,
+                  "q3": 0.26276555720086003,
+                  "min": 0.009370909197499713,
+                  "max": 0.4805786069439517
+                }
+              }
+            },
+            {
+              "window": 2,
+              "applicable": false,
+              "label": "no upper line in the passband",
+              "upper_carrier": null,
+              "upper_carrier_status": "unavailable: no upper line of the rate in the passband",
+              "input": {
+                "applicable": false,
+                "line_in_passband": false,
+                "valid": true,
+                "reliable": false,
+                "low_fraction": 0.014583333333333334,
+                "f_hz": null,
+                "envelope_mean": null,
+                "status": "unassessed: no upper line of the incoming input in its passband"
+              },
+              "locking": {
+                "assessed": false,
+                "plv": null,
+                "lag_rad": null,
+                "status": "unassessed: the rate has no upper line in the passband",
+                "note": "phase consistency of the two demodulates; it does not establish forcing"
+              },
+              "rate_lower": {
+                "f_hz": 42.11876383607249,
+                "line_power": 0.0003011206621418021,
+                "band_power": 0.0003836631510727307,
+                "prominence": 7915.526281269132,
+                "at_band_edge": false
+              },
+              "rate_upper": {
+                "f_hz": 79.6576848401666,
+                "line_power": 1.923777596243488e-06,
+                "band_power": 2.4040377146357613e-06,
+                "prominence": 53635.19348477029,
+                "at_band_edge": false
+              },
+              "incoming_lower": {
+                "f_hz": 42.118310759879904,
+                "line_power": 144.0212810034531,
+                "band_power": 184.90078740524996,
+                "prominence": 7401.031311805031,
+                "at_band_edge": false
+              },
+              "incoming_upper": {
+                "f_hz": 79.71579973817269,
+                "line_power": 0.07694939738382774,
+                "band_power": 0.060505787739499016,
+                "prominence": 318214.8071930076,
+                "at_band_edge": false
+              },
+              "other_parcels": {
+                "with_an_upper_line_in_the_passband": 0,
+                "upper_line_prominence": {
+                  "n": 81,
+                  "median": 182052.81487682636,
+                  "q1": 74834.54209149902,
+                  "q3": 471590.5188987364,
+                  "min": 7427.769567972326,
+                  "max": 6448847.10977171
+                },
+                "upper_line_power": {
+                  "n": 81,
+                  "median": 3.382930401509125e-05,
+                  "q1": 1.2254973958496528e-05,
+                  "q3": 6.125964148720306e-05,
+                  "min": 1.6152632214253148e-06,
+                  "max": 0.0002310945431856004
+                },
+                "lower_line_hz": {
+                  "n": 81,
+                  "median": 42.10971057515596,
+                  "q1": 41.654095521019606,
+                  "q3": 42.19458905953399,
+                  "min": 40.48770842499858,
+                  "max": 42.22534194199001
+                },
+                "lower_line_prominence": {
+                  "n": 81,
+                  "median": 20915.645488966937,
+                  "q1": 11357.205151729131,
+                  "q3": 68362.9887834083,
+                  "min": 4599.589926554245,
+                  "max": 318021.69569177314
+                },
+                "lower_line_power": {
+                  "n": 81,
+                  "median": 0.16327025572196777,
+                  "q1": 0.0934795474965971,
+                  "q3": 0.2717245567265172,
+                  "min": 0.010282217081117637,
+                  "max": 0.4802372241877509
+                }
+              }
+            }
+          ]
+        },
+        "shadow_admission": {
+          "chain_sha256": "914b5c9c3078b49ee867fcb032516fa267c3af19282eb5d973ee58e17e165279",
+          "links": 41,
+          "t": 40.0,
+          "segments": 4,
+          "onset_diagnostics_bitwise": {
+            "onset_t": true,
+            "onset_rate_mean": true,
+            "onset_env_mean": true,
+            "onset_neg": true,
+            "onset_stage_neg": true
+          },
+          "field_zero_in_shadow": true,
+          "initial_rates_equal": true,
+          "differs_after_onset": true
+        }
+      },
+      {
+        "id": "s3b_tdcsupUpos100_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+        "kind": "U_plus1",
+        "ic": 1401,
+        "arm": "pos100",
+        "u_mv": 1.0,
+        "tonic": true,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "bed9a0f1c37d53f1d88d9eba2110d1ffd2dc16a6ba56dbf2244b1363a8302d81",
+        "tonic_admission": {
+          "target": 25,
+          "p_target_native": 364.5889893412162,
+          "dp_per_s": 3177.732036491534,
+          "p_target": 3542.3210258327504,
+          "p_u_per_s": 3542.3210258327504,
+          "mv_equivalent": 103.27629118597486,
+          "kernel_par_target": 3542.3210258327504,
+          "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+          "reference_tonic": 3177.732036491534
+        },
+        "export_sha256": "2c429c08b75da8f18a35077219205b0e83fa5cd5d7f3eba59868d035286f9763",
+        "export_bytes": 18743498,
+        "export_max_dev": {
+          "car_amp": 0.0,
+          "car_amp_cv": 0.0,
+          "car_slips": 0,
+          "beat_pa": 3.774758283725532e-15,
+          "beat_pc": 3.219646771412954e-15,
+          "beat_iso_s": 6.661338147750939e-16,
+          "beat_iso_sC": 4.440892098500626e-16
+        },
+        "target_traces_bitwise": true,
+        "spectra_sha256": "7522b15d7274d968219bb1e8bb352e3201c8d79c4220cf5131a99e3bcb835472",
+        "spectra_bytes": 2721558,
+        "spectra_admission": {
+          "tie": {
+            "f0_hz": 40.8,
+            "nodes": [
+              25
+            ],
+            "a_bitwise": true,
+            "c_bitwise": true,
+            "t_bitwise": true,
+            "means_bitwise": true,
+            "a_max_rel": 0.0,
+            "c_max_rel": 0.0,
+            "rtol": 1e-12,
+            "pass_": true
+          },
+          "summary_max_rel_dev": {
+            "f_hz": 0.0,
+            "line_power": 0.0,
+            "band_power": 1.124957510633588e-15,
+            "prominence": 0.0,
+            "low_fraction": 0.0
+          },
+          "archived_band_consistency": {
+            "rate 10-25 Hz": {
+              "target": [
+                0.08954940027692282,
+                0.01469344515705795
+              ],
+              "all_parcels_median": 0.17988105642085833,
+              "all_parcels_max": 0.8185160158169243
+            },
+            "rate 25-60 Hz": {
+              "target": [
+                0.06049784831784488,
+                0.022549759473113884
+              ],
+              "all_parcels_median": 0.002059122657368073,
+              "all_parcels_max": 0.06049784831784488
+            },
+            "rate 60-120 Hz": {
+              "target": [
+                0.025020319490226983,
+                0.04177171058241269
+              ],
+              "all_parcels_median": 0.003997325758665959,
+              "all_parcels_max": 0.04177171058241269
+            },
+            "incoming 10-25 Hz": {
+              "target": [
+                0.026160996939009418,
+                0.014957380068238546
+              ],
+              "all_parcels_median": 0.0585232087404538,
+              "all_parcels_max": 0.23788346141006778
+            },
+            "incoming 25-60 Hz": {
+              "target": [
+                0.060073687092217165,
+                0.021324303690394508
+              ],
+              "all_parcels_median": 0.010601804460647235,
+              "all_parcels_max": 0.060073687092217165
+            },
+            "incoming 60-120 Hz": {
+              "target": [
+                0.027711161482381397,
+                0.04313270730522767
+              ],
+              "all_parcels_median": 0.014350952071026213,
+              "all_parcels_max": 0.06750355424012522
+            }
+          },
+          "applicability": [
+            false,
+            false
+          ],
+          "input_applicability": [
+            false,
+            false
+          ],
+          "locking_assessed": [
+            false,
+            false
+          ],
+          "upper_carrier_compared": [
+            {
+              "rate": false,
+              "input": false,
+              "locking": false
+            },
+            {
+              "rate": false,
+              "input": false,
+              "locking": false
+            }
+          ],
+          "segments": [
+            24,
+            24
+          ],
+          "bins": 961,
+          "windows": [
+            {
+              "window": 1,
+              "applicable": false,
+              "label": "no upper line in the passband",
+              "upper_carrier": null,
+              "upper_carrier_status": "unavailable: no upper line of the rate in the passband",
+              "input": {
+                "applicable": false,
+                "line_in_passband": false,
+                "valid": true,
+                "reliable": false,
+                "low_fraction": 0.011458333333333333,
+                "f_hz": null,
+                "envelope_mean": null,
+                "status": "unassessed: no upper line of the incoming input in its passband"
+              },
+              "locking": {
+                "assessed": false,
+                "plv": null,
+                "lag_rad": null,
+                "status": "unassessed: the rate has no upper line in the passband",
+                "note": "phase consistency of the two demodulates; it does not establish forcing"
+              },
+              "rate_lower": {
+                "f_hz": 42.10667810552947,
+                "line_power": 0.00038039072174083635,
+                "band_power": 0.00047086079880262076,
+                "prominence": 8196.361080408768,
+                "at_band_edge": false
+              },
+              "rate_upper": {
+                "f_hz": 80.0,
+                "line_power": 2.5604197094190305e-06,
+                "band_power": 1.7066844679838582e-06,
+                "prominence": 19903.596514709574,
+                "at_band_edge": true
+              },
+              "incoming_lower": {
+                "f_hz": 42.106177434472094,
+                "line_power": 181.7122573173566,
+                "band_power": 226.578129104356,
+                "prominence": 9624.844674028252,
+                "at_band_edge": false
+              },
+              "incoming_upper": {
+                "f_hz": 80.0,
+                "line_power": 0.09582044603095809,
+                "band_power": 0.04240598641985335,
+                "prominence": 166127.39948225228,
+                "at_band_edge": true
+              },
+              "other_parcels": {
+                "with_an_upper_line_in_the_passband": 0,
+                "upper_line_prominence": {
+                  "n": 81,
+                  "median": 251274.4225477645,
+                  "q1": 81432.70047742648,
+                  "q3": 582255.9848607564,
+                  "min": 8132.117477763807,
+                  "max": 38202040.77133355
+                },
+                "upper_line_power": {
+                  "n": 81,
+                  "median": 3.7083401747291444e-05,
+                  "q1": 1.4001681543103941e-05,
+                  "q3": 7.218403534726853e-05,
+                  "min": 1.5447509202346932e-06,
+                  "max": 0.00016751148443396426
+                },
+                "lower_line_hz": {
+                  "n": 81,
+                  "median": 42.07712821673089,
+                  "q1": 41.60379178847605,
+                  "q3": 42.19208356804596,
+                  "min": 40.43746616754742,
+                  "max": 42.22017027419564
+                },
+                "lower_line_prominence": {
+                  "n": 81,
+                  "median": 22712.79747443954,
+                  "q1": 10786.076957045629,
+                  "q3": 70938.56837184685,
+                  "min": 3756.699424234101,
+                  "max": 244333.07808512036
+                },
+                "lower_line_power": {
+                  "n": 81,
+                  "median": 0.17890651703005295,
+                  "q1": 0.09604711375944436,
+                  "q3": 0.26413270471007394,
+                  "min": 0.010689256227983836,
+                  "max": 0.4840480383198465
+                }
+              }
+            },
+            {
+              "window": 2,
+              "applicable": false,
+              "label": "no upper line in the passband",
+              "upper_carrier": null,
+              "upper_carrier_status": "unavailable: no upper line of the rate in the passband",
+              "input": {
+                "applicable": false,
+                "line_in_passband": false,
+                "valid": true,
+                "reliable": false,
+                "low_fraction": 0.011458333333333333,
+                "f_hz": null,
+                "envelope_mean": null,
+                "status": "unassessed: no upper line of the incoming input in its passband"
+              },
+              "locking": {
+                "assessed": false,
+                "plv": null,
+                "lag_rad": null,
+                "status": "unassessed: the rate has no upper line in the passband",
+                "note": "phase consistency of the two demodulates; it does not establish forcing"
+              },
+              "rate_lower": {
+                "f_hz": 42.044910590572,
+                "line_power": 0.00033274626242562645,
+                "band_power": 0.00040551705753830543,
+                "prominence": 7437.990871061741,
+                "at_band_edge": false
+              },
+              "rate_upper": {
+                "f_hz": 80.0,
+                "line_power": 2.3739578436388997e-06,
+                "band_power": 1.906420975704401e-06,
+                "prominence": 49886.99916544907,
+                "at_band_edge": true
+              },
+              "incoming_lower": {
+                "f_hz": 42.043571077603104,
+                "line_power": 159.3018250152817,
+                "band_power": 195.4215954149816,
+                "prominence": 7356.546481082974,
+                "at_band_edge": false
+              },
+              "incoming_upper": {
+                "f_hz": 80.0,
+                "line_power": 0.08730417999736097,
+                "band_power": 0.04910714708804138,
+                "prominence": 388017.14504641155,
+                "at_band_edge": true
+              },
+              "other_parcels": {
+                "with_an_upper_line_in_the_passband": 0,
+                "upper_line_prominence": {
+                  "n": 81,
+                  "median": 286070.4487457863,
+                  "q1": 108555.93660898966,
+                  "q3": 774757.8692606399,
+                  "min": 13116.620964301013,
+                  "max": 27640797.20773042
+                },
+                "upper_line_power": {
+                  "n": 81,
+                  "median": 3.8646687077737175e-05,
+                  "q1": 8.36021725635913e-06,
+                  "q3": 6.757779334747144e-05,
+                  "min": 1.5577386863088382e-06,
+                  "max": 0.00024562735793340535
+                },
+                "lower_line_hz": {
+                  "n": 81,
+                  "median": 42.10047182160631,
+                  "q1": 41.69172083567683,
+                  "q3": 42.20463848954899,
+                  "min": 40.73402911957098,
+                  "max": 42.228568886447434
+                },
+                "lower_line_prominence": {
+                  "n": 81,
+                  "median": 27617.499129758984,
+                  "q1": 10717.123130774087,
+                  "q3": 66152.29441504212,
+                  "min": 4645.222137532766,
+                  "max": 338366.02425426344
+                },
+                "lower_line_power": {
+                  "n": 81,
+                  "median": 0.17343320131598455,
+                  "q1": 0.09493626895951379,
+                  "q3": 0.2712722412129457,
+                  "min": 0.01035371612789468,
+                  "max": 0.47784365527923767
+                }
+              }
+            }
+          ]
+        },
+        "shadow_admission": {
+          "chain_sha256": "ac92e8b8513c200530c8cd291bdf07e57b94ed300d02ade40b7e88ca3c5e6e57",
+          "links": 41,
+          "t": 40.0,
+          "segments": 4,
+          "onset_diagnostics_bitwise": {
+            "onset_t": true,
+            "onset_rate_mean": true,
+            "onset_env_mean": true,
+            "onset_neg": true,
+            "onset_stage_neg": true
+          },
+          "field_zero_in_shadow": true,
+          "initial_rates_equal": true,
+          "differs_after_onset": true
+        }
+      }
+    ],
+    "scratch_streams": {
+      "s3b_tdcsupUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+        "kind": "U",
+        "ic": 1402,
+        "streams": [
+          "c.dat",
+          "r.dat",
+          "raw.dat",
+          "y.dat",
+          "zp.dat"
+        ],
+        "bytes": 2204160000,
+        "equal_with_and_without_adapters": true
+      },
+      "s3b_tdcsupUnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+        "kind": "U",
+        "ic": 1401,
+        "streams": [
+          "c.dat",
+          "r.dat",
+          "raw.dat",
+          "y.dat",
+          "zp.dat"
+        ],
+        "bytes": 2204160000,
+        "equal_with_and_without_adapters": true
+      },
+      "s3b_tdcsupUneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+        "kind": "U_minus1",
+        "ic": 1402,
+        "streams": [
+          "c.dat",
+          "r.dat",
+          "raw.dat",
+          "y.dat",
+          "zp.dat"
+        ],
+        "bytes": 2204160000,
+        "equal_with_and_without_adapters": true
+      },
+      "s3b_tdcsupUneg100_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+        "kind": "U_minus1",
+        "ic": 1401,
+        "streams": [
+          "c.dat",
+          "r.dat",
+          "raw.dat",
+          "y.dat",
+          "zp.dat"
+        ],
+        "bytes": 2204160000,
+        "equal_with_and_without_adapters": true
+      },
+      "s3b_tdcsupUpos100_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+        "kind": "U_plus1",
+        "ic": 1402,
+        "streams": [
+          "c.dat",
+          "r.dat",
+          "raw.dat",
+          "y.dat",
+          "zp.dat"
+        ],
+        "bytes": 2204160000,
+        "equal_with_and_without_adapters": true
+      },
+      "s3b_tdcsupUpos100_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+        "kind": "U_plus1",
+        "ic": 1401,
+        "streams": [
+          "c.dat",
+          "r.dat",
+          "raw.dat",
+          "y.dat",
+          "zp.dat"
+        ],
+        "bytes": 2204160000,
+        "equal_with_and_without_adapters": true
+      }
+    },
+    "frozen_scorer_on_fixture": [
+      {
+        "kind": "U",
+        "ic": 1402,
+        "reference": "untreated_native",
+        "bold_fixed_iso_log_ratio": [
+          -2.9461079519971207,
+          -2.1281626846357593
+        ],
+        "bold_own_iso_log_ratio": [
+          -7.439279415698313,
+          -6.620852303897117
+        ],
+        "rate_iso_log_ratio": [
+          -5.639183070034731,
+          -4.061488282255417
+        ],
+        "drive_iso_log_ratio": [
+          -2.6744959592736772,
+          -1.9026510788135043
+        ],
+        "target_mean_rel": [
+          7.135497122671561,
+          7.132232094426749
+        ],
+        "target_rms_log_ratio": [
+          0.24254293846563799,
+          0.2193738687276542
+        ],
+        "target_gamma_ratio": [
+          0.013432311537076847,
+          0.012932950880685551
+        ],
+        "regime_review_screen": [
+          true,
+          true
+        ],
+        "compact_target_f_hz": [
+          41.86060588329752,
+          null
+        ],
+        "frozen_transmission_identity_max_abs": [
+          3177.73203649153,
+          3177.7320364915236
+        ],
+        "delivered_input": [
+          {
+            "window": 1,
+            "target_change": 3228.530680838421,
+            "tonic_term": 3177.732036491534,
+            "target_incoming_change": 50.79864434688716,
+            "transmitted_change_target": 50.79864434689123,
+            "identity_without_tonic_term_max_abs": 3177.73203649153,
+            "identity_with_tonic_term_max_abs": 4.092726157978177e-12
+          },
+          {
+            "window": 2,
+            "target_change": 3228.54538145849,
+            "tonic_term": 3177.732036491534,
+            "target_incoming_change": 50.81334496695581,
+            "transmitted_change_target": 50.813344966966476,
+            "identity_without_tonic_term_max_abs": 3177.7320364915236,
+            "identity_with_tonic_term_max_abs": 1.0459189070388675e-11
+          }
+        ],
+        "mean_drive_log_ratio": 2.246344809610718,
+        "settling_blocks": {
+          "all_parcel": 15,
+          "target_export": 12,
+          "target_summary": {
+            "last_shadow_block": {
+              "t_end": 40.0,
+              "rate_mean": 4.141433938697564,
+              "incoming_mean": 46.73323121880727
+            },
+            "scored_blocks": {
+              "rate_mean_min": 4.141210405900464,
+              "rate_mean_max": 4.141585839307052,
+              "incoming_mean_min": 46.59955212615564,
+              "incoming_mean_max": 46.777480170967955
+            },
+            "last_shadow_block_inside_scored_range": true,
+            "rate_slope_per_s": {
+              "second_half_of_shadow": null,
+              "scored_windows": 4.08813182784446e-08
+            },
+            "incoming_slope_per_s": {
+              "second_half_of_shadow": null,
+              "scored_windows": 6.846911701400216e-05
+            },
+            "note": "block means of the target's raw rate and incoming input; the range of the scored blocks is descriptive context and not an equivalence margin"
+          }
+        }
+      },
+      {
+        "kind": "U",
+        "ic": 1401,
+        "reference": "untreated_native",
+        "bold_fixed_iso_log_ratio": [
+          -2.0734439805781153,
+          -3.6073920011740386
+        ],
+        "bold_own_iso_log_ratio": [
+          -6.565287747350905,
+          -8.100153839346886
+        ],
+        "rate_iso_log_ratio": [
+          -4.722336315417206,
+          -6.068205908148653
+        ],
+        "drive_iso_log_ratio": [
+          -2.0357264138872297,
+          -3.5078280105656985
+        ],
+        "target_mean_rel": [
+          7.133388420559255,
+          7.132799583837887
+        ],
+        "target_rms_log_ratio": [
+          0.21905579294070227,
+          0.2214435402529171
+        ],
+        "target_gamma_ratio": [
+          0.013404080806242794,
+          0.013250001034378834
+        ],
+        "regime_review_screen": [
+          true,
+          true
+        ],
+        "compact_target_f_hz": [
+          41.90387495840862,
+          41.84872949386313
+        ],
+        "frozen_transmission_identity_max_abs": [
+          3177.732036491538,
+          3177.732036491541
+        ],
+        "delivered_input": [
+          {
+            "window": 1,
+            "target_change": 3228.6022011334744,
+            "tonic_term": 3177.732036491534,
+            "target_incoming_change": 50.87016464194039,
+            "transmitted_change_target": 50.870164641936334,
+            "identity_without_tonic_term_max_abs": 3177.732036491538,
+            "identity_with_tonic_term_max_abs": 4.092726157978177e-12
+          },
+          {
+            "window": 2,
+            "target_change": 3228.5274489764547,
+            "tonic_term": 3177.732036491534,
+            "target_incoming_change": 50.79541248492069,
+            "transmitted_change_target": 50.79541248491379,
+            "identity_without_tonic_term_max_abs": 3177.732036491541,
+            "identity_with_tonic_term_max_abs": 6.821210263296962e-12
+          }
+        ],
+        "mean_drive_log_ratio": 2.2463809191279833,
+        "settling_blocks": {
+          "all_parcel": 15,
+          "target_export": 12,
+          "target_summary": {
+            "last_shadow_block": {
+              "t_end": 40.0,
+              "rate_mean": 4.141432097631136,
+              "incoming_mean": 46.641416895193714
+            },
+            "scored_blocks": {
+              "rate_mean_min": 4.1411792781207115,
+              "rate_mean_max": 4.141548521296183,
+              "incoming_mean_min": 46.607997019280994,
+              "incoming_mean_max": 46.76597901477021
+            },
+            "last_shadow_block_inside_scored_range": true,
+            "rate_slope_per_s": {
+              "second_half_of_shadow": null,
+              "scored_windows": -1.228086795151026e-07
+            },
+            "incoming_slope_per_s": {
+              "second_half_of_shadow": null,
+              "scored_windows": -1.4574188565304433e-05
+            },
+            "note": "block means of the target's raw rate and incoming input; the range of the scored blocks is descriptive context and not an equivalence margin"
+          }
+        }
+      },
+      {
+        "kind": "U_minus1",
+        "ic": 1402,
+        "reference": "U",
+        "bold_fixed_iso_log_ratio": [
+          0.29506782322785136,
+          -1.246842739370097
+        ],
+        "bold_own_iso_log_ratio": [
+          0.2993785052769376,
+          -1.2425309959686412
+        ],
+        "rate_iso_log_ratio": [
+          0.37373992289238095,
+          -1.3981918321484612
+        ],
+        "drive_iso_log_ratio": [
+          0.28479627650147693,
+          -1.3132955351000888
+        ],
+        "target_mean_rel": [
+          -0.008631077408860377,
+          -0.008622961307210741
+        ],
+        "target_rms_log_ratio": [
+          0.5945660347468859,
+          0.5955147277147258
+        ],
+        "target_gamma_ratio": [
+          1.2954598257929568,
+          1.0809190805404731
+        ],
+        "regime_review_screen": [
+          false,
+          false
+        ],
+        "compact_target_f_hz": [
+          41.86236853818676,
+          41.90628454390301
+        ],
+        "frozen_transmission_identity_max_abs": [
+          8.284262165147993e-12,
+          7.620182262968456e-12
+        ],
+        "delivered_input": [
+          {
+            "window": 1,
+            "target_change": -0.4992923939312277,
+            "tonic_term": 0.0,
+            "target_incoming_change": -0.4992923939312277,
+            "transmitted_change_target": -0.49929239393951197,
+            "identity_without_tonic_term_max_abs": 8.284262165147993e-12,
+            "identity_with_tonic_term_max_abs": 8.284262165147993e-12
+          },
+          {
+            "window": 2,
+            "target_change": -0.480988027242347,
+            "tonic_term": 0.0,
+            "target_incoming_change": -0.480988027242347,
+            "transmitted_change_target": -0.4809880272499672,
+            "identity_without_tonic_term_max_abs": 7.620182262968456e-12,
+            "identity_with_tonic_term_max_abs": 7.620182262968456e-12
+          }
+        ],
+        "mean_drive_log_ratio": -0.0021558717007469736,
+        "settling_blocks": {
+          "all_parcel": 15,
+          "target_export": 12,
+          "target_summary": null
+        }
+      },
+      {
+        "kind": "U_minus1",
+        "ic": 1401,
+        "reference": "U",
+        "bold_fixed_iso_log_ratio": [
+          -0.0068381467508056995,
+          0.5626070969525594
+        ],
+        "bold_own_iso_log_ratio": [
+          -0.0025316295442381707,
+          0.5669152222367515
+        ],
+        "rate_iso_log_ratio": [
+          0.04804531667315005,
+          0.721329065358232
+        ],
+        "drive_iso_log_ratio": [
+          -0.0028867147286840015,
+          0.7746024638694509
+        ],
+        "target_mean_rel": [
+          -0.008631506092817487,
+          -0.008625750930877807
+        ],
+        "target_rms_log_ratio": [
+          0.5959537776255647,
+          0.5965243588350826
+        ],
+        "target_gamma_ratio": [
+          0.9756912088021713,
+          1.0464669875923767
+        ],
+        "regime_review_screen": [
+          false,
+          false
+        ],
+        "compact_target_f_hz": [
+          41.85624828774133,
+          41.87763551089593
+        ],
+        "frozen_transmission_identity_max_abs": [
+          1.1072365246889149e-11,
+          5.352884802078961e-12
+        ],
+        "delivered_input": [
+          {
+            "window": 1,
+            "target_change": -0.4913617261190666,
+            "tonic_term": 0.0,
+            "target_incoming_change": -0.4913617261190666,
+            "transmitted_change_target": -0.4913617261079942,
+            "identity_without_tonic_term_max_abs": 1.1072365246889149e-11,
+            "identity_with_tonic_term_max_abs": 1.1072365246889149e-11
+          },
+          {
+            "window": 2,
+            "target_change": -0.47358920134229265,
+            "tonic_term": 0.0,
+            "target_incoming_change": -0.47358920134229265,
+            "transmitted_change_target": -0.47358920133693977,
+            "identity_without_tonic_term_max_abs": 5.352884802078961e-12,
+            "identity_with_tonic_term_max_abs": 5.352884802078961e-12
+          }
+        ],
+        "mean_drive_log_ratio": -0.0021540626419052546,
+        "settling_blocks": {
+          "all_parcel": 15,
+          "target_export": 12,
+          "target_summary": null
+        }
+      },
+      {
+        "kind": "U_plus1",
+        "ic": 1402,
+        "reference": "U",
+        "bold_fixed_iso_log_ratio": [
+          -0.04580997125995154,
+          -0.3942162204004284
+        ],
+        "bold_own_iso_log_ratio": [
+          -0.04981312414881611,
+          -0.398219634912662
+        ],
+        "rate_iso_log_ratio": [
+          -0.04169743336458437,
+          -0.4816082299278425
+        ],
+        "drive_iso_log_ratio": [
+          -0.03288535621389791,
+          -0.23347908022447955
+        ],
+        "target_mean_rel": [
+          0.008041377861685017,
+          0.00803622227925782
+        ],
+        "target_rms_log_ratio": [
+          -1.7947341648359074,
+          -1.829660004667842
+        ],
+        "target_gamma_ratio": [
+          0.9779164762598934,
+          0.9452444350016138
+        ],
+        "regime_review_screen": [
+          false,
+          false
+        ],
+        "compact_target_f_hz": [
+          41.862891641674445,
+          41.90305551531221
+        ],
+        "frozen_transmission_identity_max_abs": [
+          7.497835685654763e-12,
+          6.992573187147855e-12
+        ],
+        "delivered_input": [
+          {
+            "window": 1,
+            "target_change": 0.45486413609205556,
+            "tonic_term": 0.0,
+            "target_incoming_change": 0.45486413609205556,
+            "transmitted_change_target": 0.4548641360845577,
+            "identity_without_tonic_term_max_abs": 7.497835685654763e-12,
+            "identity_with_tonic_term_max_abs": 7.497835685654763e-12
+          },
+          {
+            "window": 2,
+            "target_change": 0.4357773146753061,
+            "tonic_term": 0.0,
+            "target_incoming_change": 0.4357773146753061,
+            "transmitted_change_target": 0.43577731466831354,
+            "identity_without_tonic_term_max_abs": 6.992573187147855e-12,
+            "identity_with_tonic_term_max_abs": 6.992573187147855e-12
+          }
+        ],
+        "mean_drive_log_ratio": 0.0020017072561512197,
+        "settling_blocks": {
+          "all_parcel": 15,
+          "target_export": 12,
+          "target_summary": null
+        }
+      },
+      {
+        "kind": "U_plus1",
+        "ic": 1401,
+        "reference": "U",
+        "bold_fixed_iso_log_ratio": [
+          -0.35543356563537715,
+          -0.3368115994394843
+        ],
+        "bold_own_iso_log_ratio": [
+          -0.3594342661168569,
+          -0.3408161336367455
+        ],
+        "rate_iso_log_ratio": [
+          -0.6582094344145042,
+          -0.0611904532410339
+        ],
+        "drive_iso_log_ratio": [
+          -0.42231326482092907,
+          -0.13306618811679394
+        ],
+        "target_mean_rel": [
+          0.008030502303891796,
+          0.008040875889835597
+        ],
+        "target_rms_log_ratio": [
+          -1.7115495026304541,
+          -1.7948465055350837
+        ],
+        "target_gamma_ratio": [
+          1.0784751557141323,
+          0.9676656215059135
+        ],
+        "regime_review_screen": [
+          false,
+          false
+        ],
+        "compact_target_f_hz": [
+          41.89072938071127,
+          41.86781989461966
+        ],
+        "frozen_transmission_identity_max_abs": [
+          2.6220692284084635e-12,
+          1.1549317058268116e-11
+        ],
+        "delivered_input": [
+          {
+            "window": 1,
+            "target_change": 0.4307568401259232,
+            "tonic_term": 0.0,
+            "target_incoming_change": 0.4307568401259232,
+            "transmitted_change_target": 0.4307568401233011,
+            "identity_without_tonic_term_max_abs": 2.6220692284084635e-12,
+            "identity_with_tonic_term_max_abs": 2.6220692284084635e-12
+          },
+          {
+            "window": 2,
+            "target_change": 0.46685388556352336,
+            "tonic_term": 0.0,
+            "target_incoming_change": 0.46685388556352336,
+            "transmitted_change_target": 0.4668538855750727,
+            "identity_without_tonic_term_max_abs": 1.1549317058268116e-11,
+            "identity_with_tonic_term_max_abs": 1.1549317058268116e-11
+          }
+        ],
+        "mean_drive_log_ratio": 0.002002267098578617,
+        "settling_blocks": {
+          "all_parcel": 15,
+          "target_export": 12,
+          "target_summary": null
+        }
+      }
+    ],
+    "report_path_on_fixture": {
+      "base": {
+        "records": [
+          "s3b_tdcsupUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+          "s3b_tdcsupUnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms"
+        ],
+        "dose_entry": "native",
+        "regime_screens": {
+          "1402": {
+            "windows": [
+              true,
+              true
+            ],
+            "status": "flagged"
+          },
+          "1401": {
+            "windows": [
+              true,
+              true
+            ],
+            "status": "flagged"
+          }
+        },
+        "equal_ic_mean": {
+          "rate_iso": null,
+          "bold_fixed_iso": null,
+          "bold_own_iso": null,
+          "drive_iso": null,
+          "target_rate_rms": null
+        },
+        "equal_ic_mean_withheld": {
+          "rate_iso": "regime-review screen set in IC 1402 window 1, IC 1402 window 2, IC 1401 window 1, IC 1401 window 2",
+          "bold_fixed_iso": "regime-review screen set in IC 1402 window 1, IC 1402 window 2, IC 1401 window 1, IC 1401 window 2",
+          "bold_own_iso": "regime-review screen set in IC 1402 window 1, IC 1402 window 2, IC 1401 window 1, IC 1401 window 2",
+          "drive_iso": "regime-review screen set in IC 1402 window 1, IC 1402 window 2, IC 1401 window 1, IC 1401 window 2",
+          "target_rate_rms": "regime-review screen set in IC 1402 window 1, IC 1402 window 2, IC 1401 window 1, IC 1401 window 2"
+        },
+        "markdown_lines": 43,
+        "covariance_unavailable": [
+          null,
+          null
+        ],
+        "covariance_total_variance_ratio": [
+          [
+            0.05251849968624189,
+            0.11905583613773199
+          ],
+          [
+            0.1258674500988897,
+            0.027122490132185883
+          ]
+        ],
+        "fc_mean_change": [
+          [
+            0.27268678084431114,
+            -0.1844427793625256
+          ],
+          [
+            0.03183039297750639,
+            -0.04487005623209259
+          ]
+        ],
+        "records_summary": [
+          {
+            "ic": 1402,
+            "target_mean_rate": [
+              4.141372307414882,
+              4.141408283360763
+            ],
+            "reference_target_mean_rate": [
+              0.5090496923505671,
+              0.5092584957331687
+            ],
+            "target_mean_incoming": [
+              46.68159401999992,
+              46.711285408928234
+            ],
+            "other_parcels_mean_rate_change": [
+              {
+                "n": 81,
+                "median": 0.05552907291081288,
+                "q1": 0.031598314488039736,
+                "q3": 0.11764462218429061,
+                "min": 0.0031180615818515722,
+                "max": 0.19250160802495886
+              },
+              {
+                "n": 81,
+                "median": 0.05592363735210759,
+                "q1": 0.031818456121615823,
+                "q3": 0.11817060261305512,
+                "min": 0.0031652086130533608,
+                "max": 0.1921706630025185
+              }
+            ],
+            "other_parcels_mean_input_change": [
+              {
+                "n": 81,
+                "median": 30.24377823645966,
+                "q1": 18.13224491030337,
+                "q3": 64.77220453049739,
+                "min": 1.6114271107281866,
+                "max": 104.1816380379662
+              },
+              {
+                "n": 81,
+                "median": 30.189033684996218,
+                "q1": 18.134429802819795,
+                "q3": 64.75348407340937,
+                "min": 1.6114768467059548,
+                "max": 104.19976721150113
+              }
+            ],
+            "mean_drive": [
+              {
+                "interval": "window 1",
+                "record": 4707.175627247728,
+                "reference": 497.91665794676004,
+                "difference": 4209.258969300968,
+                "direct_tonic_term": 3177.732036491534,
+                "difference_without_tonic_term": 1031.5269328094337,
+                "incoming_mean_change": 50.79864434688716,
+                "log_ratio": 2.246410643134701,
+                "local_rate_term_270_dr": 980.7271060673648,
+                "remainder": 0.001182395181672291,
+                "normalized_mean_offset": 8.453083268794689,
+                "fixed_bold_window_mean": 1.2683316544866012,
+                "mean_gain_ratio": 0.1500436721318907
+              },
+              {
+                "interval": "window 2",
+                "record": 4707.211867768678,
+                "reference": 497.9860530314568,
+                "difference": 4209.225814737221,
+                "direct_tonic_term": 3177.732036491534,
+                "difference_without_tonic_term": 1031.4937782456873,
+                "incoming_mean_change": 50.81334496695587,
+                "log_ratio": 2.246278980927301,
+                "local_rate_term_270_dr": 980.6804426594504,
+                "remainder": -9.380718950069422e-06,
+                "normalized_mean_offset": 8.453156048034169,
+                "fixed_bold_window_mean": 1.2683415185034808,
+                "mean_gain_ratio": 0.15004354720251983
+              },
+              {
+                "interval": "normalization interval",
+                "record": 4707.193747508203,
+                "reference": 497.95135548910844,
+                "difference": 4209.242392019095,
+                "direct_tonic_term": 3177.732036491534,
+                "difference_without_tonic_term": 1031.510355527561,
+                "incoming_mean_change": 50.80599465692126,
+                "log_ratio": 2.246344809610718
+              }
+            ],
+            "mean_gain_ratios": [
+              0.1500436721318907,
+              0.15004354720251983
+            ],
+            "reference_distance": {
+              "rows": [
+                {
+                  "window": 1,
+                  "mean_incoming_per_s": 46.68159401999992,
+                  "reference_mean_incoming_per_s": -4.1228628863382255,
+                  "distance_mv": 0.548855150544008,
+                  "offset_mv": 0.0,
+                  "distance_with_offset_mv": 0.548855150544008
+                },
+                {
+                  "window": 2,
+                  "mean_incoming_per_s": 46.711285408928234,
+                  "reference_mean_incoming_per_s": -4.1228628863382255,
+                  "distance_mv": 0.5478901804038377,
+                  "offset_mv": 0.0,
+                  "distance_with_offset_mv": 0.5478901804038377
+                }
+              ],
+              "nominal_distance_mv": 2.2,
+              "nominal_distance_with_offset_mv": 2.2,
+              "note": "distance of the isolated target below its upper Hopf point under the mean input measured in the coupled record; neither the nominal nor the achieved value locates a bifurcation of the coupled network"
+            },
+            "physical": {
+              "sigmoid_range": [
+                0.0,
+                5.0
+              ],
+              "target_rate_min": 3.66139059043209,
+              "target_rate_max": 4.5405529951333214,
+              "target_rate_max_over_range": 0.9081105990266642,
+              "target_mean_rate_over_range": [
+                0.8282744614829763,
+                0.8282816566721525
+              ],
+              "all_parcels_rate_min": 0.014693911354393841,
+              "all_parcels_rate_max": 4.5405529951333214,
+              "physical_nodes": 82,
+              "bold_status_nonzero_nodes": 0,
+              "crossing_carrier_status_target": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "ic": 1401,
+            "target_mean_rate": [
+              4.141401880604885,
+              4.141393787488407
+            ],
+            "reference_target_mean_rate": [
+              0.509185307090021,
+              0.5092211783650119
+            ],
+            "target_mean_incoming": [
+              46.70203267992429,
+              46.6862497203756
+            ],
+            "other_parcels_mean_rate_change": [
+              {
+                "n": 81,
+                "median": 0.05527635761798588,
+                "q1": 0.031414328327376784,
+                "q3": 0.11756528861705828,
+                "min": 0.0031145586879106624,
+                "max": 0.19193094070416128
+              },
+              {
+                "n": 81,
+                "median": 0.05514312011772582,
+                "q1": 0.03154334115306945,
+                "q3": 0.11764842282112964,
+                "min": 0.0030891387215874477,
+                "max": 0.1922054462895847
+              }
+            ],
+            "other_parcels_mean_input_change": [
+              {
+                "n": 81,
+                "median": 30.21616721966899,
+                "q1": 18.085579299938047,
+                "q3": 64.8032923169502,
+                "min": 1.6035189471454032,
+                "max": 104.24153656859653
+              },
+              {
+                "n": 81,
+                "median": 30.146248927586385,
+                "q1": 18.09547616136308,
+                "q3": 64.76503860266615,
+                "min": 1.6099803947089413,
+                "max": 104.18605840980803
+              }
+            ],
+            "mean_drive": [
+              {
+                "interval": "window 1",
+                "record": 4707.202272301854,
+                "reference": 497.897250258093,
+                "difference": 4209.305022043761,
+                "direct_tonic_term": 3177.732036491534,
+                "difference_without_tonic_term": 1031.5729855522268,
+                "incoming_mean_change": 50.87016464194045,
+                "log_ratio": 2.246455282182161,
+                "local_rate_term_270_dr": 980.6984748490133,
+                "remainder": 0.004346061272997304,
+                "normalized_mean_offset": 8.453480575356009,
+                "fixed_bold_window_mean": 1.2683882791778796,
+                "mean_gain_ratio": 0.15004331859181716
+              },
+              {
+                "interval": "window 2",
+                "record": 4707.182789975404,
+                "reference": 497.9692424647918,
+                "difference": 4209.213547510612,
+                "direct_tonic_term": 3177.732036491534,
+                "difference_without_tonic_term": 1031.4815110190784,
+                "incoming_mean_change": 50.79541248492086,
+                "log_ratio": 2.246306561295515,
+                "local_rate_term_270_dr": 980.6866044633166,
+                "remainder": -0.000505929159032803,
+                "normalized_mean_offset": 8.453441448973926,
+                "fixed_bold_window_mean": 1.268385526354243,
+                "mean_gain_ratio": 0.15004368741540156
+              },
+              {
+                "interval": "normalization interval",
+                "record": 4707.192531138629,
+                "reference": 497.93324636144234,
+                "difference": 4209.259284777187,
+                "direct_tonic_term": 3177.732036491534,
+                "difference_without_tonic_term": 1031.5272482856526,
+                "incoming_mean_change": 50.832788563429574,
+                "log_ratio": 2.2463809191279833
+              }
+            ],
+            "mean_gain_ratios": [
+              0.15004331859181716,
+              0.15004368741540156
+            ],
+            "reference_distance": {
+              "rows": [
+                {
+                  "window": 1,
+                  "mean_incoming_per_s": 46.70203267992429,
+                  "reference_mean_incoming_per_s": -4.1228628863382255,
+                  "distance_mv": 0.548190894096466,
+                  "offset_mv": 0.0,
+                  "distance_with_offset_mv": 0.548190894096466
+                },
+                {
+                  "window": 2,
+                  "mean_incoming_per_s": 46.6862497203756,
+                  "reference_mean_incoming_per_s": -4.1228628863382255,
+                  "distance_mv": 0.5487038402817984,
+                  "offset_mv": 0.0,
+                  "distance_with_offset_mv": 0.5487038402817984
+                }
+              ],
+              "nominal_distance_mv": 2.2,
+              "nominal_distance_with_offset_mv": 2.2,
+              "note": "distance of the isolated target below its upper Hopf point under the mean input measured in the coupled record; neither the nominal nor the achieved value locates a bifurcation of the coupled network"
+            },
+            "physical": {
+              "sigmoid_range": [
+                0.0,
+                5.0
+              ],
+              "target_rate_min": 3.6598173299253975,
+              "target_rate_max": 4.526971458145587,
+              "target_rate_max_over_range": 0.9053942916291173,
+              "target_mean_rate_over_range": [
+                0.828280376120977,
+                0.8282787574976813
+              ],
+              "all_parcels_rate_min": 0.014743161717253773,
+              "all_parcels_rate_max": 4.526971458145587,
+              "physical_nodes": 82,
+              "bold_status_nonzero_nodes": 0,
+              "crossing_carrier_status_target": [
+                2,
+                2
+              ]
+            }
+          }
+        ]
+      },
+      "neg": {
+        "records": [
+          "s3b_tdcsupUneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+          "s3b_tdcsupUneg100_a1_b-1.5_ell0.45_ic1401_dt0.25ms"
+        ],
+        "dose_entry": "neg100",
+        "regime_screens": {
+          "1402": {
+            "windows": [
+              false,
+              false
+            ],
+            "status": "unflagged"
+          },
+          "1401": {
+            "windows": [
+              false,
+              false
+            ],
+            "status": "unflagged"
+          }
+        },
+        "equal_ic_mean": {
+          "rate_iso": -0.06376938180617453,
+          "bold_fixed_iso": -0.09900149148512297,
+          "bold_own_iso": -0.09469222449979758,
+          "drive_iso": -0.06419587736446125,
+          "target_rate_rms": 0.5956397247305647
+        },
+        "equal_ic_mean_withheld": {},
+        "markdown_lines": 43,
+        "covariance_unavailable": [
+          null,
+          null
+        ],
+        "covariance_total_variance_ratio": [
+          [
+            1.3432160313122719,
+            0.2874107966616196
+          ],
+          [
+            0.9931835830575279,
+            1.7552426280300384
+          ]
+        ],
+        "fc_mean_change": [
+          [
+            -0.3687699044396884,
+            -0.04659702826950644
+          ],
+          [
+            0.18614698922453438,
+            0.027801360757129523
+          ]
+        ],
+        "records_summary": [
+          {
+            "ic": 1402,
+            "target_mean_rate": [
+              4.105627802450673,
+              4.105697079975981
+            ],
+            "reference_target_mean_rate": [
+              4.141372307414882,
+              4.141408283360763
+            ],
+            "target_mean_incoming": [
+              46.18230162606869,
+              46.23029738168589
+            ],
+            "other_parcels_mean_rate_change": [
+              {
+                "n": 81,
+                "median": -0.0006926176139488982,
+                "q1": -0.0012167612493007018,
+                "q3": -0.0002985377945561307,
+                "min": -0.0027874255376278967,
+                "max": 0.0003130743119312829
+              },
+              {
+                "n": 81,
+                "median": -0.0006494698344524652,
+                "q1": -0.0010843555408646122,
+                "q3": -0.00022578016565988346,
+                "min": -0.002658981465475052,
+                "max": 0.001388571801725802
+              }
+            ],
+            "other_parcels_mean_input_change": [
+              {
+                "n": 81,
+                "median": -0.3279478040460049,
+                "q1": -0.6629974880846135,
+                "q3": -0.19872662561976995,
+                "min": -1.0375158449485866,
+                "max": -0.013095095257483536
+              },
+              {
+                "n": 81,
+                "median": -0.29382947243675517,
+                "q1": -0.6299081389281014,
+                "q3": -0.16739300224935505,
+                "min": -1.0083222912576844,
+                "max": -0.014326536668477274
+              }
+            ],
+            "mean_drive": [
+              {
+                "interval": "window 1",
+                "record": 4697.025031259679,
+                "reference": 4707.175627247728,
+                "difference": -10.150595988048735,
+                "direct_tonic_term": 0.0,
+                "difference_without_tonic_term": -10.150595988048735,
+                "incoming_mean_change": -0.4992923939312277,
+                "log_ratio": -0.0021587374192840363,
+                "local_rate_term_270_dr": -9.65101634033628,
+                "remainder": -0.0002872537812272924,
+                "normalized_mean_offset": -0.002160250202980718,
+                "fixed_bold_window_mean": -0.0003241836570678093,
+                "mean_gain_ratio": 0.1500676433778365
+              },
+              {
+                "interval": "window 2",
+                "record": 4697.088114476852,
+                "reference": 4707.211867768678,
+                "difference": -10.123753291825778,
+                "direct_tonic_term": 0.0,
+                "difference_without_tonic_term": -10.123753291825778,
+                "incoming_mean_change": -0.480988027242347,
+                "log_ratio": -0.002153006012484625,
+                "local_rate_term_270_dr": -9.642024913891127,
+                "remainder": -0.0007403506923040482,
+                "normalized_mean_offset": -0.0021468487539313408,
+                "fixed_bold_window_mean": -0.0003222197776816465,
+                "mean_gain_ratio": 0.1500896498142186
+              },
+              {
+                "interval": "normalization interval",
+                "record": 4697.056572868265,
+                "reference": 4707.193747508203,
+                "difference": -10.137174639938166,
+                "direct_tonic_term": 0.0,
+                "difference_without_tonic_term": -10.137174639938166,
+                "incoming_mean_change": -0.49014021058610524,
+                "log_ratio": -0.0021558717007469736
+              }
+            ],
+            "mean_gain_ratios": [
+              0.1500676433778365,
+              0.1500896498142186
+            ],
+            "reference_distance": {
+              "rows": [
+                {
+                  "window": 1,
+                  "mean_incoming_per_s": 46.18230162606869,
+                  "reference_mean_incoming_per_s": -4.1228628863382255,
+                  "distance_mv": 0.5650821533467729,
+                  "offset_mv": -1.0,
+                  "distance_with_offset_mv": 1.565082153346773
+                },
+                {
+                  "window": 2,
+                  "mean_incoming_per_s": 46.23029738168589,
+                  "reference_mean_incoming_per_s": -4.1228628863382255,
+                  "distance_mv": 0.563522291289214,
+                  "offset_mv": -1.0,
+                  "distance_with_offset_mv": 1.563522291289214
+                }
+              ],
+              "nominal_distance_mv": 2.2,
+              "nominal_distance_with_offset_mv": 3.2,
+              "note": "distance of the isolated target below its upper Hopf point under the mean input measured in the coupled record; neither the nominal nor the achieved value locates a bifurcation of the coupled network"
+            },
+            "physical": {
+              "sigmoid_range": [
+                0.0,
+                5.0
+              ],
+              "target_rate_min": 3.3052295772524003,
+              "target_rate_max": 4.68515256390905,
+              "target_rate_max_over_range": 0.9370305127818099,
+              "target_mean_rate_over_range": [
+                0.8211255604901346,
+                0.8211394159951961
+              ],
+              "all_parcels_rate_min": 0.013979645778128973,
+              "all_parcels_rate_max": 4.68515256390905,
+              "physical_nodes": 82,
+              "bold_status_nonzero_nodes": 0,
+              "crossing_carrier_status_target": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "ic": 1401,
+            "target_mean_rate": [
+              4.105655345039638,
+              4.105671156170847
+            ],
+            "reference_target_mean_rate": [
+              4.141401880604885,
+              4.141393787488407
+            ],
+            "target_mean_incoming": [
+              46.21067095380522,
+              46.21266051903331
+            ],
+            "other_parcels_mean_rate_change": [
+              {
+                "n": 81,
+                "median": -0.0006003320578451543,
+                "q1": -0.0012217544267681957,
+                "q3": -0.00022392285869510253,
+                "min": -0.0024029987238348705,
+                "max": 0.0005550115595225336
+              },
+              {
+                "n": 81,
+                "median": -0.0006607649428864715,
+                "q1": -0.0010669517749478663,
+                "q3": -0.00010528016298927412,
+                "min": -0.0022026718701532166,
+                "max": 0.000618654030337229
+              }
+            ],
+            "other_parcels_mean_input_change": [
+              {
+                "n": 81,
+                "median": -0.2880723444367277,
+                "q1": -0.6589526729651425,
+                "q3": -0.16725854223585657,
+                "min": -1.018451141269054,
+                "max": 0.0002525228916852029
+              },
+              {
+                "n": 81,
+                "median": -0.2561336119112525,
+                "q1": -0.6312901889746172,
+                "q3": -0.1595102158063355,
+                "min": -0.961983872837493,
+                "max": -0.009423197531248206
+              }
+            ],
+            "mean_drive": [
+              {
+                "interval": "window 1",
+                "record": 4697.06122810799,
+                "reference": 4707.202272301854,
+                "difference": -10.141044193863308,
+                "direct_tonic_term": 0.0,
+                "difference_without_tonic_term": -10.141044193863308,
+                "incoming_mean_change": -0.4913617261190666,
+                "log_ratio": -0.002156691616348315,
+                "local_rate_term_270_dr": -9.651564602616656,
+                "remainder": 0.0018821348724138431,
+                "normalized_mean_offset": -0.0021523026652552346,
+                "fixed_bold_window_mean": -0.00032289242218340545,
+                "mean_gain_ratio": 0.15002184748264236
+              },
+              {
+                "interval": "window 2",
+                "record": 4697.066484642842,
+                "reference": 4707.182789975404,
+                "difference": -10.11630533256266,
+                "direct_tonic_term": 0.0,
+                "difference_without_tonic_term": -10.11630533256266,
+                "incoming_mean_change": -0.47358920134229265,
+                "log_ratio": -0.002151433663492873,
+                "local_rate_term_270_dr": -9.64511045574115,
+                "remainder": 0.002394324520782476,
+                "normalized_mean_offset": -0.0021511859625037433,
+                "fixed_bold_window_mean": -0.0003228026283525779,
+                "mean_gain_ratio": 0.1500579838187821
+              },
+              {
+                "interval": "normalization interval",
+                "record": 4697.063856375416,
+                "reference": 4707.192531138629,
+                "difference": -10.128674763212985,
+                "direct_tonic_term": 0.0,
+                "difference_without_tonic_term": -10.128674763212985,
+                "incoming_mean_change": -0.4824754637302249,
+                "log_ratio": -0.0021540626419052546
+              }
+            ],
+            "mean_gain_ratios": [
+              0.15002184748264236,
+              0.1500579838187821
+            ],
+            "reference_distance": {
+              "rows": [
+                {
+                  "window": 1,
+                  "mean_incoming_per_s": 46.21067095380522,
+                  "reference_mean_incoming_per_s": -4.1228628863382255,
+                  "distance_mv": 0.5641601501953357,
+                  "offset_mv": -1.0,
+                  "distance_with_offset_mv": 1.5641601501953357
+                },
+                {
+                  "window": 2,
+                  "mean_incoming_per_s": 46.21266051903331,
+                  "reference_mean_incoming_per_s": -4.1228628863382255,
+                  "distance_mv": 0.564095489325423,
+                  "offset_mv": -1.0,
+                  "distance_with_offset_mv": 1.5640954893254229
+                }
+              ],
+              "nominal_distance_mv": 2.2,
+              "nominal_distance_with_offset_mv": 3.2,
+              "note": "distance of the isolated target below its upper Hopf point under the mean input measured in the coupled record; neither the nominal nor the achieved value locates a bifurcation of the coupled network"
+            },
+            "physical": {
+              "sigmoid_range": [
+                0.0,
+                5.0
+              ],
+              "target_rate_min": 3.335856627010657,
+              "target_rate_max": 4.682109209100701,
+              "target_rate_max_over_range": 0.9364218418201402,
+              "target_mean_rate_over_range": [
+                0.8211310690079276,
+                0.8211342312341694
+              ],
+              "all_parcels_rate_min": 0.015645257477064047,
+              "all_parcels_rate_max": 4.682109209100701,
+              "physical_nodes": 82,
+              "bold_status_nonzero_nodes": 0,
+              "crossing_carrier_status_target": [
+                2,
+                2
+              ]
+            }
+          }
+        ]
+      },
+      "pos": {
+        "records": [
+          "s3b_tdcsupUpos100_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+          "s3b_tdcsupUpos100_a1_b-1.5_ell0.45_ic1401_dt0.25ms"
+        ],
+        "dose_entry": "pos100",
+        "regime_screens": {
+          "1402": {
+            "windows": [
+              false,
+              false
+            ],
+            "status": "unflagged"
+          },
+          "1401": {
+            "windows": [
+              false,
+              false
+            ],
+            "status": "unflagged"
+          }
+        },
+        "equal_ic_mean": {
+          "rate_iso": -0.31067638773699124,
+          "bold_fixed_iso": -0.28306783918381034,
+          "bold_own_iso": -0.28707078970377015,
+          "drive_iso": -0.2054359723440251,
+          "target_rate_rms": -1.7826975444173219
+        },
+        "equal_ic_mean_withheld": {},
+        "markdown_lines": 43,
+        "covariance_unavailable": [
+          null,
+          null
+        ],
+        "covariance_total_variance_ratio": [
+          [
+            0.9552237147666924,
+            0.6742082628974028
+          ],
+          [
+            0.7008721913311444,
+            0.7140433533981994
+          ]
+        ],
+        "fc_mean_change": [
+          [
+            -0.21054448388623026,
+            -0.004387669993844309
+          ],
+          [
+            0.1840543932668359,
+            -0.023131081522089134
+          ]
+        ],
+        "records_summary": [
+          {
+            "ic": 1402,
+            "target_mean_rate": [
+              4.174674647004723,
+              4.174689560875009
+            ],
+            "reference_target_mean_rate": [
+              4.141372307414882,
+              4.141408283360763
+            ],
+            "target_mean_incoming": [
+              47.136458156091976,
+              47.14706272360354
+            ],
+            "other_parcels_mean_rate_change": [
+              {
+                "n": 81,
+                "median": 0.0004768805703425638,
+                "q1": 0.00014410669428710499,
+                "q3": 0.0011405139965021682,
+                "min": -0.000682859509789413,
+                "max": 0.002144274335803553
+              },
+              {
+                "n": 81,
+                "median": 0.0004815391497406951,
+                "q1": 0.0002524790798887899,
+                "q3": 0.0010045186301926856,
+                "min": -0.0005844044448829466,
+                "max": 0.0017924834670689505
+              }
+            ],
+            "other_parcels_mean_input_change": [
+              {
+                "n": 81,
+                "median": 0.2441810227387009,
+                "q1": 0.1342946690849658,
+                "q3": 0.5615788276904823,
+                "min": 0.010155038505331504,
+                "max": 0.9210643049991631
+              },
+              {
+                "n": 81,
+                "median": 0.24516910712497975,
+                "q1": 0.13819250422289997,
+                "q3": 0.5804978489194923,
+                "min": 0.027382497698965835,
+                "max": 0.9069660633613239
+              }
+            ],
+            "mean_drive": [
+              {
+                "interval": "window 1",
+                "record": 4716.6176659914145,
+                "reference": 4707.175627247728,
+                "difference": 9.44203874368668,
+                "direct_tonic_term": 0.0,
+                "difference_without_tonic_term": 9.44203874368668,
+                "incoming_mean_change": 0.45486413609205556,
+                "log_ratio": 0.0020038728799385143,
+                "local_rate_term_270_dr": 8.991631689257211,
+                "remainder": -0.004457081662586404,
+                "normalized_mean_offset": 0.002002024770745736,
+                "fixed_bold_window_mean": 0.0003004167121371122,
+                "mean_gain_ratio": 0.15005644112245908
+              },
+              {
+                "interval": "window 2",
+                "record": 4716.633550311228,
+                "reference": 4707.211867768678,
+                "difference": 9.421682542550116,
+                "direct_tonic_term": 0.0,
+                "difference_without_tonic_term": 9.421682542550116,
+                "incoming_mean_change": 0.4357773146753061,
+                "log_ratio": 0.0019995416443472527,
+                "local_rate_term_270_dr": 8.985944928846639,
+                "remainder": -3.970097182914856e-05,
+                "normalized_mean_offset": 0.0020053992483359817,
+                "fixed_bold_window_mean": 0.0003008013237056299,
+                "mean_gain_ratio": 0.14999572975567113
+              },
+              {
+                "interval": "normalization interval",
+                "record": 4716.625608151321,
+                "reference": 4707.193747508203,
+                "difference": 9.431860643117943,
+                "direct_tonic_term": 0.0,
+                "difference_without_tonic_term": 9.431860643117943,
+                "incoming_mean_change": 0.44532072538368084,
+                "log_ratio": 0.0020017072561512197
+              }
+            ],
+            "mean_gain_ratios": [
+              0.15005644112245908,
+              0.14999572975567113
+            ],
+            "reference_distance": {
+              "rows": [
+                {
+                  "window": 1,
+                  "mean_incoming_per_s": 47.136458156091976,
+                  "reference_mean_incoming_per_s": -4.1228628863382255,
+                  "distance_mv": 0.5340720661210162,
+                  "offset_mv": 1.0,
+                  "distance_with_offset_mv": -0.4659279338789838
+                },
+                {
+                  "window": 2,
+                  "mean_incoming_per_s": 47.14706272360354,
+                  "reference_mean_incoming_per_s": -4.1228628863382255,
+                  "distance_mv": 0.5337274176768904,
+                  "offset_mv": 1.0,
+                  "distance_with_offset_mv": -0.46627258232310964
+                }
+              ],
+              "nominal_distance_mv": 2.2,
+              "nominal_distance_with_offset_mv": 1.2000000000000002,
+              "note": "distance of the isolated target below its upper Hopf point under the mean input measured in the coupled record; neither the nominal nor the achieved value locates a bifurcation of the coupled network"
+            },
+            "physical": {
+              "sigmoid_range": [
+                0.0,
+                5.0
+              ],
+              "target_rate_min": 4.020649021755095,
+              "target_rate_max": 4.331605962411074,
+              "target_rate_max_over_range": 0.8663211924822148,
+              "target_mean_rate_over_range": [
+                0.8349349294009446,
+                0.8349379121750019
+              ],
+              "all_parcels_rate_min": 0.014663900343450022,
+              "all_parcels_rate_max": 4.331605962411074,
+              "physical_nodes": 82,
+              "bold_status_nonzero_nodes": 0,
+              "crossing_carrier_status_target": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "ic": 1401,
+            "target_mean_rate": [
+              4.174659417948424,
+              4.174694220944537
+            ],
+            "reference_target_mean_rate": [
+              4.141401880604885,
+              4.141393787488407
+            ],
+            "target_mean_incoming": [
+              47.13278952005021,
+              47.15310360593912
+            ],
+            "other_parcels_mean_rate_change": [
+              {
+                "n": 81,
+                "median": 0.000648961226632605,
+                "q1": 0.00034971616707368813,
+                "q3": 0.000973652482383236,
+                "min": -0.000288803558295303,
+                "max": 0.002292507207127592
+              },
+              {
+                "n": 81,
+                "median": 0.0006659550722241114,
+                "q1": 0.00022092370104676018,
+                "q3": 0.0010382077164344805,
+                "min": -0.0003772747299412016,
+                "max": 0.002363355671934353
+              }
+            ],
+            "other_parcels_mean_input_change": [
+              {
+                "n": 81,
+                "median": 0.27811529504771215,
+                "q1": 0.17872016094702303,
+                "q3": 0.6037835861236545,
+                "min": 0.02557588205712591,
+                "max": 0.9258956249972812
+              },
+              {
+                "n": 81,
+                "median": 0.2563354544414551,
+                "q1": 0.15312960797899677,
+                "q3": 0.6162896389628258,
+                "min": 0.022127723624407736,
+                "max": 0.9836043711895854
+              }
+            ],
+            "mean_drive": [
+              {
+                "interval": "window 1",
+                "record": 4716.612428103215,
+                "reference": 4707.202272301854,
+                "difference": 9.410155801361725,
+                "direct_tonic_term": 0.0,
+                "difference_without_tonic_term": 9.410155801361725,
+                "incoming_mean_change": 0.4307568401259232,
+                "log_ratio": 0.001997101859099858,
+                "local_rate_term_270_dr": 8.979535082755614,
+                "remainder": -0.00013612151981234888,
+                "normalized_mean_offset": 0.0020011709532321564,
+                "fixed_bold_window_mean": 0.000300315730823026,
+                "mean_gain_ratio": 0.15007000293402034
+              },
+              {
+                "interval": "window 2",
+                "record": 4716.641631720144,
+                "reference": 4707.182789975404,
+                "difference": 9.458841744739402,
+                "direct_tonic_term": 0.0,
+                "difference_without_tonic_term": 9.458841744739402,
+                "incoming_mean_change": 0.46685388556352336,
+                "log_ratio": 0.0020074323327559434,
+                "local_rate_term_270_dr": 8.991117033155156,
+                "remainder": 0.0008708260207228591,
+                "normalized_mean_offset": 0.0020073749945446195,
+                "fixed_bold_window_mean": 0.0003010799985759408,
+                "mean_gain_ratio": 0.1499869229188251
+              },
+              {
+                "interval": "normalization interval",
+                "record": 4716.6270299116795,
+                "reference": 4707.192531138629,
+                "difference": 9.434498773050109,
+                "direct_tonic_term": 0.0,
+                "difference_without_tonic_term": 9.434498773050109,
+                "incoming_mean_change": 0.448805362845178,
+                "log_ratio": 0.002002267098578617
+              }
+            ],
+            "mean_gain_ratios": [
+              0.15007000293402034,
+              0.1499869229188251
+            ],
+            "reference_distance": {
+              "rows": [
+                {
+                  "window": 1,
+                  "mean_incoming_per_s": 47.13278952005021,
+                  "reference_mean_incoming_per_s": -4.1228628863382255,
+                  "distance_mv": 0.5341912967923735,
+                  "offset_mv": 1.0,
+                  "distance_with_offset_mv": -0.46580870320762646
+                },
+                {
+                  "window": 2,
+                  "mean_incoming_per_s": 47.15310360593912,
+                  "reference_mean_incoming_per_s": -4.1228628863382255,
+                  "distance_mv": 0.5335310890009839,
+                  "offset_mv": 1.0,
+                  "distance_with_offset_mv": -0.4664689109990161
+                }
+              ],
+              "nominal_distance_mv": 2.2,
+              "nominal_distance_with_offset_mv": 1.2000000000000002,
+              "note": "distance of the isolated target below its upper Hopf point under the mean input measured in the coupled record; neither the nominal nor the achieved value locates a bifurcation of the coupled network"
+            },
+            "physical": {
+              "sigmoid_range": [
+                0.0,
+                5.0
+              ],
+              "target_rate_min": 3.996445970429444,
+              "target_rate_max": 4.3280642162417635,
+              "target_rate_max_over_range": 0.8656128432483527,
+              "target_mean_rate_over_range": [
+                0.8349318835896848,
+                0.8349388441889074
+              ],
+              "all_parcels_rate_min": 0.013585655907853496,
+              "all_parcels_rate_max": 4.3280642162417635,
+              "physical_nodes": 82,
+              "bold_status_nonzero_nodes": 0,
+              "crossing_carrier_status_target": [
+                2,
+                2
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "refusals": {
+      "rehashed_stage_input_in_a_replayed_chunk": "ValueError: Independent replay of a chunk differs from the recorded state at its end",
+      "rehashed_post_step_input": "ValueError: Retained post-step input differs from the first-stage input of the next step",
+      "rehashed_tonic_input": "ValueError: Tonic input or field of the stage file differs from the record",
+      "rehashed_final_state": "ValueError: Final target state of the stage file differs from the archive",
+      "rehashed_truncated": "ValueError: Stage inputs have another shape, type or nonfinite values",
+      "rehashed_missing_key": "ValueError: Spectral file keys differ",
+      "stage_ledger_hash_differs": "ValueError: Stage file hash differs between file, result, sidecar and ledger",
+      "result_without_stage_inputs": "ValueError: Result carries no stage inputs",
+      "rehashed_density_at_the_largest_line": "ValueError: The f_hz of the upper line of the rate spectrum recomputed from the spectral file differs from the sidecar",
+      "rehashed_density_scaled": "ValueError: The line_power of the lower line of the rate spectrum recomputed from the spectral file differs from the sidecar",
+      "rehashed_incoming_density_of_another_parcel": "ValueError: The f_hz of the lower line of the incoming spectrum recomputed from the spectral file differs from the sidecar",
+      "rehashed_upper_demodulate": "ValueError: The upper-carrier envelope mean recomputed from the spectral file differs from the sidecar",
+      "rehashed_time_vector": "ValueError: Time vector of the upper-carrier demodulation differs from the export",
+      "rehashed_frequency_grid": "ValueError: Spectral frequency grid or densities differ from the declaration",
+      "sidecar_failed_tie": "ValueError: Tie of the upper-carrier function to the production demodulation is absent or failed",
+      "sidecar_other_declaration": "ValueError: Spectral declaration of the sidecar differs from the case",
+      "spectra_ledger_hash_differs": "ValueError: Spectral file hash differs between file, result, sidecar and ledger",
+      "ledger_other_applicability": "ValueError: Ledger applicability differs from the frozen rule",
+      "result_without_spectra": "ValueError: Result carries no spectral export",
+      "case_other_carrier_center": "ValueError: Case does not declare the frozen spectral bands and rules",
+      "tonic_other_declared_increment": "ValueError: Case does not declare the tonic state U",
+      "tonic_other_declared_tonic_input": "ValueError: Case does not declare the tonic state U",
+      "tonic_result_native_input": "ValueError: Kernel did not integrate the declared tonic input, field and accepted initial vector",
+      "tonic_reference_with_tonic_state": "ValueError: Tonic state of the reference differs from the design of the phase",
+      "tonic_ledger_differs": "ValueError: Ledger tonic input differs from the result",
+      "U_minus1_reference_without_tonic_state": "ValueError: Tonic state of the reference differs from the design of the phase",
+      "U_minus1_shadow_chain_differs": "ValueError: Shadow-state chain of the arm differs from that of its baseline",
+      "U_minus1_shadow_against_the_untreated_native": "ValueError: Archived onset diagnostics of the arm and its baseline differ in the shadow interval, or agree after it",
+      "U_minus1_shadow_arm_against_itself": "ValueError: Archived onset diagnostics of the arm and its baseline differ in the shadow interval, or agree after it",
+      "U_plus1_reference_without_tonic_state": "ValueError: Tonic state of the reference differs from the design of the phase",
+      "U_plus1_shadow_chain_differs": "ValueError: Shadow-state chain of the arm differs from that of its baseline",
+      "U_plus1_shadow_against_the_untreated_native": "ValueError: Archived onset diagnostics of the arm and its baseline differ in the shadow interval, or agree after it",
+      "U_plus1_shadow_arm_against_itself": "ValueError: Archived onset diagnostics of the arm and its baseline differ in the shadow interval, or agree after it"
+    },
+    "unavailable_carriers": {
+      "saved_sidecars_reproduced": {
+        "s3b_tdcsupUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms": true,
+        "s3b_tdcsupUnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms": true,
+        "s3b_tdcsupUneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms": true,
+        "s3b_tdcsupUneg100_a1_b-1.5_ell0.45_ic1401_dt0.25ms": true,
+        "s3b_tdcsupUpos100_a1_b-1.5_ell0.45_ic1402_dt0.25ms": true,
+        "s3b_tdcsupUpos100_a1_b-1.5_ell0.45_ic1401_dt0.25ms": true
+      },
+      "admitted_copies": {
+        "zero_demodulates_U": {
+          "record": "s3b_tdcsupUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+          "state": "U",
+          "admitted": true,
+          "applicability": [
+            true,
+            true
+          ],
+          "input_applicability": [
+            false,
+            false
+          ],
+          "locking_assessed": [
+            false,
+            false
+          ],
+          "upper_carrier": [
+            {
+              "valid": false,
+              "f_hz": null,
+              "envelope_mean": 0.0,
+              "envelope_cv": null,
+              "slips": 0,
+              "low_fraction": null,
+              "reliable": false
+            },
+            {
+              "valid": false,
+              "f_hz": null,
+              "envelope_mean": 0.0,
+              "envelope_cv": null,
+              "slips": 0,
+              "low_fraction": null,
+              "reliable": false
+            }
+          ],
+          "upper_carrier_status": [
+            "unavailable: the demodulate of the rate is undefined by the production carrier rule",
+            "unavailable: the demodulate of the rate is undefined by the production carrier rule"
+          ],
+          "input_status": [
+            "unassessed: the demodulate of the incoming input is not reliable by the production carrier rule",
+            "unassessed: the demodulate of the incoming input is not reliable by the production carrier rule"
+          ],
+          "locking_status": [
+            "unassessed: the phase of the incoming input is not applicable",
+            "unassessed: the phase of the incoming input is not applicable"
+          ],
+          "summary_max_rel_dev": {
+            "f_hz": 0.0,
+            "line_power": 0.0,
+            "band_power": 1.0395315787192085e-15,
+            "prominence": 0.0,
+            "envelope_mean": 0.0
+          },
+          "compared": [
+            {
+              "rate": true,
+              "input": false,
+              "locking": false
+            },
+            {
+              "rate": true,
+              "input": false,
+              "locking": false
+            }
+          ]
+        },
+        "zero_demodulates_U_minus1": {
+          "record": "s3b_tdcsupUneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+          "state": "U_minus1",
+          "admitted": true,
+          "applicability": [
+            true,
+            true
+          ],
+          "input_applicability": [
+            false,
+            false
+          ],
+          "locking_assessed": [
+            false,
+            false
+          ],
+          "upper_carrier": [
+            {
+              "valid": false,
+              "f_hz": null,
+              "envelope_mean": 0.0,
+              "envelope_cv": null,
+              "slips": 0,
+              "low_fraction": null,
+              "reliable": false
+            },
+            {
+              "valid": false,
+              "f_hz": null,
+              "envelope_mean": 0.0,
+              "envelope_cv": null,
+              "slips": 0,
+              "low_fraction": null,
+              "reliable": false
+            }
+          ],
+          "upper_carrier_status": [
+            "unavailable: the demodulate of the rate is undefined by the production carrier rule",
+            "unavailable: the demodulate of the rate is undefined by the production carrier rule"
+          ],
+          "input_status": [
+            "unassessed: the demodulate of the incoming input is not reliable by the production carrier rule",
+            "unassessed: the demodulate of the incoming input is not reliable by the production carrier rule"
+          ],
+          "locking_status": [
+            "unassessed: the phase of the incoming input is not applicable",
+            "unassessed: the phase of the incoming input is not applicable"
+          ],
+          "summary_max_rel_dev": {
+            "f_hz": 0.0,
+            "line_power": 0.0,
+            "band_power": 1.1806155958716602e-15,
+            "prominence": 0.0,
+            "envelope_mean": 0.0
+          },
+          "compared": [
+            {
+              "rate": true,
+              "input": false,
+              "locking": false
+            },
+            {
+              "rate": true,
+              "input": false,
+              "locking": false
+            }
+          ]
+        },
+        "zero_demodulates_U_plus1": {
+          "record": "s3b_tdcsupUpos100_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+          "state": "U_plus1",
+          "admitted": true,
+          "applicability": [
+            false,
+            false
+          ],
+          "input_applicability": [
+            false,
+            false
+          ],
+          "locking_assessed": [
+            false,
+            false
+          ],
+          "upper_carrier": [
+            null,
+            null
+          ],
+          "upper_carrier_status": [
+            "unavailable: no upper line of the rate in the passband",
+            "unavailable: no upper line of the rate in the passband"
+          ],
+          "input_status": [
+            "unassessed: no upper line of the incoming input in its passband",
+            "unassessed: no upper line of the incoming input in its passband"
+          ],
+          "locking_status": [
+            "unassessed: the rate has no upper line in the passband",
+            "unassessed: the rate has no upper line in the passband"
+          ],
+          "summary_max_rel_dev": {
+            "f_hz": 0.0,
+            "line_power": 0.0,
+            "band_power": 1.2301974685884017e-15,
+            "prominence": 0.0
+          },
+          "compared": [
+            {
+              "rate": false,
+              "input": false,
+              "locking": false
+            },
+            {
+              "rate": false,
+              "input": false,
+              "locking": false
+            }
+          ]
+        },
+        "zero_densities_of_another_parcel_U": {
+          "record": "s3b_tdcsupUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+          "state": "U",
+          "admitted": true,
+          "applicability": [
+            true,
+            true
+          ],
+          "input_applicability": [
+            true,
+            true
+          ],
+          "locking_assessed": [
+            true,
+            true
+          ],
+          "upper_carrier": [
+            {
+              "valid": true,
+              "f_hz": 74.54085338077992,
+              "envelope_mean": 0.3089808996662755,
+              "envelope_cv": 0.017388994383105687,
+              "slips": 0,
+              "low_fraction": 0.0,
+              "reliable": true
+            },
+            {
+              "valid": true,
+              "f_hz": 74.54229075497294,
+              "envelope_mean": 0.30834162442475854,
+              "envelope_cv": 0.018433773510624,
+              "slips": 0,
+              "low_fraction": 0.0,
+              "reliable": true
+            }
+          ],
+          "upper_carrier_status": [
+            "read",
+            "read"
+          ],
+          "input_status": [
+            "read",
+            "read"
+          ],
+          "locking_status": [
+            "assessed",
+            "assessed"
+          ],
+          "summary_max_rel_dev": {
+            "f_hz": 0.0,
+            "line_power": 0.0,
+            "band_power": 1.0395315787192085e-15,
+            "prominence": 0.0,
+            "low_fraction": 0.0,
+            "rate_f_hz": 1.4210854715202004e-14,
+            "envelope_mean": 0.0,
+            "envelope_cv": 0.0,
+            "incoming_f_hz": 1.4210854715202004e-14,
+            "incoming_envelope_mean": 0.0,
+            "locking_plv": 1.1102230246251565e-16,
+            "locking_lag_rad": 0.0
+          },
+          "compared": [
+            {
+              "rate": true,
+              "input": true,
+              "locking": true
+            },
+            {
+              "rate": true,
+              "input": true,
+              "locking": true
+            }
+          ]
+        }
+      },
+      "saved_records_with_a_window_without_an_upper_line": [
+        {
+          "id": "s3b_tdcsupUpos100_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+          "kind": "U_plus1",
+          "ic": 1402,
+          "applicability": [
+            false,
+            false
+          ],
+          "input_applicability": [
+            false,
+            false
+          ],
+          "upper_carrier_status": [
+            "unavailable: no upper line of the rate in the passband",
+            "unavailable: no upper line of the rate in the passband"
+          ],
+          "locking_status": [
+            "unassessed: the rate has no upper line in the passband",
+            "unassessed: the rate has no upper line in the passband"
+          ],
+          "upper_carrier_marked_unavailable": true,
+          "admitted": true
+        },
+        {
+          "id": "s3b_tdcsupUpos100_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+          "kind": "U_plus1",
+          "ic": 1401,
+          "applicability": [
+            false,
+            false
+          ],
+          "input_applicability": [
+            false,
+            false
+          ],
+          "upper_carrier_status": [
+            "unavailable: no upper line of the rate in the passband",
+            "unavailable: no upper line of the rate in the passband"
+          ],
+          "locking_status": [
+            "unassessed: the rate has no upper line in the passband",
+            "unassessed: the rate has no upper line in the passband"
+          ],
+          "upper_carrier_marked_unavailable": true,
+          "admitted": true
+        }
+      ]
+    },
+    "scope": "saved compressed fixture records of the worker, read only; evidence on the report's read path and checks, not on the tonic state: the fixture is one tenth of the production length and its numbers are implementation values"
+  },
+  "manifest_admission": {
+    "status": "pass",
+    "folder": "notes/2026-11-28_klaus_tdcsup/neg",
+    "phase": "neg",
+    "manifest_sha256": "5b733fa07e0d95e22a0810f137b617f83838ed4ac997e1d29e48f208c6bc22f6",
+    "queue_sha256": "2006b125296008503081c75f629aefba4a73bc56839166d0e853b48238b26108",
+    "first_refusals": [
+      "ValueError: Undeclared or missing cases",
+      "ValueError: Undeclared or missing results"
+    ],
+    "workers": 2,
+    "ids": [
+      "s3b_tdcsupUneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+      "s3b_tdcsupUneg100_a1_b-1.5_ell0.45_ic1401_dt0.25ms"
+    ],
+    "scope": "the phase's real manifest, queue, checks and fixture with a synthetic ledger of the launcher's shape; manifest- and ledger-level requirements only"
+  },
+  "status": "pass",
+  "scope": "Saved accepted records, the saved fixture records of the worker and temporary copies only; no simulations and no evidence on the tonic state."
+}

@@ -1,0 +1,725 @@
+{
+ "created": "2026-12-01 18:12:53 CET",
+ "script_sha256": "e3c8a5bd5ca2bfbe53df3176cbc4a45825431bc57fd92affe947e3315439f973",
+ "git_head": "721185a",
+ "brief_commit": "e931017",
+ "checks": {
+  "frozen": {
+   "sources": {
+    "manuscript/code/ping/r1_tdcslong.py": {
+     "sha256": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+     "expected": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+     "blob_at_head_equals_disk": true
+    },
+    "manuscript/code/ping/r1_tdcslong_check.py": {
+     "sha256": "12b4bfc4bcde397bd0356d71f0d33aac1c1db90acc6e50a5ce2e893f8cfbb8d6",
+     "expected": "12b4bfc4bcde397bd0356d71f0d33aac1c1db90acc6e50a5ce2e893f8cfbb8d6",
+     "blob_at_head_equals_disk": true
+    },
+    "manuscript/code/ping/r1_tdcslong_run.py": {
+     "sha256": "4b5d5d41f6daefffcd0f509a02af1e4c19e6ea478940a2e49c4de49db9392afc",
+     "expected": "4b5d5d41f6daefffcd0f509a02af1e4c19e6ea478940a2e49c4de49db9392afc",
+     "blob_at_head_equals_disk": true
+    },
+    "manuscript/code/ping/r1_tdcslong_report.py": {
+     "sha256": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1",
+     "expected": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1",
+     "blob_at_head_equals_disk": true
+    },
+    "manuscript/code/ping/r1_tdcsdose_run.py": {
+     "sha256": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff",
+     "expected": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff",
+     "blob_at_head_equals_disk": true
+    }
+   },
+   "other_sources_guarded": 91,
+   "tracked_files_of_the_completed_study": 381,
+   "paths_changed_since_the_brief": [],
+   "tracked_paths_modified_in_the_work_tree": [],
+   "configuration_of_the_completed_study": {
+    "sha256": "e6321338b5154f01998bfb1b1298afb6d76e0fbf36a1cbf9a713084a780a5b05",
+    "expected": "e6321338b5154f01998bfb1b1298afb6d76e0fbf36a1cbf9a713084a780a5b05"
+   },
+   "specification": {
+    "sha256": "c7f47aab0335ae9545246242a820e8e058e56ee9a831dde93d27f369d262400b",
+    "expected": "c7f47aab0335ae9545246242a820e8e058e56ee9a831dde93d27f369d262400b"
+   },
+   "archives_of_the_completed_study": 72,
+   "archives_at_the_hash_of_their_ledger_row": 72,
+   "files_of_the_completed_study": 870,
+   "files_modified_after_the_brief_was_written": [],
+   "files_modified_after_the_brief": 0,
+   "brief_written": "2026-12-01 12:20:24 CET",
+   "exports_at_the_hash_of_their_ledger_row": [
+    72,
+    72
+   ],
+   "continuation_records_at_the_hash_of_their_ledger_row": [
+    72,
+    72
+   ],
+   "pinned_means_at_the_hash_of_their_ledger_row": [
+    24,
+    24
+   ],
+   "pass_": true
+  },
+  "derivation": {
+   "r1_tdcslow_run.py": {
+    "derived": "manuscript/code/ping/r1_tdcslow_run.py",
+    "derived_sha256": "13e3ae4aff00912634572f09cece9c5895f6d0c93d482a59180e6b07cda6376a",
+    "source": "manuscript/code/ping/r1_tdcslong_run.py",
+    "source_sha256": "4b5d5d41f6daefffcd0f509a02af1e4c19e6ea478940a2e49c4de49db9392afc",
+    "patch": "notes/2026-12-01_klaus_low_tonic/patches/r1_tdcslow_run.patch",
+    "patch_sha256": "84afb684484b842bc5dd14234e8236d75e0b9cd0ca4dd3145a8cc92338b0691b",
+    "patch_reproduces_the_derived_file": true,
+    "patch_hunks": 21,
+    "lines_removed": 110,
+    "lines_added": 380,
+    "functions_of_the_source": 61,
+    "identical": 47,
+    "changed": [
+     "acceptance_witnesses",
+     "build_config",
+     "config_main",
+     "config_problems",
+     "fixture_main",
+     "gates_main",
+     "key_use",
+     "launch_problems",
+     "manifest",
+     "plan_main",
+     "repair_witnesses",
+     "resume_witnesses",
+     "resumed_block_witness",
+     "witness_main"
+    ],
+    "added": [
+     "declared_ids",
+     "declared_reuse",
+     "identity_main",
+     "identity_problems",
+     "identity_witnesses",
+     "reference_operands",
+     "source_keys",
+     "study_ids"
+    ],
+    "removed": [],
+    "identical_names": [
+     "DiskSampler",
+     "DiskSampler.__init__",
+     "DiskSampler._run",
+     "DiskSampler._sample",
+     "DiskSampler.record",
+     "DiskSampler.start",
+     "DiskSampler.stop",
+     "accept",
+     "admit_block",
+     "attempt_budget",
+     "attempt_lineage",
+     "bench_cases",
+     "bench_main",
+     "bench_plan_main",
+     "bench_report_main",
+     "bench_resources",
+     "budget_s",
+     "budget_spent",
+     "compare_chains",
+     "compare_twins",
+     "coverage_problems",
+     "done_row",
+     "evidence_problems",
+     "finite_positive",
+     "gates_benchmark_main",
+     "gates_pins",
+     "gates_provenance",
+     "ledger_state",
+     "lineage_witnesses",
+     "load_gates",
+     "measurement_problems",
+     "phase_cases",
+     "production_gates",
+     "provenance_witnesses",
+     "read_disk",
+     "record_binding",
+     "report_pins",
+     "resume_attempt",
+     "resume_fixture",
+     "run_main",
+     "runtime",
+     "source_hashes",
+     "stand_in_evidence",
+     "stand_in_gates",
+     "start_row",
+     "target_reference",
+     "witness_block"
+    ]
+   },
+   "r1_tdcslow_check.py": {
+    "derived": "manuscript/code/ping/r1_tdcslow_check.py",
+    "derived_sha256": "15b2bcb34dce7d71a560d134ab461cb2910f8e3c78684dd69a5f5b5ae28e1fda",
+    "source": "manuscript/code/ping/r1_tdcslong_check.py",
+    "source_sha256": "12b4bfc4bcde397bd0356d71f0d33aac1c1db90acc6e50a5ce2e893f8cfbb8d6",
+    "patch": "notes/2026-12-01_klaus_low_tonic/patches/r1_tdcslow_check.patch",
+    "patch_sha256": "4f0fd6bde6e1d83106cef985f73fbaa797c612ed022492826f545c033a73a04e",
+    "patch_reproduces_the_derived_file": true,
+    "patch_hunks": 10,
+    "lines_removed": 16,
+    "lines_added": 28,
+    "functions_of_the_source": 34,
+    "identical": 27,
+    "changed": [
+     "all_groups",
+     "checks_main",
+     "fixture_main",
+     "w_accepted",
+     "w_continuation",
+     "w_options",
+     "w_process"
+    ],
+    "added": [],
+    "removed": [],
+    "identical_names": [
+     "_dev",
+     "_stats",
+     "_stream",
+     "arrays_equal",
+     "boundary_kind",
+     "dense_bold",
+     "fresh",
+     "integrate_all",
+     "main",
+     "new_case",
+     "published_tree",
+     "put_case",
+     "rss_gb",
+     "seg_files",
+     "tree",
+     "w_arm",
+     "w_demodulation",
+     "w_geometry",
+     "w_index",
+     "w_interruptions",
+     "w_loop",
+     "w_observer",
+     "w_publication",
+     "w_refusals",
+     "w_repair",
+     "w_store",
+     "waveforms"
+    ]
+   },
+   "phase_gate.py": {
+    "derived": "notes/2026-12-01_klaus_low_tonic/phase_gate.py",
+    "derived_sha256": "a826913358339bb569dba2c21373ec412d8a497adca9747857c4f2e0b7059787",
+    "source": "notes/2026-11-28_klaus_tdcslong/phase_gate.py",
+    "source_sha256": "5049f31535b99ca41f87cfde37d5d11bc444ec3cbe6cf8b59463ad97b3d971f5",
+    "patch": "notes/2026-12-01_klaus_low_tonic/patches/phase_gate.patch",
+    "patch_sha256": "11fe969ffeaa603d0710266f48f56ac97398cd4eedff0a569e716282a885a5bb",
+    "patch_reproduces_the_derived_file": true,
+    "patch_hunks": 8,
+    "lines_removed": 101,
+    "lines_added": 173,
+    "functions_of_the_source": 10,
+    "identical": 5,
+    "changed": [
+     "arguments",
+     "evaluate",
+     "gather",
+     "main"
+    ],
+    "added": [
+     "admission_command",
+     "command_status",
+     "sweep_ledger",
+     "sweep_reads"
+    ],
+    "removed": [
+     "chain_against_inventory"
+    ],
+    "identical_names": [
+     "exit_code",
+     "git_reads",
+     "ledger_facts",
+     "record_name",
+     "scratch_entries"
+    ]
+   },
+   "phase_close.py": {
+    "derived": "notes/2026-12-01_klaus_low_tonic/phase_close.py",
+    "derived_sha256": "eaa1db31f1851550325834fbace0505bb036937baf9074e6e69e7462037de38c",
+    "source": "notes/2026-11-28_klaus_tdcslong/phase_close.py",
+    "source_sha256": "093e43c9e0d3b139e2df8bf5ab1eb69927ef153c825a13ca7d39d592675c3d5f",
+    "patch": "notes/2026-12-01_klaus_low_tonic/patches/phase_close.patch",
+    "patch_sha256": "fec2120f15088997b3f7b5d139e80f62e9ca983077bfa58b36e6b34da2d6f492",
+    "patch_reproduces_the_derived_file": true,
+    "patch_hunks": 4,
+    "lines_removed": 7,
+    "lines_added": 12,
+    "functions_of_the_source": 4,
+    "identical": 2,
+    "changed": [
+     "gather",
+     "note"
+    ],
+    "added": [],
+    "removed": [],
+    "identical_names": [
+     "main",
+     "record_evidence"
+    ]
+   },
+   "arm_plan_check.py": {
+    "derived": "notes/2026-12-01_klaus_low_tonic/arm_plan_check.py",
+    "derived_sha256": "8d94528078c20ae12b76f616d23cd2eabb503b4255dc5e8896a83eb2c7f0c7ab",
+    "source": "notes/2026-11-28_klaus_tdcslong/arm_plan_check.py",
+    "source_sha256": "6449c81a917eadfd43d3c3c7d077c38d1acb3f852ec9b0ebb184c1d979473fcd",
+    "patch": "notes/2026-12-01_klaus_low_tonic/patches/arm_plan_check.patch",
+    "patch_sha256": "181b7e3c1c53d5351e2faaede2609e49a2bb4ac706ad458a16ac9e93f0c5396b",
+    "patch_reproduces_the_derived_file": true,
+    "patch_hunks": 6,
+    "lines_removed": 11,
+    "lines_added": 15,
+    "functions_of_the_source": 5,
+    "identical": 2,
+    "changed": [
+     "controls",
+     "evaluate",
+     "main"
+    ],
+    "added": [],
+    "removed": [],
+    "identical_names": [
+     "diff",
+     "worker_tuples"
+    ]
+   },
+   "queue_admission_check.py": {
+    "derived": "notes/2026-12-01_klaus_low_tonic/queue_admission_check.py",
+    "derived_sha256": "479e09ecbafcfc0b254f629c40fed1adc04f9077557a9552cb5ac8a33ece75f2",
+    "source": "notes/2026-11-28_klaus_tdcslong/arm_queue_admission_check.py",
+    "source_sha256": "e40b772defdccabae105ab0fb34eedc9f76d923fcd3cfe5114d4c5cc2a77b789",
+    "patch": "notes/2026-12-01_klaus_low_tonic/patches/queue_admission_check.patch",
+    "patch_sha256": "f341a7668fa62757465aa3aaf5818384a0903973a122c2ce9a295e9618ab979b",
+    "patch_reproduces_the_derived_file": true,
+    "patch_hunks": 4,
+    "lines_removed": 19,
+    "lines_added": 36,
+    "functions_of_the_source": 3,
+    "identical": 1,
+    "changed": [
+     "main",
+     "verdict"
+    ],
+    "added": [],
+    "removed": [],
+    "identical_names": [
+     "rules"
+    ]
+   },
+   "new_files": {
+    "manuscript/code/ping/r1_tdcslow.py": "ae8244622c04084df8f12e810ad6ed5576e0528f25ffe8b02a8471abd3339f44",
+    "manuscript/code/ping/r1_tdcslow_report.py": "d41d32058944854eee4d7ecd0b49e181adae1fefbe49001efd61a19830557ba2"
+   },
+   "pass_": true
+  },
+  "numerical": {
+   "worker": {
+    "file": "manuscript/code/ping/r1_tdcslong.py",
+    "sha256": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+    "frozen": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a"
+   },
+   "coordinator": {
+    "file": "manuscript/code/ping/r1_tdcsdose_run.py",
+    "sha256": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff",
+    "frozen": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff"
+   },
+   "worker_pins": 118,
+   "worker_pins_sha256": "2da230602d86abc971b83e76b00c8d9cdf3a5aeb6b50650571eafe5b5d5da0b3",
+   "equal_to_the_base_manifest_of_the_completed_study": true,
+   "equal_to_the_arm_manifest_of_the_completed_study": true,
+   "equal_to_the_admitted_benchmark": true,
+   "frozen_map_equal": true,
+   "gates_carried_forward": true,
+   "gates_sources_changed_since_the_benchmark": [
+    "manuscript/code/ping/r1_tdcslow.py",
+    "manuscript/code/ping/r1_tdcslow_check.py",
+    "manuscript/code/ping/r1_tdcslow_report.py",
+    "manuscript/code/ping/r1_tdcslow_run.py"
+   ],
+   "gates_worker_pins_equal": true,
+   "launcher_functions_identical_to_the_source": {
+    "required": [
+     "run_main",
+     "accept",
+     "record_binding",
+     "admit_block",
+     "attempt_lineage",
+     "ledger_state",
+     "phase_cases",
+     "start_row",
+     "done_row",
+     "attempt_budget",
+     "budget_spent",
+     "load_gates",
+     "runtime",
+     "gates_provenance",
+     "evidence_problems",
+     "compare_twins",
+     "compare_chains",
+     "target_reference"
+    ],
+    "identical": [
+     "run_main",
+     "accept",
+     "record_binding",
+     "admit_block",
+     "attempt_lineage",
+     "ledger_state",
+     "phase_cases",
+     "start_row",
+     "done_row",
+     "attempt_budget",
+     "budget_spent",
+     "load_gates",
+     "runtime",
+     "gates_provenance",
+     "evidence_problems",
+     "compare_twins",
+     "compare_chains",
+     "target_reference"
+    ]
+   },
+   "worker_command_in_the_launcher": 2,
+   "pass_": true
+  },
+  "cases": {
+   "records": 8,
+   "rows": [
+    {
+     "id": "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms",
+     "key": 1405,
+     "original_tonic_case": "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms",
+     "differs": {
+      "case": [
+       "block",
+       "id",
+       "id_prefix",
+       "release",
+       "spec_notes",
+       "variant"
+      ],
+      "field": [],
+      "tonic": [
+       "dp_per_s",
+       "mv_equivalent",
+       "state"
+      ]
+     },
+     "x0_sha": "45d850e5db702975f9862a1b82f3cccf9b0ae6cd1f85fde479dee12c1cf941ff",
+     "x0_sha_of_the_brief": "45d850e5db702975f9862a1b82f3cccf9b0ae6cd1f85fde479dee12c1cf941ff",
+     "dp_per_s": -30.76923076923077,
+     "mv_equivalent": -1.0,
+     "u_mv": 0.0,
+     "self_reference": true,
+     "ok": true
+    },
+    {
+     "id": "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1406_dt0.25ms",
+     "key": 1406,
+     "original_tonic_case": "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1406_dt0.25ms",
+     "differs": {
+      "case": [
+       "block",
+       "id",
+       "id_prefix",
+       "release",
+       "spec_notes",
+       "variant"
+      ],
+      "field": [],
+      "tonic": [
+       "dp_per_s",
+       "mv_equivalent",
+       "state"
+      ]
+     },
+     "x0_sha": "3c5110472c306131d9378fa5aa253c2f296ce3a5cd7601be697dd8387c84af3b",
+     "x0_sha_of_the_brief": "3c5110472c306131d9378fa5aa253c2f296ce3a5cd7601be697dd8387c84af3b",
+     "dp_per_s": -30.76923076923077,
+     "mv_equivalent": -1.0,
+     "u_mv": 0.0,
+     "self_reference": true,
+     "ok": true
+    },
+    {
+     "id": "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1407_dt0.25ms",
+     "key": 1407,
+     "original_tonic_case": "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1407_dt0.25ms",
+     "differs": {
+      "case": [
+       "block",
+       "id",
+       "id_prefix",
+       "release",
+       "spec_notes",
+       "variant"
+      ],
+      "field": [],
+      "tonic": [
+       "dp_per_s",
+       "mv_equivalent",
+       "state"
+      ]
+     },
+     "x0_sha": "dee7219543d562af9ec3e09d2a7c19098eb62e67183fc464e918ca2ce147bc94",
+     "x0_sha_of_the_brief": "dee7219543d562af9ec3e09d2a7c19098eb62e67183fc464e918ca2ce147bc94",
+     "dp_per_s": -30.76923076923077,
+     "mv_equivalent": -1.0,
+     "u_mv": 0.0,
+     "self_reference": true,
+     "ok": true
+    },
+    {
+     "id": "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1408_dt0.25ms",
+     "key": 1408,
+     "original_tonic_case": "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1408_dt0.25ms",
+     "differs": {
+      "case": [
+       "block",
+       "id",
+       "id_prefix",
+       "release",
+       "spec_notes",
+       "variant"
+      ],
+      "field": [],
+      "tonic": [
+       "dp_per_s",
+       "mv_equivalent",
+       "state"
+      ]
+     },
+     "x0_sha": "920e33591b95d9699e85718acd15cd9a4a1689b7a7d36693946595553ef39396",
+     "x0_sha_of_the_brief": "920e33591b95d9699e85718acd15cd9a4a1689b7a7d36693946595553ef39396",
+     "dp_per_s": -30.76923076923077,
+     "mv_equivalent": -1.0,
+     "u_mv": 0.0,
+     "self_reference": true,
+     "ok": true
+    },
+    {
+     "id": "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1409_dt0.25ms",
+     "key": 1409,
+     "original_tonic_case": "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1409_dt0.25ms",
+     "differs": {
+      "case": [
+       "block",
+       "id",
+       "id_prefix",
+       "release",
+       "spec_notes",
+       "variant"
+      ],
+      "field": [],
+      "tonic": [
+       "dp_per_s",
+       "mv_equivalent",
+       "state"
+      ]
+     },
+     "x0_sha": "fc28cfaf1dd75b62a80e9ee86a402905fe01f1e5b77f2d9c0ed5c2ef58551c09",
+     "x0_sha_of_the_brief": "fc28cfaf1dd75b62a80e9ee86a402905fe01f1e5b77f2d9c0ed5c2ef58551c09",
+     "dp_per_s": -30.76923076923077,
+     "mv_equivalent": -1.0,
+     "u_mv": 0.0,
+     "self_reference": true,
+     "ok": true
+    },
+    {
+     "id": "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1410_dt0.25ms",
+     "key": 1410,
+     "original_tonic_case": "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1410_dt0.25ms",
+     "differs": {
+      "case": [
+       "block",
+       "id",
+       "id_prefix",
+       "release",
+       "spec_notes",
+       "variant"
+      ],
+      "field": [],
+      "tonic": [
+       "dp_per_s",
+       "mv_equivalent",
+       "state"
+      ]
+     },
+     "x0_sha": "efc0f726d453335ac5aac100cf3ec6f5250d504c2b90ae4904fb7819c81885c9",
+     "x0_sha_of_the_brief": "efc0f726d453335ac5aac100cf3ec6f5250d504c2b90ae4904fb7819c81885c9",
+     "dp_per_s": -30.76923076923077,
+     "mv_equivalent": -1.0,
+     "u_mv": 0.0,
+     "self_reference": true,
+     "ok": true
+    },
+    {
+     "id": "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1411_dt0.25ms",
+     "key": 1411,
+     "original_tonic_case": "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1411_dt0.25ms",
+     "differs": {
+      "case": [
+       "block",
+       "id",
+       "id_prefix",
+       "release",
+       "spec_notes",
+       "variant"
+      ],
+      "field": [],
+      "tonic": [
+       "dp_per_s",
+       "mv_equivalent",
+       "state"
+      ]
+     },
+     "x0_sha": "ab4de3b49ef0921778de9aa6e7e191e6d30c0725e7fa38d7f04ea25d24f8b60b",
+     "x0_sha_of_the_brief": "ab4de3b49ef0921778de9aa6e7e191e6d30c0725e7fa38d7f04ea25d24f8b60b",
+     "dp_per_s": -30.76923076923077,
+     "mv_equivalent": -1.0,
+     "u_mv": 0.0,
+     "self_reference": true,
+     "ok": true
+    },
+    {
+     "id": "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1412_dt0.25ms",
+     "key": 1412,
+     "original_tonic_case": "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1412_dt0.25ms",
+     "differs": {
+      "case": [
+       "block",
+       "id",
+       "id_prefix",
+       "release",
+       "spec_notes",
+       "variant"
+      ],
+      "field": [],
+      "tonic": [
+       "dp_per_s",
+       "mv_equivalent",
+       "state"
+      ]
+     },
+     "x0_sha": "842f1d6e3609d1c41ce46cb5dc1f5d736fff9be350f998e13cd62c070aa0d424",
+     "x0_sha_of_the_brief": "842f1d6e3609d1c41ce46cb5dc1f5d736fff9be350f998e13cd62c070aa0d424",
+     "dp_per_s": -30.76923076923077,
+     "mv_equivalent": -1.0,
+     "u_mv": 0.0,
+     "self_reference": true,
+     "ok": true
+    }
+   ],
+   "allowed_difference": {
+    "case": [
+     "block",
+     "id",
+     "id_prefix",
+     "release",
+     "spec_notes",
+     "variant"
+    ],
+    "field": [],
+    "tonic": [
+     "dp_per_s",
+     "mv_equivalent",
+     "state"
+    ]
+   },
+   "keys": [
+    1405,
+    1406,
+    1407,
+    1408,
+    1409,
+    1410,
+    1411,
+    1412
+   ],
+   "state": {
+    "label": "Tm1",
+    "mv_equivalent": -1.0,
+    "dp_per_s": -30.76923076923077,
+    "dp_fraction": "-400/13",
+    "tonic_input_per_s": 333.8197585719854,
+    "tonic_input_of_the_specification_per_s": 333.8197585719854,
+    "native_tonic_input_per_s": 364.5889893412162
+   },
+   "pass_": true
+  },
+  "plan": {
+   "queue_sha256": "b4b8a8630b2e55d47997ae8b8478fc3d24ed032b259bd08ec0b13b245e09f75d",
+   "manifest_sha256": "a501fccca7a0cda346dfba551f6fc4a0e090edd1f6ee9408943b4ef9e08c882a",
+   "manifest_created": "2026-12-01 17:48:27 CET",
+   "block": "fit_tdcslow",
+   "phase": "base",
+   "kind": "production",
+   "records": 8,
+   "ids": [
+    "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms",
+    "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1406_dt0.25ms",
+    "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1407_dt0.25ms",
+    "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1408_dt0.25ms",
+    "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1409_dt0.25ms",
+    "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1410_dt0.25ms",
+    "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1411_dt0.25ms",
+    "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1412_dt0.25ms"
+   ],
+   "configuration_sha256": "d6baa14df2cd93eddc60375a8274e08d2d738805f8fc0c1e521232677da56bdc",
+   "manifest_configuration_sha256": "d6baa14df2cd93eddc60375a8274e08d2d738805f8fc0c1e521232677da56bdc",
+   "gates_sha256": "9efd4562fd2f16c8f7b18da243b32e3fd3e98fa08a15279bbb63611f2292374c",
+   "manifest_gates_sha256": "9efd4562fd2f16c8f7b18da243b32e3fd3e98fa08a15279bbb63611f2292374c",
+   "est_record_s": 3744.075105071068,
+   "min_free_gb": 60.0,
+   "budget_s": 18000.0,
+   "workers": 2,
+   "stagger_s": 300.0,
+   "sources": {
+    "manuscript/code/ping/r1_tdcslong.py": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+    "manuscript/code/ping/r1_tdcslow_check.py": "15b2bcb34dce7d71a560d134ab461cb2910f8e3c78684dd69a5f5b5ae28e1fda",
+    "manuscript/code/ping/r1_tdcslow_run.py": "13e3ae4aff00912634572f09cece9c5895f6d0c93d482a59180e6b07cda6376a",
+    "manuscript/code/ping/r1_tdcslong_report.py": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1",
+    "manuscript/code/ping/r1_tdcslow_report.py": "d41d32058944854eee4d7ecd0b49e181adae1fefbe49001efd61a19830557ba2",
+    "manuscript/code/ping/r1_tdcslow.py": "ae8244622c04084df8f12e810ad6ed5576e0528f25ffe8b02a8471abd3339f44"
+   },
+   "sources_on_disk": {
+    "manuscript/code/ping/r1_tdcslong.py": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+    "manuscript/code/ping/r1_tdcslow_check.py": "15b2bcb34dce7d71a560d134ab461cb2910f8e3c78684dd69a5f5b5ae28e1fda",
+    "manuscript/code/ping/r1_tdcslow_run.py": "13e3ae4aff00912634572f09cece9c5895f6d0c93d482a59180e6b07cda6376a",
+    "manuscript/code/ping/r1_tdcslong_report.py": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1",
+    "manuscript/code/ping/r1_tdcslow_report.py": "d41d32058944854eee4d7ecd0b49e181adae1fefbe49001efd61a19830557ba2",
+    "manuscript/code/ping/r1_tdcslow.py": "ae8244622c04084df8f12e810ad6ed5576e0528f25ffe8b02a8471abd3339f44"
+   },
+   "launch": "cd manuscript/code/ping && caffeinate -i ../.venv/bin/python r1_tdcslow_run.py run base <release-commit> <queue-sha256>",
+   "specification_pinned": true,
+   "files_of_the_phase_folder": [
+    "manifest.json",
+    "queue.json"
+   ],
+   "pass_": true
+  },
+  "identifiers": {
+   "declared": 24,
+   "distinct": 24,
+   "records_of_the_completed_study": 74,
+   "in_common": [],
+   "prefix": [
+    "s3b_tdcslowTm1"
+   ],
+   "pass_": true
+  }
+ },
+ "wall_s": 36.618999004364014,
+ "pass_all": true
+}

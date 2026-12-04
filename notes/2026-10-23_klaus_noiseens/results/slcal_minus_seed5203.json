@@ -1,0 +1,262 @@
+{
+ "status": "ok",
+ "id": "slcal_minus_seed5203",
+ "branch": "minus",
+ "kappa": 1.0,
+ "model_class": "calibrated signed-amplitude SL surrogate",
+ "physical_interpretation": {
+  "X1": "mathematical surrogate observation: r1 negative in the retained interval",
+  "X2": "r2 negative: physical-rate interpretation excluded"
+ },
+ "run_s": 121.04318690299988,
+ "observe_s": 78.4741849899292,
+ "full_s": 261.2216100692749,
+ "light_s": 313.83754897117615,
+ "wall_s": 795.2886850833893,
+ "rss_after_phase_bytes": {
+  "integration": 379748352,
+  "observe": 500105216,
+  "before_X1": 7214055424,
+  "X1_analyze": 24690360320,
+  "X1_spectra": 24690360320,
+  "X1": 24690360320,
+  "light_X1_light": 24690360320,
+  "light_X2_local": 24690360320,
+  "light_X2_reconstructed": 24690360320,
+  "light_envelope": 24690360320,
+  "light": 24690360320,
+  "peak_sampled": 24690360320
+ },
+ "peak_rss_bytes": 24690360320,
+ "disk": {
+  "free_start_gb": 440.32653312,
+  "scratch_gb": 40.9344,
+  "free_after_observe_gb": 396.780732416
+ },
+ "npz_sha256": "24c02f0705ce106362b5f58e6f1fa3db3423996f6067b56484dfe2aa3a8a6d7d",
+ "archive": "notes/2026-10-23_klaus_noiseens/records/slcal_minus_seed5203_X1.npz",
+ "component_bold_closure": {
+  "waveform_max_rel": 1.722347781127411e-14,
+  "windows": [
+   {
+    "window": [
+     400.0,
+     1400.0
+    ],
+    "cov_rel_frobenius": 5.751285264058329e-15,
+    "coef_max_abs_rel": 6.2625324593669825e-15
+   },
+   {
+    "window": [
+     1400.0,
+     2400.0
+    ],
+    "cov_rel_frobenius": 5.419030923192766e-15,
+    "coef_max_abs_rel": 5.012261326072266e-15
+   }
+  ],
+  "nodes": 82,
+  "tol": 1e-09,
+  "pass": true
+ },
+ "light": {
+  "X1_light": {
+   "file": "notes/2026-10-23_klaus_noiseens/light/slcal_minus_seed5203_X1_light.npz",
+   "sha256": "c9db6be700e4758a5a4ef4cb16719f2827ba19705c167ae16aaccdef993399c3",
+   "bold_power_median": [
+    2.376685265429666e-07,
+    2.534916863854273e-07
+   ],
+   "rate_power_median": [
+    2.1112970004077034e-06,
+    2.202072120294122e-06
+   ],
+   "unassessed": 0,
+   "cn_available": 82,
+   "component_bold_closure": null,
+   "component_attribution": "not computed for this observation"
+  },
+  "X2_local": {
+   "file": "notes/2026-10-23_klaus_noiseens/light/slcal_minus_seed5203_X2_local.npz",
+   "sha256": "670bebb76a8e6e11a349880a96f7acfb9f39d1737013a5fe6f053356d3047a84",
+   "bold_power_median": [
+    2.4265762667970577e-07,
+    2.5515105927683835e-07
+   ],
+   "rate_power_median": [
+    2.4080969820106465e-06,
+    2.470528137046705e-06
+   ],
+   "unassessed": 0,
+   "cn_available": 82,
+   "component_bold_closure": {
+    "waveform_max_rel": 1.5089989476433545e-14,
+    "windows": [
+     {
+      "window": [
+       400.0,
+       1400.0
+      ],
+      "cov_rel_frobenius": 5.672580338983738e-15,
+      "coef_max_abs_rel": 6.151677334269806e-15
+     },
+     {
+      "window": [
+       1400.0,
+       2400.0
+      ],
+      "cov_rel_frobenius": 5.593163161221052e-15,
+      "coef_max_abs_rel": 6.0517611662875915e-15
+     }
+    ],
+    "nodes": 82,
+    "tol": 1e-09,
+    "pass": true
+   },
+   "component_attribution": "available"
+  },
+  "X2_reconstructed": {
+   "file": "notes/2026-10-23_klaus_noiseens/light/slcal_minus_seed5203_X2_reconstructed.npz",
+   "sha256": "0f2133ffe024b689272d18c1b6dd6497eb9bdfd4abcf6cb34346be436e4bb8db",
+   "bold_power_median": [
+    2.4123659185890166e-07,
+    2.5404751142829056e-07
+   ],
+   "rate_power_median": [
+    2.4080969820106465e-06,
+    2.470528137046705e-06
+   ],
+   "unassessed": 0,
+   "cn_available": 82,
+   "component_bold_closure": {
+    "waveform_max_rel": 2.1640475170729836e-14,
+    "windows": [
+     {
+      "window": [
+       400.0,
+       1400.0
+      ],
+      "cov_rel_frobenius": 7.146854630161249e-15,
+      "coef_max_abs_rel": 9.732291883074308e-15
+     },
+     {
+      "window": [
+       1400.0,
+       2400.0
+      ],
+      "cov_rel_frobenius": 6.998901993804614e-15,
+      "coef_max_abs_rel": 7.59391637209905e-15
+     }
+    ],
+    "nodes": 82,
+    "tol": 1e-09,
+    "pass": true
+   },
+   "component_attribution": "available"
+  },
+  "envelope": {
+   "file": "notes/2026-10-23_klaus_noiseens/light/slcal_minus_seed5203_envelope.npz",
+   "sha256": "757c14b0689193321c465ec4ad73d3bb9ca04989de817bd9858ad0af4fe49b24",
+   "bold_power_median": [
+    0.0002862875770368329,
+    0.00028759919843178384
+   ],
+   "rate_power_median": [
+    1769346.1588088037,
+    1804425.4307975871
+   ],
+   "unassessed": 0,
+   "cn_available": 0,
+   "component_bold_closure": null,
+   "component_attribution": "not computed for this observation"
+  }
+ },
+ "light_vs_full": {
+  "coef_max_rel": 0.0,
+  "power_max_rel": 0.0,
+  "bold_mu_equal": true,
+  "status_equal": true,
+  "pass": true
+ },
+ "physical": {
+  "r1_negative": 757043,
+  "r1_over": 0,
+  "r1_min": -0.29016418732643856,
+  "r1_max": 1.2158564912341,
+  "r2_negative": 7366,
+  "r2_over": 0,
+  "r2_min": -0.11909160958364275,
+  "r2_max": 1.4942846247819157,
+  "per_window_r1_negative": [
+   314769,
+   316935,
+   631704
+  ],
+  "per_window_r2_negative": [
+   3103,
+   3142,
+   6245
+  ],
+  "per_window_r2_min": [
+   -0.11569248525230656,
+   -0.11909160958364275,
+   -0.11909160958364275
+  ]
+ },
+ "native_normalization": {
+  "source": "notes/2026-10-22_klaus_noisyf/records/s3b_q2mnative_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms.npz",
+  "sha256": "9b038fbf9ce7c4e28536e5fdc80ce6752f6c02e336923583c3ca318f4f1b9969"
+ },
+ "zdata": {
+  "z_1ms": "notes/2026-10-23_klaus_noiseens/zdata/slcal_minus_seed5203_z1ms.npy",
+  "z_1ms_sha256": "d0bc6afe0af75833d881b8e47177c9ff40cf7529acd817cd2e890ce222fdf5ca",
+  "xi": "notes/2026-10-23_klaus_noiseens/zdata/slcal_minus_seed5203_xi05ms.npy",
+  "xi_sha256": "c0fcc4735c71ec64f0f712dd57dc540a630ef1557e5564a2636252d69abc9df3",
+  "verified_against_scratch": true
+ },
+ "acceptance": {
+  "x1_component_closure": true,
+  "x1_light_vs_full": true,
+  "saved_zdata_verified": true,
+  "pass": true
+ },
+ "deleted": [
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noiseens/slcal_minus_seed5203_r1.dat",
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noiseens/slcal_minus_seed5203_c1.dat",
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noiseens/slcal_minus_seed5203_zp.dat",
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noiseens/slcal_minus_seed5203_raw.dat",
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noiseens/slcal_minus_seed5203_x.dat",
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noiseens/slcal_minus_seed5203_z.dat",
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noiseens/slcal_minus_seed5203_r2.dat",
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noiseens/slcal_minus_seed5203_c2.dat",
+  "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noiseens/slcal_minus_seed5203_e.dat"
+ ],
+ "scratch_kept": null,
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMBA_NUM_THREADS": "1",
+  "numba_get_num_threads": 1
+ },
+ "resumed_from": null,
+ "source_validation": null,
+ "io_reference": null,
+ "zdata_retired": {
+  "after": "acceptance (saved_zdata_verified bitwise against the scratch)",
+  "files": [
+   {
+    "path": "notes/2026-10-23_klaus_noiseens/zdata/slcal_minus_seed5203_z1ms.npy",
+    "bytes": 3148800128,
+    "sha256": "d0bc6afe0af75833d881b8e47177c9ff40cf7529acd817cd2e890ce222fdf5ca"
+   },
+   {
+    "path": "notes/2026-10-23_klaus_noiseens/zdata/slcal_minus_seed5203_xi05ms.npy",
+    "bytes": 3148800128,
+    "sha256": "c0fcc4735c71ec64f0f712dd57dc540a630ef1557e5564a2636252d69abc9df3"
+   }
+  ],
+  "when": "2026-10-23 14:49:52 CEST"
+ }
+}

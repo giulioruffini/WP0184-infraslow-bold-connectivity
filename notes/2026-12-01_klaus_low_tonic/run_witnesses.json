@@ -1,0 +1,3176 @@
+{
+ "created": "2026-12-01 18:09:49 CET",
+ "sources": {
+  "manuscript/code/ping/r1_tdcslong.py": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+  "manuscript/code/ping/r1_tdcslow_check.py": "15b2bcb34dce7d71a560d134ab461cb2910f8e3c78684dd69a5f5b5ae28e1fda",
+  "manuscript/code/ping/r1_tdcslow_run.py": "13e3ae4aff00912634572f09cece9c5895f6d0c93d482a59180e6b07cda6376a",
+  "manuscript/code/ping/r1_tdcslong_report.py": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1",
+  "manuscript/code/ping/r1_tdcslow_report.py": "d41d32058944854eee4d7ecd0b49e181adae1fefbe49001efd61a19830557ba2",
+  "manuscript/code/ping/r1_tdcslow.py": "ae8244622c04084df8f12e810ad6ed5576e0528f25ffe8b02a8471abd3339f44"
+ },
+ "launcher_sha256": "13e3ae4aff00912634572f09cece9c5895f6d0c93d482a59180e6b07cda6376a",
+ "coordinator_sha256": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff",
+ "gates_absent": {
+  "production": [],
+  "benchmark": [
+   "gates_benchmark.json is absent: the benchmark gates are set from measured evidence, not from this file"
+  ],
+  "pass_": true
+ },
+ "launch_state_on_witness_gates": {
+  "problems": [],
+  "gates_problems": [],
+  "pass_": true
+ },
+ "changed_pin": {
+  "problems": [
+   "pin changed: manuscript/code/ping/r1_q2natc.py"
+  ],
+  "pass_": true
+ },
+ "unpinned_source": {
+  "problems": [
+   "unpinned source: manuscript/code/ping/extra.py",
+   "the evidence named by the gates was measured on worker pins that differ from the current ones"
+  ],
+  "pass_": true
+ },
+ "changed_worker": {
+  "problems": [
+   "source changed: manuscript/code/ping/r1_tdcslong.py"
+  ],
+  "pass_": true
+ },
+ "changed_launcher": {
+  "problems": [
+   "source changed: manuscript/code/ping/r1_tdcslow_run.py"
+  ],
+  "pass_": true
+ },
+ "changed_coordinator": {
+  "problems": [
+   "coordinator r1_tdcsdose_run.py differs from the reviewed coordinator"
+  ],
+  "pass_": true
+ },
+ "changed_frozen_source": {
+  "problems": [
+   "frozen source changed: manuscript/code/ping/r1_tdcs.py"
+  ],
+  "pass_": true
+ },
+ "changed_runtime": {
+  "problems": [
+   "gates or runtime configuration differ from the manifest"
+  ],
+  "pass_": true
+ },
+ "manifest_of_another_kind": {
+  "problems": [
+   "manifest belongs to another kind or block"
+  ],
+  "pass_": true
+ },
+ "changed_configuration": {
+  "problems": [
+   "confirmation configuration differs from the manifest"
+  ],
+  "pass_": true
+ },
+ "queue_differs_from_rebuilt_cases": {
+  "problems": [
+   "queue differs from the rebuilt cases"
+  ],
+  "pass_": true
+ },
+ "cumulative_budget": {
+  "budget_s": 3600.0,
+  "record_estimate_s": 900.0,
+  "spent_after_attempts": [
+   0.0,
+   1000.0,
+   2800.0
+  ],
+  "remaining_after_attempts": [
+   3600.0,
+   2600.0,
+   800.0
+  ],
+  "problems_after_attempts": [
+   [],
+   [],
+   [
+    "the elapsed budget of this release is spent: 2800 s of 3600 s were used by its closed blocks and less than one record estimate (900 s) remains; a further attempt needs a later technical release that extends the budget"
+   ]
+  ],
+  "blocks_of_another_release_not_counted": true,
+  "block_without_elapsed_time": [
+   "a closed block of this release carries no finite elapsed time: the remaining budget is unknown"
+  ],
+  "budget_of_the_arm_phase_s": 7200.0,
+  "budget_of_the_base_phase_s": 3600.0,
+  "pass_": true
+ },
+ "gates_on_failed_evidence": {
+  "problems": [
+   "the evidence named by the gates is missing or changed"
+  ],
+  "pass_": true
+ },
+ "gates_on_changed_evidence": {
+  "problems": [
+   "the evidence named by the gates is missing or changed"
+  ],
+  "pass_": true
+ },
+ "gates_on_evidence_of_another_worker": {
+  "problems": [
+   "the evidence named by the gates was measured on worker pins that differ from the current ones"
+  ],
+  "pass_": true
+ },
+ "gates_with_values_that_are_not_finite_and_positive": {
+  "problems": {
+   "record_estimate_not_finite": [
+    "gates lack a finite positive disk requirement, record estimate or elapsed budget"
+   ],
+   "disk_requirement_not_positive": [
+    "gates lack a finite positive disk requirement, record estimate or elapsed budget"
+   ],
+   "budget_of_one_phase_absent": [
+    "gates lack a finite positive disk requirement, record estimate or elapsed budget"
+   ],
+   "budget_infinite": [
+    "gates lack a finite positive disk requirement, record estimate or elapsed budget"
+   ],
+   "one_budget_for_both_phases": [
+    "gates lack a finite positive disk requirement, record estimate or elapsed budget"
+   ]
+  },
+  "pass_": true
+ },
+ "gates_of_another_kind": {
+  "problems": [
+   "gates file is of another kind"
+  ],
+  "pass_": true
+ },
+ "continuation_attempts": {
+  "empty": [
+   0,
+   [],
+   []
+  ],
+  "open_block": [
+   1,
+   [
+    "an earlier block of this release is not closed in the ledger"
+   ],
+   []
+  ],
+  "closed_block": [
+   1,
+   [],
+   [
+    "x"
+   ]
+  ],
+  "other_release": [
+   0,
+   [
+    "the ledger holds blocks of another release: ['rel']"
+   ],
+   []
+  ],
+  "completion_without_start_and_attempt": [
+   1,
+   [
+    "the job_done row of x names attempt None inside attempt 1"
+   ],
+   []
+  ],
+  "pass_": true
+ },
+ "evidence_now": {
+  "problems": [
+   "run_witnesses.json missing",
+   "report_witness.json missing"
+  ],
+  "note": "the evidence the launch gate requires, as it stands; the fixture and the report witness are produced before a release",
+  "pass_": true
+ },
+ "benchmark_declared": {
+  "ids": [
+   "s3b_tdcslowBUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+   "s3b_tdcslowBRnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms"
+  ],
+  "key": 1402,
+  "mv_equivalent": 0.0,
+  "arm": "native",
+  "options": {
+   "identity_check": true,
+   "modal_plv": false,
+   "demod_export": true,
+   "target_crossing_times": true,
+   "target_raw": true
+  },
+  "restart_points": [
+   2000000,
+   26000000,
+   "final"
+  ],
+  "keep_chain": [
+   true,
+   true
+  ],
+  "restart_points_s": [
+   500.0,
+   6500.0
+  ],
+  "restart_point_kinds": [
+   "inside the ramp",
+   "inside scoring window 6"
+  ],
+  "t_total_s": 11000.0,
+  "retained_s": 10400.0,
+  "checkpoints": 110,
+  "problems": [
+   [],
+   []
+  ],
+  "key_is_a_confirmation_key": false,
+  "one_numerical_case": true,
+  "identities_differ": true,
+  "pass_": true
+ },
+ "coordinator_unchanged": {
+  "file": "manuscript/code/ping/r1_tdcsdose_run.py",
+  "sha256": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff",
+  "reviewed_sha256": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff",
+  "accepted_witnesses_launcher": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff",
+  "schedule_defaults": {
+   "workers": 2,
+   "stagger_s": 300.0,
+   "mem_start2": 35,
+   "mem_run": 15,
+   "worker_ceiling_gb": 45.0,
+   "sum_ceiling_gb": 70.0,
+   "poll_s": 0.5,
+   "kill_wait_s": 60.0,
+   "accept_grace_s": 120.0,
+   "gate_timeout_s": 120.0
+  },
+  "pass_": true
+ },
+ "guards": {
+  "workers": 2,
+  "stagger_s": 300.0,
+  "mem_start2": 35,
+  "mem_run": 15,
+  "worker_ceiling_gb": 45.0,
+  "sum_ceiling_gb": 70.0,
+  "poll_s": 0.5,
+  "kill_wait_s": 60.0,
+  "accept_grace_s": 120.0,
+  "gate_timeout_s": 120.0,
+  "pass_": true
+ },
+ "coordinator_17": {
+  "concurrency_and_stagger": {
+   "max_concurrent": 2,
+   "start_gaps_s": [
+    1.2311837673187256,
+    2.044658899307251,
+    1.232943058013916
+   ],
+   "overlaps": 3,
+   "pass_": true
+  },
+  "second_start_memory_gate": {
+   "max_concurrent": 1,
+   "deferred": 2,
+   "pass_": true
+  },
+  "no_worker_low_memory_refused": {
+   "stop": "memory level 10.0 unreadable or below 15: start refused",
+   "kinds": {
+    "a": "job_skipped",
+    "b": "job_skipped"
+   },
+   "pass_": true
+  },
+  "no_worker_unreadable_memory_refused": {
+   "stop": "memory level None unreadable or below 15: start refused",
+   "kinds": {
+    "a": "job_skipped",
+    "b": "job_skipped"
+   },
+   "pass_": true
+  },
+  "runtime_memory_guard": {
+   "stop": "memory level 10 below 15",
+   "resource": "memory level 10 below 15",
+   "kinds": {
+    "r": "job_failed",
+    "s": "job_skipped"
+   },
+   "elapsed_s": 0.6168689727783203,
+   "pass_": true
+  },
+  "runtime_memory_unreadable": {
+   "stop": "monitor failure: memory level unreadable",
+   "kinds": {
+    "r": "job_failed"
+   },
+   "elapsed_s": 0.6140367984771729,
+   "pass_": true
+  },
+  "live_rss_unreadable": {
+   "stop": "monitor failure: RSS of live worker r unreadable",
+   "kinds": {
+    "r": "job_failed"
+   },
+   "elapsed_s": 0.41365504264831543,
+   "pass_": true
+  },
+  "worker_rss_ceiling": {
+   "stop": "rss 50.0 GB above the 45.0 GB worker ceiling",
+   "kinds": {
+    "r": "job_failed"
+   },
+   "elapsed_s": 0.41405487060546875,
+   "pass_": true
+  },
+  "combined_rss_ceiling": {
+   "stop": "combined worker RSS 80.0 GB above the 70.0 GB ceiling",
+   "kinds": {
+    "p": "job_failed",
+    "q": "job_failed"
+   },
+   "max_concurrent": 2,
+   "sum_peak": 80.0,
+   "elapsed_s": 0.8260142803192139,
+   "pass_": true
+  },
+  "normal_failure_running_completes": {
+   "kinds": {
+    "s1": "job_failed",
+    "s2": "job_skipped",
+    "s3": "job_skipped",
+    "s0": "job_done"
+   },
+   "stop": "stopped after s1: exit 1, breach None",
+   "resource": null,
+   "pass_": true
+  },
+  "stop_gate_race": {
+   "kinds": {
+    "A": "job_failed",
+    "B": "job_skipped"
+   },
+   "starts": [
+    "A"
+   ],
+   "pass_": true
+  },
+  "acceptance_exception": {
+   "kinds": {
+    "X": "job_failed",
+    "Y": "job_skipped"
+   },
+   "stop": "stopped after X: acceptance raised ValueError('malformed result')",
+   "elapsed_s": 0.8246369361877441,
+   "pass_": true
+  },
+  "acceptance_malformed_return": {
+   "kinds": {
+    "X": "job_failed"
+   },
+   "stop": "stopped after X: acceptance returned 'not a tuple'",
+   "pass_": true
+  },
+  "deadline_active_workers": {
+   "kinds": {
+    "p": "job_failed",
+    "q": "job_failed"
+   },
+   "stop": "shared deadline reached",
+   "elapsed_s": 3.265436887741089,
+   "rows": [
+    {
+     "kind": "job_failed",
+     "job": "p",
+     "code": -15,
+     "breach": "shared deadline reached",
+     "time": 1796145027.4795158
+    },
+    {
+     "kind": "job_failed",
+     "job": "q",
+     "code": -15,
+     "breach": "shared deadline reached",
+     "time": 1796145027.479529
+    }
+   ],
+   "pass_": true
+  },
+  "acceptance_hang_deadline": {
+   "kinds": {
+    "h": "job_failed"
+   },
+   "stop": "stopped after h: acceptance not completed by the shared deadline",
+   "elapsed_s": 4.067751169204712,
+   "pass_": true
+  },
+  "launch_failure": {
+   "kinds": {
+    "z": "job_failed",
+    "y": "job_skipped"
+   },
+   "stop": "launch failed for z: FileNotFoundError(2, 'No such file or directory')",
+   "pass_": true
+  },
+  "gate_refusal": {
+   "kinds": {
+    "g1": "job_skipped",
+    "g0": "job_done"
+   },
+   "stop": "deadline",
+   "pass_": true
+  }
+ },
+ "gate_and_failure": {
+  "throwing_gate_live_child": {
+   "kinds": {
+    "M": "job_skipped",
+    "N": "job_skipped",
+    "L": "job_failed"
+   },
+   "stop": "coordinator failure: gate raised OSError('source pin unreadable')",
+   "elapsed_s": 1.0286777019500732,
+   "children_dead": true,
+   "last_row": {
+    "kind": "block_done",
+    "block": "witness",
+    "release": "w",
+    "wall_s": 1.0285439491271973,
+    "stopped": "coordinator failure: gate raised OSError('source pin unreadable')",
+    "resource_stop": "coordinator failure: gate raised OSError('source pin unreadable')",
+    "coordinator_error": null,
+    "max_concurrent": 1,
+    "deferred_by_memory": 0,
+    "sum_rss_peak_gb": 0.1,
+    "memory_level_min": 90.0,
+    "samples": 4,
+    "max_sample_gap_s": 0.40923118591308594,
+    "ledger_errors": null,
+    "free_gb": 381.277274112,
+    "time": 1796145034.2246861
+   },
+   "breach": [
+    "coordinator failure: gate raised OSError('source pin unreadable')"
+   ],
+   "pass_": true
+  },
+  "throwing_gate_no_child": {
+   "kinds": {
+    "A": "job_skipped",
+    "B": "job_skipped"
+   },
+   "stop": "coordinator failure: gate raised OSError('source pin unreadable')",
+   "pass_": true
+  },
+  "hanging_gate_live_child": {
+   "kinds": {
+    "M": "job_skipped",
+    "L": "job_failed"
+   },
+   "stop": "coordinator failure: gate not completed in 2 s",
+   "elapsed_s": 2.443168878555298,
+   "children_dead": true,
+   "pass_": true
+  },
+  "monitor_active_during_gate": {
+   "samples_during_gate": 14,
+   "gate_s": 3.001593828201294,
+   "max_sample_gap_s": 0.2055509090423584,
+   "kinds": {
+    "M": "job_done",
+    "L": "job_done"
+   },
+   "starts": [
+    "L",
+    "M"
+   ],
+   "pass_": true
+  },
+  "ledger_failure_live_child": {
+   "kinds": {
+    "L": "job_failed",
+    "P": "job_skipped"
+   },
+   "stop": "coordinator failure: OSError('ledger write failed')",
+   "error": "coordinator failure: OSError('ledger write failed')",
+   "elapsed_s": 1.0264918804168701,
+   "children_dead": true,
+   "last_row": "block_done",
+   "pass_": true
+  },
+  "interrupt_live_child": {
+   "kinds": {
+    "L": "job_failed",
+    "Q": "job_skipped"
+   },
+   "stop": "coordinator failure: KeyboardInterrupt()",
+   "interrupted": true,
+   "children_dead": true,
+   "elapsed_s": 0.8191659450531006,
+   "pass_": true
+  },
+  "conditions_reread_after_gate": {
+   "kinds": {
+    "A": "job_done",
+    "B": "job_done",
+    "C": "job_done"
+   },
+   "max_concurrent": 1,
+   "deferred": 2,
+   "elapsed_s": 8.572242736816406,
+   "pass_": true
+  }
+ },
+ "acceptance": {
+  "baseline": {
+   "id": "s3b_tdcslowWnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+   "saved_accepted": true,
+   "problems": [],
+   "refusals": {
+    "wrong_release": {
+     "refused": true,
+     "problems": [
+      "identity release: archived 'witness-U', submitted 'other'",
+      "archived case differs from the submitted case in ['release']"
+     ]
+    },
+    "wrong_key": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['ic']"
+     ]
+    },
+    "wrong_initial_state": {
+     "refused": true,
+     "problems": [
+      "identity x0_sha: archived 'b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833', submitted '0000000000000000000000000000000000000000000000000000000",
+      "archived case differs from the submitted case in ['x0_sha']"
+     ]
+    },
+    "wrong_field": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field']"
+     ]
+    },
+    "other_tonic_increment": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field']"
+     ]
+    },
+    "result_other_tonic_input": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged",
+      "the worker did not integrate the declared tonic input, field and initial vector"
+     ]
+    },
+    "kernel_other_initial_vector": {
+     "refused": true,
+     "problems": [
+      "the worker did not integrate the declared tonic input, field and initial vector"
+     ]
+    },
+    "failed_observer_identity": {
+     "refused": true,
+     "problems": [
+      "the observer identity with the accepted functions is absent or failed"
+     ]
+    },
+    "failed_witness": {
+     "refused": true,
+     "problems": [
+      "witnesses failed: {'archive_identity': True, 'component_closure': False, 'fixed_normalization': True, 'bypass': True, 'delivery': True, 'observer_identity': Tru"
+     ]
+    },
+    "no_shadow_chain": {
+     "refused": true,
+     "problems": [
+      "result carries no shadow chain at the end of the shadow interval with zero field"
+     ]
+    },
+    "continuation_of_another_result": {
+     "refused": true,
+     "problems": [
+      "the continuation record belongs to another case or differs from the result"
+     ]
+    },
+    "continuation_hash_changed": {
+     "refused": true,
+     "problems": [
+      "continuation record missing or differs from the result"
+     ]
+    },
+    "fewer_attempts_claimed": {
+     "refused": true,
+     "problems": [
+      "attempt lineage of the result differs from the events of the record"
+     ]
+    },
+    "physical_count": {
+     "refused": true,
+     "problems": [
+      "result physical_ok_nodes 81 differs from archive 82"
+     ]
+    },
+    "export_of_another_archive": {
+     "refused": true,
+     "problems": [
+      "the all-parcel demodulation is missing or not bound to the archive"
+     ]
+    },
+    "means_hash_changed": {
+     "refused": true,
+     "problems": [
+      "the pinned normalization means of the baseline are missing or not bound to its archive"
+     ]
+    }
+   },
+   "pass_": true
+  },
+  "arm": {
+   "id": "s3b_tdcslowWpol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+   "saved_accepted": true,
+   "problems": [],
+   "refusals": {
+    "wrong_release": {
+     "refused": true,
+     "problems": [
+      "identity release: archived 'witness-arm', submitted 'other'",
+      "archived case differs from the submitted case in ['release']"
+     ]
+    },
+    "wrong_key": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['ic']"
+     ]
+    },
+    "wrong_initial_state": {
+     "refused": true,
+     "problems": [
+      "identity x0_sha: archived 'b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833', submitted '0000000000000000000000000000000000000000000000000000000",
+      "archived case differs from the submitted case in ['x0_sha']"
+     ]
+    },
+    "wrong_field": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field']"
+     ]
+    },
+    "other_tonic_increment": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['field']"
+     ]
+    },
+    "result_other_tonic_input": {
+     "refused": true,
+     "problems": [
+      "the result does not carry the declared tonic increment at the target with every other input unchanged",
+      "the worker did not integrate the declared tonic input, field and initial vector"
+     ]
+    },
+    "kernel_other_initial_vector": {
+     "refused": true,
+     "problems": [
+      "the worker did not integrate the declared tonic input, field and initial vector"
+     ]
+    },
+    "failed_observer_identity": {
+     "refused": true,
+     "problems": [
+      "the observer identity with the accepted functions is absent or failed"
+     ]
+    },
+    "failed_witness": {
+     "refused": true,
+     "problems": [
+      "witnesses failed: {'archive_identity': True, 'component_closure': False, 'fixed_normalization': True, 'bypass': True, 'delivery': True, 'observer_identity': Tru"
+     ]
+    },
+    "no_shadow_chain": {
+     "refused": true,
+     "problems": [
+      "result carries no shadow chain at the end of the shadow interval with zero field",
+      "shadow chain of the arm differs from that of its baseline"
+     ]
+    },
+    "continuation_of_another_result": {
+     "refused": true,
+     "problems": [
+      "the continuation record belongs to another case or differs from the result"
+     ]
+    },
+    "continuation_hash_changed": {
+     "refused": true,
+     "problems": [
+      "continuation record missing or differs from the result"
+     ]
+    },
+    "fewer_attempts_claimed": {
+     "refused": true,
+     "problems": [
+      "attempt lineage of the result differs from the events of the record"
+     ]
+    },
+    "physical_count": {
+     "refused": true,
+     "problems": [
+      "result physical_ok_nodes 81 differs from archive 82"
+     ]
+    },
+    "export_of_another_archive": {
+     "refused": true,
+     "problems": [
+      "the all-parcel demodulation is missing or not bound to the archive"
+     ]
+    },
+    "other_reference_means": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['native_reference']"
+     ]
+    },
+    "shadow_chain_differs_from_baseline": {
+     "refused": true,
+     "problems": [
+      "shadow chain of the arm differs from that of its baseline"
+     ]
+    }
+   },
+   "pass_": true
+  },
+  "pass_": true
+ },
+ "repairs": {
+  "scratch_sampler": {
+   "failed_attempt": {
+    "status": "failed",
+    "error": "RuntimeError('injected free-disk read error')",
+    "samples": 1,
+    "time_of_error_recorded": true
+   },
+   "attempts_in_file_after_retry": 2,
+   "failed_attempt_kept_unchanged": true,
+   "retry": {
+    "status": "ok",
+    "samples": 9,
+    "max_gap_s": 0.05545401573181152,
+    "peak_bytes": {
+     "case": 100
+    }
+   },
+   "retry_peak_is_its_own": true,
+   "failed_attempt_refused": [
+    "the scratch sampler failed or left no attempt: \"RuntimeError('injected free-disk read error')\""
+   ],
+   "retry_accepted": [],
+   "ok": true,
+   "coverage_refusals": {
+    "no_sample": [
+     "the scratch sampler took 0 samples: no coverage is established"
+    ],
+    "one_sample": [
+     "the scratch sampler took 1 samples: no coverage is established"
+    ],
+    "gap_between_samples": [
+     "scratch sampler: between samples 30.0 s above the tolerance of 10.0 s"
+    ],
+    "first_sample_late": [
+     "scratch sampler: start to first sample 15.0 s above the tolerance of 10.0 s"
+    ],
+    "last_sample_early": [
+     "scratch sampler: last sample to stop 15.0 s above the tolerance of 10.0 s"
+    ],
+    "time_not_finite": [
+     "the scratch sampler carries a time that is absent or not finite"
+    ],
+    "time_absent": [
+     "the scratch sampler carries a time that is absent or not finite"
+    ],
+    "status_absent": [
+     "the scratch sampler failed or left no attempt: None"
+    ],
+    "free_disk_not_finite": [
+     "free_gb_min is inf: not a finite positive value"
+    ],
+    "peak_not_positive": [
+     "peak_bytes is {'case': 0}: not a finite positive value"
+    ],
+    "peak_not_finite": [
+     "sum_peak_bytes is nan: not a finite positive value"
+    ],
+    "block_outside_the_sampled_span": [
+     "the scratch sampler does not cover the block from its opening to its closing"
+    ],
+    "attempt_absent": [
+     "the scratch sampler left no attempt"
+    ]
+   },
+   "block_inside_the_sampled_span": [],
+   "tolerance": {
+    "max_gap_s": 10.0,
+    "rule": "largest interval, in seconds, that the resource acceptance tolerates between consecutive samples of a resource monitor, between the start of the measured interval and the first sample, and between the last sample and its end: five intervals of the 2-s scratch sampler of the benchmark; fixed here before the benchmark, not chosen from its gaps"
+   },
+   "values": {
+    "accepted": [],
+    "refused": {
+     "nan": [
+      "a is nan: not a finite positive value"
+     ],
+     "infinite": [
+      "a is inf: not a finite positive value"
+     ],
+     "zero": [
+      "a is 0.0: not a finite positive value"
+     ],
+     "negative": [
+      "b is {'x': -1.0, 'y': 3.0}: not a finite positive value"
+     ],
+     "absent": [
+      "a is None: not a finite positive value"
+     ],
+     "boolean": [
+      "a is True: not a finite positive value"
+     ],
+     "empty": [
+      "b is {}: not a finite positive value"
+     ]
+    }
+   }
+  },
+  "slow_signals": {
+   "unaltered": {
+    "time_equal": true,
+    "slow_compared": true,
+    "export_equals_archive": true,
+    "a_max_rel": 3.4768244516665128e-15,
+    "c_max_rel": 2.1985587987779024e-15,
+    "s_max_rel": 5.501189090101608e-13,
+    "sC_max_rel": 3.207244370531994e-14,
+    "drive_max_rel": 3.3058596568681817e-13,
+    "largest": 5.501189090101608e-13,
+    "pass_": true,
+    "window_fields": [
+     "envelope",
+     "incoming_envelope",
+     "slow_drive",
+     "slow_incoming",
+     "slow_rate"
+    ]
+   },
+   "slow_rate_scaled_by_1e-6": {
+    "time_equal": true,
+    "slow_compared": true,
+    "export_equals_archive": true,
+    "a_max_rel": 3.4768244516665128e-15,
+    "c_max_rel": 2.1985587987779024e-15,
+    "s_max_rel": 1.0000001664091812e-06,
+    "sC_max_rel": 3.207244370531994e-14,
+    "drive_max_rel": 6.101066618222816e-07,
+    "largest": 2.0000010050313932e-06,
+    "pass_": false,
+    "window_fields": [
+     "envelope",
+     "incoming_envelope",
+     "slow_drive",
+     "slow_incoming",
+     "slow_rate"
+    ]
+   },
+   "slow_incoming_signal_shifted_by_1e-6": {
+    "time_equal": true,
+    "slow_compared": true,
+    "export_equals_archive": true,
+    "a_max_rel": 3.4768244516665128e-15,
+    "c_max_rel": 2.1985587987779024e-15,
+    "s_max_rel": 5.501189090101608e-13,
+    "sC_max_rel": 9.999999886981488e-07,
+    "drive_max_rel": 6.154740028121764e-07,
+    "largest": 8.007980388691216e-06,
+    "pass_": false,
+    "window_fields": [
+     "envelope",
+     "incoming_envelope",
+     "slow_drive",
+     "slow_incoming",
+     "slow_rate"
+    ]
+   },
+   "export_of_other_demodulates": {
+    "time_equal": true,
+    "slow_compared": false,
+    "export_equals_archive": false,
+    "a_max_rel": 3.4768244516665128e-15,
+    "c_max_rel": 2.1985587987779024e-15,
+    "s_max_rel": 5.501189090101608e-13,
+    "sC_max_rel": 3.207244370531994e-14,
+    "drive_max_rel": 3.3058596568681817e-13,
+    "largest": 5.501189090101608e-13,
+    "pass_": false,
+    "window_fields": [
+     "envelope",
+     "incoming_envelope",
+     "slow_drive",
+     "slow_incoming",
+     "slow_rate"
+    ]
+   },
+   "export_absent": {
+    "time_equal": true,
+    "slow_compared": false,
+    "export_equals_archive": null,
+    "a_max_rel": 3.4768244516665128e-15,
+    "c_max_rel": 2.1985587987779024e-15,
+    "s_max_rel": null,
+    "sC_max_rel": null,
+    "drive_max_rel": null,
+    "largest": 3.6637359812630166e-15,
+    "pass_": false,
+    "window_fields": [
+     "envelope",
+     "incoming_envelope"
+    ]
+   },
+   "tolerance": 1e-09,
+   "ok": true
+  },
+  "declared_windows": {
+   "every_declared_window": {
+    "time_equal": true,
+    "slow_compared": true,
+    "export_equals_archive": true,
+    "a_max_rel": 3.4768244516665128e-15,
+    "c_max_rel": 2.1985587987779024e-15,
+    "s_max_rel": 5.501189090101608e-13,
+    "sC_max_rel": 3.207244370531994e-14,
+    "drive_max_rel": 3.3058596568681817e-13,
+    "largest": 5.501189090101608e-13,
+    "pass_": true,
+    "window_fields": [
+     "envelope",
+     "incoming_envelope",
+     "slow_drive",
+     "slow_incoming",
+     "slow_rate"
+    ],
+    "windows_of_the_case": 2,
+    "windows_compared": 2
+   },
+   "one_guarded_window_left_out": {
+    "time_equal": true,
+    "slow_compared": true,
+    "export_equals_archive": true,
+    "a_max_rel": 3.4768244516665128e-15,
+    "c_max_rel": 2.1985587987779024e-15,
+    "s_max_rel": 5.501189090101608e-13,
+    "sC_max_rel": 3.207244370531994e-14,
+    "drive_max_rel": 3.3058596568681817e-13,
+    "largest": 5.501189090101608e-13,
+    "pass_": false,
+    "window_fields": [
+     "envelope",
+     "incoming_envelope",
+     "slow_drive",
+     "slow_incoming",
+     "slow_rate"
+    ],
+    "windows_of_the_case": 2,
+    "windows_compared": 1
+   },
+   "no_guarded_window": {
+    "time_equal": true,
+    "slow_compared": true,
+    "export_equals_archive": true,
+    "a_max_rel": 3.4768244516665128e-15,
+    "c_max_rel": 2.1985587987779024e-15,
+    "s_max_rel": 5.501189090101608e-13,
+    "sC_max_rel": 3.207244370531994e-14,
+    "drive_max_rel": 3.3058596568681817e-13,
+    "largest": 5.501189090101608e-13,
+    "pass_": false,
+    "window_fields": [],
+    "windows_of_the_case": 2,
+    "windows_compared": 0
+   },
+   "ok": true
+  },
+  "admitted_block": {
+   "pass_all": true,
+   "pass_trajectories": true,
+   "pass_resources": true,
+   "problems": [],
+   "comparator_calls": 4,
+   "error": null,
+   "attempts": [
+    1,
+    4
+   ],
+   "target_largest": [
+    5.501189090101608e-13,
+    5.501189090101608e-13
+   ],
+   "slow_signals_compared": [
+    true,
+    true
+   ],
+   "evidence_names_the_sources_of_the_manifest": true,
+   "admitted_release": "witness-process",
+   "kept_chains_untouched": true,
+   "kept_chain_files": 88,
+   "chains_named_as_kept": true,
+   "benchmark_json_written": true,
+   "ok": true
+  },
+  "second_report": {
+   "pass_all": true,
+   "earlier_report_kept": [
+    "benchmark.superseded_00.json"
+   ],
+   "ok": true
+  },
+  "altered_blocks": {
+   "no_manifest": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "absent in the block folder: ['manifest.json']"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "manifest_of_another_worker": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "the worker pins of the manifest differ from the current ones in 1 files, first ['manuscript/code/ping/r1_tdcslong.py']",
+     "block 1 was opened under another manifest, queue, pin set, source set, coordinator or phase",
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: the worker pins in the archive sidecar differ from the manifest's",
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: the worker pins of the record's genesis differ from the manifest's"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "worker_changed_since_the_manifest": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "the worker pins of the manifest differ from the current ones in 1 files, first ['manuscript/code/ping/r1_tdcslong.py']"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "block_opened_under_other_sources": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "block 1 was opened under another manifest, queue, pin set, source set, coordinator or phase"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "submitted_cases_of_another_release": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "the job_start row of s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms in attempt 1 does not carry the hash of its submitted case",
+     "the job_start row of s3b_tdcslowPXnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms in attempt 1 does not carry the hash of its submitted case",
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: the submitted case is not the queue case under the release 'witness-process' of the ledger",
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: identity release: archived 'witness-process', submitted 'another'"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "ledger_of_two_releases": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "the ledger holds blocks of more than one release: ['another', 'witness-process']",
+     "block 2 was opened under another manifest, queue, pin set, source set, coordinator or phase",
+     "the benchmark has more than one block"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "block_not_closed": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "a block of the ledger is not closed by its block_done"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "block_stopped": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "a block that must have ended without a stop was stopped: shared deadline reached"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "record_not_accepted_in_the_ledger": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "records not accepted in the ledger: ['s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms']"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "result_failed": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: result status 'failed'"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "witness_failed": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: witnesses failed: {'archive_identity': True, 'component_closure': True, 'fixed_normalization': True, 'bypass': True, 'delivery': True, 'observer_identity': False, 'co"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "ledger_exit_code_nonzero": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: the ledger row carries exit code 9, breach None or problems",
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: breach None / exit 9",
+     "s3b_tdcslowPXnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: the ledger row carries exit code 9, breach None or problems",
+     "s3b_tdcslowPXnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: breach None / exit 9"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "ledger_names_another_archive": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: npz_sha256: the ledger row differs from the result",
+     "s3b_tdcslowPXnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: npz_sha256: the ledger row differs from the result"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "archive_changed": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: archive hash differs between file, result and sidecar",
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: npz_sha256: the file is missing or differs from the result"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "continuation_record_changed": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: continuation record missing or differs from the result",
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: continuation_sha256: the file is missing or differs from the result"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "pinned_means_changed": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: the pinned normalization means of the baseline are missing or not bound to its archive",
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: normalization_sha256: the file is missing or differs from the result"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "demodulation_export_changed": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: the all-parcel demodulation is missing or not bound to the archive",
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: diagnostic_export_sha256: the file is missing or differs from the result"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "target_traces_changed": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: target_traces_sha256: the file is missing or differs from the result"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "sidecar_worker_pin_zeroed": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: the worker pins in the archive sidecar differ from the manifest's"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "queue_of_another_case": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "the queue file differs from the manifest",
+     "the queue differs from the rebuilt cases",
+     "s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms: the submitted case is not the queue case under the release 'witness-process' of the ledger"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "invalid_facts_under_passing_comparisons": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "absent in the block folder: ['manifest.json']"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "scratch_sampler_without_samples": {
+    "pass_all": false,
+    "pass_trajectories": true,
+    "pass_resources": false,
+    "problems": [
+     "the scratch sampler took 0 samples: no coverage is established",
+     "peak_scratch_gb_per_worker is None: not a finite positive value",
+     "peak_scratch_gb_combined is None: not a finite positive value",
+     "free_gb_min is None: not a finite positive value"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 4,
+    "error": null,
+    "ok": true
+   },
+   "scratch_sampler_failed": {
+    "pass_all": false,
+    "pass_trajectories": true,
+    "pass_resources": false,
+    "problems": [
+     "the scratch sampler failed or left no attempt: \"RuntimeError('injected free-disk read error')\"",
+     "peak_scratch_gb_per_worker is None: not a finite positive value",
+     "peak_scratch_gb_combined is None: not a finite positive value",
+     "free_gb_min is None: not a finite positive value"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 4,
+    "error": null,
+    "ok": true
+   },
+   "scratch_sampler_gap": {
+    "pass_all": false,
+    "pass_trajectories": true,
+    "pass_resources": false,
+    "problems": [
+     "scratch sampler: between samples 60.0 s above the tolerance of 10.0 s",
+     "peak_scratch_gb_per_worker is None: not a finite positive value",
+     "peak_scratch_gb_combined is None: not a finite positive value",
+     "free_gb_min is None: not a finite positive value"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 4,
+    "error": null,
+    "ok": true
+   },
+   "scratch_sampler_of_another_attempt": {
+    "pass_all": false,
+    "pass_trajectories": true,
+    "pass_resources": false,
+    "problems": [
+     "0 scratch-sampler attempts belong to this block, one is required",
+     "peak_scratch_gb_per_worker is None: not a finite positive value",
+     "peak_scratch_gb_combined is None: not a finite positive value",
+     "free_gb_min is None: not a finite positive value"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 4,
+    "error": null,
+    "ok": true
+   },
+   "no_scratch_sampler_file": {
+    "pass_all": false,
+    "pass_trajectories": true,
+    "pass_resources": false,
+    "problems": [
+     "0 scratch-sampler attempts belong to this block, one is required",
+     "peak_scratch_gb_per_worker is None: not a finite positive value",
+     "peak_scratch_gb_combined is None: not a finite positive value",
+     "free_gb_min is None: not a finite positive value"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 4,
+    "error": null,
+    "ok": true
+   },
+   "combined_memory_not_finite": {
+    "pass_all": false,
+    "pass_trajectories": true,
+    "pass_resources": false,
+    "problems": [
+     "sum_rss_peak_gb is nan: not a finite positive value"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 4,
+    "error": null,
+    "ok": true
+   },
+   "monitor_gap": {
+    "pass_all": false,
+    "pass_trajectories": true,
+    "pass_resources": false,
+    "problems": [
+     "the coordinator's monitor took 260 samples with a largest gap of 45.0 s: outside the tolerance of 10.0 s"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 4,
+    "error": null,
+    "ok": true
+   },
+   "one_worker_at_a_time": {
+    "pass_all": false,
+    "pass_trajectories": true,
+    "pass_resources": false,
+    "problems": [
+     "1 workers ran at a time; the overlap of 2 was not measured"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 4,
+    "error": null,
+    "ok": true
+   },
+   "ok": true
+  },
+  "attempt_binding": {
+   "job_done_after_the_close_of_its_attempt": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "the job_done row of s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms lies outside every attempt of the ledger",
+     "records not accepted in the ledger: ['s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms']"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "job_done_naming_another_attempt": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "the job_done row of s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms names attempt 99 inside attempt 1",
+     "records not accepted in the ledger: ['s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms']"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "job_start_naming_another_attempt": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "the job_start row of s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms names attempt 99 inside attempt 1",
+     "the job_done row of s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms has no job_start row of attempt 1 before it",
+     "records not accepted in the ledger: ['s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms']"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "job_start_after_the_close_of_its_attempt": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "the job_done row of s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms has no job_start row of attempt 1 before it",
+     "the job_start row of s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms lies outside every attempt of the ledger",
+     "records not accepted in the ledger: ['s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms']"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "job_done_without_its_job_start": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "the job_done row of s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms has no job_start row of attempt 1 before it",
+     "records not accepted in the ledger: ['s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms']"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "job_start_of_another_case": {
+    "pass_all": false,
+    "pass_trajectories": false,
+    "pass_resources": false,
+    "problems": [
+     "the job_start row of s3b_tdcslowPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms in attempt 1 does not carry the hash of its submitted case"
+    ],
+    "reason_as_expected": true,
+    "comparator_calls": 0,
+    "error": null,
+    "ok": true
+   },
+   "ok": true
+  },
+  "resumed_block": {
+   "admitted": {
+    "problems": [],
+    "attempts": 2,
+    "release": "fixture",
+    "worker_attempts_of_the_records": {
+     "s3b_tdcslowGnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms": 4,
+     "s3b_tdcslowHnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms": 2
+    },
+    "ok": true
+   },
+   "records_bound_to_their_attempt": {
+    "accepted_in_attempt": {
+     "s3b_tdcslowGnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms": 1,
+     "s3b_tdcslowHnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms": 2
+    },
+    "expected": {
+     "s3b_tdcslowGnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms": 1,
+     "s3b_tdcslowHnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms": 2
+    },
+    "ok": true
+   },
+   "altered": {
+    "completion_of_the_first_attempt_moved_into_the_second": {
+     "problems": [
+      "the job_done row of s3b_tdcslowGnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms names attempt 1 inside attempt 2",
+      "records not accepted in the ledger: ['s3b_tdcslowGnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms']"
+     ],
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "completion_between_the_two_attempts": {
+     "problems": [
+      "the job_done row of s3b_tdcslowGnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms lies outside every attempt of the ledger",
+      "records not accepted in the ledger: ['s3b_tdcslowGnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms']"
+     ],
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "completion_inside_the_first_attempt_naming_the_second": {
+     "problems": [
+      "the job_done row of s3b_tdcslowGnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms names attempt 2 inside attempt 1",
+      "records not accepted in the ledger: ['s3b_tdcslowGnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms']"
+     ],
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "completion_of_the_second_attempt_without_its_start": {
+     "problems": [
+      "the job_done row of s3b_tdcslowHnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms has no job_start row of attempt 2 before it",
+      "records not accepted in the ledger: ['s3b_tdcslowHnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms']"
+     ],
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "ok": true
+   },
+   "ok": true
+  },
+  "production_gates": {
+   "the_assembled_block_under_its_own_cases": {
+    "problems": [],
+    "phase_records": {
+     "base": 8,
+     "arm": 16
+    },
+    "phase_budget_s": {
+     "base": 660.0,
+     "arm": 1020.0
+    },
+    "record_estimate_s": 90.0
+   },
+   "the_assembled_block_as_the_benchmark": [
+    "the records of the evidence are not the declared benchmark pair"
+   ],
+   "benchmark_of_another_worker": [
+    "the benchmark ran on worker pins that differ from the current ones"
+   ],
+   "benchmark_with_a_failed_resource_measurement": [
+    "the resource measurement of the benchmark is failed, absent or incomplete"
+   ],
+   "benchmark_that_did_not_pass": [
+    "the evidence is not that of a passing, admitted benchmark"
+   ],
+   "wall_time_not_finite": [
+    "record_wall_s_max is inf: not a finite positive value"
+   ],
+   "scratch_peak_not_positive": [
+    "peak_scratch_gb_per_worker is 0.0: not a finite positive value"
+   ],
+   "ok": true
+  },
+  "pass_": true
+ },
+ "attempt_lineage": {
+  "valid_histories_admitted": {
+   "one attempt": {
+    "kind": "production",
+    "problems": [],
+    "attempts": 1,
+    "ok": true
+   },
+   "a stopped attempt, then a resume that accepts the other records": {
+    "kind": "production",
+    "problems": [],
+    "attempts": 2,
+    "ok": true
+   },
+   "three attempts, one record failed twice, once in a row that the coordinator wrote without attempt number": {
+    "kind": "production",
+    "problems": [],
+    "attempts": 3,
+    "ok": true
+   },
+   "a record started in a stopped attempt without a completion row, started again and accepted in the next": {
+    "kind": "production",
+    "problems": [],
+    "attempts": 2,
+    "ok": true
+   },
+   "one attempt, as a benchmark": {
+    "kind": "benchmark",
+    "problems": [],
+    "attempts": 1,
+    "ok": true
+   },
+   "ok": true
+  },
+  "records_bound_to_their_attempt": {
+   "one attempt": {
+    "accepted_in_attempt": {
+     "rec_a": 1,
+     "rec_b": 1,
+     "rec_c": 1
+    },
+    "expected": {
+     "rec_a": 1,
+     "rec_b": 1,
+     "rec_c": 1
+    },
+    "ok": true
+   },
+   "a stopped attempt, then a resume that accepts the other records": {
+    "accepted_in_attempt": {
+     "rec_a": 1,
+     "rec_b": 2,
+     "rec_c": 2
+    },
+    "expected": {
+     "rec_a": 1,
+     "rec_b": 2,
+     "rec_c": 2
+    },
+    "ok": true
+   },
+   "three attempts, one record failed twice, once in a row that the coordinator wrote without attempt number": {
+    "accepted_in_attempt": {
+     "rec_a": 1,
+     "rec_b": 3,
+     "rec_c": 3
+    },
+    "expected": {
+     "rec_a": 1,
+     "rec_b": 3,
+     "rec_c": 3
+    },
+    "ok": true
+   },
+   "a record started in a stopped attempt without a completion row, started again and accepted in the next": {
+    "accepted_in_attempt": {
+     "rec_a": 1,
+     "rec_b": 2,
+     "rec_c": 2
+    },
+    "expected": {
+     "rec_a": 1,
+     "rec_b": 2,
+     "rec_c": 2
+    },
+    "ok": true
+   },
+   "ok": true
+  },
+  "refused": {
+   "completion after the close of its attempt": {
+    "refused": true,
+    "problems": [
+     "the job_done row of rec_c lies outside every attempt of the ledger",
+     "records not accepted in the ledger: ['rec_c']"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "completion before the first attempt opens": {
+    "refused": true,
+    "problems": [
+     "the job_done row of rec_a lies outside every attempt of the ledger",
+     "records not accepted in the ledger: ['rec_a']"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "completion between two attempts": {
+    "refused": true,
+    "problems": [
+     "the job_done row of rec_a lies outside every attempt of the ledger",
+     "records not accepted in the ledger: ['rec_a']"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "completion of the first attempt moved into the second": {
+    "refused": true,
+    "problems": [
+     "the job_done row of rec_a names attempt 1 inside attempt 2",
+     "records not accepted in the ledger: ['rec_a']"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "completion that names attempt 99": {
+    "refused": true,
+    "problems": [
+     "the job_done row of rec_a names attempt 99 inside attempt 1",
+     "records not accepted in the ledger: ['rec_a']"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "completion inside the first attempt that names the second": {
+    "refused": true,
+    "problems": [
+     "the job_done row of rec_a names attempt 2 inside attempt 1",
+     "records not accepted in the ledger: ['rec_a']"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "completion whose attempt number is a truth value": {
+    "refused": true,
+    "problems": [
+     "the job_done row of rec_a names attempt True inside attempt 1",
+     "records not accepted in the ledger: ['rec_a']"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "start that names attempt 99": {
+    "refused": true,
+    "problems": [
+     "the job_start row of rec_a names attempt 99 inside attempt 1",
+     "the job_done row of rec_a has no job_start row of attempt 1 before it",
+     "records not accepted in the ledger: ['rec_a']"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "start inside the second attempt that names the first": {
+    "refused": true,
+    "problems": [
+     "the job_start row of rec_c names attempt 1 inside attempt 2",
+     "the job_done row of rec_c has no job_start row of attempt 2 before it",
+     "records not accepted in the ledger: ['rec_c']"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "start after the close of its attempt": {
+    "refused": true,
+    "problems": [
+     "the job_done row of rec_c has no job_start row of attempt 1 before it",
+     "the job_start row of rec_c lies outside every attempt of the ledger",
+     "records not accepted in the ledger: ['rec_c']"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "completion without a start": {
+    "refused": true,
+    "problems": [
+     "the job_done row of rec_b has no job_start row of attempt 1 before it",
+     "records not accepted in the ledger: ['rec_b']"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "completion whose only start lies in the earlier attempt": {
+    "refused": true,
+    "problems": [
+     "the job_done row of rec_b has no job_start row of attempt 2 before it",
+     "records not accepted in the ledger: ['rec_b']"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "completion before its start": {
+    "refused": true,
+    "problems": [
+     "the job_done row of rec_c has no job_start row of attempt 1 before it",
+     "records not accepted in the ledger: ['rec_c']"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "start with the hash of another case": {
+    "refused": true,
+    "problems": [
+     "the job_start row of rec_a in attempt 1 does not carry the hash of its submitted case"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "start without a case hash": {
+    "refused": true,
+    "problems": [
+     "the job_start row of rec_a in attempt 1 does not carry the hash of its submitted case"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "record started twice in one attempt": {
+    "refused": true,
+    "problems": [
+     "rec_a is started twice in attempt 1"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "record started again after its acceptance": {
+    "refused": true,
+    "problems": [
+     "rec_a is started in attempt 2 after its acceptance"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "start of a record outside the queue": {
+    "refused": true,
+    "problems": [
+     "the job_start row of rec_x belongs to no record of the queue"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "failure row that names another attempt": {
+    "refused": true,
+    "problems": [
+     "the job_failed row of rec_b names attempt 2 inside attempt 1"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "skip row after the close of its attempt": {
+    "refused": true,
+    "problems": [
+     "the job_skipped row of rec_c lies outside every attempt of the ledger"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "completion after a failure of the same record in one attempt": {
+    "refused": true,
+    "problems": [
+     "the job_done row of rec_b follows a job_failed row of rec_b in attempt 1"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "failure row after the acceptance of the same record": {
+    "refused": true,
+    "problems": [
+     "the job_failed row of rec_a follows its acceptance"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "skip row of an accepted record in a later attempt": {
+    "refused": true,
+    "problems": [
+     "the job_skipped row of rec_a follows its acceptance"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "completion repeated in a later attempt": {
+    "refused": true,
+    "problems": [
+     "the job_done row of rec_a is repeated or belongs to no record of the queue"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "completion of a record outside the queue": {
+    "refused": true,
+    "problems": [
+     "the job_done row of rec_x is repeated or belongs to no record of the queue"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "second attempt opened before the first is closed": {
+    "refused": true,
+    "problems": [
+     "a block of the ledger is not closed by its block_done",
+     "attempt 2 is opened before attempt 1 is closed"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "a stopped attempt and a resume, as a benchmark": {
+    "refused": true,
+    "problems": [
+     "the benchmark has more than one block",
+     "a block that must have ended without a stop was stopped: stopped after rec_b"
+    ],
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "ok": true
+  },
+  "one_rule_in_both_sources": {
+   "launcher": "r1_tdcslow_run.py",
+   "report": "r1_tdcslong_report.py",
+   "statements_equal": true,
+   "ok": true
+  },
+  "scope": "admit_block on stand-in block folders with record_binding replaced by a stand-in that accepts; no record, no trajectory",
+  "pass_": true
+ },
+ "gates_provenance": {
+  "evidence_of_the_current_sources": {
+   "carried_forward": false,
+   "sources_changed": [],
+   "worker_pins_equal": true,
+   "benchmark_release": "witness-release",
+   "error": null,
+   "ok": true
+  },
+  "evidence_of_another_launcher": {
+   "carried_forward": true,
+   "sources_changed": [
+    "manuscript/code/ping/r1_tdcslow_run.py"
+   ],
+   "worker_pins_equal": true,
+   "benchmark_release": "witness-release",
+   "error": null,
+   "ok": true
+  },
+  "evidence_of_another_launcher_and_report": {
+   "carried_forward": true,
+   "sources_changed": [
+    "manuscript/code/ping/r1_tdcslong_report.py",
+    "manuscript/code/ping/r1_tdcslow_run.py"
+   ],
+   "worker_pins_equal": true,
+   "benchmark_release": "witness-release",
+   "error": null,
+   "ok": true
+  },
+  "evidence_of_other_worker_pins": {
+   "carried_forward": false,
+   "sources_changed": [],
+   "worker_pins_equal": false,
+   "benchmark_release": "witness-release",
+   "error": null,
+   "ok": true
+  },
+  "evidence_changed_after_the_gates": {
+   "carried_forward": null,
+   "sources_changed": null,
+   "worker_pins_equal": null,
+   "benchmark_release": null,
+   "error": "the evidence named by the gates is missing or changed",
+   "ok": true
+  },
+  "gates_json": {
+   "evidence": {
+    "file": "notes/2026-11-28_klaus_tdcslong/bench/benchmark.json",
+    "sha256": "8929d6462a299ca973081f768b3469efd1fd0c547052b835a139a8c7b9556a91"
+   },
+   "evidence_kind": "benchmark",
+   "benchmark_release": "ef92f93",
+   "benchmark_records": [
+    "s3b_tdcslongBUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "s3b_tdcslongBRnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms"
+   ],
+   "benchmark_sources": {
+    "manuscript/code/ping/r1_tdcslong.py": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+    "manuscript/code/ping/r1_tdcslong_check.py": "12b4bfc4bcde397bd0356d71f0d33aac1c1db90acc6e50a5ce2e893f8cfbb8d6",
+    "manuscript/code/ping/r1_tdcslong_run.py": "35ebd0abfb331f82b1bf9ff05f950ff5475f6292b08ff596a6dc8cd6fc5cc7a6",
+    "manuscript/code/ping/r1_tdcslong_report.py": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1"
+   },
+   "benchmark_pins_sha256": "2da230602d86abc971b83e76b00c8d9cdf3a5aeb6b50650571eafe5b5d5da0b3",
+   "current_sources": {
+    "manuscript/code/ping/r1_tdcslong.py": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+    "manuscript/code/ping/r1_tdcslow_check.py": "15b2bcb34dce7d71a560d134ab461cb2910f8e3c78684dd69a5f5b5ae28e1fda",
+    "manuscript/code/ping/r1_tdcslow_run.py": "13e3ae4aff00912634572f09cece9c5895f6d0c93d482a59180e6b07cda6376a",
+    "manuscript/code/ping/r1_tdcslong_report.py": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1",
+    "manuscript/code/ping/r1_tdcslow_report.py": "d41d32058944854eee4d7ecd0b49e181adae1fefbe49001efd61a19830557ba2",
+    "manuscript/code/ping/r1_tdcslow.py": "ae8244622c04084df8f12e810ad6ed5576e0528f25ffe8b02a8471abd3339f44"
+   },
+   "current_pins_sha256": "2da230602d86abc971b83e76b00c8d9cdf3a5aeb6b50650571eafe5b5d5da0b3",
+   "worker_pins_equal": true,
+   "sources_changed_since_the_benchmark": [
+    "manuscript/code/ping/r1_tdcslow.py",
+    "manuscript/code/ping/r1_tdcslow_check.py",
+    "manuscript/code/ping/r1_tdcslow_report.py",
+    "manuscript/code/ping/r1_tdcslow_run.py"
+   ],
+   "carried_forward": true,
+   "statement": "the gates are measurements of the benchmark block of the release and sources named here; they are carried forward to the current sources, which differ from the sources of that benchmark in the files listed, and no benchmark has run under the current sources",
+   "present": true,
+   "problems_of_the_gates": [],
+   "gates_sha256": "9efd4562fd2f16c8f7b18da243b32e3fd3e98fa08a15279bbb63611f2292374c",
+   "ok": true
+  },
+  "pass_": true
+ },
+ "resume_preflight": {
+  "resumable_histories": {
+   "a stopped attempt that accepted one record": {
+    "refused": false,
+    "reason": "",
+    "coordinator_calls": 1,
+    "attempt": 2,
+    "already_accepted": [
+     "rec_a"
+    ],
+    "submitted": [
+     "rec_b",
+     "rec_c"
+    ],
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "expected": {
+     "attempt": 2,
+     "already_accepted": [
+      "rec_a"
+     ],
+     "submitted": [
+      "rec_b",
+      "rec_c"
+     ]
+    },
+    "ok": true
+   },
+   "a stopped attempt whose failure row names no attempt": {
+    "refused": false,
+    "reason": "",
+    "coordinator_calls": 1,
+    "attempt": 2,
+    "already_accepted": [
+     "rec_a"
+    ],
+    "submitted": [
+     "rec_b",
+     "rec_c"
+    ],
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "expected": {
+     "attempt": 2,
+     "already_accepted": [
+      "rec_a"
+     ],
+     "submitted": [
+      "rec_b",
+      "rec_c"
+     ]
+    },
+    "ok": true
+   },
+   "two stopped attempts": {
+    "refused": false,
+    "reason": "",
+    "coordinator_calls": 1,
+    "attempt": 3,
+    "already_accepted": [
+     "rec_a"
+    ],
+    "submitted": [
+     "rec_b",
+     "rec_c"
+    ],
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "expected": {
+     "attempt": 3,
+     "already_accepted": [
+      "rec_a"
+     ],
+     "submitted": [
+      "rec_b",
+      "rec_c"
+     ]
+    },
+    "ok": true
+   },
+   "a record started in a stopped attempt without a completion row": {
+    "refused": false,
+    "reason": "",
+    "coordinator_calls": 1,
+    "attempt": 2,
+    "already_accepted": [
+     "rec_a"
+    ],
+    "submitted": [
+     "rec_b",
+     "rec_c"
+    ],
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "expected": {
+     "attempt": 2,
+     "already_accepted": [
+      "rec_a"
+     ],
+     "submitted": [
+      "rec_b",
+      "rec_c"
+     ]
+    },
+    "ok": true
+   },
+   "a stopped attempt that accepted no record": {
+    "refused": false,
+    "reason": "",
+    "coordinator_calls": 1,
+    "attempt": 2,
+    "already_accepted": [],
+    "submitted": [
+     "rec_a",
+     "rec_b",
+     "rec_c"
+    ],
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "expected": {
+     "attempt": 2,
+     "already_accepted": [],
+     "submitted": [
+      "rec_a",
+      "rec_b",
+      "rec_c"
+     ]
+    },
+    "ok": true
+   },
+   "one attempt that accepted every record": {
+    "refused": false,
+    "reason": "",
+    "coordinator_calls": 1,
+    "attempt": 2,
+    "already_accepted": [
+     "rec_a",
+     "rec_b",
+     "rec_c"
+    ],
+    "submitted": [],
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "expected": {
+     "attempt": 2,
+     "already_accepted": [
+      "rec_a",
+      "rec_b",
+      "rec_c"
+     ],
+     "submitted": []
+    },
+    "ok": true
+   },
+   "a stopped attempt and a resume that accepted every record": {
+    "refused": false,
+    "reason": "",
+    "coordinator_calls": 1,
+    "attempt": 3,
+    "already_accepted": [
+     "rec_a",
+     "rec_b",
+     "rec_c"
+    ],
+    "submitted": [],
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "expected": {
+     "attempt": 3,
+     "already_accepted": [
+      "rec_a",
+      "rec_b",
+      "rec_c"
+     ],
+     "submitted": []
+    },
+    "ok": true
+   },
+   "a first launch without a ledger": {
+    "refused": false,
+    "reason": "",
+    "coordinator_calls": 1,
+    "attempt": 1,
+    "already_accepted": [],
+    "submitted": [
+     "rec_a",
+     "rec_b",
+     "rec_c"
+    ],
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "expected": {
+     "attempt": 1,
+     "already_accepted": [],
+     "submitted": [
+      "rec_a",
+      "rec_b",
+      "rec_c"
+     ]
+    },
+    "ok": true
+   },
+   "ok": true
+  },
+  "refused_ledgers": {
+   "completion of an unfinished record after the close of the attempt": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRCnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms lies outside every attempt of the ledger",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion of an unfinished record before the first attempt opens": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRCnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms lies outside every attempt of the ledger",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion of an unfinished record without its start": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRCnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms has no job_start row of attempt 1 before it",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion of a failed record after its failure": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms follows a job_failed row of s3b_tdcslowRBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms in attempt 1",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion of an unfinished record under attempt 99": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRCnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms names attempt 99 inside attempt 1",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion of an unfinished record whose start carries the hash of another case": {
+    "refused": true,
+    "reason": "launch refused: the job_start row of s3b_tdcslowRCnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms in attempt 1 does not carry the hash of its submitted case",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion of the accepted record moved after the close of the attempt": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms lies outside every attempt of the ledger",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "the attempt numbered 2 with its rows": {
+    "refused": true,
+    "reason": "launch refused: the attempts of this release are not numbered from 1 without gap",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "the submitted case of the accepted record changed after its start": {
+    "refused": true,
+    "reason": "launch refused: the job_start row of s3b_tdcslowRAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms in attempt 1 does not carry the hash of its submitted case",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "the attempt is not closed": {
+    "refused": true,
+    "reason": "launch refused: an earlier block of this release is not closed in the ledger",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "a block of another release in the ledger": {
+    "refused": true,
+    "reason": "launch refused: the ledger holds blocks of another release: ['another']",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "a resume without a ledger": {
+    "refused": true,
+    "reason": "launch refused: nothing to resume: this release has no block in the ledger",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "a first launch on a ledger that holds an attempt": {
+    "refused": true,
+    "reason": "launch refused: duplicate launch: use resume for a further attempt of this release",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "ok": true
+  },
+  "refused_histories_of_the_lineage": {
+   "completion after the close of its attempt": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRCnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms lies outside every attempt of the ledger",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion before the first attempt opens": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms lies outside every attempt of the ledger",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion between two attempts": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms lies outside every attempt of the ledger",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion of the first attempt moved into the second": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms names attempt 1 inside attempt 2",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion that names attempt 99": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms names attempt 99 inside attempt 1",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion inside the first attempt that names the second": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms names attempt 2 inside attempt 1",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion whose attempt number is a truth value": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms names attempt True inside attempt 1",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "start that names attempt 99": {
+    "refused": true,
+    "reason": "launch refused: the job_start row of s3b_tdcslowRAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms names attempt 99 inside attempt 1; the job_done row of s3b_tdcslowRAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms has no job_start row of attempt 1 before it",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "start inside the second attempt that names the first": {
+    "refused": true,
+    "reason": "launch refused: the job_start row of s3b_tdcslowRCnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms names attempt 1 inside attempt 2; the job_done row of s3b_tdcslowRCnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms has no job_start row of attempt 2 before it",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "start after the close of its attempt": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRCnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms has no job_start row of attempt 1 before it; the job_start row of s3b_tdcslowRCnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms lies outside every attempt of the ledger",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion without a start": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms has no job_start row of attempt 1 before it",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion whose only start lies in the earlier attempt": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms has no job_start row of attempt 2 before it",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion before its start": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRCnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms has no job_start row of attempt 1 before it",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "start with the hash of another case": {
+    "refused": true,
+    "reason": "launch refused: the job_start row of s3b_tdcslowRAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms in attempt 1 does not carry the hash of its submitted case",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "start without a case hash": {
+    "refused": true,
+    "reason": "launch refused: the job_start row of s3b_tdcslowRAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms in attempt 1 does not carry the hash of its submitted case",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "record started twice in one attempt": {
+    "refused": true,
+    "reason": "launch refused: s3b_tdcslowRAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms is started twice in attempt 1",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "record started again after its acceptance": {
+    "refused": true,
+    "reason": "launch refused: s3b_tdcslowRAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms is started in attempt 2 after its acceptance",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "start of a record outside the queue": {
+    "refused": true,
+    "reason": "launch refused: the job_start row of rec_x belongs to no record of the queue",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "failure row that names another attempt": {
+    "refused": true,
+    "reason": "launch refused: the job_failed row of s3b_tdcslowRBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms names attempt 2 inside attempt 1",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "skip row after the close of its attempt": {
+    "refused": true,
+    "reason": "launch refused: the job_skipped row of s3b_tdcslowRCnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms lies outside every attempt of the ledger",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion after a failure of the same record in one attempt": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms follows a job_failed row of s3b_tdcslowRBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms in attempt 1",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "failure row after the acceptance of the same record": {
+    "refused": true,
+    "reason": "launch refused: the job_failed row of s3b_tdcslowRAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms follows its acceptance",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "skip row of an accepted record in a later attempt": {
+    "refused": true,
+    "reason": "launch refused: the job_skipped row of s3b_tdcslowRAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms follows its acceptance",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion repeated in a later attempt": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of s3b_tdcslowRAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms is repeated or belongs to no record of the queue",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "completion of a record outside the queue": {
+    "refused": true,
+    "reason": "launch refused: the job_done row of rec_x is repeated or belongs to no record of the queue",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "second attempt opened before the first is closed": {
+    "refused": true,
+    "reason": "launch refused: an earlier block of this release is not closed in the ledger; attempt 2 is opened before attempt 1 is closed",
+    "reason_as_expected": true,
+    "coordinator_calls": 0,
+    "submitted_instead": null,
+    "ledger_unchanged": true,
+    "submitted_cases_unchanged": true,
+    "ok": true
+   },
+   "ok": true
+  },
+  "identifiers_returned": {
+   "stopped_attempt": {
+    "attempts": 1,
+    "problems": [],
+    "accepted": [
+     "rec_a"
+    ]
+   },
+   "forged_completion_after_the_close": {
+    "attempts": 1,
+    "problems": [
+     "the job_done row of s3b_tdcslowRCnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms lies outside every attempt of the ledger"
+    ],
+    "accepted": []
+   },
+   "attempt_not_closed": {
+    "attempts": 1,
+    "problems": [
+     "an earlier block of this release is not closed in the ledger"
+    ],
+    "accepted": []
+   },
+   "ok": true
+  },
+  "benchmark_ledger": {
+   "file": "notes/2026-11-28_klaus_tdcslong/bench/ledger.json",
+   "present": true,
+   "release": "ef92f93",
+   "rows": 6,
+   "attempts": 1,
+   "problems": [],
+   "accepted": 2,
+   "records_of_the_queue": 2,
+   "unaltered_ok": true,
+   "altered": {
+    "completion moved after the close of the block": {
+     "problems": [
+      "the job_done row of s3b_tdcslongBRnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms lies outside every attempt of the ledger"
+     ],
+     "accepted": 0,
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "completion under attempt 99": {
+     "problems": [
+      "the job_done row of s3b_tdcslongBRnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms names attempt 99 inside attempt 1"
+     ],
+     "accepted": 0,
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "start row removed": {
+     "problems": [
+      "the job_done row of s3b_tdcslongBRnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms has no job_start row of attempt 1 before it"
+     ],
+     "accepted": 0,
+     "reason_as_expected": true,
+     "ok": true
+    },
+    "ok": true
+   },
+   "ok": true
+  },
+  "interrupted_block_of_the_fixture": {
+   "folder": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_tdcslow/resume_block",
+   "present": true,
+   "resumed_from_the_ledger_of_the_interrupt": {
+    "refused": false,
+    "reason": "",
+    "rows_of_the_first_attempt": [
+     "block_open",
+     "job_start",
+     "job_done",
+     "job_start",
+     "job_failed",
+     "submissions_stopped",
+     "block_done"
+    ],
+    "attempt": 2,
+    "already_accepted": [
+     "accepted record"
+    ],
+    "submitted": [
+     "interrupted record"
+    ],
+    "budget_spent_s": 78.8178060054779,
+    "wall_s_of_the_first_attempt": 78.8178060054779,
+    "ok": true
+   },
+   "release": "fixture-resume",
+   "rows": 11,
+   "attempts": 2,
+   "problems": [],
+   "accepted": [
+    "accepted record",
+    "interrupted record"
+   ],
+   "state_ok": true,
+   "altered": {
+    "completion of the interrupted record forged after the close": {
+     "refused": true,
+     "reason": "launch refused: the job_done row of s3b_tdcslowLnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms lies outside every attempt of the ledger",
+     "reason_as_expected": true,
+     "coordinator_calls": 0,
+     "submitted_instead": null,
+     "ledger_unchanged": true,
+     "submitted_cases_unchanged": true,
+     "ok": true
+    },
+    "completion of the accepted record under attempt 99": {
+     "refused": true,
+     "reason": "launch refused: the job_done row of s3b_tdcslowKnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms names attempt 99 inside attempt 1",
+     "reason_as_expected": true,
+     "coordinator_calls": 0,
+     "submitted_instead": null,
+     "ledger_unchanged": true,
+     "submitted_cases_unchanged": true,
+     "ok": true
+    },
+    "start of the accepted record with the hash of another case": {
+     "refused": true,
+     "reason": "launch refused: the job_start row of s3b_tdcslowKnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms in attempt 1 does not carry the hash of its submitted case",
+     "reason_as_expected": true,
+     "coordinator_calls": 0,
+     "submitted_instead": null,
+     "ledger_unchanged": true,
+     "submitted_cases_unchanged": true,
+     "ok": true
+    },
+    "ok": true
+   },
+   "admitted": {
+    "problems": [],
+    "attempts": 2,
+    "accepted_in_attempt": {
+     "accepted record": 1,
+     "interrupted record": 2
+    },
+    "ok": true
+   },
+   "ok": true
+  },
+  "scope": "run_main with the block function of the coordinator replaced by a recorder and the worker inventory by a stand-in; four stand-in evidence files for the launch gate; no record is started and no trajectory is run",
+  "pass_": true
+ },
+ "identity": {
+  "declared_reuse_admitted": {
+   "keys": [
+    1405,
+    1406,
+    1407,
+    1408,
+    1409,
+    1410,
+    1411,
+    1412
+   ],
+   "source": {
+    "configuration": "notes/2026-11-28_klaus_tdcslong/confirmation_config.json",
+    "sha256": "e6321338b5154f01998bfb1b1298afb6d76e0fbf36a1cbf9a713084a780a5b05",
+    "folders": {
+     "ROOT_DIR": "notes/2026-11-28_klaus_tdcslong",
+     "SCRATCH": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong",
+     "FIX_DIR": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_tdcslong",
+     "FIX_SCRATCH": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong_fixture",
+     "WIT_DIR": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/witness_tdcslong"
+    }
+   },
+   "same_vector": {
+    "1405": true,
+    "1406": true,
+    "1407": true,
+    "1408": true,
+    "1409": true,
+    "1410": true,
+    "1411": true,
+    "1412": true
+   },
+   "files_inside_the_completed_study": {
+    "1405": 84,
+    "1406": 84,
+    "1407": 84,
+    "1408": 84,
+    "1409": 84,
+    "1410": 84,
+    "1411": 84,
+    "1412": 84
+   },
+   "undeclared": {
+    "1405": [],
+    "1406": [],
+    "1407": [],
+    "1408": [],
+    "1409": [],
+    "1410": [],
+    "1411": [],
+    "1412": []
+   },
+   "declared_identifiers": 24,
+   "records_of_the_completed_study": 74,
+   "problems": [],
+   "ok": true
+  },
+  "reuse_that_is_not_the_declared_one": {
+   "the_same_key_with_another_vector": {
+    "expected": "not declared by the completed configuration with the same initial vector",
+    "matched": [
+     "key 1405: not declared by the completed configuration with the same initial vector"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true,
+    "same_vector": false
+   },
+   "a_key_that_the_completed_configuration_does_not_declare": {
+    "expected": "not declared by the completed configuration with the same initial vector",
+    "matched": [
+     "key 1405: not declared by the completed configuration with the same initial vector"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true,
+    "declared": false
+   },
+   "a_file_that_carries_the_key_in_another_folder": {
+    "expected": "in use outside the declared source",
+    "matched": [
+     "key 1405: in use outside the declared source: ['notes/2026-12-01_klaus_gamma_sweep/records/x_ic1405_y.npz']"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true,
+    "added_use": "notes/2026-12-01_klaus_gamma_sweep/records/x_ic1405_y.npz",
+    "undeclared": [
+     "notes/2026-12-01_klaus_gamma_sweep/records/x_ic1405_y.npz"
+    ],
+    "no_file_written": true
+   },
+   "a_file_that_carries_the_key_in_another_scratch_root": {
+    "expected": "in use outside the declared source",
+    "matched": [
+     "key 1405: in use outside the declared source: ['manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcs/x_ic1405_y/record.json']"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true,
+    "added_use": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcs/x_ic1405_y/record.json",
+    "undeclared": [
+     "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcs/x_ic1405_y/record.json"
+    ],
+    "no_file_written": true
+   },
+   "a_source_outside_the_two_blocks_that_names_the_key": {
+    "expected": "in use outside the declared source",
+    "matched": [
+     "key 1405: in use outside the declared source: ['manuscript/code/ping/r1_other.py']"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true,
+    "added_use": "manuscript/code/ping/r1_other.py",
+    "undeclared": [
+     "manuscript/code/ping/r1_other.py"
+    ],
+    "no_file_written": true
+   },
+   "a_completed_configuration_of_another_hash": {
+    "reason": "the configuration of the completed study is absent or is not the file of the SHA-256 that this launcher names",
+    "ok": true
+   },
+   "ok": true
+  },
+  "record_identifier_collisions": {
+   "an_identifier_of_the_completed_study": {
+    "expected": "is a record of the completed study",
+    "matched": [
+     "record identifier collision: s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms is a record of the completed study"
+    ],
+    "problems": 11,
+    "other_problems": [
+     "record identifier collision: notes/2026-11-28_klaus_tdcslong/base/records/s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms.json carries s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms outsi",
+     "record identifier collision: notes/2026-11-28_klaus_tdcslong/base/records/s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms_retention.json carries s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0."
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true,
+    "identifier": "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms"
+   },
+   "the_plan_under_the_block_name_and_a_state_label_of_the_completed_study": {
+    "expected": "is a record of the completed study",
+    "matched": [
+     "record identifier collision: s3b_tdcslongT1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms is a record of the completed study"
+    ],
+    "problems": 11,
+    "other_problems": [
+     "record identifier collision: notes/2026-11-28_klaus_tdcslong/base/records/s3b_tdcslongT1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms.npz carries s3b_tdcslongT1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms outsid",
+     "record identifier collision: notes/2026-11-28_klaus_tdcslong/base/records/s3b_tdcslongT1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms_retention.json carries s3b_tdcslongT1native_a1_b-1.5_ell0.45_ic1405_dt0."
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true,
+    "identifier": "s3b_tdcslongT1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms",
+    "is_a_record_of_the_completed_study": true
+   },
+   "an_identifier_twice_in_the_plan": {
+    "expected": "occurs twice in the plan",
+    "matched": [
+     "record identifier collision: an identifier occurs twice in the plan"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "a_file_named_for_a_planned_record_in_another_folder": {
+    "expected": "outside the folders of the extension",
+    "matched": [
+     "record identifier collision: ../../../../../var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_tdcslow_id_smur8ie1/elsewhere/records/s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms.npz carries s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms outside the folders of the extension"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "a_folder_named_for_a_planned_record_in_another_scratch_root": {
+    "expected": "outside the folders of the extension",
+    "matched": [
+     "record identifier collision: ../../../../../var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_tdcslow_id_smur8ie1/scratch_of_another_block/s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1406_dt0.25ms carries s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1406_dt0.25ms outside the folders of the extension"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "a_kept_attempt_of_the_fixture_is_a_folder_of_the_extension": {
+    "problems_beside_its_own_fixture_folder": [],
+    "problems_beside_another_folder": 1,
+    "ok": true
+   },
+   "ok": true
+  },
+  "folder_and_block_collisions": {
+   "the_block_folder_of_the_completed_study": {
+    "expected": "is, lies inside or contains ROOT_DIR of the completed study",
+    "matched": [
+     "folder collision: ROOT_DIR of the extension (notes/2026-11-28_klaus_tdcslong) is, lies inside or contains ROOT_DIR of the completed study (notes/2026-11-28_klaus_tdcslong)"
+    ],
+    "problems": 5,
+    "other_problems": [
+     "block folder collision: notes/2026-11-28_klaus_tdcslong/base/manifest.json is the manifest of another block",
+     "block folder collision: notes/2026-11-28_klaus_tdcslong/base/ledger.json holds rows of another block"
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "a_folder_inside_the_block_folder_of_the_completed_study": {
+    "expected": "is, lies inside or contains ROOT_DIR of the completed study",
+    "matched": [
+     "folder collision: ROOT_DIR of the extension (notes/2026-11-28_klaus_tdcslong/low_tonic) is, lies inside or contains ROOT_DIR of the completed study (notes/2026-11-28_klaus_tdcslong)"
+    ],
+    "problems": 2,
+    "other_problems": [
+     "folder collision: the block folder is no folder of notes/, or a scratch root is no folder of the scratch folder"
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "the_production_scratch_root_of_the_completed_study": {
+    "expected": "is, lies inside or contains SCRATCH of the completed study",
+    "matched": [
+     "folder collision: SCRATCH of the extension (manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong) is, lies inside or contains SCRATCH of the completed study (manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong)"
+    ],
+    "problems": 3,
+    "other_problems": [
+     "scratch root collision: manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong holds s3b_tdcslongBRnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms, which is no record of the configuration",
+     "scratch root collision: manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong holds s3b_tdcslongBUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms, which is no record of the configuration"
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "a_scratch_root_inside_that_of_the_completed_study": {
+    "expected": "is, lies inside or contains SCRATCH of the completed study",
+    "matched": [
+     "folder collision: SCRATCH of the extension (manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong/low) is, lies inside or contains SCRATCH of the completed study (manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong)"
+    ],
+    "problems": 2,
+    "other_problems": [
+     "folder collision: the block folder is no folder of notes/, or a scratch root is no folder of the scratch folder"
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "the_fixture_scratch_of_the_completed_study": {
+    "expected": "is, lies inside or contains FIX_SCRATCH of the completed study",
+    "matched": [
+     "folder collision: FIX_SCRATCH of the extension (manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong_fixture) is, lies inside or contains FIX_SCRATCH of the completed study (manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong_fixture)"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "the_witness_scratch_of_the_completed_study": {
+    "expected": "is, lies inside or contains WIT_DIR of the completed study",
+    "matched": [
+     "folder collision: WIT_DIR of the extension (manuscript/code/ping/cache_noise_ensemble/r1_scratch/witness_tdcslong) is, lies inside or contains WIT_DIR of the completed study (manuscript/code/ping/cache_noise_ensemble/r1_scratch/witness_tdcslong)"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "one_folder_for_the_production_scratch_and_the_fixture_scratch": {
+    "expected": "are one folder or lie inside one another",
+    "matched": [
+     "folder collision: SCRATCH and FIX_SCRATCH of the extension are one folder or lie inside one another (manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslow, manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslow)"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "a_block_folder_outside_notes": {
+    "expected": "is no folder of notes/",
+    "matched": [
+     "folder collision: the block folder is no folder of notes/, or a scratch root is no folder of the scratch folder"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "the_block_name_of_the_completed_study": {
+    "expected": "block name collision",
+    "matched": [
+     "block name collision: the block name tdcslong is that of the completed study"
+    ],
+    "problems": 2,
+    "other_problems": [
+     "block folder collision: notes/2026-12-01_klaus_low_tonic/base/manifest.json is the manifest of another block"
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "a_production_scratch_root_that_holds_a_record_of_another_block": {
+    "expected": "is no record of the configuration",
+    "matched": [
+     "scratch root collision: ../../../../../var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_tdcslow_id_smur8ie1/fit_x holds s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms, which is no record of the configuration"
+    ],
+    "problems": 2,
+    "other_problems": [
+     "folder collision: the block folder is no folder of notes/, or a scratch root is no folder of the scratch folder"
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true,
+    "problems_with_only_a_declared_record": []
+   },
+   "a_phase_folder_that_holds_the_manifest_of_another_block": {
+    "expected": "is the manifest of another block",
+    "matched": [
+     "block folder collision: ../../../../../var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_tdcslow_id_smur8ie1/block/base/manifest.json is the manifest of another block"
+    ],
+    "problems": 2,
+    "other_problems": [
+     "folder collision: the block folder is no folder of notes/, or a scratch root is no folder of the scratch folder"
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "a_phase_folder_that_holds_ledger_rows_of_another_block": {
+    "expected": "holds rows of another block",
+    "matched": [
+     "block folder collision: ../../../../../var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_tdcslow_id_smur8ie1/block/base/ledger.json holds rows of another block"
+    ],
+    "problems": 2,
+    "other_problems": [
+     "folder collision: the block folder is no folder of notes/, or a scratch root is no folder of the scratch folder"
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "ok": true
+  },
+  "folders": {
+   "extension": {
+    "ROOT_DIR": "notes/2026-12-01_klaus_low_tonic",
+    "SCRATCH": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslow",
+    "FIX_DIR": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_tdcslow",
+    "FIX_SCRATCH": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslow_fixture",
+    "WIT_DIR": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/witness_tdcslow"
+   },
+   "completed_study": {
+    "ROOT_DIR": "notes/2026-11-28_klaus_tdcslong",
+    "SCRATCH": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong",
+    "FIX_DIR": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_tdcslong",
+    "FIX_SCRATCH": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong_fixture",
+    "WIT_DIR": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/witness_tdcslong"
+   },
+   "block_names": {
+    "extension": "tdcslow",
+    "completed_study": "tdcslong"
+   },
+   "exist_now": {
+    "ROOT_DIR": true,
+    "SCRATCH": false,
+    "FIX_DIR": true,
+    "FIX_SCRATCH": true,
+    "WIT_DIR": true
+   },
+   "ok": true
+  },
+  "pass_": true
+ },
+ "pass_all": true
+}

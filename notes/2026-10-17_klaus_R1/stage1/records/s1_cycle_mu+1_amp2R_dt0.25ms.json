@@ -1,0 +1,126 @@
+{
+ "identity": {
+  "case": "s1_cycle_mu+1_amp2R_dt0.25ms",
+  "release": "37d2cc7",
+  "acceptance": "notes/2026-10-17_kaiti_campaign_review/R1_stage1_acceptance_v2.json sha256=0bed9d7ffdfbb4579b2cb5f6fee788b6d9a36964baa3bd22295d0c4d45be5de3",
+  "x0_sha": "5dd5c2b54c2fd2edfcfd76da332da1ad9ff3e2275a288dcfd7781472e159df6c"
+ },
+ "schema": {
+  "r": {
+   "shape": [
+    120000
+   ],
+   "dtype": "float64"
+  },
+  "zp": {
+   "shape": [
+    60000
+   ],
+   "dtype": "complex128"
+  },
+  "raw": {
+   "shape": [
+    80000
+   ],
+   "dtype": "float64"
+  },
+  "states": {
+   "shape": [
+    6001,
+    10
+   ],
+   "dtype": "float64"
+  },
+  "x0": {
+   "shape": [
+    10
+   ],
+   "dtype": "float64"
+  },
+  "final": {
+   "shape": [
+    10
+   ],
+   "dtype": "float64"
+  },
+  "filter_init": {
+   "shape": [
+    2
+   ],
+   "dtype": "float64"
+  },
+  "filter_final": {
+   "shape": [
+    2
+   ],
+   "dtype": "float64"
+  },
+  "range": {
+   "shape": [
+    6
+   ],
+   "dtype": "float64"
+  }
+ },
+ "npz_sha256": "515ea7f80f1baf88334bc36f13d536aa165f46d82ed955fa9a084f9b3c29157e",
+ "npz_bytes": 3042524,
+ "meta": {
+  "case": {
+   "stage": 1,
+   "kind": "cycle",
+   "mu": 1.0,
+   "amp_over_R": 2.0,
+   "dt": 0.00025,
+   "T": 60.0,
+   "I": 359.04873526103734,
+   "id": "s1_cycle_mu+1_amp2R_dt0.25ms"
+  },
+  "filter_init": [
+   0.4278816181336664,
+   -0.42315527223827226
+  ],
+  "pins": {
+   "manuscript/code/ping/r1_core.py": "34c43de637fa3a500ce758fc951d2efd0f13f6b843671c44a70a4bf5d7a4f2f0",
+   "manuscript/code/ping/r1_observe.py": "4680b6ddc675ae3c0a6ef68d2f13d51976b2f3057b080a60dee6361d418da40a",
+   "manuscript/code/ping/r1_store.py": "055434da64ead086b2c9aefa0c9648e94acdef974381fc0dd671aa0d0969ff25",
+   "manuscript/code/ping/r1_queue.py": "32e1abee3f0c8667f1f8bfea8af6b71ac7090ad00745d0f246f0e9dc3e0762b9",
+   "manuscript/code/ping/r1_stage1.py": "8c12edc9fa87380d57eb8c00c0486ce05b48b71db06a4556510f0cf0f3e740bd",
+   "manuscript/code/ping/r1_preflight3.py": "a2f44876ddf9aa042a0ba8b934552447b13355e63ca389de3e666675f86b8cb9",
+   "manuscript/code/ping/nodes.py": "2d1d7abc01440c9f49a3a521d9272ad440fe41f671a42cd4eba39a86b248d97a",
+   "manuscript/code/ping/normal_form.py": "35426582fb2d21445c14b9390273da57457c4adbed92300c05e591314ed10c04",
+   "manuscript/code/ping/network_fields.py": "4bb50d7f4f5aee1ce659d898487386849332ac10b41c026a6d25e6d1c51318ec",
+   "manuscript/code/ping/network82.py": "004e584aea2b66f4809a02d958b2aba20c7701b80aa1de0672ce426db13bac19",
+   "manuscript/code/ping/network82_overnight.py": "060f68ddb1f419a13930bbff8c158f813d849951a1a393cad1986a279709141b",
+   "manuscript/code/ping/network82_het.py": "fffa799bb53abaf18fecf92abee0666ba40a733ac452346c653c1d5a3b7731a7",
+   "manuscript/code/ping/network_compare.py": "10e79c2ff80b78fc66d025ad74d2805da1987b3b2924edaba33cc9450a670eab",
+   "manuscript/code/ping/noise_compare.py": "2852140d27edf147571254ff3e719382c6f7c9757ce36b4908116b49680716f0",
+   "manuscript/code/ping/sampler_nb.py": "3dbe4ac97cbb4263f36b50f8c18f383b481c5faca87276594d140a04cceb185a",
+   "manuscript/code/ping/network_full.py": "8d7ae6c60586efd90f5ec87e00ed526e5eefe7637d797b7af0c4528a4ea8cdfa",
+   "manuscript/code/ping/network82_auto.py": "7d81c57a9384ec2a4cc1b5d2468aa4a978ae2d4d4e11acbec0ad9a7f5b14a9c8",
+   "manuscript/code/ping/hemodynamics.py": "3a03f07daf80200dd2f0dae240856d4293a50b4273ef71e07d8390179be9ca0a",
+   "manuscript/code/ping/network82_calib.py": "ce7f2d90517ba525f55f60c04919ebc19a846f3f5244e9be0c9b3bddd8e8d585",
+   "manuscript/code/ping/receptor_crosswalk_scale033.csv": "5e15d5a4d03580c79d1305d2678a21bcf175bc55e5beafdc77b9c863c21b5c57",
+   "notes/2026-10-17_kaiti_campaign_review/R1_release.md": "d7446e558a1e7da2204efcb79bae3a2e8eb7f7f2f3c8ca09453e6b15cbf24611",
+   "notes/2026-10-17_kaiti_campaign_review/R1_release.json": "915264cc0c9c7e9ddb71c37110e31561c9439f1d6ea3e7873a6544dfc8a0d68d",
+   "notes/2026-10-17_kaiti_campaign_review/R1_specification_draft.md": "a2f2327264e9b7160db2f2af1a10d526f59dad1c8112ed3efa30b074c98f265a",
+   "notes/2026-10-17_klaus_campaign_review/R0/family_atlas.json": "8538e3baa74c290f6e58a2f4e06a1e2e8a5520e2455544ea23eaa7664ec5bb39",
+   "references/receptor_maps_hansen2022/5HT2a_cimbi_hc29_beliveau.csv": "5b724b1575e3f5bff256dbe2c9ad30bd5bfc8b77b805f56db07348a6ecda651e",
+   "manuscript/code/data/sc_enigma82/strucLabels_with_sctx.csv": "331333840228ccb9489d7b63f6d12c08bef9ee12ec0fbe95e27b7d86759ce97a",
+   "manuscript/code/data/sc_enigma82/strucMatrix_with_sctx.csv": "ee3825eed9d83786fbfa4804c13c78ef4b94267ad48b517e2a732f2c05300634",
+   "manuscript/code/ping/r1_stage1_launch.py": "b8884e1712e4a35bb689fd49d4827fab481ad2e6d37115b754301c9da5864dda",
+   "notes/2026-10-17_kaiti_campaign_review/R1_stage1_launch_audit.py": "f16e57de1ecd9f9bcc3ad2eb8b2ca9fe6beb2f78501f42b7df957f98f45be9d3",
+   "notes/2026-10-17_kaiti_campaign_review/R1_stage1_launch_audit_run3.json": "97b4a72999fcc456adbb53c2cc7cc2c0bce73d260f58fb766cf914f6c7befa56",
+   "notes/2026-10-17_kaiti_campaign_review/R1_stage1_acceptance.md": "b1736720c564a842235dbb0fe54236fc1d2da600bcf48de2c36cbf041458d13c",
+   "notes/2026-10-17_klaus_R1/stage0/stage0_preflight.json": "5aad59ff61d2dcb5be3fb7244e23854a249fe4e6ebe00296d8bfe211713fa2c6",
+   "notes/2026-10-17_klaus_R1/stage0b/stage0b_preflight.json": "4e0d2518acbea066f885dd9e710560e9bae1d2b3a2c1ef5a976e59bc33a11244",
+   "notes/2026-10-17_klaus_R1/stage0c/stage0c_preflight.json": "5a6b9e0edafe1410fb0c1f9d611cd3d80c14c9021fb453beb93d8e82162a46da",
+   "notes/2026-10-17_klaus_R1/stage0c_run2/stage0c_preflight.json": "a43182cf0c75080e3d07b33c1f6d455c043bd763664c716a724c37c379814e09",
+   "notes/2026-10-17_kaiti_campaign_review/R1_stage1_process_guard_audit.py": "60fefad3d4bd45524ad514beff63268fc04ca334c457337a3116ae141cfecc44",
+   "notes/2026-10-17_kaiti_campaign_review/R1_stage1_process_guard_audit_run3.json": "6efe831b53d19430ad11ccc5e42f88a094f910f159698fb8fc3044ab997ffa05",
+   "notes/2026-10-17_kaiti_campaign_review/R1_stage1_launch_amendment.md": "8968ce1495ecd7a329f323038ed6b7fc5b7bf8e247bb1b5a0e9840c9b0f33d6b",
+   "notes/2026-10-17_kaiti_campaign_review/R1_stage1_acceptance.json": "d1530ae1da40811a874ef8a94c29f552fdc65f4b14bc58fcfe2d4069adf1b302",
+   "approval_sha256": "0bed9d7ffdfbb4579b2cb5f6fee788b6d9a36964baa3bd22295d0c4d45be5de3"
+  }
+ },
+ "raw_sources": []
+}

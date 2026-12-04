@@ -1,0 +1,411 @@
+{
+  "script_sha256": "c6cf569eb70b65ec0ad3f1b9c5754ba73dd8efecc5f203aa4a55a4f8c7191cb0",
+  "frozen_report_scripts": {
+    "manuscript/code/ping/r1_tdcsdose_report.py": "0ad6efe834a101885caa246a34a74116a194ce15ad1364051b4a00b2ed96c9c1",
+    "manuscript/code/ping/r1_tdcs_report.py": "7c5efece4a5b44bf1e604210242c18e43d220f50dc9c37f16726bbfb725ea51a"
+  },
+  "assignments": {
+    "BLOCK": "fit_tdcsbrk",
+    "REPORT_FILES": [
+      "manuscript/code/ping/r1_tdcsbrk_report.py",
+      "manuscript/code/ping/r1_tdcsdose_report.py",
+      "manuscript/code/ping/r1_tdcs_report.py"
+    ],
+    "DOSES": [
+      [
+        "pol150",
+        1.5
+      ],
+      [
+        "pol250",
+        2.5
+      ]
+    ]
+  },
+  "frozen_admission_rules": {
+    "status": "pass",
+    "consistent_two_worker_block_admitted": true,
+    "refusal_witnesses": {
+      "wrong_release": "ValueError: Release/block boundary mismatch",
+      "incomplete_block": "ValueError: Exactly one block opening and completion required",
+      "stopped_block": "ValueError: Stopped/incomplete block cannot be reported as complete",
+      "skipped_job": "ValueError: Failed/skipped jobs in complete report",
+      "start_order_differs": "ValueError: Starts do not follow the declared queue order",
+      "completion_before_start": "ValueError: Job completion precedes submission",
+      "ledger_worker_count": "ValueError: Ledger worker count differs from the manifest",
+      "failed_worker": "ValueError: Worker id/status invalid",
+      "negative_delivery": "ValueError: Physical or delivery acceptance failed: result negative_total 3 differs from archive 0",
+      "nonphysical_nodes": "ValueError: Physical or delivery acceptance failed: result physical_ok_nodes 81 differs from archive 82",
+      "submitted_dose_differs_from_queue": "ValueError: Submitted case differs from queue/release/start hash",
+      "dose_not_in_table": "ValueError: Queued IC/arm/dose order differs from the dose table",
+      "native_not_block_n": "ValueError: Native reference differs from the matched block-N native",
+      "wrong_report_pin": "ValueError: Report pins differ from this report",
+      "wrong_accepted_driver_pin": "ValueError: Source pin differs: manuscript/code/ping/r1_tdcs.py",
+      "missing_checks": "ValueError: checks did not pass on the release pins",
+      "wrong_archive_hash": "ValueError: Archive hashes differ",
+      "undeclared_result": "ValueError: Undeclared or missing results",
+      "consistent_wrong_target": "ValueError: Branch/block/target/filter differs",
+      "consistent_wrong_windows": "ValueError: Windows, normalization, length or onset differ",
+      "consistent_wrong_onset": "ValueError: Windows, normalization, length or onset differ",
+      "consistent_filter_arm": "ValueError: Branch/block/target/filter differs",
+      "concurrency_above_declared": "ValueError: 2 concurrent jobs exceed the declared 1",
+      "undeclared_job_start": "ValueError: Starts do not follow the declared queue order",
+      "nonphysical_node_in_archive": "ValueError: Physical or delivery acceptance failed: 81 of 82 nodes physical in the archive",
+      "stage_negative_delivery_in_archive": "ValueError: Physical or delivery acceptance failed: archive stage_neg_retained nonzero",
+      "nonpositive_delivered_minimum_in_archive": "ValueError: Physical or delivery acceptance failed: archive dmin_retained not finite and positive",
+      "archived_dose_differs": "ValueError: Archived field amplitude differs",
+      "result_differs_from_archive": "ValueError: Physical or delivery acceptance failed: result delivered_min 0.5 differs from archive 0.0762739919134745"
+    },
+    "scope": "Temporary metadata around saved native arrays; no simulations, no intervention evidence"
+  },
+  "summary_rules_reused": {
+    "file": "notes/2026-11-27_klaus_tdcsdose/report_witness.json",
+    "sha256": "1fa46a3b1c022f53e9f240e66768c53085dbc83a8f50e3af3eaad251b40cc304",
+    "script_sha256": "0ad6efe834a101885caa246a34a74116a194ce15ad1364051b4a00b2ed96c9c1",
+    "status": "pass",
+    "note": "the IC-estimate, regime-label and cross-IC rules of r1_tdcsdose_report are dose-independent code of the frozen script; its own witnesses name the dose-sweep arms and are not rerun here"
+  },
+  "export_admission": {
+    "status": "pass",
+    "consistent_block_with_exports_admitted": true,
+    "refusal_witnesses": {
+      "export_missing": "ValueError: Undeclared or missing diagnostic export",
+      "sidecar_missing": "ValueError: Undeclared or missing diagnostic export",
+      "export_corrupt_byte": "ValueError: Diagnostic export hash differs between file, result, sidecar and ledger",
+      "result_without_export": "ValueError: Result carries no diagnostic export",
+      "ledger_hash_differs": "ValueError: Diagnostic export hash differs between file, result, sidecar and ledger",
+      "bound_to_another_archive": "ValueError: Diagnostic export is bound to another archive",
+      "rehashed_envelope_of_another_parcel": "ValueError: car_amp recomputed from the export differs from the record archive",
+      "rehashed_incoming_envelope": "ValueError: beat_pc recomputed from the export differs from the record archive",
+      "rehashed_slow_rate": "ValueError: beat_iso_s recomputed from the export differs from the record archive",
+      "rehashed_slow_incoming": "ValueError: beat_iso_sC recomputed from the export differs from the record archive",
+      "rehashed_target_trace_outside_windows": "ValueError: Target traces or time vector differ from the record archive",
+      "rehashed_shifted_time": "ValueError: Target traces or time vector differ from the record archive",
+      "rehashed_nonfinite": "ValueError: Diagnostic export holds nonfinite values",
+      "rehashed_wrong_dtype": "ValueError: Diagnostic export shapes or dtypes differ",
+      "rehashed_missing_key": "ValueError: Diagnostic export keys differ",
+      "undeclared_export_file": "ValueError: Undeclared or missing diagnostic export",
+      "failed_closure_witness": "ValueError: Required worker witness absent or failed",
+      "wrong_release": "ValueError: Release/block boundary mismatch",
+      "no_declared_export": "ValueError: Case does not declare the diagnostic export",
+      "consistent_wrong_target": "ValueError: Branch/block/target/filter differs",
+      "consistent_wrong_windows": "ValueError: Windows, normalization, length or onset differ",
+      "nonphysical_node_in_archive": "ValueError: Physical or delivery acceptance failed: 81 of 82 nodes physical in the archive",
+      "negative_delivery_in_archive": "ValueError: Physical or delivery acceptance failed: archive stage_neg_retained nonzero",
+      "archived_dose_differs": "ValueError: Archived field amplitude differs",
+      "dose_not_in_table": "ValueError: Queued IC/arm/dose order differs from the dose table",
+      "native_not_block_n": "ValueError: Native reference differs from the matched block-N native"
+    },
+    "scope": "Temporary metadata and one synthetic export around saved native arrays; no simulations, no intervention evidence"
+  },
+  "fixture_exports": {
+    "status": "pass",
+    "folder": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_tdcsbrk",
+    "dose_records": 4,
+    "fixture_pins_equal_current_sources": true,
+    "records": [
+      {
+        "id": "s3b_tdcsbrknative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+        "ic": 1401,
+        "arm": "native",
+        "u_mv": 0.0,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "ddc759749a19abbbcfc305668d9bdaba86544ea245d3a8c9797b103597b8ae2a",
+        "sha256": "913ef366c735dbeb3b398c18b5d0dd8bf8a807a75980d05f1f66c958912dc9c6",
+        "bytes": 18743498,
+        "n_samples": 4750,
+        "target_traces_bitwise": true,
+        "all_parcel_statistics_max_dev": {
+          "car_amp": 0.0,
+          "car_amp_cv": 0.0,
+          "car_slips": 0,
+          "beat_pa": 3.3306690738754696e-15,
+          "beat_pc": 3.552713678800501e-15,
+          "beat_iso_s": 4.440892098500626e-16,
+          "beat_iso_sC": 4.440892098500626e-16
+        },
+        "statistics_rtol": 1e-09,
+        "diag_windows_abs": [
+          [
+            102.0,
+            198.0
+          ],
+          [
+            202.0,
+            298.0
+          ]
+        ]
+      },
+      {
+        "id": "s3b_tdcsbrknative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+        "ic": 1402,
+        "arm": "native",
+        "u_mv": 0.0,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "7c55f794ffff1c0d7454a2585edaf9f62e9e379c9eb380785353091bbeeeaed4",
+        "sha256": "84c8fa26eaff21e5d37339ec767345f32b44ee57f99bfc1100691907ef5f8676",
+        "bytes": 18743498,
+        "n_samples": 4750,
+        "target_traces_bitwise": true,
+        "all_parcel_statistics_max_dev": {
+          "car_amp": 0.0,
+          "car_amp_cv": 0.0,
+          "car_slips": 0,
+          "beat_pa": 3.3306690738754696e-15,
+          "beat_pc": 4.6629367034256575e-15,
+          "beat_iso_s": 4.440892098500626e-16,
+          "beat_iso_sC": 4.440892098500626e-16
+        },
+        "statistics_rtol": 1e-09,
+        "diag_windows_abs": [
+          [
+            102.0,
+            198.0
+          ],
+          [
+            202.0,
+            298.0
+          ]
+        ]
+      },
+      {
+        "id": "s3b_tdcsbrkpol150_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+        "ic": 1401,
+        "arm": "pol150",
+        "u_mv": 1.5,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "38e9833fabb5bf0f509b7b578f71f4656f1ae1bb861ea09fad4219003e1aa3c2",
+        "sha256": "c3628c88e50eff0abe52ba3fbff699fe56dc35f64d9da745c966927cf143b002",
+        "bytes": 18743498,
+        "n_samples": 4750,
+        "target_traces_bitwise": true,
+        "all_parcel_statistics_max_dev": {
+          "car_amp": 0.0,
+          "car_amp_cv": 0.0,
+          "car_slips": 0,
+          "beat_pa": 4.107825191113079e-15,
+          "beat_pc": 3.3306690738754696e-15,
+          "beat_iso_s": 4.440892098500626e-16,
+          "beat_iso_sC": 4.440892098500626e-16
+        },
+        "statistics_rtol": 1e-09,
+        "diag_windows_abs": [
+          [
+            102.0,
+            198.0
+          ],
+          [
+            202.0,
+            298.0
+          ]
+        ]
+      },
+      {
+        "id": "s3b_tdcsbrkpol150_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+        "ic": 1402,
+        "arm": "pol150",
+        "u_mv": 1.5,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "2dc61ffcaf93ca96b728562de5343a400889721450e822764c62cb9996684cec",
+        "sha256": "50fac85f015ab950cee9733e7a65caa0bc38dc462f019f440ff4ba231cb10aa2",
+        "bytes": 18743498,
+        "n_samples": 4750,
+        "target_traces_bitwise": true,
+        "all_parcel_statistics_max_dev": {
+          "car_amp": 0.0,
+          "car_amp_cv": 0.0,
+          "car_slips": 0,
+          "beat_pa": 3.1086244689504383e-15,
+          "beat_pc": 3.1086244689504383e-15,
+          "beat_iso_s": 4.440892098500626e-16,
+          "beat_iso_sC": 4.440892098500626e-16
+        },
+        "statistics_rtol": 1e-09,
+        "diag_windows_abs": [
+          [
+            102.0,
+            198.0
+          ],
+          [
+            202.0,
+            298.0
+          ]
+        ]
+      },
+      {
+        "id": "s3b_tdcsbrkpol250_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+        "ic": 1401,
+        "arm": "pol250",
+        "u_mv": 2.5,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "06e911b4b2c4439a48dbb9349aefc5378f7677be7e2b2fa0b19d18255ce7beb7",
+        "sha256": "568e424abfed7562dd812cc8856fa3b63bf53e7129960fb8bee75d10c27c6273",
+        "bytes": 18743498,
+        "n_samples": 4750,
+        "target_traces_bitwise": true,
+        "all_parcel_statistics_max_dev": {
+          "car_amp": 0.0,
+          "car_amp_cv": 0.0,
+          "car_slips": 0,
+          "beat_pa": 3.4416913763379853e-15,
+          "beat_pc": 3.9968028886505635e-15,
+          "beat_iso_s": 4.440892098500626e-16,
+          "beat_iso_sC": 4.440892098500626e-16
+        },
+        "statistics_rtol": 1e-09,
+        "diag_windows_abs": [
+          [
+            102.0,
+            198.0
+          ],
+          [
+            202.0,
+            298.0
+          ]
+        ]
+      },
+      {
+        "id": "s3b_tdcsbrkpol250_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+        "ic": 1402,
+        "arm": "pol250",
+        "u_mv": 2.5,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "76967aca7cf441f2ab73cc111046b859db78cf51101b935ffa68da8c35aef430",
+        "sha256": "140bc573e9ffffc3046e1ff79bad5db77865fd3a0bedf165abf355cd9f0a8f36",
+        "bytes": 18743498,
+        "n_samples": 4750,
+        "target_traces_bitwise": true,
+        "all_parcel_statistics_max_dev": {
+          "car_amp": 0.0,
+          "car_amp_cv": 0.0,
+          "car_slips": 0,
+          "beat_pa": 3.552713678800501e-15,
+          "beat_pc": 3.219646771412954e-15,
+          "beat_iso_s": 4.440892098500626e-16,
+          "beat_iso_sC": 4.440892098500626e-16
+        },
+        "statistics_rtol": 1e-09,
+        "diag_windows_abs": [
+          [
+            102.0,
+            198.0
+          ],
+          [
+            202.0,
+            298.0
+          ]
+        ]
+      }
+    ],
+    "scope": "saved compressed fixture records of the worker, read only; evidence on the report's read path and export check, not on the offsets"
+  },
+  "manifest_admission": {
+    "status": "pass",
+    "folder": "notes/2026-11-28_klaus_tdcsbrk",
+    "manifest_sha256": "5b8429c23c19861801132a5fc5c4690cab96d35a3c9827024b7d1a4e90421199",
+    "queue_sha256": "9919183e8ca4528b30202ef2acc18eda2b3c630ccceba048139eb8e0a96f9414",
+    "first_refusals": [
+      "ValueError: Undeclared or missing cases",
+      "ValueError: Undeclared or missing results"
+    ],
+    "workers": 2,
+    "ids": [
+      "s3b_tdcsbrkpol150_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+      "s3b_tdcsbrkpol250_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+      "s3b_tdcsbrkpol150_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+      "s3b_tdcsbrkpol250_a1_b-1.5_ell0.45_ic1401_dt0.25ms"
+    ],
+    "scope": "the block's real manifest, queue, checks and fixture with a synthetic ledger of the launcher's shape; manifest- and ledger-level requirements only"
+  },
+  "covariance_identities": {
+    "native": "IC 1402",
+    "max_abs_or_rel_error": 2.4646951146678475e-14,
+    "self_contrast_null": true
+  },
+  "accepted_comparison": {
+    "sources": [
+      {
+        "report": "notes/2026-11-27_klaus_tdcsdose/analysis_report.json",
+        "sha256": "5dee41088073aefb48b7cc698cac842f7f30a1caf6617a89a6bc93124049fd40",
+        "release": "3b3cfe4",
+        "doses": [
+          1.0
+        ]
+      },
+      {
+        "report": "notes/2026-11-28_klaus_tdcsext/analysis_report.json",
+        "sha256": "d580b0be8058f0ec73788acc8180c941ef53d08b332ee97cf95e0c950ea70ef9",
+        "release": "0cbd518",
+        "doses": [
+          2.0
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "id": "s3b_tdcsdosepol100_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+        "u_mv": 1.0,
+        "ic": 1402,
+        "release": "3b3cfe4",
+        "archive_sha256": "3d667c68a0345c0ee3bb2f6f249e2b8b509fa782143befb5441d3fb089a23a21"
+      },
+      {
+        "id": "s3b_tdcsdosepol100_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+        "u_mv": 1.0,
+        "ic": 1401,
+        "release": "3b3cfe4",
+        "archive_sha256": "1acea4cc74434842704642ae0fb329c70f97c32443da7277dcbaa5549be8190e"
+      },
+      {
+        "id": "s3b_tdcsextpol200_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+        "u_mv": 2.0,
+        "ic": 1402,
+        "release": "0cbd518",
+        "archive_sha256": "b78cdb6dc9153bf17263bbc440d4c6c329edd496db9e817cdbd482d89357ec16"
+      },
+      {
+        "id": "s3b_tdcsextpol200_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+        "u_mv": 2.0,
+        "ic": 1401,
+        "release": "0cbd518",
+        "archive_sha256": "cbaf61dcca24875239bb21efafe4a2c56e25080647123b5e5dc70d1c36e9a06a"
+      }
+    ]
+  },
+  "summary_under_assignment": {
+    "entries": [
+      "pol150",
+      "pol250"
+    ],
+    "ics": [
+      [
+        "1401",
+        "1402"
+      ],
+      [
+        "1401",
+        "1402"
+      ]
+    ],
+    "equal_to_accepted_entries": [
+      "neg050",
+      "pol100"
+    ],
+    "compared": [
+      "ics",
+      "equal_ic_mean",
+      "cross_ic_target_edge_change",
+      "regime_screens"
+    ],
+    "scope": "rule test: the accepted -0.50 and +1.00 mV scored records, relabeled with this block's arms, through the frozen dose_summary under this script's dose table reproduce the accepted report's entries; the values belong to the accepted records and are no evidence on the new offsets"
+  },
+  "markdown_labels": true,
+  "status": "pass",
+  "scope": "Saved native coefficients, the two admitted reports and temporary synthetic metadata only; no simulations and no evidence on the new offsets."
+}

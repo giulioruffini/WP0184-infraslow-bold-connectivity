@@ -1,0 +1,75 @@
+{
+ "created": "2026-10-22 09:44:24 CEST",
+ "spec": "82aff90",
+ "checks": {
+  "identity_with_T13_native": {
+   "ic1401": {
+    "x0_sha": true,
+    "chart_sha": true,
+    "p_sha": true
+   },
+   "ic1402": {
+    "x0_sha": true,
+    "chart_sha": true,
+    "p_sha": true
+   },
+   "p_G0_equals_p_Gstar_bitwise": true
+  },
+  "mean_input_definition": {
+   "ic1401": {
+    "archive": "notes/2026-10-21_klaus_q2/records/s3b_q2native_a1_b-1.5_ell0.45_ic1401_dt0.25ms.npz",
+    "npz_sha256": "1967855907a0cf82593e9791c7d539a361aa8b1bdfb0fef749b81d6b7680e65e",
+    "hash_matches_result": true,
+    "norm_mean_equals_window_average_max_rel": 1.3790799450519604e-15,
+    "incoming_mean_vs_0p1s_export_max_abs": 0.0006719615656858302,
+    "incoming_mean_min": -4.12526090296376,
+    "incoming_mean_max": 1.1543517623964021,
+    "incoming_mean_median": -0.8468300551686809,
+    "window_total_input_abs_diff_median": 0.003777095063185243,
+    "u_mean_min": 356.97435816538746,
+    "u_mean_max": 403.76639146592765
+   },
+   "ic1402": {
+    "archive": "notes/2026-10-21_klaus_q2/records/s3b_q2native_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz",
+    "npz_sha256": "c863e9797f761a78547dbf7ba1993e596f0862a6481fb0e787abbd4774935e0d",
+    "hash_matches_result": true,
+    "norm_mean_equals_window_average_max_rel": 8.821570838760131e-16,
+    "incoming_mean_vs_0p1s_export_max_abs": 0.0005068689104827939,
+    "incoming_mean_min": -4.124495497660405,
+    "incoming_mean_max": 1.1535818547744157,
+    "incoming_mean_median": -0.8512456547406657,
+    "window_total_input_abs_diff_median": 0.006720989424849222,
+    "u_mean_min": 356.9691015959391,
+    "u_mean_max": 403.7682959983833
+   },
+   "p_min": 359.69123294038445,
+   "p_max": 402.67487589059465,
+   "pass_": true
+  },
+  "zero_dynamic_coupling_2s": {
+   "q2_equals_production_kernel_G0": {
+    "r": true,
+    "zp": true,
+    "raw": true,
+    "final": true
+   },
+   "stored_c_max_abs": 0.0,
+   "c_last_max_abs": 0.0,
+   "others_unchanged_after_perturbing_node0": true,
+   "node0_changed": true,
+   "pass_": true
+  },
+  "applied_input_reaches_field_2s": {
+   "mean_max_rel_err": 9.972938730381063e-14,
+   "rms_max": 0.00018342308471941082,
+   "ref_mean_max_rel_err": 1.0079794051811707e-13,
+   "differs_from_reference": true,
+   "pass_": true
+  },
+  "observation_drive": {
+   "equal_bitwise": true,
+   "pass_": true
+  }
+ },
+ "pass_all": true
+}

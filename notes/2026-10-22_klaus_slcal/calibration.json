@@ -1,0 +1,1674 @@
+{
+ "release": "c8cf0b4",
+ "created": "2026-10-22 20:31:39 CEST",
+ "driver_sha256": "efee61597320342710d9c21e61d3cb0d3f8b453d4aadb8cc2f5d7c5ffc21d971",
+ "target_low_fraction_plus": {
+  "median": 0.0012550200803212851,
+  "max": 0.0053714859437751
+ },
+ "reused_benchmark_s": 61.08843183517456,
+ "targets": {
+  "plus": {
+   "file": "inputs/targets_plus.json",
+   "sha256": "a0cd12171333a288ee1a474b749e542d27373eec37f58ecccc261b4c34112c4f"
+  },
+  "minus": {
+   "file": "inputs/targets_minus.json",
+   "sha256": "0929aa053be7bd20104315a97980b1bf89e838d2b8d1496fe8d9f718a9e475e0"
+  }
+ },
+ "complete": true,
+ "plus": {
+  "branch": "plus",
+  "rows": [
+   {
+    "kappa": 0.0,
+    "offset_hz": 0.0,
+    "realization": 1402,
+    "lam_sha": "e4152ce53d26a0ed6cc109fab49e66c4d34eee77a0b479b6de39d9026b0afd81",
+    "integrate_s": 20.90092921257019,
+    "rate_min": -0.0813315877879649,
+    "rate_max": 1.2089600636239113,
+    "n_negative": 1025463,
+    "n_over": 0,
+    "r2_min": 0.02124424043504711,
+    "r2_max": 1.3560312575926978,
+    "windows": [
+     {
+      "rate_rms_median": 0.2766611482482012,
+      "log_rms_rms": 0.16835628526888563,
+      "freq_rmse": 5.6735668059941845e-06,
+      "freq_median_diff": -5.675452960929306e-06,
+      "f_spread_sl": [
+       41.046625296319604,
+       41.247317851878265,
+       41.48996254192172
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 7.105427357601002e-15,
+      "kuramoto": 0.09641391868311512,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       5.150297648332648e-10,
+       1.64969693852329,
+       0.5692328934306521
+      ]
+     },
+     {
+      "rate_rms_median": 0.2766615980082443,
+      "log_rms_rms": 0.16835717259607363,
+      "freq_rmse": 5.673567063254926e-06,
+      "freq_median_diff": -5.675453220277404e-06,
+      "f_spread_sl": [
+       41.046625296319476,
+       41.24731785187801,
+       41.489962541921315
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 7.105427357601002e-15,
+      "kuramoto": 0.09885743291613606,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       5.150298115400181e-10,
+       1.8655619581178677,
+       0.5692388937668189
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": true,
+    "n_r2_negative": 0,
+    "n_r2_over": 0,
+    "z_abs_max": 281.17631735340535,
+    "z_abs_cv_median": 7.130310702579799e-16,
+    "objective": 0.7756217808114481,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 36.24184513092041,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 0.015625,
+    "offset_hz": 0.0,
+    "realization": 1402,
+    "lam_sha": "e4152ce53d26a0ed6cc109fab49e66c4d34eee77a0b479b6de39d9026b0afd81",
+    "integrate_s": 20.561323881149292,
+    "rate_min": -0.08569103677200984,
+    "rate_max": 1.213215288775305,
+    "n_negative": 1016676,
+    "n_over": 0,
+    "r2_min": 0.017708882146161717,
+    "r2_max": 1.3623303361416865,
+    "windows": [
+     {
+      "rate_rms_median": 0.275808696798291,
+      "log_rms_rms": 0.16740431532257516,
+      "freq_rmse": 0.004501576939788326,
+      "freq_median_diff": 0.0021682957781621326,
+      "f_spread_sl": [
+       41.04973284101538,
+       41.24710824822107,
+       41.490824890939706
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.003683653694487532,
+      "kuramoto": 0.06877171667184111,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       0.0003242271191173445,
+       0.13176794891398286,
+       0.5628136434295318
+      ]
+     },
+     {
+      "rate_rms_median": 0.27566889495263186,
+      "log_rms_rms": 0.1673346171853136,
+      "freq_rmse": 0.004708834362425736,
+      "freq_median_diff": 0.0029953850743069665,
+      "f_spread_sl": [
+       41.04946405453957,
+       41.24806594673191,
+       41.48990173108475
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.002540001495745514,
+      "kuramoto": 0.07085535800838985,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       0.00035476993684418226,
+       0.18701582505862707,
+       0.562345090435791
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": true,
+    "n_r2_negative": 0,
+    "n_r2_over": 0,
+    "z_abs_max": 283.13547630067916,
+    "z_abs_cv_median": 0.011192405973312813,
+    "objective": 0.240770250815649,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 35.228503942489624,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 0.03125,
+    "offset_hz": 0.0,
+    "realization": 1402,
+    "lam_sha": "e4152ce53d26a0ed6cc109fab49e66c4d34eee77a0b479b6de39d9026b0afd81",
+    "integrate_s": 20.649049997329712,
+    "rate_min": -0.08714432660512561,
+    "rate_max": 1.214720578214272,
+    "n_negative": 1011868,
+    "n_over": 0,
+    "r2_min": 0.016363899056860944,
+    "r2_max": 1.3644614717983687,
+    "windows": [
+     {
+      "rate_rms_median": 0.2758115225652689,
+      "log_rms_rms": 0.16522565617390872,
+      "freq_rmse": 0.012121456565820579,
+      "freq_median_diff": 0.008993124333130709,
+      "f_spread_sl": [
+       41.064028719571446,
+       41.25332507379886,
+       41.49650960546033
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.011000653670258487,
+      "kuramoto": 0.05089840648414247,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       0.0023508753484331973,
+       0.05418580866357244,
+       0.5482596562632793
+      ]
+     },
+     {
+      "rate_rms_median": 0.2752639874721383,
+      "log_rms_rms": 0.1653072440009948,
+      "freq_rmse": 0.012821522694864518,
+      "freq_median_diff": 0.009858064110652265,
+      "f_spread_sl": [
+       41.05961274114384,
+       41.25363526366848,
+       41.49639723646674
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.007336519004766728,
+      "kuramoto": 0.04633953566493637,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       0.0026302631074388147,
+       0.1480254944780099,
+       0.5488012471898888
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": true,
+    "n_r2_negative": 0,
+    "n_r2_over": 0,
+    "z_abs_max": 283.8962035645616,
+    "z_abs_cv_median": 0.01888097010793649,
+    "objective": 0.21737555750843707,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 35.94728207588196,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 0.0625,
+    "offset_hz": 0.0,
+    "realization": 1402,
+    "lam_sha": "e4152ce53d26a0ed6cc109fab49e66c4d34eee77a0b479b6de39d9026b0afd81",
+    "integrate_s": 21.187883138656616,
+    "rate_min": -0.09405323925677445,
+    "rate_max": 1.221568331235781,
+    "n_negative": 995868,
+    "n_over": 0,
+    "r2_min": 0.010772917395025778,
+    "r2_max": 1.3744196099552681,
+    "windows": [
+     {
+      "rate_rms_median": 0.2745692494329617,
+      "log_rms_rms": 0.15994614692604922,
+      "freq_rmse": 0.03294801752075576,
+      "freq_median_diff": 0.030412602186810744,
+      "f_spread_sl": [
+       41.080210743343585,
+       41.27670899399102,
+       41.525931743379815
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.01574179219065286,
+      "kuramoto": 0.03780205917529339,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       0.01736914973676846,
+       0.44799376603985164,
+       0.5137819986087715
+      ]
+     },
+     {
+      "rate_rms_median": 0.27523374029578074,
+      "log_rms_rms": 0.15981613217904161,
+      "freq_rmse": 0.03262124744275831,
+      "freq_median_diff": 0.031121510062163793,
+      "f_spread_sl": [
+       41.0834974432686,
+       41.27480324028578,
+       41.523363701673496
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.01852077724176837,
+      "kuramoto": 0.03878092453182524,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       0.01702633255554665,
+       0.40537991066933987,
+       0.5129470664963923
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": true,
+    "n_r2_negative": 0,
+    "n_r2_over": 0,
+    "z_abs_max": 286.9163478965947,
+    "z_abs_cv_median": 0.02899977025360006,
+    "objective": 0.31908303735111176,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 36.076606035232544,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 0.125,
+    "offset_hz": 0.0,
+    "realization": 1402,
+    "lam_sha": "e4152ce53d26a0ed6cc109fab49e66c4d34eee77a0b479b6de39d9026b0afd81",
+    "integrate_s": 21.34520697593689,
+    "rate_min": -0.09875881122081442,
+    "rate_max": 1.2263245426860725,
+    "n_negative": 982309,
+    "n_over": 0,
+    "r2_min": 0.006761801040828817,
+    "r2_max": 1.381107900383588,
+    "windows": [
+     {
+      "rate_rms_median": 0.269490038070181,
+      "log_rms_rms": 0.14632315059999904,
+      "freq_rmse": 0.08330650720674099,
+      "freq_median_diff": 0.0804262084227716,
+      "f_spread_sl": [
+       41.124193976699935,
+       41.32969975453533,
+       41.54797901753232
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.03148972320089172,
+      "kuramoto": 0.046071332601363105,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       0.11103958628778861,
+       0.15498466424910576,
+       0.4299890601079726
+      ]
+     },
+     {
+      "rate_rms_median": 0.2717744428479907,
+      "log_rms_rms": 0.1469989101298824,
+      "freq_rmse": 0.083990569950264,
+      "freq_median_diff": 0.08102779937230409,
+      "f_spread_sl": [
+       41.11967555612811,
+       41.33608266047584,
+       41.5564339482677
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.03527903658878273,
+      "kuramoto": 0.04431695221764786,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       0.11287065344912302,
+       0.2044489033634723,
+       0.4339698405539371
+      ]
+     }
+    ],
+    "objective": 0.2412171180018999,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 36.35723066329956,
+    "r1_range_ok": false,
+    "r2_range_ok": true,
+    "n_r2_negative": null,
+    "n_r2_over": null,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select",
+    "reused_benchmark": true
+   },
+   {
+    "kappa": 0.25,
+    "offset_hz": 0.0,
+    "realization": 1402,
+    "lam_sha": "e4152ce53d26a0ed6cc109fab49e66c4d34eee77a0b479b6de39d9026b0afd81",
+    "integrate_s": 20.543933868408203,
+    "rate_min": -0.10251818138099567,
+    "rate_max": 1.229604525406435,
+    "n_negative": 951517,
+    "n_over": 0,
+    "r2_min": 0.003280124916750239,
+    "r2_max": 1.3862723858185535,
+    "windows": [
+     {
+      "rate_rms_median": 0.2647732529654692,
+      "log_rms_rms": 0.12220249225644307,
+      "freq_rmse": 0.20303286220716027,
+      "freq_median_diff": 0.20241113023556778,
+      "f_spread_sl": [
+       41.24159885895568,
+       41.44322573306789,
+       41.68758782062633
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.03594121396051975,
+      "kuramoto": 0.04690668613085902,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       0.6595574901765077,
+       0.13383583193667525,
+       0.299910344219868
+      ]
+     },
+     {
+      "rate_rms_median": 0.26563490244027305,
+      "log_rms_rms": 0.12206271216917002,
+      "freq_rmse": 0.20700551955071997,
+      "freq_median_diff": 0.2071569858215483,
+      "f_spread_sl": [
+       41.260060370955934,
+       41.44221986957962,
+       41.67422124497236
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.034311862285385075,
+      "kuramoto": 0.0521920088246934,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       0.6856205619914161,
+       0.03597029959379536,
+       0.29922463777351677
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": true,
+    "n_r2_negative": 0,
+    "n_r2_over": 0,
+    "z_abs_max": 291.36830180087634,
+    "z_abs_cv_median": 0.08292569556412288,
+    "objective": 0.35235319428196316,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 35.33367991447449,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 0.5,
+    "offset_hz": 0.0,
+    "realization": 1402,
+    "lam_sha": "e4152ce53d26a0ed6cc109fab49e66c4d34eee77a0b479b6de39d9026b0afd81",
+    "integrate_s": 20.671026945114136,
+    "rate_min": -0.10810263723866254,
+    "rate_max": 1.2348667021355288,
+    "n_negative": 809686,
+    "n_over": 0,
+    "r2_min": -0.00277790495091634,
+    "r2_max": 1.3938302116740668,
+    "windows": [
+     {
+      "rate_rms_median": 0.25451609487319604,
+      "log_rms_rms": 0.09446066595842534,
+      "freq_rmse": 0.45038501839479606,
+      "freq_median_diff": 0.4546824366620612,
+      "f_spread_sl": [
+       41.47330655296943,
+       41.676652858282324,
+       41.97558326682562
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.07131459492014613,
+      "kuramoto": 0.046182059240953546,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.00012755102040816328,
+      "mask_invalid": 0,
+      "parts": [
+       3.2455466367116923,
+       0.15209222257072202,
+       0.17919806880944125
+      ]
+     },
+     {
+      "rate_rms_median": 0.2539445403109433,
+      "log_rms_rms": 0.09396650384689881,
+      "freq_rmse": 0.44842078387546636,
+      "freq_median_diff": 0.4511790686134347,
+      "f_spread_sl": [
+       41.484403190162205,
+       41.67664052557848,
+       41.96244588214914
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.0681293547693329,
+      "kuramoto": 0.05335380162933991,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.00025510204081632655,
+      "mask_invalid": 0,
+      "parts": [
+       3.217299190583803,
+       0.022780453288247834,
+       0.17732805726369538
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": false,
+    "n_r2_negative": 45,
+    "n_r2_over": 0,
+    "z_abs_max": 296.08541014140195,
+    "z_abs_cv_median": 0.15343248597618556,
+    "objective": 1.1657074382046004,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 35.36583590507507,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 1.0,
+    "offset_hz": 0.0,
+    "realization": 1402,
+    "lam_sha": "e4152ce53d26a0ed6cc109fab49e66c4d34eee77a0b479b6de39d9026b0afd81",
+    "integrate_s": 20.56806206703186,
+    "rate_min": -0.36983484313392956,
+    "rate_max": 1.3974728136540473,
+    "n_negative": 6189676,
+    "n_over": 0,
+    "r2_min": -0.15037353235398923,
+    "r2_max": 1.7144476887125637,
+    "windows": [
+     {
+      "rate_rms_median": 0.26829250436626234,
+      "log_rms_rms": 0.33312307171460664,
+      "freq_rmse": 0.561618796005775,
+      "freq_median_diff": 0.5685407348484297,
+      "f_spread_sl": [
+       41.27251481210801,
+       41.840587452540625,
+       41.89477133403782
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.23503367991931157,
+      "kuramoto": 0.04303584544723575,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       5.0466507524316215,
+       0.24489020225841512,
+       2.228644222064266
+      ]
+     },
+     {
+      "rate_rms_median": 0.2683195922803832,
+      "log_rms_rms": 0.33312608783012854,
+      "freq_rmse": 0.5610403875785299,
+      "freq_median_diff": 0.5679187277258855,
+      "f_spread_sl": [
+       41.27320884352136,
+       41.83998696507611,
+       41.89453580597584
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.24566661941197765,
+      "kuramoto": 0.04286029667836854,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       5.036261063908273,
+       0.2507159594274034,
+       2.228684578793846
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": false,
+    "n_r2_negative": 1999002,
+    "n_r2_over": 0,
+    "z_abs_max": 403.32914111657465,
+    "z_abs_cv_median": 0.21296903598196604,
+    "objective": 2.505974463147304,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 35.55345821380615,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 2.0,
+    "offset_hz": 0.0,
+    "realization": 1402,
+    "lam_sha": "e4152ce53d26a0ed6cc109fab49e66c4d34eee77a0b479b6de39d9026b0afd81",
+    "integrate_s": 20.539193153381348,
+    "rate_min": -0.7944224804265436,
+    "rate_max": 1.5410770054001184,
+    "n_negative": 21228605,
+    "n_over": 0,
+    "r2_min": -0.2665325742598482,
+    "r2_max": 1.9593426283493358,
+    "windows": [
+     {
+      "rate_rms_median": 0.37593072462530086,
+      "log_rms_rms": 0.6306275288127011,
+      "freq_rmse": 2.3543141179340714,
+      "freq_median_diff": 1.7062714327412678,
+      "f_spread_sl": [
+       42.624894429531544,
+       42.872898634207,
+       45.629425985282644
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 1.1782750233059502,
+      "kuramoto": 0.06726769655728636,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       88.68471945445896,
+       0.09788422564662352,
+       7.9868801786439265
+      ]
+     },
+     {
+      "rate_rms_median": 0.37592494245634345,
+      "log_rms_rms": 0.6306187987599658,
+      "freq_rmse": 2.354334822800291,
+      "freq_median_diff": 1.706197161830115,
+      "f_spread_sl": [
+       42.62486707831991,
+       42.87283986350086,
+       45.629470824536725
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 1.18355904101373,
+      "kuramoto": 0.0672457411966284,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       88.68627932560125,
+       0.09742682431109773,
+       7.986659048422546
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": false,
+    "n_r2_negative": 8220274,
+    "n_r2_over": 0,
+    "z_abs_max": 598.9637888550217,
+    "z_abs_cv_median": 0.361343942322667,
+    "objective": 32.25664150951407,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 35.12633419036865,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 0.02209708691207961,
+    "offset_hz": 0.0,
+    "realization": 1402,
+    "lam_sha": "e4152ce53d26a0ed6cc109fab49e66c4d34eee77a0b479b6de39d9026b0afd81",
+    "integrate_s": 20.561486959457397,
+    "rate_min": -0.08711150224606123,
+    "rate_max": 1.214717550378405,
+    "n_negative": 1016773,
+    "n_over": 0,
+    "r2_min": 0.0165232594422322,
+    "r2_max": 1.364365233115518,
+    "windows": [
+     {
+      "rate_rms_median": 0.2756651717717683,
+      "log_rms_rms": 0.16659450822406688,
+      "freq_rmse": 0.007709700475796898,
+      "freq_median_diff": 0.005256926154416419,
+      "f_spread_sl": [
+       41.0524611671255,
+       41.25200486780358,
+       41.49208106873831
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.006236385615324025,
+      "kuramoto": 0.05771097544957706,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       0.0009510317028240468,
+       3.240822067548066e-05,
+       0.5573816675189431
+      ]
+     },
+     {
+      "rate_rms_median": 0.275642622518027,
+      "log_rms_rms": 0.16659366445072582,
+      "freq_rmse": 0.007290550761738992,
+      "freq_median_diff": 0.00414629464166083,
+      "f_spread_sl": [
+       41.05425165957485,
+       41.250529997328414,
+       41.491878474297145
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.004622558950799771,
+      "kuramoto": 0.06288500058827215,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       0.0008504340865518879,
+       0.027813794812344077,
+       0.5573760214432608
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": true,
+    "n_r2_negative": 0,
+    "n_r2_over": 0,
+    "z_abs_max": 283.78671320783127,
+    "z_abs_cv_median": 0.014859982429393681,
+    "objective": 0.19073422629743322,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 35.55926704406738,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 0.04419417382415922,
+    "offset_hz": 0.0,
+    "realization": 1402,
+    "lam_sha": "e4152ce53d26a0ed6cc109fab49e66c4d34eee77a0b479b6de39d9026b0afd81",
+    "integrate_s": 20.745303869247437,
+    "rate_min": -0.08910524452572754,
+    "rate_max": 1.216680972764116,
+    "n_negative": 1004822,
+    "n_over": 0,
+    "r2_min": 0.01485219589979219,
+    "r2_max": 1.367269935508222,
+    "windows": [
+     {
+      "rate_rms_median": 0.2744927312841081,
+      "log_rms_rms": 0.16296209888718366,
+      "freq_rmse": 0.01980564672907019,
+      "freq_median_diff": 0.017177744728225974,
+      "f_spread_sl": [
+       41.07239919054398,
+       41.261966203494026,
+       41.506837879591764
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.011629583050400072,
+      "kuramoto": 0.04237662765403965,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       0.006276218277707659,
+       0.2671212581434298,
+       0.5333404684139572
+      ]
+     },
+     {
+      "rate_rms_median": 0.2748907281224108,
+      "log_rms_rms": 0.16351039378142795,
+      "freq_rmse": 0.020001121515635448,
+      "freq_median_diff": 0.017057379220062785,
+      "f_spread_sl": [
+       41.07561444125559,
+       41.26501961612745,
+       41.50850336541801
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.013382569904720754,
+      "kuramoto": 0.042484996791964526,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       0.006400717790131444,
+       0.2634003561387193,
+       0.5369354122994661
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": true,
+    "n_r2_negative": 0,
+    "n_r2_over": 0,
+    "z_abs_max": 284.66674989355187,
+    "z_abs_cv_median": 0.02272432710195963,
+    "objective": 0.26891240517723525,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 35.84401178359985,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 0.02209708691207961,
+    "offset_hz": -0.004701610398038625,
+    "realization": 1402,
+    "lam_sha": "2c700dcf47093b3fbc37185113241a7d721d407ea5d95aa7100c20f98dfb7f29",
+    "integrate_s": 20.61560821533203,
+    "rate_min": -0.08709794864540632,
+    "rate_max": 1.2147202498015193,
+    "n_negative": 1015622,
+    "n_over": 0,
+    "r2_min": 0.016500809388418997,
+    "r2_max": 1.364383707049203,
+    "windows": [
+     {
+      "rate_rms_median": 0.27563928388892645,
+      "log_rms_rms": 0.166547393693514,
+      "freq_rmse": 0.005831378640801905,
+      "freq_median_diff": 0.0008288546143546682,
+      "f_spread_sl": [
+       41.0480009448743,
+       41.24726442208889,
+       41.487474347900296
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.005043066471351665,
+      "kuramoto": 0.05856826680451523,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       0.0005440796296384108,
+       0.0005236571646196874,
+       0.5570664462972622
+      ]
+     },
+     {
+      "rate_rms_median": 0.27615104839788035,
+      "log_rms_rms": 0.16652995197668807,
+      "freq_rmse": 0.006167601531225264,
+      "freq_median_diff": 0.00047671116035985506,
+      "f_spread_sl": [
+       41.04831041550284,
+       41.24647530434869,
+       41.487593798272215
+      ],
+      "f_spread_native": [
+       41.04663083600202,
+       41.24732352733123,
+       41.48996838352828
+      ],
+      "f_slope_vs_weighted_max": 0.0056251743545274735,
+      "kuramoto": 0.05538931137489197,
+      "kuramoto_reason": null,
+      "kuramoto_target": 0.057881760105234215,
+      "low_frac_median": 0.0,
+      "mask_invalid": 0,
+      "parts": [
+       0.0006086289383675556,
+       0.006902556303760752,
+       0.5569497745652271
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": true,
+    "n_r2_negative": 0,
+    "n_r2_over": 0,
+    "z_abs_max": 283.7904853963974,
+    "z_abs_cv_median": 0.01450272952346933,
+    "objective": 0.18709919048314594,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 35.679426193237305,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   }
+  ],
+  "selected": {
+   "kappa": 0.02209708691207961,
+   "offset_hz": -0.004701610398038625,
+   "realization": 1402,
+   "lam_sha": "2c700dcf47093b3fbc37185113241a7d721d407ea5d95aa7100c20f98dfb7f29",
+   "integrate_s": 20.61560821533203,
+   "rate_min": -0.08709794864540632,
+   "rate_max": 1.2147202498015193,
+   "n_negative": 1015622,
+   "n_over": 0,
+   "r2_min": 0.016500809388418997,
+   "r2_max": 1.364383707049203,
+   "windows": [
+    {
+     "rate_rms_median": 0.27563928388892645,
+     "log_rms_rms": 0.166547393693514,
+     "freq_rmse": 0.005831378640801905,
+     "freq_median_diff": 0.0008288546143546682,
+     "f_spread_sl": [
+      41.0480009448743,
+      41.24726442208889,
+      41.487474347900296
+     ],
+     "f_spread_native": [
+      41.04663083600202,
+      41.24732352733123,
+      41.48996838352828
+     ],
+     "f_slope_vs_weighted_max": 0.005043066471351665,
+     "kuramoto": 0.05856826680451523,
+     "kuramoto_reason": null,
+     "kuramoto_target": 0.057881760105234215,
+     "low_frac_median": 0.0,
+     "mask_invalid": 0,
+     "parts": [
+      0.0005440796296384108,
+      0.0005236571646196874,
+      0.5570664462972622
+     ]
+    },
+    {
+     "rate_rms_median": 0.27615104839788035,
+     "log_rms_rms": 0.16652995197668807,
+     "freq_rmse": 0.006167601531225264,
+     "freq_median_diff": 0.00047671116035985506,
+     "f_spread_sl": [
+      41.04831041550284,
+      41.24647530434869,
+      41.487593798272215
+     ],
+     "f_spread_native": [
+      41.04663083600202,
+      41.24732352733123,
+      41.48996838352828
+     ],
+     "f_slope_vs_weighted_max": 0.0056251743545274735,
+     "kuramoto": 0.05538931137489197,
+     "kuramoto_reason": null,
+     "kuramoto_target": 0.057881760105234215,
+     "low_frac_median": 0.0,
+     "mask_invalid": 0,
+     "parts": [
+      0.0006086289383675556,
+      0.006902556303760752,
+      0.5569497745652271
+     ]
+    }
+   ],
+   "r1_range_ok": false,
+   "r2_range_ok": true,
+   "n_r2_negative": 0,
+   "n_r2_over": 0,
+   "z_abs_max": 283.7904853963974,
+   "z_abs_cv_median": 0.01450272952346933,
+   "objective": 0.18709919048314594,
+   "eligible": true,
+   "reason": null,
+   "wall_s": 35.679426193237305,
+   "model_class": "calibrated signed-amplitude SL surrogate",
+   "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+  },
+  "n_pilots": 12,
+  "n_reused": 1
+ },
+ "minus": {
+  "branch": "minus",
+  "rows": [
+   {
+    "kappa": 0.0,
+    "offset_hz": 0.0,
+    "realization": 4101,
+    "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+    "integrate_s": 21.771390914916992,
+    "rate_min": -0.17798054991691015,
+    "rate_max": 1.1777169151149514,
+    "n_negative": 70772,
+    "n_over": 0,
+    "r2_min": -0.04365066389743959,
+    "r2_max": 1.4220040823283646,
+    "windows": [
+     {
+      "rate_rms_median": 0.16330176170776822,
+      "log_rms_rms": 0.09269267179439197,
+      "band_frac_median": 0.9637571279352863,
+      "band_frac_rms_diff": 0.045176701730602016,
+      "rate_mean_median": 0.4712352723636208,
+      "parts": [
+       0.17255284331068543,
+       0.2040934379255779
+      ]
+     },
+     {
+      "rate_rms_median": 0.1629583551865331,
+      "log_rms_rms": 0.09375499125685845,
+      "band_frac_median": 0.9638291667288752,
+      "band_frac_rms_diff": 0.04504557867986794,
+      "rate_mean_median": 0.47133164261781557,
+      "parts": [
+       0.17653064750416297,
+       0.20291041586041733
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": false,
+    "n_r2_negative": 219,
+    "n_r2_over": 0,
+    "z_abs_max": 343.32830094938566,
+    "z_abs_cv_median": 0.4744147672442227,
+    "objective": 0.1890218361502109,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 25.791447639465332,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 0.015625,
+    "offset_hz": 0.0,
+    "realization": 4101,
+    "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+    "integrate_s": 21.653537034988403,
+    "rate_min": -0.17831076886140018,
+    "rate_max": 1.1770710197317393,
+    "n_negative": 70773,
+    "n_over": 0,
+    "r2_min": -0.044701356143839896,
+    "r2_max": 1.4208550808876104,
+    "windows": [
+     {
+      "rate_rms_median": 0.16331757738674196,
+      "log_rms_rms": 0.09267890273791662,
+      "band_frac_median": 0.9637460737531522,
+      "band_frac_rms_diff": 0.045177064488274,
+      "rate_mean_median": 0.47123650016193475,
+      "parts": [
+       0.17250158330630846,
+       0.20409671557776676
+      ]
+     },
+     {
+      "rate_rms_median": 0.16292139394011457,
+      "log_rms_rms": 0.09374778323315346,
+      "band_frac_median": 0.9638376797300134,
+      "band_frac_rms_diff": 0.04504602824844331,
+      "rate_mean_median": 0.4713330332663006,
+      "parts": [
+       0.17650350466810955,
+       0.20291446609595526
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": false,
+    "n_r2_negative": 219,
+    "n_r2_over": 0,
+    "z_abs_max": 342.958085098008,
+    "z_abs_cv_median": 0.4744828181598566,
+    "objective": 0.18900406741203502,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 25.91972780227661,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 0.03125,
+    "offset_hz": 0.0,
+    "realization": 4101,
+    "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+    "integrate_s": 21.6774001121521,
+    "rate_min": -0.17814927956670634,
+    "rate_max": 1.1764646114195811,
+    "n_negative": 70806,
+    "n_over": 0,
+    "r2_min": -0.04536750473074974,
+    "r2_max": 1.419825748167818,
+    "windows": [
+     {
+      "rate_rms_median": 0.1633300960087382,
+      "log_rms_rms": 0.09265755875877474,
+      "band_frac_median": 0.9637319808544209,
+      "band_frac_rms_diff": 0.04517686575282832,
+      "rate_mean_median": 0.47123771629694566,
+      "parts": [
+       0.1724221381225748,
+       0.2040949199249072
+      ]
+     },
+     {
+      "rate_rms_median": 0.16289763063744622,
+      "log_rms_rms": 0.09373041197878007,
+      "band_frac_median": 0.9638412301706609,
+      "band_frac_rms_diff": 0.04504664980417707,
+      "rate_mean_median": 0.47133441386313324,
+      "parts": [
+       0.17643809931979954,
+       0.20292006585801659
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": false,
+    "n_r2_negative": 217,
+    "n_r2_over": 0,
+    "z_abs_max": 342.5647794113066,
+    "z_abs_cv_median": 0.47459868835110014,
+    "objective": 0.18896880580632452,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 25.639930963516235,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 0.0625,
+    "offset_hz": 0.0,
+    "realization": 4101,
+    "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+    "integrate_s": 21.90098524093628,
+    "rate_min": -0.18078604296984402,
+    "rate_max": 1.1752539332435492,
+    "n_negative": 71008,
+    "n_over": 0,
+    "r2_min": -0.04762679968675218,
+    "r2_max": 1.4178178703334017,
+    "windows": [
+     {
+      "rate_rms_median": 0.16332847104362966,
+      "log_rms_rms": 0.09260849843356975,
+      "band_frac_median": 0.963708206773495,
+      "band_frac_rms_diff": 0.04517413118637639,
+      "rate_mean_median": 0.4712401575997307,
+      "parts": [
+       0.17223959830987945,
+       0.20407021284439442
+      ]
+     },
+     {
+      "rate_rms_median": 0.1628220331865204,
+      "log_rms_rms": 0.09365213403439146,
+      "band_frac_median": 0.9638002803952487,
+      "band_frac_rms_diff": 0.04504945539959059,
+      "rate_mean_median": 0.4713371110430633,
+      "parts": [
+       0.17614352161993135,
+       0.20294534317997015
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": false,
+    "n_r2_negative": 220,
+    "n_r2_over": 0,
+    "z_abs_max": 341.76848505271255,
+    "z_abs_cv_median": 0.4742939762388618,
+    "objective": 0.18884966898854383,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 25.894407033920288,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 0.125,
+    "offset_hz": 0.0,
+    "realization": 4101,
+    "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+    "integrate_s": 21.70412302017212,
+    "rate_min": -0.19198141214093956,
+    "rate_max": 1.173069024871447,
+    "n_negative": 71600,
+    "n_over": 0,
+    "r2_min": -0.056228611340262316,
+    "r2_max": 1.41415242432543,
+    "windows": [
+     {
+      "rate_rms_median": 0.1633646160836437,
+      "log_rms_rms": 0.09254394059307924,
+      "band_frac_median": 0.9636922482602592,
+      "band_frac_rms_diff": 0.04516037609416991,
+      "rate_mean_median": 0.4712454003294697,
+      "parts": [
+       0.17199954386559332,
+       0.2039459568966873
+      ]
+     },
+     {
+      "rate_rms_median": 0.1626361512738638,
+      "log_rms_rms": 0.09336615673000487,
+      "band_frac_median": 0.9636145523954129,
+      "band_frac_rms_diff": 0.04505630552527926,
+      "rate_mean_median": 0.4713420116807503,
+      "parts": [
+       0.17506941604538306,
+       0.20300706675873104
+      ]
+     }
+    ],
+    "objective": 0.18850549589159868,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 24.731201171875,
+    "r1_range_ok": false,
+    "r2_range_ok": false,
+    "n_r2_negative": null,
+    "n_r2_over": null,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select",
+    "reused_benchmark": true
+   },
+   {
+    "kappa": 0.25,
+    "offset_hz": 0.0,
+    "realization": 4101,
+    "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+    "integrate_s": 21.885880708694458,
+    "rate_min": -0.193681596325192,
+    "rate_max": 1.1692025827537893,
+    "n_negative": 73840,
+    "n_over": 0,
+    "r2_min": -0.06034391308307693,
+    "r2_max": 1.406742902148424,
+    "windows": [
+     {
+      "rate_rms_median": 0.16353927943735966,
+      "log_rms_rms": 0.0921827624555412,
+      "band_frac_median": 0.9635356976503162,
+      "band_frac_rms_diff": 0.045110149342470686,
+      "rate_mean_median": 0.47126276694187297,
+      "parts": [
+       0.17065961281217348,
+       0.20349255737000083
+      ]
+     },
+     {
+      "rate_rms_median": 0.16262923739682683,
+      "log_rms_rms": 0.09269368040922926,
+      "band_frac_median": 0.9633289927376634,
+      "band_frac_rms_diff": 0.0450233661262175,
+      "rate_mean_median": 0.4713503889297498,
+      "parts": [
+       0.17255659852242972,
+       0.2027103497335429
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": false,
+    "n_r2_negative": 275,
+    "n_r2_over": 0,
+    "z_abs_max": 337.76487449307086,
+    "z_abs_cv_median": 0.4758249444708237,
+    "objective": 0.18735477960953673,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 25.918908834457397,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 0.5,
+    "offset_hz": 0.0,
+    "realization": 4101,
+    "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+    "integrate_s": 21.483083963394165,
+    "rate_min": -0.20741159036553997,
+    "rate_max": 1.1800981973767053,
+    "n_negative": 81816,
+    "n_over": 0,
+    "r2_min": -0.08137149245178975,
+    "r2_max": 1.4331858798415644,
+    "windows": [
+     {
+      "rate_rms_median": 0.16341506231191305,
+      "log_rms_rms": 0.09059662596845437,
+      "band_frac_median": 0.962919333374613,
+      "band_frac_rms_diff": 0.04477201962871704,
+      "rate_mean_median": 0.47149518059903683,
+      "parts": [
+       0.16483725227933263,
+       0.20045337416342235
+      ]
+     },
+     {
+      "rate_rms_median": 0.16271093288364036,
+      "log_rms_rms": 0.09132807530127733,
+      "band_frac_median": 0.9627445383281465,
+      "band_frac_rms_diff": 0.04468797778860134,
+      "rate_mean_median": 0.47146135986243837,
+      "parts": [
+       0.16750968781169207,
+       0.19970153588345269
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": false,
+    "n_r2_negative": 406,
+    "n_r2_over": 0,
+    "z_abs_max": 346.3401461503813,
+    "z_abs_cv_median": 0.4784960833767167,
+    "objective": 0.18312546253447493,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 25.388367176055908,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 1.0,
+    "offset_hz": 0.0,
+    "realization": 4101,
+    "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+    "integrate_s": 21.438721895217896,
+    "rate_min": -0.2381485705816777,
+    "rate_max": 1.2000691008535425,
+    "n_negative": 130510,
+    "n_over": 0,
+    "r2_min": -0.0899649344062573,
+    "r2_max": 1.4675731997338985,
+    "windows": [
+     {
+      "rate_rms_median": 0.16681779421190082,
+      "log_rms_rms": 0.07386247630183745,
+      "band_frac_median": 0.9527855798654439,
+      "band_frac_rms_diff": 0.03199537091622102,
+      "rate_mean_median": 0.47139921924019823,
+      "parts": [
+       0.1095668172327484,
+       0.10237037600665617
+      ]
+     },
+     {
+      "rate_rms_median": 0.16544501521604416,
+      "log_rms_rms": 0.07455663031915159,
+      "band_frac_median": 0.9524560774061821,
+      "band_frac_rms_diff": 0.032148397880422286,
+      "rate_mean_median": 0.4716824533456365,
+      "parts": [
+       0.11163589575879386,
+       0.10335194862779401
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": false,
+    "n_r2_negative": 1285,
+    "n_r2_over": 0,
+    "z_abs_max": 354.91811688575467,
+    "z_abs_cv_median": 0.48745605173580786,
+    "objective": 0.10673125940649811,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 25.61472177505493,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 2.0,
+    "offset_hz": 0.0,
+    "realization": 4101,
+    "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+    "integrate_s": 21.578903913497925,
+    "rate_min": 0.09171448155875273,
+    "rate_max": 2.0679721669683153,
+    "n_negative": 0,
+    "n_over": 0,
+    "r2_min": -1.8916689587191515,
+    "r2_max": 2.8742963058587137,
+    "windows": [
+     {
+      "rate_rms_median": 0.06414237580692306,
+      "log_rms_rms": 1.357895847160302,
+      "band_frac_median": 0.40272407423369644,
+      "band_frac_rms_diff": 0.5263089152892987,
+      "rate_mean_median": 1.3952724555801463,
+      "parts": [
+       37.03089759835963,
+       27.70010743129981
+      ]
+     },
+     {
+      "rate_rms_median": 0.06372725142818061,
+      "log_rms_rms": 1.356093096834318,
+      "band_frac_median": 0.4013287945512658,
+      "band_frac_rms_diff": 0.5264724521514882,
+      "rate_mean_median": 1.3953456275937302,
+      "parts": [
+       36.932638001998136,
+       27.717324287440096
+      ]
+     }
+    ],
+    "r1_range_ok": true,
+    "r2_range_ok": false,
+    "n_r2_negative": 13009329,
+    "n_r2_over": 0,
+    "z_abs_max": 1294.6106914426075,
+    "z_abs_cv_median": 0.06401845506091015,
+    "objective": 32.34524182977442,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 25.491019010543823,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 0.7071067811865476,
+    "offset_hz": 0.0,
+    "realization": 4101,
+    "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+    "integrate_s": 21.689295053482056,
+    "rate_min": -0.21622615167888548,
+    "rate_max": 1.1831325858835648,
+    "n_negative": 94633,
+    "n_over": 0,
+    "r2_min": -0.07059305970631669,
+    "r2_max": 1.4394363856554762,
+    "windows": [
+     {
+      "rate_rms_median": 0.16416852270061277,
+      "log_rms_rms": 0.08621372060678892,
+      "band_frac_median": 0.9620708371443918,
+      "band_frac_rms_diff": 0.04413111671380024,
+      "rate_mean_median": 0.4714562939649519,
+      "parts": [
+       0.14927397383570026,
+       0.19475554624070587
+      ]
+     },
+     {
+      "rate_rms_median": 0.16349070931402984,
+      "log_rms_rms": 0.08811249512116784,
+      "band_frac_median": 0.9620874212552835,
+      "band_frac_rms_diff": 0.04396518834509564,
+      "rate_mean_median": 0.4715332442352579,
+      "parts": [
+       0.15592161265718502,
+       0.19329377862197336
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": false,
+    "n_r2_negative": 564,
+    "n_r2_over": 0,
+    "z_abs_max": 351.0239070903231,
+    "z_abs_cv_median": 0.4824453651335542,
+    "objective": 0.17331122783889114,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 25.9428391456604,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   },
+   {
+    "kappa": 1.4142135623730951,
+    "offset_hz": 0.0,
+    "realization": 4101,
+    "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+    "integrate_s": 21.77695894241333,
+    "rate_min": -0.36071686377833545,
+    "rate_max": 1.3122831282915095,
+    "n_negative": 339987,
+    "n_over": 0,
+    "r2_min": -0.1379769442312549,
+    "r2_max": 1.679357663107306,
+    "windows": [
+     {
+      "rate_rms_median": 0.17437198067688642,
+      "log_rms_rms": 0.04050211684561811,
+      "band_frac_median": 0.8361000089410959,
+      "band_frac_rms_diff": 0.1476602255305641,
+      "rate_mean_median": 0.47137787486606547,
+      "parts": [
+       0.032944791500002554,
+       2.180354220373705
+      ]
+     },
+     {
+      "rate_rms_median": 0.17445639331216709,
+      "log_rms_rms": 0.04062728929572265,
+      "band_frac_median": 0.8315996486017967,
+      "band_frac_rms_diff": 0.1514169237085484,
+      "rate_mean_median": 0.4713643986990141,
+      "parts": [
+       0.03314873899197891,
+       2.292708478536036
+      ]
+     }
+    ],
+    "r1_range_ok": false,
+    "r2_range_ok": false,
+    "n_r2_negative": 6627,
+    "n_r2_over": 0,
+    "z_abs_max": 404.0684135421023,
+    "z_abs_cv_median": 0.4971619551668224,
+    "objective": 1.1347890573504307,
+    "eligible": true,
+    "reason": null,
+    "wall_s": 25.86017894744873,
+    "model_class": "calibrated signed-amplitude SL surrogate",
+    "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+   }
+  ],
+  "selected": {
+   "kappa": 1.0,
+   "offset_hz": 0.0,
+   "realization": 4101,
+   "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+   "integrate_s": 21.438721895217896,
+   "rate_min": -0.2381485705816777,
+   "rate_max": 1.2000691008535425,
+   "n_negative": 130510,
+   "n_over": 0,
+   "r2_min": -0.0899649344062573,
+   "r2_max": 1.4675731997338985,
+   "windows": [
+    {
+     "rate_rms_median": 0.16681779421190082,
+     "log_rms_rms": 0.07386247630183745,
+     "band_frac_median": 0.9527855798654439,
+     "band_frac_rms_diff": 0.03199537091622102,
+     "rate_mean_median": 0.47139921924019823,
+     "parts": [
+      0.1095668172327484,
+      0.10237037600665617
+     ]
+    },
+    {
+     "rate_rms_median": 0.16544501521604416,
+     "log_rms_rms": 0.07455663031915159,
+     "band_frac_median": 0.9524560774061821,
+     "band_frac_rms_diff": 0.032148397880422286,
+     "rate_mean_median": 0.4716824533456365,
+     "parts": [
+      0.11163589575879386,
+      0.10335194862779401
+     ]
+    }
+   ],
+   "r1_range_ok": false,
+   "r2_range_ok": false,
+   "n_r2_negative": 1285,
+   "n_r2_over": 0,
+   "z_abs_max": 354.91811688575467,
+   "z_abs_cv_median": 0.48745605173580786,
+   "objective": 0.10673125940649811,
+   "eligible": true,
+   "reason": null,
+   "wall_s": 25.61472177505493,
+   "model_class": "calibrated signed-amplitude SL surrogate",
+   "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+  },
+  "n_pilots": 11,
+  "n_reused": 1
+ }
+}

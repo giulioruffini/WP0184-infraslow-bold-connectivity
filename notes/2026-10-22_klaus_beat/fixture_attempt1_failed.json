@@ -1,0 +1,195 @@
+{
+ "created": "2026-10-22 15:55:01 CEST",
+ "spec": "e4ab181",
+ "schedule": "shadow 0-40 s, ramp 40-60 s, total 300 s, retained 240 s, windows [100, 200) and [200, 300) s absolute; ICs 1401 and 1402",
+ "note": "compressed implementation fixture, not a result: short windows, early times after the onset",
+ "rows": [
+  {
+   "id": "s3b_q2blbase_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+   "arm": "lbase",
+   "status": "ok",
+   "error": null,
+   "run_s": 29.0558078289032,
+   "demod_s": 3.170898914337158,
+   "fast_s": 2.1486446857452393,
+   "analysis_s": 22.817610025405884,
+   "wall_s": 61.367382764816284,
+   "rss_after_phase_bytes": {
+    "integration": 2411347968,
+    "demod": 5093015552,
+    "fast_spectra": 5140119552,
+    "analysis": 5140119552,
+    "export": 5140119552
+   },
+   "scratch_bytes": 2204160000,
+   "c_witness": {
+    "n_samples": 24,
+    "max_abs_err": 1.1102230246251565e-15,
+    "max_abs_C": 3.06497865367206,
+    "bound_max": 0.0,
+    "within_bound": true,
+    "y_quant_max": 0.0,
+    "y_quant_median": 0.0
+   },
+   "negative_delivered_rate_samples": {
+    "total": 0,
+    "onset_phase": 0,
+    "retained": 0,
+    "per_window": [
+     0,
+     0,
+     0
+    ]
+   },
+   "delivered_min": {
+    "min": 0.5031876305759662,
+    "median": 0.5311956427024978,
+    "n_negative_nodes": 0
+   },
+   "onset_delivered_min": 0.08069919121340141,
+   "window_delivered_min": [
+    0.5032085751878701,
+    0.5032077541523319
+   ],
+   "common_normalization": true,
+   "demod": {
+    "file": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_q2beat/demod/s3b_q2blbase_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz",
+    "sha256": "ebeec7eaff2f356657f6521577b9fe1e970e2ed8eb1e7378756659a35d6a90e6",
+    "response": {
+     "pass_err_max": 2.4968654925849876e-06,
+     "stop_amp_max": 9.953150754136593e-07,
+     "stop_db": 120.04078835788891,
+     "len_A": 167,
+     "len_B": 315,
+     "half_support_s": 0.8057500000000001,
+     "pass_hz": 3.0,
+     "stop_hz": 8.0
+    },
+    "sensitivity": {
+     "nodes": [
+      0,
+      21,
+      60,
+      0
+     ],
+     "alt_response": {
+      "pass_err_max": 3.0695723286511267e-06,
+      "stop_amp_max": 9.635869139394513e-07,
+      "stop_db": 120.32218213201429,
+      "len_A": 167,
+      "len_B": 393,
+      "half_support_s": 1.00075,
+      "pass_hz": 3.0,
+      "stop_hz": 7.0
+     },
+     "max_rel_change": {
+      "pa": 2.1934427363312636e-06,
+      "pc": 0.00015558686751993012,
+      "iso_rep": 0.0001569289642774363,
+      "iso_imp": 0.00011432053772819639,
+      "iso_s": 0.00047596098199753634,
+      "iso_ppos": 0.00013910662868554802,
+      "iso_pneg": 0.00010860964823955488
+     }
+    }
+   },
+   "ic": 1402,
+   "rss_monitor_max_gb": 5.140037632,
+   "monitor_wall_s": 62.62501311302185,
+   "windows": [
+    {
+     "rate_slow_median": 6.593507522482479e-12,
+     "incoming_slow_median": 3.811115511201354e-08,
+     "env_slow_median": 0.0006214609149044868,
+     "carrier_median": 40.213382174115964,
+     "carrier_assessed": 82,
+     "kuramoto_valid": 0.11486740758174688,
+     "phase_valid": 82,
+     "rate_rms_median": 0.2756685957871381,
+     "fast_C_band_medians": [
+      2.9010244365714593e-12,
+      6.959489578467486e-17,
+      1.0060304130171627e-05,
+      1.4912223534018068e-09,
+      1.1084080635772252e-12,
+      1.0060303710626932e-05
+     ],
+     "beat_pc_median": 1.006593676194466e-05,
+     "beat_pa_median": 0.07392790852136424,
+     "beat_floor_c_median": 2.1693095309239038e-17,
+     "beat_pc_over_floor_min": 591174833987.7047,
+     "beat_fa_range": [
+      40.04090938735818,
+      40.56299870381989
+     ],
+     "beat_fc_range": [
+      40.152729187082585,
+      40.366228637111675
+     ],
+     "beat_iso_rep_median": 8.680715146066776e-07,
+     "beat_iso_s_median": 6.7914903555361025e-12,
+     "beat_coh_rep_s_median": 0.6002768795315664,
+     "neg_delivered": 0
+    },
+    {
+     "rate_slow_median": 7.123202556363762e-12,
+     "incoming_slow_median": 5.026029246348146e-08,
+     "env_slow_median": 0.0008132675968566594,
+     "carrier_median": 40.213448572570826,
+     "carrier_assessed": 82,
+     "kuramoto_valid": 0.1187707498170598,
+     "phase_valid": 82,
+     "rate_rms_median": 0.27567543668191363,
+     "fast_C_band_medians": [
+      3.3499743807237043e-12,
+      8.336955050316866e-17,
+      1.1429548567509187e-05,
+      1.6296845621591483e-09,
+      1.0492485648627844e-12,
+      1.1429548205746906e-05
+     ],
+     "beat_pc_median": 1.15738975003697e-05,
+     "beat_pa_median": 0.07393378257332026,
+     "beat_floor_c_median": 2.1693095309239038e-17,
+     "beat_pc_over_floor_min": 602174736718.8369,
+     "beat_fa_range": [
+      40.04091039157231,
+      40.5629917885785
+     ],
+     "beat_fc_range": [
+      40.14856609977174,
+      40.355846119737976
+     ],
+     "beat_iso_rep_median": 6.850204085587214e-07,
+     "beat_iso_s_median": 7.193961392617173e-12,
+     "beat_coh_rep_s_median": 0.5873393788775996,
+     "neg_delivered": 0
+    }
+   ]
+  },
+  {
+   "id": "s3b_q2blallp_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+   "arm": null,
+   "status": "failed",
+   "error": "ValueError('could not broadcast input array from shape (82,6) into shape (82,4)')",
+   "run_s": null,
+   "demod_s": null,
+   "fast_s": null,
+   "analysis_s": null,
+   "wall_s": 58.96293663978577,
+   "rss_after_phase_bytes": null,
+   "scratch_bytes": null,
+   "c_witness": null,
+   "negative_delivered_rate_samples": null,
+   "delivered_min": null,
+   "onset_delivered_min": null,
+   "window_delivered_min": null,
+   "common_normalization": null,
+   "demod": null,
+   "ic": 1402,
+   "rss_monitor_max_gb": 5.139562496,
+   "monitor_wall_s": 60.579622745513916,
+   "traceback": "Traceback (most recent call last):\n  File \"./manuscript/code/ping/r1_q2beat.py\", line 520, in record_beat\n    qf = np.zeros((N, 4)); Qf = run[\"Q_final\"]; qf[:, :Qf.shape[1]] = Qf; dg = run[\"diag\"]\n                                                ~~^^^^^^^^^^^^^^^^^\nValueError: could not broadcast input array from shape (82,6) into shape (82,4)\n"
+  }
+ ]
+}

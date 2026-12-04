@@ -1,0 +1,41 @@
+{
+  "spec": "review/2026-12-02_francisco/BEAT_FREQUENCY_TEST.md, amendment commits 2202c9d and 3fc7a9c (multifrequency hypothesis); strongest-pair settings in settings.json are reused unchanged",
+  "records": "as settings.json: development 1402 and 1401 (train [1002,1998), test [2002,2998)); validation 1405-1412 (train first five scoring windows, test last five)",
+  "named_parcel": {"index": 25, "label": "L_rostralmiddlefrontal", "note": "target (frontal) parcel of the long baselines; reported by name, inference over all 82 parcels"},
+  "components": "resolved local and incoming components from the frozen primary detector of settings.json (prominence tau_K, edge guard, resolution, interpolation) on the training-averaged two-sided carrier spectra; the same rule for every parcel",
+  "amplitudes": "per training window w, alpha_i,w = sum_n w_n a_n exp(-i 2 pi f_i n dt) / sum_n w_n (Hann, interpolated frequency, phase referenced to the window start); the same for the incoming components gamma_j,w",
+  "products": "family F = all (i, j) with 0.01 <= |f_i - g_j| <= 0.1 Hz; Z_ij = mean_w alpha_i,w conj(gamma_j,w) exp(-i 2 pi (f_i - g_j)(t_w - t_ref)), t_ref = start of the first held-out window; z(t) = sum over F of Z_ij exp(i 2 pi (f_i - g_j)(t - t_ref)): complex contributions are summed before any power is formed",
+  "pair_comparator": "the pair nominated by the strongest-pair test, z_pair(t) from the same construction",
+  "higher_order": "not included: no multiples or sums of differences beyond the leading pairwise products",
+  "band_bins": [10, 99],
+  "band_note": "Fourier bins k/996 Hz with 0.01 <= f <= 0.1 Hz",
+  "waveform_forecast": "s_pred = b1 Re z + b2 Im z; (b1, b2) least squares on the Hann Fourier coefficients (PSD-normalized, band bins) of the demeaned training-window rate; held-out R2 = 1 - sum |Y_s - Y_pred|^2 / sum |Y_s|^2 over held-out windows and band bins; one coefficient pair for the whole family",
+  "spectral_template": "T(k) = mean over held-out windows of [PSD(Re z) + PSD(Im z)] / 2, periodic Hann, demeaned, one-sided; this applies the recording window and taper to the summed prediction and equals the expected PSD of Re(kappa z) averaged over the phase of kappa",
+  "joint_test": {
+    "models": {"M0": "bending continuum plus white floor (4 parameters) over 0.005-0.2 Hz, no exclusion", "M1": "M0 + g T_pair (5 parameters, g >= 0)", "M2": "M0 + g T_family (5 parameters, g >= 0)"},
+    "statistic": "Lambda_m = 2 K (NLL_M0 - NLL_m), Whittle likelihood of the averaged held-out periodogram, K held-out windows",
+    "calibration": "reference draws of settings.json 'calibration' generated from the M0 fit with bootstrap fit uncertainty; every draw refits M0, M1 and M2 with the fixed templates; held-out waveform R2 of both forecasts recomputed against the drawn rate with the predictions fixed",
+    "stop_rule": "as settings.json, on Lambda_family",
+    "adequacy": "Q statistic of settings.json 'adequacy' for the M0 fit (no exclusion), calibrated by the same draws; p_fit < 0.01 marks the case unresolved",
+    "comparison": "Delta = Lambda_family - Lambda_pair (equal parameter counts), reported with its null quantiles from the draws"
+  },
+  "conditional_reconstruction": {
+    "full": "p = a conj(c) observed in each window; s_hat = b1 Re p + b2 Im p in band bins, (b1, b2) from the training windows; held-out R2",
+    "finite_mode": "in each window, least-squares complex amplitudes of the training component frequencies fitted to the observed a and c (all components jointly, rectangular weights); p_fm = a_fm conj(c_fm); gains from the training windows; held-out R2 and preserved fraction R2_fm / R2_full"
+  },
+  "description_length": {
+    "code": "held-out band coefficients coded as complex Gaussian residuals of each model's prediction; the bending continuum is refitted to each residual periodogram over 0.005-0.2 Hz; bits = (NLL over band bins)/ln 2 relative to the aperiodic baseline (prediction 0); common precision, so the precision terms cancel",
+    "parameter_cost_bits": "0.5 log2(N_eff) per real parameter, N_eff = 2 x 90 band bins x K held-out windows",
+    "counts": {"baseline": "4", "pair_forecast": "4 + 2 gains + 2 components x 3", "family_forecast": "4 + 2 + 3 (n_local + n_incoming)",
+               "conditional_full": "4 + 2 (the observed carriers are side information shared by both conditional models)",
+               "conditional_finite_mode": "4 + 2 + (n_local + n_incoming) frequencies + 2 K (n_local + n_incoming) amplitude updates"}
+  },
+  "descriptive": {
+    "relative_amplitudes": "family frequencies grouped by held-out bin; Spearman correlation across groups (at least 3) between sqrt(T) and sqrt(max(P - S_M0, 0)) at the group bins",
+    "band_coverage": "fraction of band bins within +-2 bins of a family frequency"
+  },
+  "inference": {
+    "primary_claim": "parcel replicates the family excess in at least 4 of 8 initializations: partial conjunction min(1, 5 p_(4)) of p_family; unassessed, indeterminate, excluded or unresolved seeds count as 1; Holm across the 82 declared parcel claims at alpha = 0.05",
+    "secondary": "p_pair_spectral, waveform probabilities, conditional R2 and description lengths are reported per case without formal claims"
+  }
+}

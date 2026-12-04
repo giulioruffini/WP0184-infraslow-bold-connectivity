@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "id": "s3b_tdcsdosepol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+ "arm": "pol050",
+ "branch": "plus",
+ "witnesses": {
+  "archive_identity": true,
+  "component_closure": true,
+  "fixed_normalization": true,
+  "bypass": true,
+  "delivery": true
+ },
+ "retention": {
+  "retired": true
+ },
+ "timings_s": {
+  "integration": 276.6679799556732,
+  "carrier": 84.9509220123291,
+  "fast_spectra": 24.52056884765625,
+  "analysis": 335.75411200523376,
+  "component_bold": 40.00405406951904
+ },
+ "wall_s": 818.545028924942,
+ "archive_bytes": 60072310,
+ "scratch_bytes": 22041600000,
+ "peak_rss_bytes": 21264531456,
+ "rss_after_phase_bytes": {
+  "integration": 10762387456,
+  "carrier": 19409158144,
+  "fast_spectra": 19409158144,
+  "analysis": 21264531456,
+  "component_bold": 21264531456,
+  "export": 21264531456
+ },
+ "rss_now_gb": {
+  "integration": 9.783033856,
+  "carrier": 18.521063424,
+  "fast_spectra": 12.303532032,
+  "analysis": 10.079780864,
+  "component_bold": 13.162938368,
+  "export": 3.366322176
+ },
+ "n_steps": 12000000,
+ "npz_sha256": "7f715401165e1e8f6eab0371e8c347890bf8a3124d6e71c4ee58f8d17735ec87",
+ "c_witness": {
+  "n_samples": 240,
+  "max_abs_err": 2.1316282072803006e-14,
+  "max_abs_C": 44.44922148101048,
+  "bound_max": 0.0,
+  "within_bound": true,
+  "y_quant_max": 0.0,
+  "y_quant_median": 0.0
+ },
+ "bypass_witness": {
+  "samples": 9600000,
+  "nontarget_mismatch": 0,
+  "target_mismatch": 0,
+  "target_delivered_min": 0.12108479750210027,
+  "filtered": false,
+  "pass_": true
+ },
+ "fixed_normalization": {
+  "nodes": 82,
+  "unassessed_reference_nodes": 0,
+  "cn_mu_equal": true,
+  "cn_status_ok": true,
+  "pass_": true
+ },
+ "component_bold_closure": {
+  "waveform_max_rel": 7.812613925436981e-14,
+  "windows": [
+   {
+    "window": [
+     400.0,
+     1400.0
+    ],
+    "cov_rel_frobenius": 1.047870865611433e-14,
+    "coef_max_abs_rel": 3.5381562392359673e-14
+   },
+   {
+    "window": [
+     1400.0,
+     2400.0
+    ],
+    "cov_rel_frobenius": 1.0888166608608767e-14,
+    "coef_max_abs_rel": 3.443111014833402e-14
+   }
+  ],
+  "nodes": 82,
+  "tol": 1e-09,
+  "pass_": true,
+  "pass": true
+ },
+ "native_reference": {
+  "archive": "notes/2026-10-22_klaus_natc/records/s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz",
+  "npz_sha256": "f9df43a4448b596aff9518290e59c98e1ab0b9ecdd5433c5d8aee74f3bc41dba",
+  "id": "s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+  "assessed_nodes": 82
+ },
+ "negative_delivered_rate_samples": {
+  "total": 0,
+  "onset_phase": 0,
+  "retained": 0,
+  "per_window": [
+   0,
+   0,
+   0
+  ],
+  "stage_onset": 0,
+  "stage_retained": 0
+ },
+ "delivered_min": {
+  "min": 0.07797609458167015,
+  "target": 0.12108479750210027,
+  "n_negative_nodes": 0
+ },
+ "onset_delivered_min": 0.08069919121340141,
+ "stage_delivered_min": {
+  "onset": 0.08063898679247683,
+  "retained": 0.07794985847562902
+ },
+ "bold_unassessed_nodes": 0,
+ "physical_ok_nodes": 82,
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMBA_NUM_THREADS": "1",
+  "numba_get_num_threads": 1
+ },
+ "raw_sources": [
+  {
+   "path": "s3b_tdcsdosepol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms_r.dat",
+   "bytes": 3148800000,
+   "sha256": "08ea92279af58e7afd91662e09045b919f4f4df7ae092db3b0d71554adde7b42"
+  },
+  {
+   "path": "s3b_tdcsdosepol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms_zp.dat",
+   "bytes": 3148800000,
+   "sha256": "2df249fbf407feb11bdf0ed40cef1d92cba1455a088186042ffa8dcb7e75ee9e"
+  },
+  {
+   "path": "s3b_tdcsdosepol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms_raw.dat",
+   "bytes": 6297600000,
+   "sha256": "c0033c08f669e5f8f9a7f71fdff9e287734067e45681fd5cb327dca37adb2005"
+  },
+  {
+   "path": "s3b_tdcsdosepol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms_c.dat",
+   "bytes": 3148800000,
+   "sha256": "9740f29b849fcacea93b3663082d01f3eee4fa0cb549952abfdb37d9d44d347e"
+  },
+  {
+   "path": "s3b_tdcsdosepol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms_y.dat",
+   "bytes": 6297600000,
+   "sha256": "1d061aef745b3ccd83c90250f252faec0909d93e646f61798bdc786f6c1cda91"
+  }
+ ]
+}

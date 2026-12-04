@@ -1,0 +1,77 @@
+{
+ "stage": "3b",
+ "kind": "noisy_subcritical",
+ "mu": -4.0,
+ "alpha": 1,
+ "beta_over_H": 0.5,
+ "beta": 6.413985627944775,
+ "ell": 0.6,
+ "G": 0.0,
+ "ic": null,
+ "seed": 4101,
+ "dt": 0.00025,
+ "T": 2100.0,
+ "I": 335.609959226206,
+ "m": 0.47057436051246876,
+ "m_provenance": "T05 equilibrium rate (mu = -4)",
+ "windows": [
+  [
+   100.0,
+   1100.0
+  ],
+  [
+   1100.0,
+   2100.0
+  ]
+ ],
+ "norm": [
+  100.0,
+  2100.0
+ ],
+ "setting": "s2_mu-4_a1_b0.5_ell0.6",
+ "setting_npz_sha256": "de187385e8df16bd6a75b24532ad5748c4d86d9333ae7a6568b34628b895e85e",
+ "damping": 2.8126773514928467,
+ "eig_residual_max": 3.414814992618577e-18,
+ "I_phys_min": -22.442025214332887,
+ "I_phys_max": 307.3692226124351,
+ "I_phys_negative_nodes": 3,
+ "noise": {
+  "c": 100,
+  "sigma_input": 2.572448200177358,
+  "sigma0": 0.0286458157512,
+  "k": 1.2400212043695926,
+  "seed": 4101,
+  "increments": "dW ~ N(0, dt) per region and step, PCG64(seed), sequential rows",
+  "scheme": "w = sigma dW/dt added to the input port at all four RK4 stages; the same w filtered (5 Hz) into the direct-drive observation; fixed-step model"
+ },
+ "id": "s3b_q2isominusmean_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms",
+ "x0_sha": "0dcdf0eafdd6efe68adbdec34fd3c4180bce76af0f3975eaec3da6a1db6083f3",
+ "p_sha": "abe706bf89437b3e51a46f2d7d32133e15232a354c3b4b19688628f749675ef4",
+ "release": "d3ce103",
+ "status": "ok",
+ "u_range": [
+  315.05892845998125,
+  346.199242741116
+ ],
+ "r_range": [
+  0.441697047918049,
+  0.48540340659043013
+ ],
+ "leading_freq_hz": 33.83675487736621,
+ "G_dynamic": 0.0,
+ "G_reference": 427.93305437402654,
+ "input_mode": "mean",
+ "u_applied_sha": "077d0101acd86d24ed8bc38dda666d66c3b343b57da189683bcd079d60a129f6",
+ "u_applied_file": "notes/2026-10-22_klaus_isominus/inputs/u_mean_seed4101.npy",
+ "spec": "b2a6df8",
+ "spec_note": "notes/2026-10-22_kaiti_fast_input/ping_minus_selection.md",
+ "task": "PING- noisy isolation",
+ "native_comparator": {
+  "id": "s3b_noisy_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms",
+  "archive": "notes/2026-10-18_klaus_fit/block4/records/s3b_noisy_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms.npz",
+  "npz_sha256": "a3c21bccbf187f5b057bcbaef0f8f11901290cc692079eb38a0dd78c2cd9afe5",
+  "source_array": "delivered_mean[2]: mean of p + G W (r - m) over [100, 2100); the instantaneous noise is not included"
+ },
+ "observation": "X = 270 r + u + xi (5-Hz filtered direct noise), no network input",
+ "variant": "q2isominusmean"
+}

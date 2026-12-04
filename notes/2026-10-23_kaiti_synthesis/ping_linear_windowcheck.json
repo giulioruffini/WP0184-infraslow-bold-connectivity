@@ -1,0 +1,46 @@
+{
+  "scope": "Check the short-period spectral benchmark against a four-window embedding.\n\nUses the exact production-cadence periodic-Hann Fourier kernel on a 1000-s\nwindow of a Gaussian field with period 4000 s. No nonlinear trajectories.\n",
+  "pins": {
+    "setting_sha256": "de187385e8df16bd6a75b24532ad5748c4d86d9333ae7a6568b34628b895e85e",
+    "atlas_sha256": "d9697f77c70c44218667be53fe4184e70ae5fb1b2603c81b60eed02c9dd68ba5",
+    "transfer_witness_max": 0.0
+  },
+  "period_s": 4000,
+  "window_s": 1000,
+  "estimator_dt": 0.0005,
+  "covariance_fmax_hz": 1.0,
+  "sample_fmax_hz": 0.5,
+  "draws": 240,
+  "mean_removal_kernel_max": 1.0678497558185006e-16,
+  "periodic_kernel_witness_max": 2.128854938873843e-14,
+  "fmax_half_to_one_fc_max": 0.0,
+  "window_vs_stationary_fc_r": 0.9999999999999996,
+  "window_vs_stationary_fc_max": 1.9804324291605724e-09,
+  "sampled_covariance_r_expected": 0.9827187201638028,
+  "individual_sc": {
+    "n": 240,
+    "mean": 0.2774965520964895,
+    "sd": 0.023524689941356938,
+    "q05": 0.238364754002869,
+    "median": 0.2758937891048905,
+    "q95": 0.3185756824098884
+  },
+  "individual_repeatability": {
+    "n": 120,
+    "mean": 0.10272099230905352,
+    "sd": 0.02445384565686822,
+    "q05": 0.06397762413387079,
+    "median": 0.10194162671790728,
+    "q95": 0.14356243249053044
+  },
+  "six_seed_sc": {
+    "n": 40,
+    "mean": 0.5529694252627001,
+    "sd": 0.013168443642794321,
+    "q05": 0.5335006136776492,
+    "median": 0.5530010648098336,
+    "q95": 0.5719566760077932
+  },
+  "wall_s": 5.943903042003512,
+  "limitation": "The spectral cutoff/period checks assess this Gaussian reference, not nonlinear dynamics or an exact stochastic-step equivalence."
+}

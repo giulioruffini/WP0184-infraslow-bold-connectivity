@@ -1,0 +1,158 @@
+{
+  "timestamp": "2026-10-23T19:42:04.515206+02:00",
+  "release": "f39e173",
+  "accepted": true,
+  "admission": {
+    "release": "f39e173",
+    "declared": 4,
+    "admitted": 4,
+    "problems": [],
+    "partial": false
+  },
+  "archives": [
+    {
+      "id": "s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms",
+      "archive": "notes/2026-10-23_klaus_noisespectrum/records/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.npz",
+      "sha256": "4c67365e3fa490abed11713d18d085d0e1010d9144bda6bb2c9a2b43c8412817",
+      "closure": 8.748447174401989e-14,
+      "flags": 0,
+      "rss_gb": 36.854267904,
+      "input_witness_exact": true,
+      "latent_identity": true
+    },
+    {
+      "id": "s3b_q2slpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms",
+      "archive": "notes/2026-10-23_klaus_noisespectrum/records/s3b_q2slpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.npz",
+      "sha256": "3a9ecd4743c422909aa9f1dff4425ab9af60ef3470aaa90359ac06c0a058ed9d",
+      "closure": 6.030449285436178e-15,
+      "flags": 0,
+      "rss_gb": 36.494409728,
+      "input_witness_exact": true,
+      "latent_identity": true
+    },
+    {
+      "id": "s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms",
+      "archive": "notes/2026-10-23_klaus_noisespectrum/records/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms.npz",
+      "sha256": "b6a6e2ca5f9a13a3045010f771d4d23b4dbfff9e1d44365e9950ccc0c28ca974",
+      "closure": 9.343016390772417e-14,
+      "flags": 0,
+      "rss_gb": 37.555388416,
+      "input_witness_exact": true,
+      "latent_identity": true
+    },
+    {
+      "id": "s3b_q2slpnoise_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms",
+      "archive": "notes/2026-10-23_klaus_noisespectrum/records/s3b_q2slpnoise_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms.npz",
+      "sha256": "912315ffd100330261fc85a130351243c43a7b73c4106e1cd66d646a31e45203",
+      "closure": 6.121177129677631e-15,
+      "flags": 0,
+      "rss_gb": 37.502992384,
+      "input_witness_exact": true,
+      "latent_identity": true
+    }
+  ],
+  "numeric_comparisons": 512,
+  "max_absolute_difference": 1.1102230246251565e-15,
+  "release_pins": 10,
+  "changed_after_close": {
+    "manuscript/code/ping/r1_noise_spectrum_report.py": "8201bc7914fd56d2875aca2d176c1089d39898a7204ec2a0efbc4fb22acaaf58"
+  },
+  "report_change_is_wording_only": true,
+  "pinned_and_corrected_tables_identical": true,
+  "input_filter_independent_quadrature": [
+    {
+      "arm": "hpnoise",
+      "seed": 4201,
+      "window": 1,
+      "expected_fraction_total_white_variance": 5.5555464593094464e-14,
+      "expected_ratio_white_ISO_band": 1.2345658798465438e-09,
+      "measured_band_power": 1.3975217028532885e-09,
+      "expected_band_power": 1.470550868359771e-09,
+      "measured_over_expected": 0.9503389055912509,
+      "primary_inclusive_bin_ratio_white_band": 1.2585297611558308e-09
+    },
+    {
+      "arm": "hpnoise",
+      "seed": 4201,
+      "window": 2,
+      "expected_fraction_total_white_variance": 5.5555464593094464e-14,
+      "expected_ratio_white_ISO_band": 1.2345658798465438e-09,
+      "measured_band_power": 1.4466289355336718e-09,
+      "expected_band_power": 1.470550868359771e-09,
+      "measured_over_expected": 0.9837326723333405,
+      "primary_inclusive_bin_ratio_white_band": 1.3204647035908207e-09
+    },
+    {
+      "arm": "lpnoise",
+      "seed": 4201,
+      "window": 1,
+      "expected_fraction_total_white_variance": 4.499999994606901e-05,
+      "expected_ratio_white_ISO_band": 0.9999999988015336,
+      "measured_band_power": 1.193620240028975,
+      "expected_band_power": 1.1911481522396798,
+      "measured_over_expected": 1.002075382297867,
+      "primary_inclusive_bin_ratio_white_band": 1.0040873794251743
+    },
+    {
+      "arm": "lpnoise",
+      "seed": 4201,
+      "window": 2,
+      "expected_fraction_total_white_variance": 4.499999994606901e-05,
+      "expected_ratio_white_ISO_band": 0.9999999988015336,
+      "measured_band_power": 1.2059603072301224,
+      "expected_band_power": 1.1911481522396798,
+      "measured_over_expected": 1.0124351911746592,
+      "primary_inclusive_bin_ratio_white_band": 1.0252979323048854
+    },
+    {
+      "arm": "hpnoise",
+      "seed": 4202,
+      "window": 1,
+      "expected_fraction_total_white_variance": 5.5555464593094464e-14,
+      "expected_ratio_white_ISO_band": 1.2345658798465438e-09,
+      "measured_band_power": 1.3651329832807332e-09,
+      "expected_band_power": 1.470550868359771e-09,
+      "measured_over_expected": 0.9283140166401593,
+      "primary_inclusive_bin_ratio_white_band": 1.2340494819162134e-09
+    },
+    {
+      "arm": "hpnoise",
+      "seed": 4202,
+      "window": 2,
+      "expected_fraction_total_white_variance": 5.5555464593094464e-14,
+      "expected_ratio_white_ISO_band": 1.2345658798465438e-09,
+      "measured_band_power": 1.3915387091188183e-09,
+      "expected_band_power": 1.470550868359771e-09,
+      "measured_over_expected": 0.9462703664722041,
+      "primary_inclusive_bin_ratio_white_band": 1.3050031184635199e-09
+    },
+    {
+      "arm": "lpnoise",
+      "seed": 4202,
+      "window": 1,
+      "expected_fraction_total_white_variance": 4.499999994606901e-05,
+      "expected_ratio_white_ISO_band": 0.9999999988015336,
+      "measured_band_power": 1.192889500164081,
+      "expected_band_power": 1.1911481522396798,
+      "measured_over_expected": 1.0014619070861395,
+      "primary_inclusive_bin_ratio_white_band": 1.0108129441090024
+    },
+    {
+      "arm": "lpnoise",
+      "seed": 4202,
+      "window": 2,
+      "expected_fraction_total_white_variance": 4.499999994606901e-05,
+      "expected_ratio_white_ISO_band": 0.9999999988015336,
+      "measured_band_power": 1.1800168276245382,
+      "expected_band_power": 1.1911481522396798,
+      "measured_over_expected": 0.9906549621101189,
+      "primary_inclusive_bin_ratio_white_band": 1.005175301124602
+    }
+  ],
+  "input_interpretation_correction": "Production HP ISO-band power is 0.928-0.984 of the analytic expected power, not 2e11 above it. The filter-predicted white-band ratio is 1.2345659e-9. No demonstrated leakage dominance or upper bound follows.",
+  "wall_s": 2604.615016937256,
+  "ledger_sha256": "df44cd8bcb6c5dc2a06187f23dfb78fcf612253e02369c2c18f4277571cac292",
+  "report_sha256": "5c643e88b5bb40e497aae84ba79203b457f54d023808ab9275c1d84c5271eaab",
+  "new_trajectories": 0,
+  "scope": "Primary intervention outcomes accepted. Approximate linear and leakage diagnostics remain outside attribution and resolution decisions."
+}

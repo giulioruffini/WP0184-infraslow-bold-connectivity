@@ -1,0 +1,317 @@
+{
+  "spec": "review/2026-12-02_francisco/BEAT_FREQUENCY_TEST.md at commit 0ea1847",
+  "records": {
+    "dev": {
+      "dir": "notes/2026-10-22_klaus_natc",
+      "ids": [
+        "s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+        "s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms"
+      ],
+      "ics": [
+        1402,
+        1401
+      ],
+      "result_demod_key": "demod",
+      "train": [
+        [
+          1002.0,
+          1998.0
+        ]
+      ],
+      "test": [
+        [
+          2002.0,
+          2998.0
+        ]
+      ],
+      "production_windows": [
+        [
+          1000.0,
+          2000.0
+        ],
+        [
+          2000.0,
+          3000.0
+        ]
+      ],
+      "continuous": null
+    },
+    "val": {
+      "dir": "notes/2026-11-28_klaus_tdcslong/base",
+      "ids": [
+        "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms",
+        "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1406_dt0.25ms",
+        "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1407_dt0.25ms",
+        "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1408_dt0.25ms",
+        "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1409_dt0.25ms",
+        "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1410_dt0.25ms",
+        "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1411_dt0.25ms",
+        "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1412_dt0.25ms"
+      ],
+      "ics": [
+        1405,
+        1406,
+        1407,
+        1408,
+        1409,
+        1410,
+        1411,
+        1412
+      ],
+      "result_demod_key": "diagnostic_export",
+      "train": [
+        [
+          1002.0,
+          1998.0
+        ],
+        [
+          2002.0,
+          2998.0
+        ],
+        [
+          3002.0,
+          3998.0
+        ],
+        [
+          4002.0,
+          4998.0
+        ],
+        [
+          5002.0,
+          5998.0
+        ]
+      ],
+      "test": [
+        [
+          6002.0,
+          6998.0
+        ],
+        [
+          7002.0,
+          7998.0
+        ],
+        [
+          8002.0,
+          8998.0
+        ],
+        [
+          9002.0,
+          9998.0
+        ],
+        [
+          10002.0,
+          10998.0
+        ]
+      ],
+      "production_windows": [
+        [
+          1000.0,
+          2000.0
+        ],
+        [
+          2000.0,
+          3000.0
+        ],
+        [
+          3000.0,
+          4000.0
+        ],
+        [
+          4000.0,
+          5000.0
+        ],
+        [
+          5000.0,
+          6000.0
+        ],
+        [
+          6000.0,
+          7000.0
+        ],
+        [
+          7000.0,
+          8000.0
+        ],
+        [
+          8000.0,
+          9000.0
+        ],
+        [
+          9000.0,
+          10000.0
+        ],
+        [
+          10000.0,
+          11000.0
+        ]
+      ],
+      "continuous": [
+        6002.0,
+        10998.0
+      ]
+    }
+  },
+  "labels_file": "manuscript/code/data/sc_enigma82/strucLabels_with_sctx.csv",
+  "signal": {
+    "f0_hz": 40.8,
+    "fs_hz": 20.0,
+    "window_samples": 19920,
+    "dt_tolerance_s": 1e-09,
+    "note": "a = 2 LP[(r - <r>) exp(-i 2 pi f0 t)], c the same of the incoming input C = G W y, s = LP[r - <r>] (notes/2026-10-22_klaus_natc/report.md; r1_q2natc.demod_record)"
+  },
+  "carrier_spectrum": {
+    "taper": "periodic Hann (scipy get_window('hann', N), fftbins=True)",
+    "demean": false,
+    "sides": "two-sided, fftshift order, signed baseband offsets f - f0",
+    "average": "arithmetic mean of window power spectral densities over the training windows",
+    "psd_scale": "|FFT(x w)|^2 / (fs sum w^2)"
+  },
+  "detector": {
+    "passband_hz": 3.0,
+    "edge_guard_hz": 0.25,
+    "neighborhood_half_hz": 0.05,
+    "exclude_own_bins": 4,
+    "resolved_half_bins": 2,
+    "prominence_reference_db": 6.0,
+    "prominence_reference_windows": 5,
+    "prominence_rule": "a peak is a strict local maximum (P[k] > P[k-1], P[k] >= P[k+1]) that is the largest value within +-resolved_half_bins (resolved) and whose power divided by the median over +-neighborhood_half_hz, excluding its own +-exclude_own_bins, is at least tau_K. tau_K is set so that the per-bin false-alarm probability under a locally smooth chi-square(2K)/(2K) continuum equals that of the 6-dB starting rule at K = 5 averaged windows (5.25e-5): tau_5 = 6.00 dB, tau_1 = 11.53 dB",
+    "interpolation": "quadratic in log power through bins k-1, k, k+1; offset clipped to +-0.5 bin"
+  },
+  "nomination": {
+    "beat_band_hz": [
+      0.01,
+      0.1
+    ],
+    "difference": "signed delta = f_local - f_incoming from interpolated peak frequencies; eligible if 0.01 <= |delta| <= 0.1 Hz",
+    "rank": "product of the two peak powers (averaged PSD at the peak bins)",
+    "tie_rule": "exact ties in product (relative difference <= 1e-12) are broken by smaller |delta|, then lower signed local frequency, then lower signed incoming frequency",
+    "near_tie_factor": 2.0,
+    "near_tie_rule": "flag (not exclude) when the best pair whose |delta| differs from the nominated |delta| by more than tolerance_bins has a product at least nominated/near_tie_factor",
+    "drift_search_bins": 4,
+    "drift_flag_bins": 4,
+    "drift_rule": "with two or more training windows: in each window take the maximum within +-drift_search_bins of each nominated carrier bin; flag (not exclude) when the per-window differences span more than drift_flag_bins",
+    "product_check": "two-sided averaged PSD of the demeaned product p = a conj(c) over the training windows; report whether a strict local maximum lies within +-tolerance_bins of the signed delta and the prominence (max within tolerance over the +-50 mHz median excluding +-4 bins), in dB",
+    "lock": "k* = round(|delta| / df), df = 1/996 Hz; the rate channel is not read during nomination"
+  },
+  "secondary_nomination": {
+    "status": "declared descriptive, no formal claim",
+    "rule": "same as the primary but without the prominence requirement: every resolved strict local maximum in the guarded passband is a candidate; strongest product pair with |delta| in the beat band",
+    "draws": 2000
+  },
+  "quality": {
+    "record": [
+      "result status ok",
+      "demodulation and record digests equal the result JSON",
+      "case demodulation center f0 = 40.8 Hz",
+      "uniform 0.05-s timestamps",
+      "19920 samples in every analysis window",
+      "zero negative delivered-rate samples",
+      "validation: all result witnesses true"
+    ],
+    "parcel_exclusion": [
+      "physical_ok false in the record archive",
+      "negative delivered-rate samples for the parcel",
+      "non-finite a or c in a training window",
+      "zero carrier power",
+      "non-finite s in a test window (checked at scoring)"
+    ]
+  },
+  "receiver": {
+    "taper": "periodic Hann",
+    "demean": "per window",
+    "psd": "one-sided, 2 |rfft(x w)|^2 / (fs sum w^2), averaged over the held-out windows",
+    "tolerance_bins": 2,
+    "fit_range_hz": [
+      0.005,
+      0.2
+    ],
+    "fit_exclude_bins": 5,
+    "continuum": "S(f) = A / (1 + (f/f_b)^alpha) + W, parameters (ln A, ln f_b, alpha, ln W), Whittle likelihood of the averaged periodogram, Levenberg-Marquardt Fisher scoring",
+    "bounds": {
+      "ln_fb_hz": [
+        -6.907755,
+        0.0
+      ],
+      "alpha": [
+        -4.0,
+        6.0
+      ],
+      "ln_amp_rel_mean": [
+        -30.0,
+        10.0
+      ]
+    },
+    "starts_observed": [
+      [
+        2.0,
+        0.01
+      ],
+      [
+        2.0,
+        0.1
+      ],
+      [
+        -2.0,
+        0.03
+      ],
+      [
+        0.5,
+        0.03
+      ]
+    ],
+    "alternative": "ln S = c0 + c1 x + c2 x^2, x = ln(f / 0.03 Hz), Whittle fit, same bins",
+    "excess_ratio": "E = sum over |k - k*| <= 2 of the averaged periodogram divided by the sum of the fitted continuum over the same bins",
+    "matched_peak": "a strict local maximum of the averaged periodogram within +-2 bins of k*; peak statistic T = E if matched, else 0",
+    "spectral_rank": "descriptive: fraction of bins k in 0.01-0.1 Hz whose E(k) under the same fitted continuum is below E(k*)",
+    "decimation": {
+      "fs_out_hz": 0.5,
+      "numtaps": 1601,
+      "cutoff_hz": 0.25,
+      "kaiser_beta": 8.6,
+      "rule": "strongest-pair receiver statistics (E, matched peak, Q, multitaper F, G, R) are computed on the rate low-passed by this zero-phase Kaiser FIR (passband error 4e-5 up to 0.2 Hz, at most -89 dB from 0.3 Hz) and sampled at 0.5 Hz from each held-out window start; the record ends are reflected. Reason: the development equivalence check showed a heavier multitaper F tail on the 20-Hz pipeline (broadband leakage from rate content above 0.25 Hz through the highest-order taper) than in the 0.5-Hz reference draws"
+    }
+  },
+  "adequacy": {
+    "blocks": 6,
+    "statistic": "Q = sum_b n_b (m_b - 1)^2, m_b the mean of P/S over the fit bins of block b (equal log-width blocks over the fit range, target skirt removed; blocks emptied by the skirt are skipped)",
+    "p_min": 0.01,
+    "alt_ratio_max": 1.25,
+    "rule": "inadequate when the calibrated probability of Q is below p_min or the alternative continuum changes E by more than a factor alt_ratio_max; inadequate fits keep their descriptive spectrum and are marked unresolved (probability 1 in the partial conjunction)"
+  },
+  "line_test": {
+    "method": "Thomson multitaper harmonic F test, DPSS NW = 3, K = 5, per held-out window; joint statistic over windows with a separate complex amplitude in each window: F = [sum_w |mu_w|^2 sum_k V_k(0)^2 / (2W)] / [sum_w sum_k |y_wk - mu_w V_k(0)|^2 / (2W(K-1))]",
+    "NW": 3.0,
+    "K": 5,
+    "search_tolerance_bins": 2,
+    "grid_step_bins": 0.25,
+    "statistic": "maximum of the joint F over the search grid centred on k* df",
+    "calibration": "same colored-null draws as the peak statistic"
+  },
+  "continuous": {
+    "search_half_bins_short": 2,
+    "statistics": "on the 4996-s guarded interval: Hann periodogram maximum within +-2 short bins of k* df (frequency f_L), gain G = that maximum over the maximum of the averaged 996-s periodogram within +-2 bins; full width at half maximum of both peaks; phase consistency R = |mean_w exp(i(arg mu_w(f_L) - 2 pi f_L t0_w))| over the five held-out windows; G and R calibrated by the same draws (descriptive)"
+  },
+  "calibration": {
+    "method": "parametric reference draws of a Gaussian process with the fitted continuum: Timmer-Koenig synthesis, record length, window placement, Hann tapering, demeaning, continuum refit, peak search and line search reproduced in every draw",
+    "fs_sim_hz": 0.5,
+    "oversample": 4,
+    "band_limit_hz": 0.24,
+    "fit_uncertainty": "bootstrap_draws draws at the fitted parameters are refitted; their covariance defines a Gaussian from which each reference draw takes its generating parameters (clipped to the bounds)",
+    "bootstrap_draws": 200,
+    "batch": 1000,
+    "D_min": 2000,
+    "D_max": 40000,
+    "h_stop": 10,
+    "stop_rule": "after D_min draws, and after every further batch, stop when both the peak and the line statistic have at least h_stop exceedances; probability = (exceedances + 1) / (draws + 1)",
+    "seed": 20261202
+  },
+  "inference": {
+    "alpha": 0.05,
+    "partial_conjunction": "replicates in at least u = 4 of n = 8 initializations: p = min(1, (n - u + 1) p_(u)) = min(1, 5 p_(4)); unassessed, indeterminate, excluded or unresolved seeds count as p = 1",
+    "holm_family": "82 parcels x {matched peak, line} = 164 declared claims",
+    "seed_level": "uncorrected counts at 0.05, 0.01 and 0.001, with the expected count under the null"
+  },
+  "figure": {
+    "example_rule": "three validation cases: among assessed primary cases, the ones with the largest, median and smallest excess ratio E; if fewer than three primary cases are assessed, secondary-nomination cases fill the panels by the same rule"
+  }
+}

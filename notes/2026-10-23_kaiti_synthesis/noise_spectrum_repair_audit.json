@@ -1,0 +1,124 @@
+{
+  "timestamp": "2026-10-23T18:49:48.322230+02:00",
+  "reviewed_commit": "b369221",
+  "scope": "Source review of the two confined repair diffs plus independently rerun launch, fixture admission and saved-data report refusal checks; previous numerical-kernel review remains applicable. No new trajectories.",
+  "source_pins": 117,
+  "source_pin_mismatches": [],
+  "launch_problems": [],
+  "fixture_admission": {
+    "release": "fixture",
+    "declared": 3,
+    "admitted": 3,
+    "problems": [],
+    "partial": false,
+    "fixture": true
+  },
+  "report_witnesses_rerun": {
+    "created": "2026-10-23 18:49:47 CEST",
+    "consistent_block_admitted": {
+      "refused": false,
+      "admitted": 2,
+      "pass_": true
+    },
+    "undeclared_result_refused": {
+      "refused": true,
+      "error": "report refused:\nundeclared result file s3b_q2shpnoise_undeclared.json",
+      "pass_": true
+    },
+    "missing_completion_refused": {
+      "refused": true,
+      "error": "report refused:\ns3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: no job_done row for release fixture",
+      "pass_": true
+    },
+    "failed_witness_refused": {
+      "refused": true,
+      "error": "report refused:\ns3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: observation witness failed",
+      "pass_": true
+    },
+    "nan_refused": {
+      "refused": true,
+      "error": "nonfinite coefficients or power: ../../../../../var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/nsrep_witness_aq93cg4g/tmpyi2rvspz/records/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.npz",
+      "pass_": true
+    },
+    "mutated_archived_cutoff_refused": {
+      "refused": true,
+      "error": "report refused:\ns3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: archived case differs from the submitted case in ['noise_filter']; PING model, seed, transmission arm or external-noise filter differs",
+      "pass_": true
+    },
+    "mutated_archived_window_refused": {
+      "refused": true,
+      "error": "report refused:\ns3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: archived case differs from the submitted case in ['windows']",
+      "pass_": true
+    },
+    "mutated_archived_sos_refused": {
+      "refused": true,
+      "error": "report refused:\ns3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: archived case differs from the submitted case in ['noise_filter']; PING model, seed, transmission arm or external-noise filter differs",
+      "pass_": true
+    },
+    "retention_false_refused": {
+      "refused": true,
+      "error": "report refused:\ns3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: scratch not retired",
+      "pass_": true
+    },
+    "estimator_tones": {
+      "rows": [
+        {
+          "frequency_hz": 0.1004,
+          "exact_hann_iso_power": 0.28776741791500005,
+          "coarse_estimate": 4.629099504016378e-07,
+          "exact_over_estimate": 621648.8059185644
+        },
+        {
+          "frequency_hz": 0.101,
+          "exact_hann_iso_power": 0.08333333333333169,
+          "coarse_estimate": 4.629099504016378e-07,
+          "exact_over_estimate": 180020.61364424895
+        },
+        {
+          "frequency_hz": 0.105,
+          "exact_hann_iso_power": 1.143852710508954e-32,
+          "coarse_estimate": 4.629099504016378e-07,
+          "exact_over_estimate": 2.471004802373561e-26
+        },
+        {
+          "frequency_hz": 0.2,
+          "exact_hann_iso_power": 2.5644031463039668e-33,
+          "coarse_estimate": 4.629099504016378e-07,
+          "exact_over_estimate": 5.5397451363467035e-27
+        }
+      ],
+      "statement": "near the band edge (0.1004, 0.101 Hz) the exact Hann ISO power exceeds the coarse estimate by five to six orders of magnitude (near-edge main-lobe spill omitted: the estimate is not conservative); for tones exactly on a bin (0.105, 0.2 Hz) the periodic Hann leaks nothing into the band and the estimate overstates; the estimate is therefore not an error bound in either direction and stays outside the resolution decision",
+      "pass_": true
+    },
+    "pass_all": true
+  },
+  "forced_failure_evidence_and_scratch_verified": {
+    "observation_witness": {
+      "files": 7,
+      "bytes": 3306240000,
+      "retire_calls": 0,
+      "archive_written": false
+    },
+    "latent_identity": {
+      "files": 7,
+      "bytes": 3306240000,
+      "retire_calls": 0,
+      "archive_written": false
+    }
+  },
+  "free_gb": 639.137599488,
+  "release_pins": {
+    "manuscript/code/ping/r1_noise_spectrum.py": "08d2fde5ad3125d6d200aeca53f8dd62654340613c21f0e747c1fd6315ac7c60",
+    "manuscript/code/ping/r1_noise_spectrum_report.py": "3cccff5fd4e789c9668aa220cd802f8cdb25cdb2db45ff835511c327a4991431",
+    "notes/2026-10-23_klaus_noisespectrum/manifest.json": "7da144e9d47a0ea1f9ac73d6dcb6c04a1e30d2ae0ab35d115f2e7e6dcf477721",
+    "notes/2026-10-23_klaus_noisespectrum/queue.json": "0ccba23e7dc785a72273849c0139464003c47d8e7298dec52b79d7c9572fd1e6",
+    "notes/2026-10-23_klaus_noisespectrum/checks.json": "448a5107d520f6c79c02d8bea274a44bda13f6cf70432aed94d99c1afd99d8a4",
+    "notes/2026-10-23_klaus_noisespectrum/fixture.json": "456803fa1a634964c0ead0b4d52f93917d161a65adc492149d64cda2c91019c6",
+    "notes/2026-10-23_klaus_noisespectrum/witnesses.json": "2442f2ba48c3834174c5dc955d433d0a63467b8720348fdf90a0265a8a51b74c",
+    "notes/2026-10-23_klaus_noisespectrum/report_witnesses.json": "9c9f3d1b424bd36fa72b30f60a587718dd083a5b062491e9b532b4a7bf3fcb71",
+    "notes/2026-10-23_klaus_noisespectrum/record_diff.txt": "6e1e5e93d7bac3299f5d73cd6a2ed9e9170f0286b28336446c60e1f1084f5658",
+    "notes/2026-10-23_klaus_noisespectrum/wait_and_run.sh": "31ffb9e54dca6efb736857678f15909445646c3391eacec8f2c89a6799d0193e"
+  },
+  "pass_all": true,
+  "interpretation": "The input intervention is released; approximate binwise linear transfer, LP-input deconvolution and coarse leakage are not linear-regime or resolution tests. Paired input does not remove finite-realization uncertainty. Two seeds form a small reproducibility sample."
+}

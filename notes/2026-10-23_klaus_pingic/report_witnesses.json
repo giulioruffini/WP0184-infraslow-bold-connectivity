@@ -1,0 +1,57 @@
+{
+ "created": "2026-10-23 19:42:56 CEST",
+ "dependence_2x2": {
+  "rows": 32,
+  "by_path_rows": 16,
+  "by_state_rows": 16,
+  "max_abs_corr_error_vs_independent": 2.220446049250313e-16,
+  "expected_rows": 32,
+  "pass_": true
+ },
+ "consistent_block_admitted": {
+  "refused": false,
+  "admitted": 1,
+  "pass_": true
+ },
+ "changed_release_refused": {
+  "refused": true,
+  "error": "report refused:\ns3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: submitted case differs from the queue case with release other-release",
+  "pass_": true
+ },
+ "mutated_archived_state_hash_refused": {
+  "refused": true,
+  "error": "report refused:\ns3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: archived case differs from the submitted case in ['initial_state']; PING model, seed, transmission arm or initial state differs",
+  "pass_": true
+ },
+ "mutated_archived_state_source_refused": {
+  "refused": true,
+  "error": "report refused:\ns3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: archived case differs from the submitted case in ['initial_state']; PING model, seed, transmission arm or initial state differs",
+  "pass_": true
+ },
+ "mutated_archived_windows_refused": {
+  "refused": true,
+  "error": "report refused:\ns3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: archived case differs from the submitted case in ['windows']",
+  "pass_": true
+ },
+ "retention_false_refused": {
+  "refused": true,
+  "error": "report refused:\ns3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: scratch not retired",
+  "pass_": true
+ },
+ "failed_startup_check_refused": {
+  "refused": true,
+  "error": "report refused:\ns3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: startup replay witness failed",
+  "pass_": true
+ },
+ "missing_completion_refused": {
+  "refused": true,
+  "error": "report refused:\ns3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: no job_done row for release fixture",
+  "pass_": true
+ },
+ "nan_refused": {
+  "refused": true,
+  "error": "nonfinite coefficients or power: ../../../../../var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/icrep_witness_b6jlu8z_/tmpem68vhgl/records/s3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.npz",
+  "pass_": true
+ },
+ "pass_all": true
+}

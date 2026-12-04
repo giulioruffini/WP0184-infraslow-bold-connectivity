@@ -1,0 +1,101 @@
+{
+ "status": "ok",
+ "id": "s3b_q2mlpass_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms",
+ "arm": "lpass",
+ "retention": {
+  "retired": true
+ },
+ "run_s": 292.91056275367737,
+ "fast_s": 22.855836153030396,
+ "component_bold_s": 52.267924070358276,
+ "component_bold_closure": {
+  "waveform_max_rel": 3.1710878538141804e-14,
+  "windows": [
+   {
+    "window": [
+     400.0,
+     1400.0
+    ],
+    "cov_rel_frobenius": 9.217098513894135e-15,
+    "coef_max_abs_rel": 1.3412762136517879e-14
+   },
+   {
+    "window": [
+     1400.0,
+     2400.0
+    ],
+    "cov_rel_frobenius": 1.0539536801553357e-14,
+    "coef_max_abs_rel": 1.84817174502333e-14
+   }
+  ],
+  "nodes": 82,
+  "tol": 1e-09,
+  "pass": true
+ },
+ "onset_delivered_min": 0.028242603217429385,
+ "window_delivered_min": [
+  0.4127485764396262,
+  0.4100961485508821
+ ],
+ "analysis_s": 228.62988328933716,
+ "wall_s": 635.2225501537323,
+ "archive_bytes": 55102830,
+ "scratch_bytes": 25190400000,
+ "peak_rss_bytes": 34103934976,
+ "rss_after_phase_bytes": {
+  "integration": 25406242816,
+  "fast_spectra": 25774931968,
+  "analysis": 34103934976,
+  "export": 34103934976
+ },
+ "scratch_provenance": {
+  "y": {
+   "dtype": "float64",
+   "shape": [
+    82,
+    9600000
+   ],
+   "clock": "post-step values at the 0.25-ms integration step, sample k at retained time (k + 1) dt",
+   "bytes": 6297600000,
+   "content": "delivered deviation y_j = (1 - a) d_j + a F[d_j] (native: d_j), measurement only"
+  }
+ },
+ "n_steps": 12000000,
+ "npz_sha256": "7bf9d64d8de1938fde5a83c9ba6c670b143c2f49b8a3b3966c9d3fefd8da9e23",
+ "c_witness": {
+  "n_samples": 240,
+  "max_abs_err": 5.329070518200751e-15,
+  "max_abs_C": 11.954711397997785,
+  "bound_max": 0.0,
+  "within_bound": true,
+  "y_quant_max": 0.0,
+  "y_quant_median": 0.0
+ },
+ "bold_unassessed_nodes": 0,
+ "physical_ok_nodes": 82,
+ "carrier_assessed": 0,
+ "negative_delivered_rate_samples": {
+  "total": 0,
+  "onset_phase": 0,
+  "retained": 0,
+  "per_window": [
+   0,
+   0,
+   0
+  ]
+ },
+ "delivered_min": {
+  "min": 0.4100961485508821,
+  "median": 0.44564460875720063,
+  "n_negative_nodes": 0
+ },
+ "common_normalization": true,
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMBA_NUM_THREADS": "1",
+  "numba_get_num_threads": 1
+ }
+}

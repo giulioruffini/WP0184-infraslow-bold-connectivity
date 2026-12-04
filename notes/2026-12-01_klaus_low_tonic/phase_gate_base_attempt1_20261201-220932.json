@@ -1,0 +1,295 @@
+{
+ "kind": "production",
+ "mode": "run",
+ "phase": "base",
+ "attempt": 1,
+ "release": "723d989",
+ "release_commit": "723d989ac5ecae718692a97f78ed221d0236f158",
+ "authorization": null,
+ "authorization_commit": null,
+ "git_head": "4ddc7a88c746197df4e60cfe56e7f3e275da0acd",
+ "time": "2026-12-01 22:09:32 CET",
+ "t": 1796159372.894009,
+ "audit": {
+  "path": "notes/2026-12-01_klaus_night_chain/release/base_release_audit.json",
+  "sha256": "51ec313ae8a4e680df05e9601899944544a5e33569a0157b5f49dcaf975e3cd7",
+  "pass_all": true,
+  "queue_sha256": "b4b8a8630b2e55d47997ae8b8478fc3d24ed032b259bd08ec0b13b245e09f75d",
+  "problems": [],
+  "bound_to": "release",
+  "blob_in_bound_commit": "716cda6da418647dd97779a5ad792b544e1a3ab1",
+  "blob_on_disk": "716cda6da418647dd97779a5ad792b544e1a3ab1",
+  "resume_attempt": null,
+  "ledger_sha256": null,
+  "scratch_exceptions": null
+ },
+ "release_pins": {
+  "n": 170,
+  "mismatches": {}
+ },
+ "reads": {
+  "ps": {
+   "ok": true,
+   "error": null,
+   "cmd": "ps -axo pid=,ppid=,rss=,etime=,command="
+  },
+  "status": {
+   "ok": true,
+   "error": null,
+   "cmd": "git status --short --"
+  },
+  "power": {
+   "ok": true,
+   "error": null,
+   "cmd": "pmset -g batt"
+  },
+  "lid": {
+   "ok": true,
+   "error": null,
+   "cmd": "ioreg -r -k AppleClamshellState"
+  },
+  "release_read": {
+   "ok": true,
+   "error": null,
+   "cmd": "git rev-parse --verify 723d989^{commit}"
+  },
+  "head_read": {
+   "ok": true,
+   "error": null,
+   "cmd": "git rev-parse --verify HEAD^{commit}"
+  },
+  "diff": {
+   "ok": true,
+   "error": null,
+   "cmd": "git diff --name-only 723d989"
+  },
+  "audit_in_commit": {
+   "ok": true,
+   "error": null,
+   "cmd": "git rev-parse --verify 723d989:notes/2026-12-01_klaus_night_chain/release/base_release_audit.json"
+  },
+  "audit_on_disk": {
+   "ok": true,
+   "error": null,
+   "cmd": "git hash-object -- notes/2026-12-01_klaus_night_chain/release/base_release_audit.json"
+  }
+ },
+ "lid_states": [
+  "No"
+ ],
+ "launcher_read_errors": [],
+ "pinned_changed_since_release": [],
+ "pinned_modified_uncommitted": [],
+ "pinned_untracked": [
+  "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.json",
+  "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.npz",
+  "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms.json",
+  "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms.npz"
+ ],
+ "queue_sha256": "b4b8a8630b2e55d47997ae8b8478fc3d24ed032b259bd08ec0b13b245e09f75d",
+ "manifest_sha256": "a501fccca7a0cda346dfba551f6fc4a0e090edd1f6ee9408943b4ef9e08c882a",
+ "manifest_queue_sha256": "b4b8a8630b2e55d47997ae8b8478fc3d24ed032b259bd08ec0b13b245e09f75d",
+ "manifest_path": "notes/2026-12-01_klaus_low_tonic/base/manifest.json",
+ "manifest_pin": "a501fccca7a0cda346dfba551f6fc4a0e090edd1f6ee9408943b4ef9e08c882a",
+ "gate_pin": "a826913358339bb569dba2c21373ec412d8a497adca9747857c4f2e0b7059787",
+ "gate_sha256_at_evaluation": "a826913358339bb569dba2c21373ec412d8a497adca9747857c4f2e0b7059787",
+ "queue_records": 8,
+ "queue_ids": [
+  "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms",
+  "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1406_dt0.25ms",
+  "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1407_dt0.25ms",
+  "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1408_dt0.25ms",
+  "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1409_dt0.25ms",
+  "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1410_dt0.25ms",
+  "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1411_dt0.25ms",
+  "s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1412_dt0.25ms"
+ ],
+ "sources": {
+  "manuscript/code/ping/r1_tdcslong.py": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+  "manuscript/code/ping/r1_tdcslow_check.py": "15b2bcb34dce7d71a560d134ab461cb2910f8e3c78684dd69a5f5b5ae28e1fda",
+  "manuscript/code/ping/r1_tdcslow_run.py": "13e3ae4aff00912634572f09cece9c5895f6d0c93d482a59180e6b07cda6376a",
+  "manuscript/code/ping/r1_tdcslong_report.py": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1",
+  "manuscript/code/ping/r1_tdcslow_report.py": "d41d32058944854eee4d7ecd0b49e181adae1fefbe49001efd61a19830557ba2",
+  "manuscript/code/ping/r1_tdcslow.py": "ae8244622c04084df8f12e810ad6ed5576e0528f25ffe8b02a8471abd3339f44"
+ },
+ "worker_pins": 118,
+ "launch_problems": [],
+ "other_workers_frozen_call": [],
+ "workers_in_checked_listing": [],
+ "process_listing_problem": null,
+ "ledger": {
+  "exists": false,
+  "sha256": null,
+  "attempts_of_this_release": 0,
+  "problems": [],
+  "accepted": [],
+  "opens": [],
+  "closes": [],
+  "releases_in_ledger": [],
+  "unaccepted": 8
+ },
+ "binding": {
+  "manifest_sha": "a501fccca7a0cda346dfba551f6fc4a0e090edd1f6ee9408943b4ef9e08c882a",
+  "queue_sha": "b4b8a8630b2e55d47997ae8b8478fc3d24ed032b259bd08ec0b13b245e09f75d",
+  "phase": "base",
+  "coordinator_sha256": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff"
+ },
+ "budget": {
+  "budget_s": 18000.0,
+  "spent_s": 0.0,
+  "problems": []
+ },
+ "production_scratch": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslow",
+ "scratch_entries": [],
+ "scratch_errors": [],
+ "scratch_unexpected": [],
+ "scratch_exceptions_usable": true,
+ "fixture_flags": {
+  "notes/2026-11-28_klaus_tdcsup/FIXTURES_ALLOWED": false,
+  "notes/2026-11-28_klaus_tdcslong/FIXTURES_ALLOWED": false,
+  "notes/2026-12-01_klaus_low_tonic/FIXTURES_ALLOWED": false,
+  "notes/2026-12-01_klaus_gamma_sweep/FIXTURES_ALLOWED": false
+ },
+ "memory_level": 59,
+ "memory_level_required": 35,
+ "free_gb": 358.7,
+ "free_gb_required": 120.0,
+ "workers": 2,
+ "gates": {
+  "est_record_s": 3744.075105071068,
+  "phase_budget_s": {
+   "arm": 32400.0,
+   "base": 18000.0
+  },
+  "min_free_gb": 60.0
+ },
+ "runtime": {
+  "workers": 2,
+  "coordinator": "manuscript/code/ping/r1_tdcsdose_run.py",
+  "coordinator_sha256": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff",
+  "launcher": "manuscript/code/ping/r1_tdcslow_run.py",
+  "guards": {
+   "stagger_s": 300.0,
+   "memory_level_second_start": 35,
+   "memory_level_runtime": 15,
+   "rss_ceiling_gb": 45.0,
+   "rss_sum_ceiling_gb": 70.0,
+   "poll_s": 0.5,
+   "kill_wait_s": 60.0,
+   "accept_grace_s": 120.0,
+   "gate_timeout_s": 120.0,
+   "min_free_gb": 60.0,
+   "margin_gb": 10.0,
+   "block_ceiling_s": 18000.0
+  },
+  "est_record_s": 3744.075105071068,
+  "gates_kind": "production",
+  "budget": "guards.block_ceiling_s is the elapsed budget of the whole queue of this manifest, cumulative over the attempts of a release; a continuation attempt receives what the earlier attempts left"
+ },
+ "baselines": null,
+ "power": "Now drawing from 'AC Power'",
+ "sweep": {
+  "block": "notes/2026-12-01_klaus_gamma_sweep/sweep",
+  "release": "723d989",
+  "admission_template": "../.venv/bin/python r1_tdcssweep_report.py --report sweep --release {release} --output {output}",
+  "ledger": {
+   "folder": "notes/2026-12-01_klaus_gamma_sweep/sweep",
+   "exists": true,
+   "sha256": "d63f1749bff352d31ff52f6ef15c2e39ae952e69ff1248b088e234374ea41793",
+   "queue_sha256": "2438eb1b593096d3caf2d4e1a77b4a5273b463cc2bbe5b56cc54761a8332c876",
+   "manifest_sha256": "f4d663c3b03742e74ec5a158139935cfe686c7859292dbaebd2338ccd1451d26",
+   "rows": 42,
+   "blocks_opened": 1,
+   "blocks_closed": 1,
+   "every_block_closed_in_order": true,
+   "releases": [
+    "723d989"
+   ],
+   "stops": [],
+   "queue_records": 20,
+   "accepted_records": 20,
+   "completion_rows": 20,
+   "records_outside_the_queue": 0,
+   "failed_rows": 0,
+   "errors": []
+  },
+  "release_read": {
+   "ok": true,
+   "out": "723d989ac5ecae718692a97f78ed221d0236f158\n",
+   "error": null,
+   "code": 0,
+   "cmd": "git rev-parse --verify 723d989^{commit}"
+  },
+  "ledger_release_read": {
+   "ok": true,
+   "out": "723d989ac5ecae718692a97f78ed221d0236f158\n",
+   "error": null,
+   "code": 0,
+   "cmd": "git rev-parse --verify 723d989^{commit}"
+  },
+  "admission": {
+   "template_usable": true,
+   "ran": true,
+   "command": [
+    "../.venv/bin/python",
+    "r1_tdcssweep_report.py",
+    "--report",
+    "sweep",
+    "--release",
+    "723d989",
+    "--output",
+    "{output}"
+   ],
+   "ok": true,
+   "code": 0,
+   "error": null,
+   "wall_s": 1466.8392977714539,
+   "started": "2026-12-01 21:45:03 CET",
+   "stdout_bytes": 3001,
+   "output": {
+    "written": true,
+    "bytes": 41006144,
+    "sha256": "34eeb241aadcb61b5c658f808bccbaa404a3f7c96d88fd033dbe06d0f9fe0da4"
+   }
+  }
+ },
+ "sweep_release_commit": "723d989ac5ecae718692a97f78ed221d0236f158",
+ "sweep_ledger_release_commit": "723d989ac5ecae718692a97f78ed221d0236f158",
+ "conditions": {
+  "arguments_valid": true,
+  "launcher_reads_complete": true,
+  "audit_usable": true,
+  "release_is_a_commit": true,
+  "pins_match": true,
+  "no_pinned_tracked_file_modified": true,
+  "queue_is_released": true,
+  "manifest_pinned": true,
+  "gate_pinned": true,
+  "file_gate_clean": true,
+  "process_listing_known": true,
+  "no_other_worker": true,
+  "no_authorization_commit_on_a_first_launch": true,
+  "audit_is_in_the_release": true,
+  "no_ledger": true,
+  "audit_is_for_a_first_launch": true,
+  "budget_available": true,
+  "production_scratch_readable": true,
+  "scratch_entries_allowed": true,
+  "fixture_permissions_withdrawn": true,
+  "memory": true,
+  "disk": true,
+  "mains": true,
+  "lid_open": true,
+  "sweep_arguments_given": true,
+  "sweep_release_is_a_commit": true,
+  "sweep_ledger_closed": true,
+  "sweep_ledger_of_the_given_release": true,
+  "sweep_without_a_stop": true,
+  "sweep_complete": true,
+  "sweep_admitted": true
+ },
+ "pass_all": true,
+ "gate_sha256": "a826913358339bb569dba2c21373ec412d8a497adca9747857c4f2e0b7059787",
+ "helpers_sha256": "91ec5255ee20f852808b1d087adc6f0597bf45404c1d907186045ad76525368b",
+ "rehearsal": false
+}

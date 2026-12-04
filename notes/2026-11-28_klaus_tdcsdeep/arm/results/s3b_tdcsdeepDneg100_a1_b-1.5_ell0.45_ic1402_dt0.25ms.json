@@ -1,0 +1,307 @@
+{
+ "status": "ok",
+ "id": "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+ "arm": "neg100",
+ "branch": "plus",
+ "witnesses": {
+  "archive_identity": true,
+  "component_closure": true,
+  "fixed_normalization": true,
+  "bypass": true,
+  "delivery": true
+ },
+ "retention": {
+  "retired": true
+ },
+ "timings_s": {
+  "integration": 265.515456199646,
+  "carrier": 62.77912092208862,
+  "fast_spectra": 22.265342950820923,
+  "analysis": 304.80535411834717,
+  "component_bold": 40.64510488510132
+ },
+ "wall_s": 749.3965940475464,
+ "archive_bytes": 60096419,
+ "scratch_bytes": 22041600000,
+ "peak_rss_bytes": 31495962624,
+ "rss_after_phase_bytes": {
+  "integration": 22243196928,
+  "carrier": 25473351680,
+  "fast_spectra": 25562841088,
+  "analysis": 31495962624,
+  "component_bold": 31495962624,
+  "export": 31495962624
+ },
+ "rss_now_gb": {
+  "integration": 22.243295232,
+  "carrier": 25.473449984,
+  "fast_spectra": 13.989527552,
+  "analysis": 10.988240896,
+  "component_bold": 6.764003328,
+  "export": 4.01293312
+ },
+ "n_steps": 12000000,
+ "npz_sha256": "e23e3fa0ac3d296a5ed40aeb1f63556378e60dafdf13df5ac03e7c02a91d422d",
+ "c_witness": {
+  "n_samples": 240,
+  "max_abs_err": 2.842170943040401e-14,
+  "max_abs_C": 42.47773567455314,
+  "bound_max": 0.0,
+  "within_bound": true,
+  "y_quant_max": 0.0,
+  "y_quant_median": 0.0
+ },
+ "bypass_witness": {
+  "samples": 9600000,
+  "nontarget_mismatch": 0,
+  "target_mismatch": 0,
+  "target_delivered_min": 0.07925197761004377,
+  "filtered": false,
+  "pass_": true
+ },
+ "fixed_normalization": {
+  "nodes": 82,
+  "unassessed_reference_nodes": 0,
+  "cn_mu_equal": true,
+  "cn_status_ok": true,
+  "pass_": true
+ },
+ "component_bold_closure": {
+  "waveform_max_rel": 4.477367137287896e-14,
+  "windows": [
+   {
+    "window": [
+     400.0,
+     1400.0
+    ],
+    "cov_rel_frobenius": 9.24135499311314e-15,
+    "coef_max_abs_rel": 1.8859909785495604e-14
+   },
+   {
+    "window": [
+     1400.0,
+     2400.0
+    ],
+    "cov_rel_frobenius": 8.584311616044959e-15,
+    "coef_max_abs_rel": 2.2161526931110885e-14
+   }
+  ],
+  "nodes": 82,
+  "tol": 1e-09,
+  "pass_": true,
+  "pass": true
+ },
+ "native_reference": {
+  "archive": "notes/2026-11-28_klaus_tdcsdeep/base/records/s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz",
+  "npz_sha256": "3152b02cf6a31af938c308fab6a8ca97f7ad279056bf3e0add7ab817a5acaf7f",
+  "id": "s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+  "assessed_nodes": 82
+ },
+ "negative_delivered_rate_samples": {
+  "total": 0,
+  "onset_phase": 0,
+  "retained": 0,
+  "per_window": [
+   0,
+   0,
+   0
+  ],
+  "stage_onset": 0,
+  "stage_retained": 0
+ },
+ "delivered_min": {
+  "min": 0.07606144699393752,
+  "target": 0.07925197761004377,
+  "n_negative_nodes": 0
+ },
+ "onset_delivered_min": 0.050401658265810834,
+ "stage_delivered_min": {
+  "onset": 0.05033368175011327,
+  "retained": 0.07604772824223299
+ },
+ "bold_unassessed_nodes": 0,
+ "physical_ok_nodes": 82,
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMBA_NUM_THREADS": "1",
+  "numba_get_num_threads": 1
+ },
+ "raw_sources": [
+  {
+   "path": "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms_r.dat",
+   "bytes": 3148800000,
+   "sha256": "b34efb3b9ea7d10b3f4dcb4afd7067a0d0c364103851b1d07d3ae6ef6b1e5832"
+  },
+  {
+   "path": "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms_zp.dat",
+   "bytes": 3148800000,
+   "sha256": "4a13dca13adce56b6edc38d0f15e64afda2a16f40cea35e47d075f5cba6f4c7c"
+  },
+  {
+   "path": "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms_raw.dat",
+   "bytes": 6297600000,
+   "sha256": "c5acc9caacd5c051b98e6ae43ccf7a7a95750fa08ac956ddc0b8ecb0b64a6a15"
+  },
+  {
+   "path": "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms_c.dat",
+   "bytes": 3148800000,
+   "sha256": "9af90a4d33f76144a1258e63d645bb04e9b2f690cdf862e4b60c13ef76801369"
+  },
+  {
+   "path": "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms_y.dat",
+   "bytes": 6297600000,
+   "sha256": "de9a66ea574fa42ebc09e718605e20c36ac8848e00da3119b6eb4d8ccd4d1ee0"
+  }
+ ],
+ "tonic": {
+  "target": 25,
+  "p_target_native": 364.5889893412162,
+  "dp_per_s": 61.53846153846154,
+  "p_target": 426.1274508796777,
+  "mv_equivalent": 2.0,
+  "others_unchanged": true,
+  "native_p_sha": "934bebf502c8143251dd3b3066123ffcce4c9b2cdc8640b03178cacbc6656c61",
+  "case_p_sha": "934bebf502c8143251dd3b3066123ffcce4c9b2cdc8640b03178cacbc6656c61",
+  "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+  "case_x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833"
+ },
+ "diagnostic_export": {
+  "file": "demod/s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz",
+  "sidecar": "demod/s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json",
+  "sha256": "acff35b4276f1d3efd1d9f8623e08fea931f6092a1b9c477ff9ae9709e241038",
+  "bytes": 189124298,
+  "record_npz_sha256": "e23e3fa0ac3d296a5ed40aeb1f63556378e60dafdf13df5ac03e7c02a91d422d",
+  "sidecar_sha256": "8d76b9dfa6c4baee330f4686dcc82ffcaecb46af799700aed38899d73dd1c728",
+  "checks": {
+   "n_samples": 47950,
+   "t0": 601.26275,
+   "t1": 2998.71275,
+   "dt_s": 0.049999999999954525,
+   "taps": [
+    261,
+    493
+   ],
+   "taps_equal_production_design": true,
+   "compact_fields_bitwise_equal_archive": 67,
+   "compact_fields": [
+    "beat_coh_imp_s",
+    "beat_coh_imp_s_status",
+    "beat_coh_rep_s",
+    "beat_coh_rep_s_status",
+    "beat_fa",
+    "beat_fa_status",
+    "beat_fc",
+    "beat_fc_status",
+    "beat_iso_imp",
+    "beat_iso_imp_status",
+    "beat_iso_pneg",
+    "beat_iso_pneg_status",
+    "beat_iso_ppos",
+    "beat_iso_ppos_status",
+    "beat_iso_rep",
+    "beat_iso_rep_status",
+    "beat_iso_s",
+    "beat_iso_sC",
+    "beat_iso_sC_status",
+    "beat_iso_s_status",
+    "beat_iso_x",
+    "beat_iso_x_status",
+    "beat_pa",
+    "beat_pa_status",
+    "beat_pc",
+    "beat_pc_status",
+    "beat_x_imp_s",
+    "beat_x_imp_s_status",
+    "beat_x_rep_s",
+    "beat_x_rep_s_status",
+    "blk_f",
+    "blk_f_slope",
+    "blk_f_slope_status",
+    "blk_f_status",
+    "blk_inc_f_t",
+    "blk_inc_f_t_status",
+    "blk_inc_rel_t",
+    "blk_low",
+    "blk_low_status",
+    "blk_rel",
+    "car_amp",
+    "car_amp_cv",
+    "car_amp_cv_status",
+    "car_amp_status",
+    "car_f",
+    "car_f_slope",
+    "car_f_slope_status",
+    "car_f_status",
+    "car_kur_rel",
+    "car_kur_rel_status",
+    "car_low",
+    "car_low_status",
+    "car_plv_t",
+    "car_plv_t_status",
+    "car_rel",
+    "car_slips",
+    "car_valid",
+    "inc_f",
+    "inc_f_slope",
+    "inc_f_slope_status",
+    "inc_f_status",
+    "inc_low",
+    "inc_low_status",
+    "inc_rel",
+    "tgt_a",
+    "tgt_c",
+    "tgt_demod_t"
+   ],
+   "provenance_fields_equal_sidecar": [
+    "f0_hz",
+    "rate_hz",
+    "n",
+    "t0",
+    "response",
+    "windows",
+    "blocks",
+    "n_per_window"
+   ],
+   "target_traces_bitwise": true,
+   "diag_windows_abs": [
+    [
+     1002.0,
+     1998.0
+    ],
+    [
+     2002.0,
+     2998.0
+    ]
+   ],
+   "guard_s": 2.0,
+   "read_back_bitwise_equal_captured": true
+  },
+  "cost": {
+   "write_s": 0.08143997192382812,
+   "check_s": 1.9819011688232422,
+   "rss_before_gb": 4.01334272,
+   "rss_after_gb": 4.720705536,
+   "process_peak_rss_bytes": 31495962624,
+   "bytes": 189124298
+  }
+ },
+ "shadow_state": {
+  "t": 400.0,
+  "step": 1600000,
+  "chain_sha256": "85f51f94b1eb7f3472f9289e43edf93ef607a24ef0f6ce22d14040450a761bcb",
+  "links": 401,
+  "state_sha256": "713d3a65869bdd300366477c1849d025bfa8a754bbff2cb27672f3343c744f72",
+  "at": "end of the shadow interval, before the first step of the ramp; the chain covers the first state the worker saw and every chunk end up to it"
+ },
+ "kernel_boundary": {
+  "par_target": 426.1274508796777,
+  "field_target_mv": -1.0,
+  "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+  "par_others_sha": "0ddcc918eaa3a6d968f135a9750bb3301356e03ea8555f565d9afbd38442a857",
+  "filter_init_expected": true,
+  "chunks": 3000
+ }
+}

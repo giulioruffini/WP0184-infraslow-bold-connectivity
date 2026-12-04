@@ -1,0 +1,58 @@
+{
+  "scope": "Saved linear PING- reference at the current operating point; no trajectories.\n\nEquilibrium linear response need not equal the nonlinear model's limiting FC\nat the production noise amplitude. Its stationary spectrum also differs from\nthe finite Hann estimator used on numerical trajectories.\n",
+  "new_trajectories": 0,
+  "linear_reference": {
+    "r_sc": 0.8660912269463994,
+    "empirical_z_r": 0.20536171449924503,
+    "empirical_z_rmse": 0.27025284950124445,
+    "offdiag_mean": 0.050680260917713285
+  },
+  "comparisons": [
+    {
+      "group": "plus",
+      "n": 2,
+      "window": 1,
+      "mean_fc_r_linear": 0.5388914697929235,
+      "covariance_mean_fc_r_linear": 0.5387553445254981
+    },
+    {
+      "group": "plus",
+      "n": 2,
+      "window": 2,
+      "mean_fc_r_linear": 0.5519473403631516,
+      "covariance_mean_fc_r_linear": 0.5519371177596911
+    },
+    {
+      "group": "minus_new",
+      "n": 4,
+      "window": 1,
+      "mean_fc_r_linear": 0.6334227014884924,
+      "covariance_mean_fc_r_linear": 0.6345754948652875
+    },
+    {
+      "group": "minus_new",
+      "n": 4,
+      "window": 2,
+      "mean_fc_r_linear": 0.6409813860908855,
+      "covariance_mean_fc_r_linear": 0.6411297707658687
+    }
+  ],
+  "sources": {
+    "notes/2026-10-17_klaus_R1/stage2/atlas/s2_mu-4_a1_b0.5_ell0.6.npz": "d9697f77c70c44218667be53fe4184e70ae5fb1b2603c81b60eed02c9dd68ba5",
+    "notes/2026-10-17_klaus_R1/stage2/atlas/s2_mu-4_a1_b0.5_ell0.6.json": "58627e1aad463c6000e561bd8d41d92a8e8192c05eac3d5d63e026ff05148cca",
+    "notes/2026-10-17_klaus_R1/stage2/records/s2_mu-4_a1_b0.5_ell0.6.npz": "de187385e8df16bd6a75b24532ad5748c4d86d9333ae7a6568b34628b895e85e",
+    "notes/2026-10-22_klaus_noisyf/cases/s3b_q2mnative_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms.json": "8a5d7fcf74f5697cd70361d6e63de9eb164e3145f356106d2ad66ed6c113abce",
+    "notes/2026-10-22_klaus_natc/records/s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms.npz": "0e72935a7e0b0a9a067f0b148bdcbd1205e2ee7cfea1d65ff4a33e1c117fb03b",
+    "notes/2026-10-22_klaus_natc/records/s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz": "f9df43a4448b596aff9518290e59c98e1ab0b9ecdd5433c5d8aee74f3bc41dba",
+    "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.npz": "d6251774a0b8b7534f8cd5764667bade5e5ef661f20e8f20e6091fed12567ad3",
+    "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms.npz": "29434a22d562f88ae9c23e41cfb30980a42590b1d259e798ae2e82d8a558a7c9",
+    "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4203_dt0.25ms.npz": "bc4edd134c2fa17184d368a2827f3a619eff93c88655a2649fc4335e334be1de",
+    "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4204_dt0.25ms.npz": "0db9a460175de55ec6d84008b8671a9f7c3807b9fceab7db57160818741ec5a2"
+  },
+  "target_sha256": "623b719ee4de65e2eed119e31ed400b4d21187978c5655a2d02ce21a72c75058",
+  "sc_W_sha256": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+  "caveats": [
+    "A scalar noise amplitude leaves linear FC unchanged but can change the nonlinear response.",
+    "The empirical target was not held out from operating-point selection."
+  ]
+}

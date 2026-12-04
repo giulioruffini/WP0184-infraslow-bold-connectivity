@@ -1,0 +1,294 @@
+{
+ "created": "2026-12-02 01:04:54 CET",
+ "script_sha256": "8d94528078c20ae12b76f616d23cd2eabb503b4255dc5e8896a83eb2c7f0c7ab",
+ "arm_queue_sha256": "21221e4ba33f4a72e2fb8a68996d3f07277b9234603928ae7bbf49a693d38b24",
+ "arm_manifest_sha256": "a8bc756aa59a3db5254b0963f9d72ea0490648f2be3c6df17575b6f5b64b9a47",
+ "base_ledger_sha256": "14a65bbb84cdb53a364ca2c4f0b9b94af665647c1f6a3f500b6996e7084d1221",
+ "base_manifest_sha256": "a501fccca7a0cda346dfba551f6fc4a0e090edd1f6ee9408943b4ef9e08c882a",
+ "base_queue_sha256": "b4b8a8630b2e55d47997ae8b8478fc3d24ed032b259bd08ec0b13b245e09f75d",
+ "base_admission_sha256": "d4378522a3c6142ca85e9cd8aebba95c36e14febfa05b408a7be46ecafe79b14",
+ "configuration_sha256": "d6baa14df2cd93eddc60375a8274e08d2d738805f8fc0c1e521232677da56bdc",
+ "worker_sha256": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+ "checks": {
+  "records_unique_and_as_many_as_the_design": true,
+  "one_record_for_every_key_state_and_field_arm": true,
+  "field_value_of_the_arm": true,
+  "tonic_increment_of_the_state": true,
+  "reference_is_an_accepted_baseline": true,
+  "reference_is_the_baseline_of_the_state_and_key": true,
+  "reference_paths_are_the_files_of_the_block": true,
+  "means_hash_equal_in_case_file_ledger_and_admission": true,
+  "archive_hash_equal_in_case_file_ledger_and_admission": true,
+  "case_hash_is_that_of_the_submitted_baseline": true,
+  "means_file_matches_the_case_by_the_rule_of_the_worker": true,
+  "means_well_formed": true,
+  "field_case_differs_from_its_baseline_only_in_the_declared_variation": true,
+  "every_baseline_is_the_reference_of_both_field_arms": true,
+  "worker_rule_read_from_source": true,
+  "manifest_names_the_queue_and_its_records": true,
+  "manifest_equals_that_of_phase_base_outside_the_phase": true,
+  "budget_is_the_declared_one_and_not_below_the_rule": true,
+  "configuration_and_sources_as_on_disk": true,
+  "base_admission_record_is_of_the_block_as_it_stands": true,
+  "arm_folder_holds_the_plan_alone": true
+ },
+ "controls": [
+  {
+   "control": "a record removed from the queue",
+   "must_refuse": "records_unique_and_as_many_as_the_design",
+   "refused": [
+    "every_baseline_is_the_reference_of_both_field_arms",
+    "manifest_names_the_queue_and_its_records",
+    "one_record_for_every_key_state_and_field_arm",
+    "records_unique_and_as_many_as_the_design"
+   ],
+   "pass_": true
+  },
+  {
+   "control": "a record with another field value",
+   "must_refuse": "field_value_of_the_arm",
+   "refused": [
+    "field_value_of_the_arm",
+    "manifest_names_the_queue_and_its_records"
+   ],
+   "pass_": true
+  },
+  {
+   "control": "a record with the tonic increment of another state",
+   "must_refuse": "tonic_increment_of_the_state",
+   "refused": [
+    "field_case_differs_from_its_baseline_only_in_the_declared_variation",
+    "manifest_names_the_queue_and_its_records",
+    "means_file_matches_the_case_by_the_rule_of_the_worker",
+    "reference_is_the_baseline_of_the_state_and_key",
+    "tonic_increment_of_the_state"
+   ],
+   "pass_": true
+  },
+  {
+   "control": "a record that refers to the baseline of another key",
+   "must_refuse": "reference_is_the_baseline_of_the_state_and_key",
+   "refused": [
+    "every_baseline_is_the_reference_of_both_field_arms",
+    "field_case_differs_from_its_baseline_only_in_the_declared_variation",
+    "manifest_names_the_queue_and_its_records",
+    "means_file_matches_the_case_by_the_rule_of_the_worker",
+    "reference_is_the_baseline_of_the_state_and_key"
+   ],
+   "pass_": true
+  },
+  {
+   "control": "a record that refers to a file outside the block",
+   "must_refuse": "reference_paths_are_the_files_of_the_block",
+   "refused": [
+    "reference_paths_are_the_files_of_the_block"
+   ],
+   "pass_": true
+  },
+  {
+   "control": "a means hash changed in a case",
+   "must_refuse": "means_hash_equal_in_case_file_ledger_and_admission",
+   "refused": [
+    "means_hash_equal_in_case_file_ledger_and_admission"
+   ],
+   "pass_": true
+  },
+  {
+   "control": "an archive hash changed in a case",
+   "must_refuse": "archive_hash_equal_in_case_file_ledger_and_admission",
+   "refused": [
+    "archive_hash_equal_in_case_file_ledger_and_admission"
+   ],
+   "pass_": true
+  },
+  {
+   "control": "an archive hash changed in the completion row of the base ledger",
+   "must_refuse": "archive_hash_equal_in_case_file_ledger_and_admission",
+   "refused": [
+    "archive_hash_equal_in_case_file_ledger_and_admission"
+   ],
+   "pass_": true
+  },
+  {
+   "control": "a case hash changed in a case",
+   "must_refuse": "case_hash_is_that_of_the_submitted_baseline",
+   "refused": [
+    "case_hash_is_that_of_the_submitted_baseline"
+   ],
+   "pass_": true
+  },
+  {
+   "control": "a record with another time step",
+   "must_refuse": "means_file_matches_the_case_by_the_rule_of_the_worker",
+   "refused": [
+    "field_case_differs_from_its_baseline_only_in_the_declared_variation",
+    "means_file_matches_the_case_by_the_rule_of_the_worker"
+   ],
+   "pass_": true
+  },
+  {
+   "control": "a record with another key outside the declared variation",
+   "must_refuse": "field_case_differs_from_its_baseline_only_in_the_declared_variation",
+   "refused": [
+    "field_case_differs_from_its_baseline_only_in_the_declared_variation"
+   ],
+   "pass_": true
+  },
+  {
+   "control": "both records of a baseline on one arm",
+   "must_refuse": "every_baseline_is_the_reference_of_both_field_arms",
+   "refused": [
+    "every_baseline_is_the_reference_of_both_field_arms",
+    "field_value_of_the_arm",
+    "manifest_names_the_queue_and_its_records",
+    "one_record_for_every_key_state_and_field_arm"
+   ],
+   "pass_": true
+  },
+  {
+   "control": "a manifest that names another queue",
+   "must_refuse": "manifest_names_the_queue_and_its_records",
+   "refused": [
+    "manifest_names_the_queue_and_its_records"
+   ],
+   "pass_": true
+  },
+  {
+   "control": "a manifest with another worker pin",
+   "must_refuse": "manifest_equals_that_of_phase_base_outside_the_phase",
+   "refused": [
+    "manifest_equals_that_of_phase_base_outside_the_phase"
+   ],
+   "pass_": true
+  },
+  {
+   "control": "a manifest with another budget",
+   "must_refuse": "budget_is_the_declared_one_and_not_below_the_rule",
+   "refused": [
+    "budget_is_the_declared_one_and_not_below_the_rule"
+   ],
+   "pass_": true
+  },
+  {
+   "control": "a manifest of another configuration",
+   "must_refuse": "configuration_and_sources_as_on_disk",
+   "refused": [
+    "configuration_and_sources_as_on_disk",
+    "manifest_equals_that_of_phase_base_outside_the_phase"
+   ],
+   "pass_": true
+  }
+ ],
+ "checks_pass": true,
+ "controls_refused": true,
+ "pass_all": true,
+ "evidence": {
+  "records": 16,
+  "keys": [
+   1405,
+   1406,
+   1407,
+   1408,
+   1409,
+   1410,
+   1411,
+   1412
+  ],
+  "states": [
+   "Tm1"
+  ],
+  "field_arms": {
+   "pol050": 0.5,
+   "neg050": -0.5
+  },
+  "difference_paths": {
+   "/field/u_mv": 16,
+   "/filter/arm": 16,
+   "/id": 16,
+   "/native_reference/archive": 16,
+   "/native_reference/branch": 16,
+   "/native_reference/case_sha256": 16,
+   "/native_reference/id": 16,
+   "/native_reference/means": 16,
+   "/native_reference/means_sha256": 16,
+   "/native_reference/npz_sha256": 16,
+   "/native_reference/realization": 16,
+   "/native_reference/rule": 16,
+   "/native_reference/self": 16,
+   "/release": 16,
+   "/variant": 16,
+   "/variant_desc": 16
+  },
+  "assessed_means_per_baseline": [
+   82,
+   82
+  ],
+  "worker_rule": {
+   "MATCH": [
+    "windows",
+    "norm",
+    "dt",
+    "T",
+    "x0_sha",
+    "p_sha",
+    "W_sha",
+    "chart_sha",
+    "G",
+    "alpha",
+    "beta",
+    "m",
+    "ic",
+    "branch"
+   ],
+   "MATCH_ON": [
+    "shadow_end",
+    "ramp_end",
+    "t_total",
+    "t_retain0",
+    "windows_abs",
+    "norm_abs"
+   ]
+  },
+  "manifest_keys_that_differ_from_phase_base": [
+   "created",
+   "declared",
+   "ids",
+   "launch",
+   "phase",
+   "queue_sha256",
+   "runtime"
+  ],
+  "failures": {},
+  "budget": {
+   "budget_s": 32400.0,
+   "by_the_rule_s": 30252.600840568542,
+   "est_record_s": 3744.075105071068,
+   "workers": 2,
+   "stagger_s": 300.0
+  },
+  "forecast": {
+   "base_block_wall_s": 10327.344990968704,
+   "base_records": 8,
+   "base_record_wall_s": [
+    2459.096100091934,
+    2483.0938774347305,
+    2593.7654819488525
+   ],
+   "forecast_s": 20354.68998193741,
+   "forecast_h": 5.654080550538169,
+   "budget_h": 9.0,
+   "share_of_budget": 0.6282311722820187,
+   "assumption": "a field record costs what a baseline cost in phase base; no field record of full length has run under this worker"
+  }
+ },
+ "pins_the_gate_requires_of_the_release_audit": {
+  "queue_sha256": "21221e4ba33f4a72e2fb8a68996d3f07277b9234603928ae7bbf49a693d38b24",
+  "release_pins": {
+   "notes/2026-12-01_klaus_low_tonic/arm/manifest.json": "a8bc756aa59a3db5254b0963f9d72ea0490648f2be3c6df17575b6f5b64b9a47",
+   "notes/2026-12-01_klaus_low_tonic/phase_gate.py": "a826913358339bb569dba2c21373ec412d8a497adca9747857c4f2e0b7059787",
+   "notes/2026-12-01_klaus_low_tonic/base/ledger.json": "14a65bbb84cdb53a364ca2c4f0b9b94af665647c1f6a3f500b6996e7084d1221",
+   "notes/2026-12-01_klaus_low_tonic/base/manifest.json": "a501fccca7a0cda346dfba551f6fc4a0e090edd1f6ee9408943b4ef9e08c882a"
+  },
+  "note": "besides pass_all true and pins that equal the files; phase_gate.py states the rule"
+ }
+}

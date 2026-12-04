@@ -1,0 +1,252 @@
+{
+ "created": "2026-10-23 18:40:04 CEST",
+ "launch_state": {
+  "problems": [],
+  "pass_": true
+ },
+ "changed_source_pin": {
+  "problems": [
+   "pin changed: manuscript/code/ping/r1_q2noisyf.py",
+   "checks ran on sources that differ from the manifest pins",
+   "fixture ran on sources that differ from the manifest pins"
+  ],
+  "pass_": true
+ },
+ "changed_driver": {
+  "problems": [
+   "driver differs from the manifest"
+  ],
+  "pass_": true
+ },
+ "unpinned_source": {
+  "problems": [
+   "unpinned source: manuscript/code/ping/extra_source.py"
+  ],
+  "pass_": true
+ },
+ "changed_queue_case": {
+  "problems": [
+   "queue differs from the rebuilt cases"
+  ],
+  "pass_": true
+ },
+ "record_identity": {
+  "s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms": {
+   "saved_record_accepted": true,
+   "problems": [],
+   "refusals": {
+    "wrong_release": {
+     "refused": true,
+     "problems": [
+      "identity release: archived 'fixture', submitted 'incorrect-release-witness'",
+      "archived case differs from the submitted case in ['release']"
+     ]
+    },
+    "wrong_case_id": {
+     "refused": true,
+     "problems": [
+      "result id differs from the submitted case",
+      "archive missing"
+     ]
+    },
+    "wrong_seed": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['noise', 'seed']",
+      "PING model, seed, transmission arm or external-noise filter differs",
+      "latent noise identity failed"
+     ]
+    },
+    "wrong_initial_state": {
+     "refused": true,
+     "problems": [
+      "identity x0_sha: archived '0dcdf0eafdd6efe68adbdec34fd3c4180bce76af0f3975eaec3da6a1db6083f3', submitted '0000000000000000000000000000000000000000000000000000000000000000'",
+      "archived case differs from the submitted case in ['x0_sha']"
+     ]
+    },
+    "wrong_block_settings": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['windows']"
+     ]
+    },
+    "wrong_filter_kind": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['noise_filter']",
+      "PING model, seed, transmission arm or external-noise filter differs"
+     ]
+    },
+    "wrong_filter_coefficients": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['noise_filter']",
+      "PING model, seed, transmission arm or external-noise filter differs"
+     ]
+    },
+    "wrong_cutoff": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['noise_filter']",
+      "PING model, seed, transmission arm or external-noise filter differs"
+     ]
+    }
+   },
+   "failed_witness_refused": true,
+   "failed_latent_refused": true,
+   "pass_": true
+  },
+  "s3b_q2slpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms": {
+   "saved_record_accepted": true,
+   "problems": [],
+   "refusals": {
+    "wrong_release": {
+     "refused": true,
+     "problems": [
+      "identity release: archived 'fixture', submitted 'incorrect-release-witness'",
+      "archived case differs from the submitted case in ['release']"
+     ]
+    },
+    "wrong_case_id": {
+     "refused": true,
+     "problems": [
+      "result id differs from the submitted case",
+      "archive missing"
+     ]
+    },
+    "wrong_seed": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['noise', 'seed']",
+      "PING model, seed, transmission arm or external-noise filter differs",
+      "latent noise identity failed"
+     ]
+    },
+    "wrong_initial_state": {
+     "refused": true,
+     "problems": [
+      "identity x0_sha: archived '0dcdf0eafdd6efe68adbdec34fd3c4180bce76af0f3975eaec3da6a1db6083f3', submitted '0000000000000000000000000000000000000000000000000000000000000000'",
+      "archived case differs from the submitted case in ['x0_sha']"
+     ]
+    },
+    "wrong_block_settings": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['windows']"
+     ]
+    },
+    "wrong_filter_kind": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['noise_filter']",
+      "PING model, seed, transmission arm or external-noise filter differs"
+     ]
+    },
+    "wrong_filter_coefficients": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['noise_filter']",
+      "PING model, seed, transmission arm or external-noise filter differs"
+     ]
+    },
+    "wrong_cutoff": {
+     "refused": true,
+     "problems": [
+      "archived case differs from the submitted case in ['noise_filter']",
+      "PING model, seed, transmission arm or external-noise filter differs"
+     ]
+    }
+   },
+   "failed_witness_refused": true,
+   "failed_latent_refused": true,
+   "pass_": true
+  }
+ },
+ "duplicate_launch": {
+  "same_release_refused": true,
+  "other_release_allowed": true,
+  "pass_": true
+ },
+ "scratch_sentinel": {
+  "root": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_fixture",
+  "before": [],
+  "detected": [
+   "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_fixture/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_sentinel.dat"
+  ],
+  "after": [],
+  "pass_": true
+ },
+ "monitor": {
+  "limit_stop": {
+   "breach": "rss 0.4 GB above the ceiling",
+   "rss_gb": 0.413908992,
+   "ceiling_gb": 0.05,
+   "code": -15,
+   "pass_": true
+  },
+  "deadline_stop": {
+   "breach": "shared deadline reached",
+   "code": -15,
+   "pass_": true
+  },
+  "ceiling_restored": true,
+  "production_ceiling_gb": 45.0,
+  "pass_": true
+ },
+ "forced_failures": {
+  "observation_witness": {
+   "status": "failed",
+   "error": "WitnessFailure(\"acceptance witness failed before archive and retirement (observation witness pass False, 0/82 nodes, max abs 1.000e+00; latent identity pass True); scratch preserved: ['./manuscript/code/ping/cache_noise_ensemble/r1_scr",
+   "retire_calls": 0,
+   "archive_written": false,
+   "scratch_files_kept": 7,
+   "scratch_bytes_kept": 3306240000,
+   "scratch_kept_recorded": 7,
+   "retention": {
+    "retired": false,
+    "reason": "not reached: witness failure raised before archive and retirement"
+   },
+   "witness_pass": false,
+   "latent_pass": true,
+   "verifier_refuses": true,
+   "verifier_problems": [
+    "worker status failed: WitnessFailure(\"acceptance witness failed before archive and retirement (observation witness pass False, 0/82 nodes, max abs 1.000e+00; latent identity pass True); scratch preserved: ['./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_witness_observation_witness/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_c.dat', './manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_witness_observation_witness/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_r.dat', './manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_witness_observation_witness/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_raw.dat', './manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_witness_observation_witness/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_w.dat', './manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_witness_observation_witness/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_x.dat', './manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_witness_observation_witness/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_y.dat', './manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_witness_observation_witness/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_zp.dat']\")",
+    "breach None / exit 1",
+    "archive missing"
+   ],
+   "witness_dirs": [
+    "manuscript/code/ping/cache_noise_ensemble/r1_scratch/witness_noisespectrum_observation_witness",
+    "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_witness_observation_witness"
+   ],
+   "pass_": true
+  },
+  "latent_identity": {
+   "status": "failed",
+   "error": "WitnessFailure(\"acceptance witness failed before archive and retirement (observation witness pass True, 82/82 nodes, max abs 0.000e+00; latent identity pass False); scratch preserved: ['./manuscript/code/ping/cache_noise_ensemble/r1_sc",
+   "retire_calls": 0,
+   "archive_written": false,
+   "scratch_files_kept": 7,
+   "scratch_bytes_kept": 3306240000,
+   "scratch_kept_recorded": 7,
+   "retention": {
+    "retired": false,
+    "reason": "not reached: witness failure raised before archive and retirement"
+   },
+   "witness_pass": true,
+   "latent_pass": false,
+   "verifier_refuses": true,
+   "verifier_problems": [
+    "worker status failed: WitnessFailure(\"acceptance witness failed before archive and retirement (observation witness pass True, 82/82 nodes, max abs 0.000e+00; latent identity pass False); scratch preserved: ['./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_witness_latent_identity/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_c.dat', './manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_witness_latent_identity/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_r.dat', './manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_witness_latent_identity/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_raw.dat', './manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_witness_latent_identity/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_w.dat', './manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_witness_latent_identity/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_x.dat', './manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_witness_latent_identity/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_y.dat', './manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_witness_latent_identity/s3b_q2shpnoise_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms_zp.dat']\")",
+    "breach None / exit 1",
+    "archive missing"
+   ],
+   "witness_dirs": [
+    "manuscript/code/ping/cache_noise_ensemble/r1_scratch/witness_noisespectrum_latent_identity",
+    "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_noisespectrum_witness_latent_identity"
+   ],
+   "pass_": true
+  },
+  "pass_": true
+ },
+ "pass_all": true
+}

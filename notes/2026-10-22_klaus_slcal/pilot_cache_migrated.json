@@ -1,0 +1,185 @@
+{
+ "driver_sha256": "efee61597320342710d9c21e61d3cb0d3f8b453d4aadb8cc2f5d7c5ffc21d971",
+ "targets": {
+  "plus": "a0cd12171333a288ee1a474b749e542d27373eec37f58ecccc261b4c34112c4f",
+  "minus": "0929aa053be7bd20104315a97980b1bf89e838d2b8d1496fe8d9f718a9e475e0"
+ },
+ "rows": {
+  "plus_r1402_k0.125_o0.0": {
+   "kappa": 0.125,
+   "offset_hz": 0.0,
+   "realization": 1402,
+   "lam_sha": "e4152ce53d26a0ed6cc109fab49e66c4d34eee77a0b479b6de39d9026b0afd81",
+   "integrate_s": 21.34520697593689,
+   "rate_min": -0.09875881122081442,
+   "rate_max": 1.2263245426860725,
+   "n_negative": 982309,
+   "n_over": 0,
+   "r2_min": 0.006761801040828817,
+   "r2_max": 1.381107900383588,
+   "windows": [
+    {
+     "rate_rms_median": 0.269490038070181,
+     "log_rms_rms": 0.14632315059999904,
+     "freq_rmse": 0.08330650720674099,
+     "freq_median_diff": 0.0804262084227716,
+     "f_spread_sl": [
+      41.124193976699935,
+      41.32969975453533,
+      41.54797901753232
+     ],
+     "f_spread_native": [
+      41.04663083600202,
+      41.24732352733123,
+      41.48996838352828
+     ],
+     "f_slope_vs_weighted_max": 0.03148972320089172,
+     "kuramoto": 0.046071332601363105,
+     "kuramoto_reason": null,
+     "kuramoto_target": 0.057881760105234215,
+     "low_frac_median": 0.0,
+     "mask_invalid": 0,
+     "parts": [
+      0.11103958628778861,
+      0.15498466424910576,
+      0.4299890601079726
+     ]
+    },
+    {
+     "rate_rms_median": 0.2717744428479907,
+     "log_rms_rms": 0.1469989101298824,
+     "freq_rmse": 0.083990569950264,
+     "freq_median_diff": 0.08102779937230409,
+     "f_spread_sl": [
+      41.11967555612811,
+      41.33608266047584,
+      41.5564339482677
+     ],
+     "f_spread_native": [
+      41.04663083600202,
+      41.24732352733123,
+      41.48996838352828
+     ],
+     "f_slope_vs_weighted_max": 0.03527903658878273,
+     "kuramoto": 0.04431695221764786,
+     "kuramoto_reason": null,
+     "kuramoto_target": 0.057881760105234215,
+     "low_frac_median": 0.0,
+     "mask_invalid": 0,
+     "parts": [
+      0.11287065344912302,
+      0.2044489033634723,
+      0.4339698405539371
+     ]
+    }
+   ],
+   "objective": 0.2412171180018999,
+   "eligible": true,
+   "reason": null,
+   "wall_s": 36.35723066329956,
+   "r1_range_ok": false,
+   "r2_range_ok": true,
+   "n_r2_negative": null,
+   "n_r2_over": null,
+   "model_class": "calibrated signed-amplitude SL surrogate",
+   "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+  },
+  "minus_r4101_k0.125_o0.0": {
+   "kappa": 0.125,
+   "offset_hz": 0.0,
+   "realization": 4101,
+   "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+   "integrate_s": 21.70412302017212,
+   "rate_min": -0.19198141214093956,
+   "rate_max": 1.173069024871447,
+   "n_negative": 71600,
+   "n_over": 0,
+   "r2_min": -0.056228611340262316,
+   "r2_max": 1.41415242432543,
+   "windows": [
+    {
+     "rate_rms_median": 0.1633646160836437,
+     "log_rms_rms": 0.09254394059307924,
+     "band_frac_median": 0.9636922482602592,
+     "band_frac_rms_diff": 0.04516037609416991,
+     "rate_mean_median": 0.4712454003294697,
+     "parts": [
+      0.17199954386559332,
+      0.2039459568966873
+     ]
+    },
+    {
+     "rate_rms_median": 0.1626361512738638,
+     "log_rms_rms": 0.09336615673000487,
+     "band_frac_median": 0.9636145523954129,
+     "band_frac_rms_diff": 0.04505630552527926,
+     "rate_mean_median": 0.4713420116807503,
+     "parts": [
+      0.17506941604538306,
+      0.20300706675873104
+     ]
+    }
+   ],
+   "objective": 0.18850549589159868,
+   "eligible": true,
+   "reason": null,
+   "wall_s": 24.731201171875,
+   "r1_range_ok": false,
+   "r2_range_ok": false,
+   "n_r2_negative": null,
+   "n_r2_over": null,
+   "model_class": "calibrated signed-amplitude SL surrogate",
+   "eligibility_rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select"
+  }
+ },
+ "migration": {
+  "source": "pilot_cache.json",
+  "source_sha256": "8089f75dd39dfa322a37b6dc6f6c6ce69f283a21cbc23f20add131cb594c8ddd",
+  "old_driver_sha256": "f28960dd70a89487b1f1b540ea9bbc1d38e2926c80a0b0df324e28017112e9d6",
+  "old_driver_commit": "3bdd59f51fcc6f8a0e74d6a7ab5055f2e120d56d",
+  "numerical_functions_unchanged": [
+   "branch_setup",
+   "t14_ic",
+   "coeff_sha",
+   "_drift",
+   "sl_chunk_noisy",
+   "integrate",
+   "lam_of",
+   "rate1",
+   "rate2",
+   "carrier_stats",
+   "targets_plus",
+   "targets_minus",
+   "select",
+   "obs_chunk",
+   "light_analysis",
+   "SLScratch",
+   "observe_all"
+  ],
+  "pilot_function_changed": true,
+  "rule": "selection eligibility = finite complex integration, finite diagnostics, valid fixed-mask carrier statistics and a finite objective (Kaiti 346d34e, option c); the [0, R_MAX] range of r1 and r2 is reported as separate physical flags, never used to select",
+  "rows": [
+   {
+    "key": "plus_r1402_k0.125_o0.0",
+    "old_eligible": false,
+    "old_reason": "first-order rate outside [0, R_MAX] after burn-in",
+    "new_eligible": true,
+    "new_reason": null,
+    "r1_range_ok": false,
+    "r2_range_ok": true,
+    "numerics_unchanged": true
+   },
+   {
+    "key": "minus_r4101_k0.125_o0.0",
+    "old_eligible": false,
+    "old_reason": "first-order rate outside [0, R_MAX] after burn-in",
+    "new_eligible": true,
+    "new_reason": null,
+    "r1_range_ok": false,
+    "r2_range_ok": false,
+    "numerics_unchanged": true
+   }
+  ],
+  "created": "2026-10-22 20:31:13 CEST"
+ }
+}

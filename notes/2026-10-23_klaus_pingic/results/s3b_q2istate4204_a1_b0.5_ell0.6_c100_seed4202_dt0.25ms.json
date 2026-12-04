@@ -1,0 +1,120 @@
+{
+ "status": "ok",
+ "id": "s3b_q2istate4204_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms",
+ "arm": "native",
+ "initial_state_kind": "final_state",
+ "initial_state_check": {
+  "kind": "final_state",
+  "x_init_sha": "9d21f64318ea34c43e8584f63df9b4f80dfadcf73c20581c02363d65385337f9",
+  "source_npz_sha256": "0db9a460175de55ec6d84008b8671a9f7c3807b9fceab7db57160818741ec5a2",
+  "equals_equilibrium": false,
+  "pass_": true
+ },
+ "startup": {
+  "seconds": 60,
+  "replay_first10_rate_mean": 0.480683470825391,
+  "archived_onset_rate_mean_first": 0.4806834708253909,
+  "witness_abs_diff": 5.551115123125783e-17,
+  "witness_tolerance": 1e-12,
+  "witness_finite": true,
+  "witness_equal": true,
+  "equilibrium_replay_first10_rate_mean": 0.4805007722410831
+ },
+ "retention": {
+  "retired": true
+ },
+ "run_s": 276.25723004341125,
+ "startup_s": 10.629457950592041,
+ "fast_s": 22.524240016937256,
+ "component_bold_s": 53.15487313270569,
+ "component_bold_closure": {
+  "waveform_max_rel": 2.9771822940185306e-14,
+  "windows": [
+   {
+    "window": [
+     400.0,
+     1400.0
+    ],
+    "cov_rel_frobenius": 1.0151675452933606e-14,
+    "coef_max_abs_rel": 1.5709931722212228e-14
+   },
+   {
+    "window": [
+     1400.0,
+     2400.0
+    ],
+    "cov_rel_frobenius": 9.844864340784532e-15,
+    "coef_max_abs_rel": 1.7086853713049626e-14
+   }
+  ],
+  "nodes": 82,
+  "tol": 1e-09,
+  "pass": true
+ },
+ "onset_delivered_min": 0.024585260090762395,
+ "window_delivered_min": [
+  0.024715537552213174,
+  0.025168387552362226
+ ],
+ "analysis_s": 209.8596909046173,
+ "wall_s": 611.8871109485626,
+ "archive_bytes": 54724230,
+ "scratch_bytes": 25190400000,
+ "peak_rss_bytes": 37483200512,
+ "rss_after_phase_bytes": {
+  "integration": 25404243968,
+  "fast_spectra": 25952141312,
+  "analysis": 37483200512,
+  "export": 37483200512
+ },
+ "scratch_provenance": {
+  "y": {
+   "dtype": "float64",
+   "shape": [
+    82,
+    9600000
+   ],
+   "clock": "post-step values at the 0.25-ms integration step, sample k at retained time (k + 1) dt",
+   "bytes": 6297600000,
+   "content": "delivered deviation y_j = (1 - a) d_j + a F[d_j] (native: d_j), measurement only"
+  }
+ },
+ "n_steps": 12000000,
+ "npz_sha256": "75351f8f9b030c7846900e37c836371aa2be8783cd04319da42c7f42f2536883",
+ "c_witness": {
+  "n_samples": 240,
+  "max_abs_err": 4.263256414560601e-14,
+  "max_abs_C": 92.2899170767406,
+  "bound_max": 0.0,
+  "within_bound": true,
+  "y_quant_max": 0.0,
+  "y_quant_median": 0.0
+ },
+ "bold_unassessed_nodes": 0,
+ "physical_ok_nodes": 82,
+ "carrier_assessed": 0,
+ "negative_delivered_rate_samples": {
+  "total": 0,
+  "onset_phase": 0,
+  "retained": 0,
+  "per_window": [
+   0,
+   0,
+   0
+  ]
+ },
+ "delivered_min": {
+  "min": 0.024715537552213174,
+  "median": 0.0419822397248589,
+  "n_negative_nodes": 0
+ },
+ "common_normalization": false,
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMBA_NUM_THREADS": "1",
+  "numba_get_num_threads": 1
+ }
+}

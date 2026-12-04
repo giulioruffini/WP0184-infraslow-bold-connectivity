@@ -1,0 +1,153 @@
+{
+ "time": "2026-11-28 20:08:11 CET",
+ "negative_release": "c789abd",
+ "negative_queue_sha256": "2006b125296008503081c75f629aefba4a73bc56839166d0e853b48238b26108",
+ "conditions": {
+  "one complete ledger for the negative release": true,
+  "exactly two accepted job_done records, exit 0, no acceptance problem, no breach": true,
+  "no failed or skipped job and no other ledger row kind": true,
+  "block_done with no stop, resource stop, coordinator error or ledger error": true,
+  "worker witnesses and retention accepted in both records": true,
+  "the original pinned report command exited 0 and wrote the report": true,
+  "the report is the output of the pinned command, not of a wrapper": true,
+  "the report admits 2 of 2 declared records, not partial": true,
+  "release, queue, manifest and ledger hashes of the admission match": true,
+  "paired shadow identity accepted in both records": true,
+  "each arm is referenced to the admitted U archive of its initial condition": true,
+  "physical and observation acceptance in both records": true,
+  "required exports admitted with the hashes of the ledger": true
+ },
+ "pass_all": true,
+ "details": {
+  "ledger": {
+   "sha256": "4af8e92d4882df9ecfb3a9267a09c8c9e94b8fbb212b028e0d6efc9d78aa3ca9",
+   "rows": 6,
+   "kinds": [
+    "block_done",
+    "block_open",
+    "job_done",
+    "job_start"
+   ],
+   "block_done": {
+    "stopped": null,
+    "resource_stop": null,
+    "coordinator_error": null,
+    "ledger_errors": null,
+    "wall_s": 1089.0399668216705,
+    "max_concurrent": 2,
+    "memory_level_min": 36.0,
+    "sum_rss_peak_gb": 34.421014528
+   },
+   "jobs": [
+    {
+     "job": "s3b_tdcsupUneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "exit_code": 0,
+     "problems": [],
+     "breach": null,
+     "wall_s": 780.4474442005157,
+     "rss_monitor_max_gb": 30.302994432,
+     "npz_sha256": "9bbb83a92711d6414d24d413f64cf055f7012e6c98c4b7adc86400a4a619340d",
+     "upper_line_applicable": [
+      true,
+      true
+     ],
+     "shadow_chain_sha256": "8786f921643da40a97cbcc4545fa513cbd86eef322e70d3d7fb18064950545ca",
+     "witnesses": {
+      "archive_identity": true,
+      "component_closure": true,
+      "fixed_normalization": true,
+      "bypass": true,
+      "delivery": true
+     },
+     "retention": {
+      "retired": true
+     }
+    },
+    {
+     "job": "s3b_tdcsupUneg100_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+     "exit_code": 0,
+     "problems": [],
+     "breach": null,
+     "wall_s": 787.2877900600433,
+     "rss_monitor_max_gb": 28.11502592,
+     "npz_sha256": "186b3cebd5aeb76e2cf535c65e77d37178394d81975f9fcdd3d6ecff8ccbdb4b",
+     "upper_line_applicable": [
+      true,
+      true
+     ],
+     "shadow_chain_sha256": "30d021e059c45f93dd7a24b84593db4beb3cbc387f6f1745b4d1fc51bfe098ae",
+     "witnesses": {
+      "archive_identity": true,
+      "component_closure": true,
+      "fixed_normalization": true,
+      "bypass": true,
+      "delivery": true
+     },
+     "retention": {
+      "retired": true
+     }
+    }
+   ]
+  },
+  "report_run": {
+   "phase": "neg",
+   "release": "c789abd",
+   "command": "../.venv/bin/python r1_tdcsup_report.py --report neg --release c789abd --output ../../../notes/2026-11-28_klaus_tdcsup/neg/analysis_report.json",
+   "cwd": "manuscript/code/ping",
+   "exit_code": 0,
+   "started": "2026-11-28 20:05:44 CET",
+   "ended": "2026-11-28 20:08:06 CET",
+   "seconds": 141.3,
+   "report_script_sha256": "1fa94cc15bb519756994dffb54b688d69474c54099cd6b6c3c915ce2f9c14442",
+   "report_script_sha256_after": "1fa94cc15bb519756994dffb54b688d69474c54099cd6b6c3c915ce2f9c14442",
+   "log": "notes/2026-11-28_klaus_tdcsup/neg/logs/report_c789abd.stdout",
+   "report": "notes/2026-11-28_klaus_tdcsup/neg/analysis_report.json",
+   "report_sha256": "353a695e853ef28e7d65fcee17cafd95fb671e32f965e2b29629c7f0e9b98912",
+   "report_md_sha256": "c514e2d49b6635cee569bc67eaaca91c3aafeb123cf5d29710bbef3478ba7941"
+  },
+  "admission": {
+   "admitted": 2,
+   "declared": 2,
+   "partial": false,
+   "release": "c789abd",
+   "phase": "neg",
+   "max_concurrent": 2,
+   "queue_sha256": "2006b125296008503081c75f629aefba4a73bc56839166d0e853b48238b26108",
+   "manifest_sha256": "5b733fa07e0d95e22a0810f137b617f83838ed4ac997e1d29e48f208c6bc22f6",
+   "ledger_sha256": "4af8e92d4882df9ecfb3a9267a09c8c9e94b8fbb212b028e0d6efc9d78aa3ca9"
+  },
+  "references": {
+   "1402": [
+    "notes/2026-11-28_klaus_tdcsup/base/records/s3b_tdcsupUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz",
+    "493d82710c91ba98e1ab7f1a43d8e180138b136704d4d41886674cb802227c2a"
+   ],
+   "1401": [
+    "notes/2026-11-28_klaus_tdcsup/base/records/s3b_tdcsupUnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms.npz",
+    "53a07fdd7417dccd032949da610d80aef53325e7361d5a79c650bf5fc2c645b4"
+   ]
+  },
+  "upper_line_applicable": {
+   "s3b_tdcsupUneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms": [
+    true,
+    true
+   ],
+   "s3b_tdcsupUneg100_a1_b-1.5_ell0.45_ic1401_dt0.25ms": [
+    true,
+    true
+   ]
+  },
+  "physical": {
+   "s3b_tdcsupUneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+    "physical_nodes": 82,
+    "bold_status_nonzero_nodes": 0,
+    "target_rate_max_over_range": 0.938395068970023
+   },
+   "s3b_tdcsupUneg100_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+    "physical_nodes": 82,
+    "bold_status_nonzero_nodes": 0,
+    "target_rate_max_over_range": 0.9386378591377069
+   }
+  }
+ },
+ "not_a_condition": "the sign or size of any response of the negative arm; a missing upper carrier under the declared applicability rules"
+}

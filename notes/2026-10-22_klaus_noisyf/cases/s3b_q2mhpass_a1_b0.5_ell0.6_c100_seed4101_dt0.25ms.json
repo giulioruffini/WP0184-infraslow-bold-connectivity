@@ -1,0 +1,148 @@
+{
+ "stage": "3b",
+ "kind": "noisy_subcritical",
+ "mu": -4.0,
+ "alpha": 1,
+ "beta_over_H": 0.5,
+ "beta": 6.413985627944775,
+ "ell": 0.6,
+ "G": 427.93305437402654,
+ "ic": null,
+ "seed": 4101,
+ "dt": 0.00025,
+ "T": 2400.0,
+ "I": 335.609959226206,
+ "m": 0.47057436051246876,
+ "m_provenance": "T05 equilibrium rate (mu = -4)",
+ "windows": [
+  [
+   400.0,
+   1400.0
+  ],
+  [
+   1400.0,
+   2400.0
+  ]
+ ],
+ "norm": [
+  400.0,
+  2400.0
+ ],
+ "setting": "s2_mu-4_a1_b0.5_ell0.6",
+ "setting_npz_sha256": "de187385e8df16bd6a75b24532ad5748c4d86d9333ae7a6568b34628b895e85e",
+ "damping": 2.8126773514928467,
+ "eig_residual_max": 3.414814992618577e-18,
+ "I_phys_min": -22.442025214332887,
+ "I_phys_max": 307.3692226124351,
+ "I_phys_negative_nodes": 3,
+ "noise": {
+  "c": 100,
+  "sigma_input": 2.572448200177358,
+  "sigma0": 0.0286458157512,
+  "k": 1.2400212043695926,
+  "seed": 4101,
+  "increments": "dW ~ N(0, dt) per region and step, PCG64(seed), sequential rows",
+  "scheme": "w = sigma dW/dt added to the input port at all four RK4 stages; the same w filtered (5 Hz) into the direct-drive observation; fixed-step model"
+ },
+ "id": "s3b_q2mhpass_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms",
+ "x0_sha": "0dcdf0eafdd6efe68adbdec34fd3c4180bce76af0f3975eaec3da6a1db6083f3",
+ "p_sha": "abe706bf89437b3e51a46f2d7d32133e15232a354c3b4b19688628f749675ef4",
+ "release": "f914dbc",
+ "status": "ok",
+ "u_range": [
+  315.05892845998125,
+  346.199242741116
+ ],
+ "r_range": [
+  0.441697047918049,
+  0.48540340659043013
+ ],
+ "leading_freq_hz": 33.83675487736621,
+ "variant": "q2mhpass",
+ "id_prefix": "q2m",
+ "block": "fit_q2noisyf",
+ "spec": "eddcdd0",
+ "spec_notes": [
+  "notes/2026-10-22_kaiti_beating/next_blocks.md"
+ ],
+ "task": "block M: transmission filtering in noisy PING-",
+ "block4_source": {
+  "id": "s3b_noisy_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms",
+  "archive": "notes/2026-10-18_klaus_fit/block4/records/s3b_noisy_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms.npz",
+  "npz_sha256": "a3c21bccbf187f5b057bcbaef0f8f11901290cc692079eb38a0dd78c2cd9afe5"
+ },
+ "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+ "filter": {
+  "arm": "hpass",
+  "kind": 3,
+  "n_states": 4,
+  "pole_hz": 5.0,
+  "wc_rad_s": 31.41592653589793,
+  "sections": "r1_q2fast kinds: 0 exact bypass; 1 four low-pass sections dq/dt = wc (v - q), output q4; 3 complement d - q4 + (b - m)",
+  "initialization": "every state at d(0)",
+  "clocks": "physical seconds",
+  "integration": "joint RK4 with the neural states at all four stages",
+  "baseline": {
+   "file": "notes/2026-10-22_klaus_noisyf/inputs/b_seed4101.npy",
+   "sha": "ecf2682732b0fb909e8ebecac95f3ba498d639ffe387901fc6323563bcb880a3",
+   "source": "notes/2026-10-22_klaus_noisyf/records/s3b_q2mnative_a1_b0.5_ell0.6_c100_seed4101_dt0.25ms.npz",
+   "source_sha256": "c995de944e106ee4fc4119d2b4bc9d437a80c60318f0693b9318ef73cdcb90dc",
+   "rule": "mean(rate_window[:, :, 0], axis=0) over the two 1000-s windows of this block's native record of the seed"
+  }
+ },
+ "onset": {
+  "shadow_end": 400.0,
+  "ramp_end": 600.0,
+  "t_total": 3000.0,
+  "t_retain0": 600.0,
+  "ramp": "a(t) = (1 - cos(pi (t - shadow_end)/(ramp_end - shadow_end)))/2 at every RK4 stage; 0 before, 1 after",
+  "delivered": "(1 - a) d + a F[d], d = r - m; native: d exactly",
+  "windows_abs": [
+   [
+    1000.0,
+    2000.0
+   ],
+   [
+    2000.0,
+    3000.0
+   ]
+  ],
+  "norm_abs": [
+   1000.0,
+   3000.0
+  ],
+  "time_convention": "T, windows and norm in this case are relative to t_retain0; absolute time = relative + t_retain0; the noise generator runs from absolute t = 0"
+ },
+ "fast_measurement": {
+  "record": "float64 post-step delivered deviation y over the retained interval",
+  "welch_s": 4.0,
+  "bands_hz": [
+   [
+    1.0,
+    10.0
+   ],
+   [
+    10.0,
+    25.0
+   ],
+   [
+    25.0,
+    60.0
+   ],
+   [
+    60.0,
+    120.0
+   ],
+   [
+    120.0,
+    200.0
+   ]
+  ],
+  "signals": [
+   "rate (raw P2 sender rate)",
+   "y",
+   "C = G W y"
+  ]
+ },
+ "observation": "X = 270 r_f + p + C_f + xi_f"
+}

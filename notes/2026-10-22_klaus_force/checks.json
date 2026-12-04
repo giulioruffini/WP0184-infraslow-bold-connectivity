@@ -1,0 +1,97 @@
+{
+ "created": "2026-10-22 12:55:34 CEST",
+ "spec": "01bc977",
+ "checks": {
+  "zero_amplitude_bitwise_vs_A_mean_kernel": {
+   "r": true,
+   "zp": true,
+   "raw": true,
+   "final": true,
+   "usum": true,
+   "c_zero": true,
+   "pass_": true
+  },
+  "stage_input_witness": {
+   "max_abs_err": 0.0,
+   "pass_": true
+  },
+  "lockin_analytic": {
+   "abs_err": 1.190717428821659e-14,
+   "mean_err": 8.881784197001252e-16,
+   "pass_": true
+  },
+  "applied_input_storage": {
+   "max_abs_err": 3.5561831257524545e-16,
+   "scale": 0.0012224630890397333,
+   "pass_": true
+  },
+  "band_bin": {
+   "index": 40,
+   "f_hz": 0.05,
+   "pass_": true
+  },
+  "amplitudes": {
+   "n": 82,
+   "min": 0.03310359376588556,
+   "max": 0.1799671560550262,
+   "median": 0.1008689443170303,
+   "pass_": true
+  },
+  "calibrated_sine": {
+   "filter_phase_deg": -0.8103075272029451,
+   "filter_gain": 0.999999994999713,
+   "filtered_fit_vs_H_U_rel": 1.1229186649973908e-13,
+   "raw_U_phase_error_deg": -0.8103075272029773,
+   "chi_recovered_rel": 1.3273839273772652e-11,
+   "pass_": true
+  },
+  "bin_grids": {
+   "window_60s": [
+    2,
+    0.05
+   ],
+   "window_1000s": [
+    40,
+    0.05
+   ],
+   "index_60_on_1000_grid_hz": 0.012,
+   "pass_": true
+  },
+  "baseline_hash": {
+   "accepted": true,
+   "rejected_when_pin_differs": true,
+   "pass_": true
+  },
+  "release_propagation": {
+   "submitted_release": "abc1234",
+   "queue_release": null,
+   "conflict_refused": true,
+   "pass_": true
+  },
+  "fixture_reanalysis": {
+   "archive": "./manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_q2force_125038/records/s3b_q2forcefull_a1_b-1.5_ell0_ic1402_dt0.25ms_fixture.npz",
+   "chi_primary_abs_median": [
+    0.0018593238902931877,
+    0.0018593195607824239
+   ],
+   "chi_primary_phase_deg_median": [
+    -0.6232099002134163,
+    -0.6967021722088378
+   ],
+   "chi_filtered_analytic_phase_deg_median": [
+    -0.6605086273745284,
+    -0.6967021722088265
+   ],
+   "window2_input_vs_filtered_analytic_max_rel": 1.845324109438596e-13,
+   "pass_": true
+  },
+  "cases": {
+   "ids": [
+    "s3b_q2forcefull_a1_b-1.5_ell0_ic1402_dt0.25ms",
+    "s3b_q2forcehalf_a1_b-1.5_ell0_ic1402_dt0.25ms"
+   ],
+   "pass_": true
+  }
+ },
+ "pass_all": true
+}

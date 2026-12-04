@@ -1,0 +1,138 @@
+{
+ "status": "ok",
+ "id": "s3b_q2slpnoise_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms",
+ "arm": "native",
+ "noise_filter_kind": "lpnoise",
+ "retention": {
+  "retired": true
+ },
+ "run_s": 283.8195791244507,
+ "input_s": 42.74010109901428,
+ "fast_s": 22.51283097267151,
+ "component_bold_s": 52.13230013847351,
+ "component_bold_closure": {
+  "waveform_max_rel": 1.620467284009882e-14,
+  "windows": [
+   {
+    "window": [
+     400.0,
+     1400.0
+    ],
+    "cov_rel_frobenius": 5.633041193137004e-15,
+    "coef_max_abs_rel": 5.561515914616303e-15
+   },
+   {
+    "window": [
+     1400.0,
+     2400.0
+    ],
+    "cov_rel_frobenius": 5.545462266786086e-15,
+    "coef_max_abs_rel": 5.955997268223698e-15
+   }
+  ],
+  "nodes": 82,
+  "tol": 1e-09,
+  "pass": true
+ },
+ "onset_delivered_min": 0.42338952375956646,
+ "window_delivered_min": [
+  0.42224774818650496,
+  0.4207601518476178
+ ],
+ "analysis_s": 192.56220388412476,
+ "wall_s": 648.2608439922333,
+ "archive_bytes": 5072090,
+ "scratch_bytes": 33062400000,
+ "peak_rss_bytes": 37544869888,
+ "rss_after_phase_bytes": {
+  "integration": 33278377984,
+  "input_spectra": 34329657344,
+  "fast_spectra": 34329657344,
+  "analysis": 37544869888,
+  "export": 37544869888
+ },
+ "scratch_provenance": {
+  "y": {
+   "dtype": "float64",
+   "shape": [
+    82,
+    9600000
+   ],
+   "clock": "post-step values at the 0.25-ms integration step, sample k at retained time (k + 1) dt",
+   "bytes": 6297600000,
+   "content": "delivered deviation y_j = (1 - a) d_j + a F[d_j] (native: d_j), measurement only"
+  },
+  "w": {
+   "dtype": "float64",
+   "shape": [
+    82,
+    12000000
+   ],
+   "clock": "one value per 0.25-ms integration step from absolute t = 0 (step k drives the state update from k dt to (k + 1) dt)",
+   "bytes": 7872000000,
+   "content": "unit filtered latent sequence y_k as returned to the frozen runner; the kernel input of step k is sigma (sqrt(dt) y_k)/dt"
+  }
+ },
+ "n_steps": 12000000,
+ "npz_sha256": "912315ffd100330261fc85a130351243c43a7b73c4106e1cd66d646a31e45203",
+ "c_witness": {
+  "n_samples": 240,
+  "max_abs_err": 1.3322676295501878e-15,
+  "max_abs_C": 4.316479427376592,
+  "bound_max": 0.0,
+  "within_bound": true,
+  "y_quant_max": 0.0,
+  "y_quant_median": 0.0
+ },
+ "input_witness": {
+  "nodes_equal": 82,
+  "nodes": 82,
+  "max_abs": 0.0,
+  "pass_": true,
+  "statement": "the archived direct observation xi_f equals, per node, the 5-Hz anti-alias filtering (zero state at t = 0) of sigma sqrt(dt) y_k / dt on the stored unit filtered sequence y, sampled at the 0.5-ms store over the retained interval"
+ },
+ "latent": {
+  "first_chunk_sha256": "1ffe6d87cf449418f079ff41b922aa517895a97a0ded390bba5c093d9428021d",
+  "first_chunk_steps": 4000,
+  "expected_first_chunk_sha256": "1ffe6d87cf449418f079ff41b922aa517895a97a0ded390bba5c093d9428021d",
+  "calls": 3000,
+  "steps": 12000000,
+  "pass_": true
+ },
+ "input_iso_power_median": [
+  1.204027972078376,
+  1.1973127040464724
+ ],
+ "input_var_median": [
+  13.53946049676166,
+  13.68864197111136
+ ],
+ "input_white_var": 26469.95897038291,
+ "bold_unassessed_nodes": 0,
+ "physical_ok_nodes": 82,
+ "carrier_assessed": 40,
+ "negative_delivered_rate_samples": {
+  "total": 0,
+  "onset_phase": 0,
+  "retained": 0,
+  "per_window": [
+   0,
+   0,
+   0
+  ]
+ },
+ "delivered_min": {
+  "min": 0.4207601518476178,
+  "median": 0.450870687167544,
+  "n_negative_nodes": 0
+ },
+ "common_normalization": false,
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMBA_NUM_THREADS": "1",
+  "numba_get_num_threads": 1
+ }
+}

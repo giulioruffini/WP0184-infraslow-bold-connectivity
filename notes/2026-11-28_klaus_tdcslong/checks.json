@@ -1,0 +1,5392 @@
+{
+ "created": "2026-11-29 13:53:51 CET",
+ "checks": {
+  "index": {
+   "schedule": {
+    "shadow_end": 400.0,
+    "ramp_end": 600.0,
+    "t_total": 11000.0,
+    "t_retain0": 600.0
+   },
+   "convention": {
+    "retained_origin_s": 600.0,
+    "first_retained_sample_abs_s": 600.0005,
+    "rule": "window [L, H) selects indices [(L - t_r)/h - 1, (H - t_r)/h - 1) of a stream with storage interval h",
+    "shared_boundary": "the sample at H is the first sample of the next window and is not in [L, H)",
+    "end_exclusive": true
+   },
+   "rows": [
+    {
+     "interval": "window 1",
+     "absolute_s": [
+      1000.0,
+      2000.0
+     ],
+     "retained_relative_s": [
+      400.0,
+      1400.0
+     ],
+     "raw_0p25ms": [
+      1599999,
+      5599999
+     ],
+     "filtered_0p5ms": [
+      799999,
+      2799999
+     ],
+     "modal_1ms": [
+      399999,
+      1399999
+     ],
+     "first_sample_abs_s": 1000.0,
+     "last_sample_abs_s": 1999.9995000000001,
+     "samples_0p5ms": 2000000
+    },
+    {
+     "interval": "window 2",
+     "absolute_s": [
+      2000.0,
+      3000.0
+     ],
+     "retained_relative_s": [
+      1400.0,
+      2400.0
+     ],
+     "raw_0p25ms": [
+      5599999,
+      9599999
+     ],
+     "filtered_0p5ms": [
+      2799999,
+      4799999
+     ],
+     "modal_1ms": [
+      1399999,
+      2399999
+     ],
+     "first_sample_abs_s": 2000.0,
+     "last_sample_abs_s": 2999.9995,
+     "samples_0p5ms": 2000000
+    },
+    {
+     "interval": "window 3",
+     "absolute_s": [
+      3000.0,
+      4000.0
+     ],
+     "retained_relative_s": [
+      2400.0,
+      3400.0
+     ],
+     "raw_0p25ms": [
+      9599999,
+      13599999
+     ],
+     "filtered_0p5ms": [
+      4799999,
+      6799999
+     ],
+     "modal_1ms": [
+      2399999,
+      3399999
+     ],
+     "first_sample_abs_s": 3000.0,
+     "last_sample_abs_s": 3999.9995,
+     "samples_0p5ms": 2000000
+    },
+    {
+     "interval": "window 4",
+     "absolute_s": [
+      4000.0,
+      5000.0
+     ],
+     "retained_relative_s": [
+      3400.0,
+      4400.0
+     ],
+     "raw_0p25ms": [
+      13599999,
+      17599999
+     ],
+     "filtered_0p5ms": [
+      6799999,
+      8799999
+     ],
+     "modal_1ms": [
+      3399999,
+      4399999
+     ],
+     "first_sample_abs_s": 4000.0,
+     "last_sample_abs_s": 4999.9995,
+     "samples_0p5ms": 2000000
+    },
+    {
+     "interval": "window 5",
+     "absolute_s": [
+      5000.0,
+      6000.0
+     ],
+     "retained_relative_s": [
+      4400.0,
+      5400.0
+     ],
+     "raw_0p25ms": [
+      17599999,
+      21599999
+     ],
+     "filtered_0p5ms": [
+      8799999,
+      10799999
+     ],
+     "modal_1ms": [
+      4399999,
+      5399999
+     ],
+     "first_sample_abs_s": 5000.0,
+     "last_sample_abs_s": 5999.9995,
+     "samples_0p5ms": 2000000
+    },
+    {
+     "interval": "window 6",
+     "absolute_s": [
+      6000.0,
+      7000.0
+     ],
+     "retained_relative_s": [
+      5400.0,
+      6400.0
+     ],
+     "raw_0p25ms": [
+      21599999,
+      25599999
+     ],
+     "filtered_0p5ms": [
+      10799999,
+      12799999
+     ],
+     "modal_1ms": [
+      5399999,
+      6399999
+     ],
+     "first_sample_abs_s": 6000.0,
+     "last_sample_abs_s": 6999.9995,
+     "samples_0p5ms": 2000000
+    },
+    {
+     "interval": "window 7",
+     "absolute_s": [
+      7000.0,
+      8000.0
+     ],
+     "retained_relative_s": [
+      6400.0,
+      7400.0
+     ],
+     "raw_0p25ms": [
+      25599999,
+      29599999
+     ],
+     "filtered_0p5ms": [
+      12799999,
+      14799999
+     ],
+     "modal_1ms": [
+      6399999,
+      7399999
+     ],
+     "first_sample_abs_s": 7000.0,
+     "last_sample_abs_s": 7999.9995,
+     "samples_0p5ms": 2000000
+    },
+    {
+     "interval": "window 8",
+     "absolute_s": [
+      8000.0,
+      9000.0
+     ],
+     "retained_relative_s": [
+      7400.0,
+      8400.0
+     ],
+     "raw_0p25ms": [
+      29599999,
+      33599999
+     ],
+     "filtered_0p5ms": [
+      14799999,
+      16799999
+     ],
+     "modal_1ms": [
+      7399999,
+      8399999
+     ],
+     "first_sample_abs_s": 8000.0,
+     "last_sample_abs_s": 8999.9995,
+     "samples_0p5ms": 2000000
+    },
+    {
+     "interval": "window 9",
+     "absolute_s": [
+      9000.0,
+      10000.0
+     ],
+     "retained_relative_s": [
+      8400.0,
+      9400.0
+     ],
+     "raw_0p25ms": [
+      33599999,
+      37599999
+     ],
+     "filtered_0p5ms": [
+      16799999,
+      18799999
+     ],
+     "modal_1ms": [
+      8399999,
+      9399999
+     ],
+     "first_sample_abs_s": 9000.0,
+     "last_sample_abs_s": 9999.9995,
+     "samples_0p5ms": 2000000
+    },
+    {
+     "interval": "window 10",
+     "absolute_s": [
+      10000.0,
+      11000.0
+     ],
+     "retained_relative_s": [
+      9400.0,
+      10400.0
+     ],
+     "raw_0p25ms": [
+      37599999,
+      41599999
+     ],
+     "filtered_0p5ms": [
+      18799999,
+      20799999
+     ],
+     "modal_1ms": [
+      9399999,
+      10399999
+     ],
+     "first_sample_abs_s": 10000.0,
+     "last_sample_abs_s": 10999.9995,
+     "samples_0p5ms": 2000000
+    },
+    {
+     "interval": "normalization",
+     "absolute_s": [
+      1000.0,
+      11000.0
+     ],
+     "retained_relative_s": [
+      400.0,
+      10400.0
+     ],
+     "raw_0p25ms": [
+      1599999,
+      41599999
+     ],
+     "filtered_0p5ms": [
+      799999,
+      20799999
+     ],
+     "modal_1ms": [
+      399999,
+      10399999
+     ],
+     "first_sample_abs_s": 1000.0,
+     "last_sample_abs_s": 10999.9995,
+     "samples_0p5ms": 20000000
+    }
+   ],
+   "layout_problems": [],
+   "mask_problems": [],
+   "steps": 44000000,
+   "checkpoints": 110,
+   "first_window_starts_at_index_0p5ms": 799999,
+   "guarded_intervals": [
+    {
+     "window": 1,
+     "guarded_abs_s": [
+      1002.0,
+      1998.0
+     ],
+     "columns_intended": [
+      1607999,
+      5591999
+     ],
+     "columns_read_on_record": [
+      1607999,
+      5591999
+     ],
+     "columns_read_on_view": [
+      8000,
+      3992000
+     ],
+     "view_start": 1599999,
+     "equal": true
+    },
+    {
+     "window": 2,
+     "guarded_abs_s": [
+      2002.0,
+      2998.0
+     ],
+     "columns_intended": [
+      5607999,
+      9591999
+     ],
+     "columns_read_on_record": [
+      5607999,
+      9591999
+     ],
+     "columns_read_on_view": [
+      8000,
+      3992000
+     ],
+     "view_start": 5599999,
+     "equal": true
+    },
+    {
+     "window": 3,
+     "guarded_abs_s": [
+      3002.0,
+      3998.0
+     ],
+     "columns_intended": [
+      9607999,
+      13591999
+     ],
+     "columns_read_on_record": [
+      9607999,
+      13591999
+     ],
+     "columns_read_on_view": [
+      8000,
+      3992000
+     ],
+     "view_start": 9599999,
+     "equal": true
+    },
+    {
+     "window": 4,
+     "guarded_abs_s": [
+      4002.0,
+      4998.0
+     ],
+     "columns_intended": [
+      13607999,
+      17591999
+     ],
+     "columns_read_on_record": [
+      13607999,
+      17591999
+     ],
+     "columns_read_on_view": [
+      8000,
+      3992000
+     ],
+     "view_start": 13599999,
+     "equal": true
+    },
+    {
+     "window": 5,
+     "guarded_abs_s": [
+      5002.0,
+      5998.0
+     ],
+     "columns_intended": [
+      17607999,
+      21591999
+     ],
+     "columns_read_on_record": [
+      17607999,
+      21591999
+     ],
+     "columns_read_on_view": [
+      8000,
+      3992000
+     ],
+     "view_start": 17599999,
+     "equal": true
+    },
+    {
+     "window": 6,
+     "guarded_abs_s": [
+      6002.0,
+      6998.0
+     ],
+     "columns_intended": [
+      21607999,
+      25591999
+     ],
+     "columns_read_on_record": [
+      21607999,
+      25591999
+     ],
+     "columns_read_on_view": [
+      8000,
+      3992000
+     ],
+     "view_start": 21599999,
+     "equal": true
+    },
+    {
+     "window": 7,
+     "guarded_abs_s": [
+      7002.0,
+      7998.0
+     ],
+     "columns_intended": [
+      25607999,
+      29591999
+     ],
+     "columns_read_on_record": [
+      25607999,
+      29591999
+     ],
+     "columns_read_on_view": [
+      8000,
+      3992000
+     ],
+     "view_start": 25599999,
+     "equal": true
+    },
+    {
+     "window": 8,
+     "guarded_abs_s": [
+      8002.0,
+      8998.0
+     ],
+     "columns_intended": [
+      29607999,
+      33591999
+     ],
+     "columns_read_on_record": [
+      29607999,
+      33591999
+     ],
+     "columns_read_on_view": [
+      8000,
+      3992000
+     ],
+     "view_start": 29599999,
+     "equal": true
+    },
+    {
+     "window": 9,
+     "guarded_abs_s": [
+      9002.0,
+      9998.0
+     ],
+     "columns_intended": [
+      33607999,
+      37591999
+     ],
+     "columns_read_on_record": [
+      33607999,
+      37591999
+     ],
+     "columns_read_on_view": [
+      8000,
+      3992000
+     ],
+     "view_start": 33599999,
+     "equal": true
+    },
+    {
+     "window": 10,
+     "guarded_abs_s": [
+      10002.0,
+      10998.0
+     ],
+     "columns_intended": [
+      37607999,
+      41591999
+     ],
+     "columns_read_on_record": [
+      37607999,
+      41591999
+     ],
+     "columns_read_on_view": [
+      8000,
+      3992000
+     ],
+     "view_start": 37599999,
+     "equal": true
+    }
+   ],
+   "guard_columns": [
+    8000,
+    8000
+   ],
+   "pass_": true
+  },
+  "observer": {
+   "inputs": {
+    "constant": {
+     "max_abs": 0.021928047843907658,
+     "accepted_vs_dense_max_rel": 8.797009743036262e-14,
+     "cuts": {
+      "one_block": {
+       "blocks": 1,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "two_blocks": {
+       "blocks": 2,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "one_sample_before_the_step": {
+       "blocks": 2,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "one_sample_after_the_step": {
+       "blocks": 2,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "blocks_of_997": {
+       "blocks": 7,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "single_sample_blocks": {
+       "blocks": 8,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "every_sample_of_the_first_300": {
+       "blocks": 300,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      }
+     },
+     "final_state_equal_across_cuts": true,
+     "final_state_vs_dense_max_rel": 7.607297027936269e-14,
+     "wrong": {
+      "state_reset": 1.000000043912795,
+      "bridging_skipped": 0.002168689379260897,
+      "boundary_duplicated": 0.0021693829162410553
+     },
+     "ok": true
+    },
+    "step": {
+     "max_abs": 0.011519562129878829,
+     "accepted_vs_dense_max_rel": 1.312307286198279e-13,
+     "cuts": {
+      "one_block": {
+       "blocks": 1,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "two_blocks": {
+       "blocks": 2,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "one_sample_before_the_step": {
+       "blocks": 2,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "one_sample_after_the_step": {
+       "blocks": 2,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "blocks_of_997": {
+       "blocks": 7,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "single_sample_blocks": {
+       "blocks": 8,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "every_sample_of_the_first_300": {
+       "blocks": 300,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      }
+     },
+     "final_state_equal_across_cuts": true,
+     "final_state_vs_dense_max_rel": 7.263628280344318e-14,
+     "wrong": {
+      "state_reset": 1.0000001807354486,
+      "bridging_skipped": 0.00348907499462528,
+      "boundary_duplicated": 0.0034952510207704453
+     },
+     "ok": true
+    },
+    "drive_like": {
+     "max_abs": 0.000485171300384501,
+     "accepted_vs_dense_max_rel": 1.7128815421512657e-13,
+     "cuts": {
+      "one_block": {
+       "blocks": 1,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "two_blocks": {
+       "blocks": 2,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "one_sample_before_the_step": {
+       "blocks": 2,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "one_sample_after_the_step": {
+       "blocks": 2,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "blocks_of_997": {
+       "blocks": 7,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "single_sample_blocks": {
+       "blocks": 8,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      },
+      "every_sample_of_the_first_300": {
+       "blocks": 300,
+       "waveform_bitwise": true,
+       "samples": 6000,
+       "last_input_equal": true
+      }
+     },
+     "final_state_equal_across_cuts": true,
+     "final_state_vs_dense_max_rel": 4.16718131943703e-15,
+     "wrong": {
+      "state_reset": 1.000000131439244,
+      "bridging_skipped": 0.002513834310698351,
+      "boundary_duplicated": 0.0028253269131073688
+     },
+     "ok": true
+    }
+   },
+   "wrong_treatments_exposed": {
+    "state_reset": true,
+    "bridging_skipped": true,
+    "boundary_duplicated": true
+   },
+   "affine": {
+    "a": 0.9345794392523363,
+    "affine_max_rel": 2.34501104001448e-14,
+    "plain_rescaling_max_rel": 0.9529375813209688
+   },
+   "pass_": true
+  },
+  "store": {
+   "interval_files": 300,
+   "maps_limit": 64,
+   "maps_held": 64,
+   "descriptors_added": [
+    64,
+    64
+   ],
+   "row_equal": true,
+   "block_equal": true,
+   "second_pass_equal": true,
+   "pass_": true
+  },
+  "geometry": {
+   "set": {
+    "case": "s3b_tdcslongGMnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "intervals": [
+     "0000000000_0000040000",
+     "0000040000_0000080000",
+     "0000080000_0000120000",
+     "0000120000_0000160000",
+     "0000160000_0000200000"
+    ],
+    "retained": [
+     "0000080000_0000120000",
+     "0000120000_0000160000",
+     "0000160000_0000200000"
+    ],
+    "windows": [
+     [
+      120000,
+      160000
+     ],
+     [
+      160000,
+      200000
+     ]
+    ],
+    "checkpoint_steps": 40000
+   },
+   "unaltered": {
+    "problems": [],
+    "manifests_held": 2,
+    "released": [
+     [
+      "0000080000_0000120000",
+      "raw.npy"
+     ],
+     [
+      "0000080000_0000120000",
+      "y.npy"
+     ],
+     [
+      "0000080000_0000120000",
+      "zp.npy"
+     ],
+     [
+      "0000120000_0000160000",
+      "raw.npy"
+     ],
+     [
+      "0000120000_0000160000",
+      "y.npy"
+     ],
+     [
+      "0000120000_0000160000",
+      "zp.npy"
+     ]
+    ],
+    "released_as_the_window_steps_give": true,
+    "deleted": [
+     "0000080000_0000120000/raw.npy",
+     "0000080000_0000120000/y.npy",
+     "0000080000_0000120000/zp.npy",
+     "0000120000_0000160000/raw.npy",
+     "0000120000_0000160000/y.npy",
+     "0000120000_0000160000/zp.npy"
+    ],
+    "refusal": null,
+    "retirement_log": 6,
+    "ok": true
+   },
+   "altered": {
+    "release_of_a_slow_stream": {
+     "window": 1,
+     "problems": [
+      "win_01: releases 0000120000_0000160000/r.npy: not a fast trace"
+     ],
+     "manifests_held": 1,
+     "named_file_released": false,
+     "named_file_still_present": true,
+     "deleted": [
+      "0000080000_0000120000/raw.npy",
+      "0000080000_0000120000/y.npy",
+      "0000080000_0000120000/zp.npy"
+     ],
+     "ok": true
+    },
+    "release_of_the_boundary_interval": {
+     "window": 1,
+     "problems": [
+      "win_01: releases 0000160000_0000200000/raw.npy: the last interval of the window, which holds the first sample of the next window"
+     ],
+     "manifests_held": 1,
+     "named_file_released": false,
+     "named_file_still_present": true,
+     "deleted": [
+      "0000080000_0000120000/raw.npy",
+      "0000080000_0000120000/y.npy",
+      "0000080000_0000120000/zp.npy"
+     ],
+     "ok": true
+    },
+    "release_of_its_own_last_interval_by_window_0": {
+     "window": 0,
+     "problems": [
+      "win_00: releases 0000120000_0000160000/raw.npy: the last interval of the window, which holds the first sample of the next window",
+      "win_00: releases 0000120000_0000160000/y.npy: the last interval of the window, which holds the first sample of the next window",
+      "win_00: releases 0000120000_0000160000/zp.npy: the last interval of the window, which holds the first sample of the next window"
+     ],
+     "manifests_held": 0,
+     "named_file_released": false,
+     "named_file_still_present": true,
+     "deleted": [],
+     "ok": true
+    },
+    "release_of_a_later_interval": {
+     "window": 0,
+     "problems": [
+      "win_00: releases 0000160000_0000200000/zp.npy: an interval after the window"
+     ],
+     "manifests_held": 0,
+     "named_file_released": false,
+     "named_file_still_present": true,
+     "deleted": [],
+     "ok": true
+    },
+    "release_of_the_target_trace": {
+     "window": 1,
+     "problems": [
+      "win_01: releases 0000120000_0000160000/tgt.npy: not a fast trace"
+     ],
+     "manifests_held": 1,
+     "named_file_released": false,
+     "named_file_still_present": true,
+     "deleted": [
+      "0000080000_0000120000/raw.npy",
+      "0000080000_0000120000/y.npy",
+      "0000080000_0000120000/zp.npy"
+     ],
+     "ok": true
+    },
+    "release_of_a_state_file": {
+     "window": 1,
+     "problems": [
+      "win_01: releases 0000120000_0000160000/state.bin: not a fast trace"
+     ],
+     "manifests_held": 1,
+     "named_file_released": false,
+     "named_file_still_present": true,
+     "deleted": [
+      "0000080000_0000120000/raw.npy",
+      "0000080000_0000120000/y.npy",
+      "0000080000_0000120000/zp.npy"
+     ],
+     "ok": true
+    },
+    "release_of_an_interval_before_retention": {
+     "window": 1,
+     "problems": [
+      "win_01: releases 0000000000_0000040000/state.bin: not a retained interval of this record"
+     ],
+     "manifests_held": 1,
+     "named_file_released": false,
+     "named_file_still_present": true,
+     "deleted": [
+      "0000080000_0000120000/raw.npy",
+      "0000080000_0000120000/y.npy",
+      "0000080000_0000120000/zp.npy"
+     ],
+     "ok": true
+    },
+    "release_of_a_foreign_interval": {
+     "window": 1,
+     "problems": [
+      "win_01: releases 0000000007_0000000011/raw.npy: not a retained interval of this record"
+     ],
+     "manifests_held": 1,
+     "named_file_released": null,
+     "named_file_still_present": null,
+     "deleted": [
+      "0000080000_0000120000/raw.npy",
+      "0000080000_0000120000/y.npy",
+      "0000080000_0000120000/zp.npy"
+     ],
+     "ok": true
+    },
+    "release_dropped": {
+     "window": 1,
+     "problems": [
+      "win_01: does not release 0000080000_0000120000/raw.npy, which the layout releases"
+     ],
+     "manifests_held": 1,
+     "named_file_released": null,
+     "named_file_still_present": null,
+     "deleted": [
+      "0000080000_0000120000/raw.npy",
+      "0000080000_0000120000/y.npy",
+      "0000080000_0000120000/zp.npy"
+     ],
+     "ok": true
+    },
+    "input_dropped": {
+     "window": 1,
+     "problems": [
+      "win_01: does not list the input 0000120000_0000160000/c.npy, which the window reads"
+     ],
+     "manifests_held": 1,
+     "named_file_released": null,
+     "named_file_still_present": null,
+     "deleted": [
+      "0000080000_0000120000/raw.npy",
+      "0000080000_0000120000/y.npy",
+      "0000080000_0000120000/zp.npy"
+     ],
+     "ok": true
+    },
+    "input_of_a_later_interval_added": {
+     "window": 0,
+     "problems": [
+      "win_00: reads 0000160000_0000200000/r.npy, which the layout does not list for this window"
+     ],
+     "manifests_held": 0,
+     "named_file_released": null,
+     "named_file_still_present": null,
+     "deleted": [],
+     "ok": true
+    },
+    "inputs_reordered": {
+     "window": 1,
+     "problems": [
+      "win_01: inputs or releases are repeated or out of order"
+     ],
+     "manifests_held": 1,
+     "named_file_released": null,
+     "named_file_still_present": null,
+     "deleted": [
+      "0000080000_0000120000/raw.npy",
+      "0000080000_0000120000/y.npy",
+      "0000080000_0000120000/zp.npy"
+     ],
+     "ok": true
+    },
+    "kept_interval_renamed": {
+     "window": 1,
+     "problems": [
+      "win_01: kept interval '0000120000_0000160000' differs from the last interval of the window, 0000160000_0000200000"
+     ],
+     "manifests_held": 1,
+     "named_file_released": null,
+     "named_file_still_present": null,
+     "deleted": [
+      "0000080000_0000120000/raw.npy",
+      "0000080000_0000120000/y.npy",
+      "0000080000_0000120000/zp.npy"
+     ],
+     "ok": true
+    },
+    "release_without_hash": {
+     "window": 1,
+     "problems": [
+      "win_01: inputs or releases are malformed (KeyError('sha256'))"
+     ],
+     "manifests_held": 1,
+     "named_file_released": null,
+     "named_file_still_present": null,
+     "deleted": [
+      "0000080000_0000120000/raw.npy",
+      "0000080000_0000120000/y.npy",
+      "0000080000_0000120000/zp.npy"
+     ],
+     "ok": true
+    }
+   },
+   "pending_recomputation": {
+    "problems": [],
+    "manifests_held": 2,
+    "recomputation_constrained": {
+     "0000160000_0000200000": [
+      "c.npy",
+      "r.npy",
+      "raw.npy",
+      "tgt.npy",
+      "y.npy",
+      "zp.npy"
+     ]
+    },
+    "deleted_while_pending": [
+     "0000080000_0000120000/raw.npy",
+     "0000080000_0000120000/y.npy",
+     "0000080000_0000120000/zp.npy"
+    ],
+    "deleted_once_committed": [
+     "0000120000_0000160000/raw.npy",
+     "0000120000_0000160000/y.npy",
+     "0000120000_0000160000/zp.npy"
+    ],
+    "ok": true
+   },
+   "pass_": true
+  },
+  "publication": {
+   "identity": {
+    "refusals": {
+     "another_release": {
+      "status": "refused",
+      "reason": "publish: release of the publication journal is 'witness-publication', this call has 'witness-publication-other'; case_sha256 of the publication journal is '8e770520a7f33b8f915f52c933828bfefe8ae6b4cdf9dc08aa9fb101953921d6', this call has 'da0613febaa2ef795affbb",
+      "reason_as_expected": true,
+      "staged_files_unchanged": true,
+      "journal_unchanged": true,
+      "archive_published": false,
+      "retention_log": false,
+      "ok": true
+     },
+     "another_case_under_the_same_identifier": {
+      "status": "refused",
+      "reason": "publish: case_sha256 of the publication journal is '8e770520a7f33b8f915f52c933828bfefe8ae6b4cdf9dc08aa9fb101953921d6', this call has 'c6408d360c055baa192e451a4f827a0edc6f64e64d5a2cd595788ada84841413'; references_sha256 of the publication journal is '0173178a0c",
+      "reason_as_expected": true,
+      "staged_files_unchanged": true,
+      "journal_unchanged": true,
+      "archive_published": false,
+      "retention_log": false,
+      "ok": true
+     },
+     "other_worker_pins": {
+      "status": "refused",
+      "reason": "publish: pins_sha256 of the publication journal is '2da230602d86abc971b83e76b00c8d9cdf3a5aeb6b50650571eafe5b5d5da0b3', this call has 'd351ee01a16f4e6330fb67d06302a1acbdc60d8f0d7c94ec73b257d2b0b8e3b7'; genesis_sha256 of the publication journal is '772aa8717dc10",
+      "reason_as_expected": true,
+      "staged_files_unchanged": true,
+      "journal_unchanged": true,
+      "archive_published": false,
+      "retention_log": false,
+      "ok": true
+     },
+     "other_references": {
+      "status": "refused",
+      "reason": "publish: references_sha256 of the publication journal is '0173178a0c96b487f74f3d0303c93e37b887b3c2d907ecc99d4417451e88e4b8', this call has '65200f5bb83283ccbc35c371eaff2aa07420c202f6e3d571fc19c39276e58ffb'; genesis_sha256 of the publication journal is '772aa87",
+      "reason_as_expected": true,
+      "staged_files_unchanged": true,
+      "journal_unchanged": true,
+      "archive_published": false,
+      "retention_log": false,
+      "ok": true
+     },
+     "frozen_source_off_its_reviewed_hash": {
+      "status": "refused",
+      "reason": "publish: the case, sources or references of this call are not those of a record that the worker prepares: a frozen source differs from its reviewed hash",
+      "reason_as_expected": true,
+      "staged_files_unchanged": true,
+      "journal_unchanged": true,
+      "archive_published": false,
+      "retention_log": false,
+      "ok": true
+     },
+     "genesis_file_of_other_pins": {
+      "status": "refused",
+      "reason": "publish: the genesis file of the record differs from the genesis of this call",
+      "reason_as_expected": true,
+      "staged_files_unchanged": true,
+      "journal_unchanged": true,
+      "archive_published": false,
+      "retention_log": false,
+      "ok": true
+     }
+    },
+    "own_call": {
+     "status": "ok",
+     "published_files_have_the_journal_hashes": true,
+     "state": {
+      "journal": false,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": true,
+      "chain_file": false,
+      "staged": false
+     },
+     "refusal_reports_kept": 6,
+     "quarantine_kept": true,
+     "ok": true
+    },
+    "ok": true
+   },
+   "staged_evidence": {
+    "staged_file_altered": {
+     "status": "refused",
+     "reason": "publish: staged output records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz is missing or altered",
+     "files_published": [],
+     "ok": true
+    },
+    "journal_without_identity": {
+     "status": "refused",
+     "reason": "publish: format of the publication journal is None, this call has 'tdcslong-1'; release of the publication journal is None, this call has 'witness-publication'; case_sha256 of the publication journal ",
+     "ok": true
+    },
+    "ok": true
+   },
+   "interruptions": {
+    "scratch_removed, while the scratch is removed": {
+     "interrupted": true,
+     "after_interruption": {
+      "journal": true,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": false,
+      "scratch": true,
+      "chain_file": true,
+      "staged": true
+     },
+     "next_call": "ok",
+     "next_call_error": "",
+     "after_next_call": {
+      "journal": false,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": false,
+      "chain_file": false,
+      "staged": false
+     },
+     "published_files_have_the_journal_hashes": true,
+     "further_call": "ok",
+     "further_call_returns_the_same_result": true,
+     "further_call_changed_nothing": true,
+     "ok": true
+    },
+    "scratch_removed, before the retention log is completed": {
+     "interrupted": true,
+     "after_interruption": {
+      "journal": true,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": false,
+      "scratch": true,
+      "chain_file": false,
+      "staged": false
+     },
+     "next_call": "ok",
+     "next_call_error": "",
+     "after_next_call": {
+      "journal": false,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": false,
+      "chain_file": false,
+      "staged": false
+     },
+     "published_files_have_the_journal_hashes": true,
+     "further_call": "ok",
+     "further_call_returns_the_same_result": true,
+     "further_call_changed_nothing": true,
+     "ok": true
+    },
+    "scratch_removed, after the retention log is completed": {
+     "interrupted": true,
+     "after_interruption": {
+      "journal": true,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": true,
+      "chain_file": false,
+      "staged": false
+     },
+     "next_call": "ok",
+     "next_call_error": "",
+     "after_next_call": {
+      "journal": false,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": false,
+      "chain_file": false,
+      "staged": false
+     },
+     "published_files_have_the_journal_hashes": true,
+     "further_call": "ok",
+     "further_call_returns_the_same_result": true,
+     "further_call_changed_nothing": true,
+     "ok": true
+    },
+    "scratch_removed, after the journal is removed": {
+     "interrupted": true,
+     "after_interruption": {
+      "journal": false,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": true,
+      "chain_file": false,
+      "staged": false
+     },
+     "next_call": "ok",
+     "next_call_error": "",
+     "after_next_call": {
+      "journal": false,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": false,
+      "chain_file": false,
+      "staged": false
+     },
+     "published_files_have_the_journal_hashes": true,
+     "further_call": "ok",
+     "further_call_returns_the_same_result": true,
+     "further_call_changed_nothing": true,
+     "ok": true
+    },
+    "kept_chain, while the scratch is removed": {
+     "interrupted": true,
+     "after_interruption": {
+      "journal": true,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": false,
+      "scratch": true,
+      "chain_file": true,
+      "staged": true
+     },
+     "next_call": "ok",
+     "next_call_error": "",
+     "after_next_call": {
+      "journal": false,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": true,
+      "chain_file": true,
+      "staged": false
+     },
+     "published_files_have_the_journal_hashes": true,
+     "further_call": "ok",
+     "further_call_returns_the_same_result": true,
+     "further_call_changed_nothing": true,
+     "ok": true
+    },
+    "kept_chain, before the retention log is completed": {
+     "interrupted": true,
+     "after_interruption": {
+      "journal": true,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": false,
+      "scratch": true,
+      "chain_file": true,
+      "staged": false
+     },
+     "next_call": "ok",
+     "next_call_error": "",
+     "after_next_call": {
+      "journal": false,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": true,
+      "chain_file": true,
+      "staged": false
+     },
+     "published_files_have_the_journal_hashes": true,
+     "further_call": "ok",
+     "further_call_returns_the_same_result": true,
+     "further_call_changed_nothing": true,
+     "ok": true
+    },
+    "kept_chain, after the retention log is completed": {
+     "interrupted": true,
+     "after_interruption": {
+      "journal": true,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": true,
+      "chain_file": true,
+      "staged": false
+     },
+     "next_call": "ok",
+     "next_call_error": "",
+     "after_next_call": {
+      "journal": false,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": true,
+      "chain_file": true,
+      "staged": false
+     },
+     "published_files_have_the_journal_hashes": true,
+     "further_call": "ok",
+     "further_call_returns_the_same_result": true,
+     "further_call_changed_nothing": true,
+     "ok": true
+    },
+    "ok": true
+   },
+   "published_record": {
+    "another_release, scratch_removed": {
+     "first": "ok",
+     "second": "refused",
+     "reason": "published record: release of the completed publication is 'witness-publication', this call has 'witness-publication-other'; case_sha256 of the completed publication is '8e770520a7f33b8f915f52c933828bf",
+     "published_unchanged": true,
+     "result_kept": "ok",
+     "ok": true
+    },
+    "another_release, kept_chain": {
+     "first": "ok",
+     "second": "refused",
+     "reason": "published record: release of the completed publication is 'witness-publication', this call has 'witness-publication-other'; case_sha256 of the completed publication is '1a1495ffc9292b97575e772c1b1fc1f",
+     "published_unchanged": true,
+     "result_kept": "ok",
+     "ok": true
+    },
+    "archive_without_retention_log": {
+     "first": "ok",
+     "second": "refused",
+     "reason": "published record: the output folder holds an archive of s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms without a completed retention log, and the scratch holds no publication journal: refusing ",
+     "published_unchanged": true,
+     "ok": true
+    },
+    "ok": true
+   },
+   "completeness": {
+    "the required set is published": {
+     "roles": {
+      "archive": "records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz",
+      "sidecar": "records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json",
+      "continuation": "continuation/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json",
+      "normalization": "norm/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json",
+      "diagnostic_export": "demod/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz",
+      "target_traces": "target/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz",
+      "result": "results/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json"
+     },
+     "status": "ok",
+     "published_files_have_the_journal_hashes": true,
+     "ok": true
+    },
+    "entry omitted: archive, scratch_removed": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list the archive records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz, which the case requires",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry repeated: archive, scratch_removed": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz 2 times",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry omitted: sidecar, scratch_removed": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list the sidecar records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json, which the case requires",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry repeated: sidecar, scratch_removed": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json 2 times",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry omitted: continuation record, scratch_removed": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list the continuation record continuation/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json, which the case requires",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry repeated: continuation record, scratch_removed": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists continuation/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json 2 times",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry omitted: pinned means, scratch_removed": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list the pinned means norm/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json, which the case requires",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry repeated: pinned means, scratch_removed": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists norm/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json 2 times",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry omitted: all-parcel demodulation, scratch_removed": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list the all-parcel demodulation demod/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz, which the case requires",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry repeated: all-parcel demodulation, scratch_removed": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists demod/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz 2 times",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry omitted: target traces, scratch_removed": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list the target traces target/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz, which the case requires",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry repeated: target traces, scratch_removed": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists target/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz 2 times",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry omitted: result, scratch_removed": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list the result results/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json, which the case requires",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry repeated: result, scratch_removed": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists results/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json 2 times",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry omitted: archive, kept_chain": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list the archive records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz, which the case requires",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry repeated: archive, kept_chain": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz 2 times",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry omitted: sidecar, kept_chain": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list the sidecar records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json, which the case requires",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry repeated: sidecar, kept_chain": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json 2 times",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry omitted: continuation record, kept_chain": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list the continuation record continuation/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json, which the case requires",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry repeated: continuation record, kept_chain": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists continuation/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json 2 times",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry omitted: pinned means, kept_chain": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list the pinned means norm/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json, which the case requires",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry repeated: pinned means, kept_chain": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists norm/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json 2 times",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry omitted: all-parcel demodulation, kept_chain": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list the all-parcel demodulation demod/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz, which the case requires",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry repeated: all-parcel demodulation, kept_chain": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists demod/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz 2 times",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry omitted: target traces, kept_chain": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list the target traces target/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz, which the case requires",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry repeated: target traces, kept_chain": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists target/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz 2 times",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry omitted: result, kept_chain": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list the result results/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json, which the case requires",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "entry repeated: result, kept_chain": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists results/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json 2 times",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "unrelated file listed": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists 'records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms_other.npz', which is not an output of this case",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 14,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "path outside the staged folder listed (the genesis file of the record)": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists '../record.json', which is not an output of this case",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "another file named as the result": {
+     "status": "refused",
+     "reason": "publish: the publication journal names 'results/another.json' as its result, and the case requires results/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "result listed before the other files": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list its result results/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json last",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "ok": true
+   },
+   "set_follows_the_case": {
+    "baseline without exports: its own set is published": {
+     "roles": {
+      "archive": "records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz",
+      "sidecar": "records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json",
+      "continuation": "continuation/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json",
+      "normalization": "norm/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json",
+      "result": "results/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json"
+     },
+     "status": "ok",
+     "published_files_have_the_journal_hashes": true,
+     "ok": true
+    },
+    "baseline without exports: all-parcel demodulation listed": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists 'demod/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz', which is not an output of this case",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 12,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "arm: its own set is published": {
+     "roles": {
+      "archive": "records/s3b_tdcslongPBpol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz",
+      "sidecar": "records/s3b_tdcslongPBpol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json",
+      "continuation": "continuation/s3b_tdcslongPBpol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json",
+      "diagnostic_export": "demod/s3b_tdcslongPBpol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz",
+      "result": "results/s3b_tdcslongPBpol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json"
+     },
+     "status": "ok",
+     "published_files_have_the_journal_hashes": true,
+     "ok": true
+    },
+    "arm: pinned means listed": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists 'norm/s3b_tdcslongPBpol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json', which is not an output of this case",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 12,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "result names target traces that the case does not declare": {
+     "status": "refused",
+     "reason": "publish: the result names an artifact that the case does not require: target traces",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 12,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "ok": true
+   },
+   "result_binding": {
+    "result of another record": {
+     "status": "refused",
+     "reason": "publish: the result results/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json of the publication journal is not an accepted result of s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "result that is not accepted": {
+     "status": "refused",
+     "reason": "publish: the result results/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json of the publication journal is not an accepted result of s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "result that is not readable": {
+     "status": "refused",
+     "reason": "publish: the result results/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json of the publication journal is unreadable (JSONDecodeError('Expecting value: line 1 column 1 (char 0)'))",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "result names another archive": {
+     "status": "refused",
+     "reason": "publish: the archive that the result names is not records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz as the publication journal lists it",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "result states another archive size": {
+     "status": "refused",
+     "reason": "publish: the archive size of the result is not that of records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz and records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json as the publication journal lists them",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "result names another continuation record": {
+     "status": "refused",
+     "reason": "publish: the continuation record that the result names is not continuation/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json as the publication journal lists it",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "result names a continuation record elsewhere": {
+     "status": "refused",
+     "reason": "publish: the continuation record that the result names is not continuation/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json as the publication journal lists it",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "result without the pinned means": {
+     "status": "refused",
+     "reason": "publish: the pinned means that the result names is not norm/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json as the publication journal lists it",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "result names other pinned means": {
+     "status": "refused",
+     "reason": "publish: the pinned means that the result names is not norm/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json as the publication journal lists it",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "result names another demodulation": {
+     "status": "refused",
+     "reason": "publish: the all-parcel demodulation that the result names is not demod/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz as the publication journal lists it",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "result states another demodulation size": {
+     "status": "refused",
+     "reason": "publish: the all-parcel demodulation that the result names is not demod/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz as the publication journal lists it",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "result names the demodulation of another archive": {
+     "status": "refused",
+     "reason": "publish: the all-parcel demodulation that the result names belongs to another archive than records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "result without the target traces": {
+     "status": "refused",
+     "reason": "publish: the target traces that the result names is not target/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz as the publication journal lists it",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "result names other target traces": {
+     "status": "refused",
+     "reason": "publish: the target traces that the result names is not target/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz as the publication journal lists it",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 13,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 0,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "ok": true
+   },
+   "partial_publication": {
+    "interrupted after 1 of 7 moves, scratch_removed": {
+     "interrupted": true,
+     "files_in_the_output_folder_at_the_interruption": 1,
+     "result_published_at_the_interruption": false,
+     "after_interruption": {
+      "journal": true,
+      "archive": false,
+      "retention_log": false,
+      "retention_completed": false,
+      "scratch": true,
+      "chain_file": true,
+      "staged": true
+     },
+     "next_call": "ok",
+     "next_call_error": "",
+     "after_next_call": {
+      "journal": false,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": false,
+      "chain_file": false,
+      "staged": false
+     },
+     "published_files_have_the_journal_hashes": true,
+     "further_call_returns_the_same_result": true,
+     "further_call_changed_nothing": true,
+     "ok": true
+    },
+    "interrupted after 3 of 7 moves, scratch_removed": {
+     "interrupted": true,
+     "files_in_the_output_folder_at_the_interruption": 3,
+     "result_published_at_the_interruption": false,
+     "after_interruption": {
+      "journal": true,
+      "archive": false,
+      "retention_log": false,
+      "retention_completed": false,
+      "scratch": true,
+      "chain_file": true,
+      "staged": true
+     },
+     "next_call": "ok",
+     "next_call_error": "",
+     "after_next_call": {
+      "journal": false,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": false,
+      "chain_file": false,
+      "staged": false
+     },
+     "published_files_have_the_journal_hashes": true,
+     "further_call_returns_the_same_result": true,
+     "further_call_changed_nothing": true,
+     "ok": true
+    },
+    "interrupted after 6 of 7 moves, scratch_removed": {
+     "interrupted": true,
+     "files_in_the_output_folder_at_the_interruption": 6,
+     "result_published_at_the_interruption": false,
+     "after_interruption": {
+      "journal": true,
+      "archive": true,
+      "retention_log": false,
+      "retention_completed": false,
+      "scratch": true,
+      "chain_file": true,
+      "staged": true
+     },
+     "next_call": "ok",
+     "next_call_error": "",
+     "after_next_call": {
+      "journal": false,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": false,
+      "chain_file": false,
+      "staged": false
+     },
+     "published_files_have_the_journal_hashes": true,
+     "further_call_returns_the_same_result": true,
+     "further_call_changed_nothing": true,
+     "ok": true
+    },
+    "interrupted after every move, scratch_removed": {
+     "interrupted": true,
+     "files_in_the_output_folder_at_the_interruption": 7,
+     "result_published_at_the_interruption": true,
+     "after_interruption": {
+      "journal": true,
+      "archive": true,
+      "retention_log": false,
+      "retention_completed": false,
+      "scratch": true,
+      "chain_file": true,
+      "staged": true
+     },
+     "next_call": "ok",
+     "next_call_error": "",
+     "after_next_call": {
+      "journal": false,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": false,
+      "chain_file": false,
+      "staged": false
+     },
+     "published_files_have_the_journal_hashes": true,
+     "further_call_returns_the_same_result": true,
+     "further_call_changed_nothing": true,
+     "ok": true
+    },
+    "interrupted after 1 of 7 moves, kept_chain": {
+     "interrupted": true,
+     "files_in_the_output_folder_at_the_interruption": 1,
+     "result_published_at_the_interruption": false,
+     "after_interruption": {
+      "journal": true,
+      "archive": false,
+      "retention_log": false,
+      "retention_completed": false,
+      "scratch": true,
+      "chain_file": true,
+      "staged": true
+     },
+     "next_call": "ok",
+     "next_call_error": "",
+     "after_next_call": {
+      "journal": false,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": true,
+      "chain_file": true,
+      "staged": false
+     },
+     "published_files_have_the_journal_hashes": true,
+     "further_call_returns_the_same_result": true,
+     "further_call_changed_nothing": true,
+     "ok": true
+    },
+    "interrupted after 3 of 7 moves, kept_chain": {
+     "interrupted": true,
+     "files_in_the_output_folder_at_the_interruption": 3,
+     "result_published_at_the_interruption": false,
+     "after_interruption": {
+      "journal": true,
+      "archive": false,
+      "retention_log": false,
+      "retention_completed": false,
+      "scratch": true,
+      "chain_file": true,
+      "staged": true
+     },
+     "next_call": "ok",
+     "next_call_error": "",
+     "after_next_call": {
+      "journal": false,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": true,
+      "chain_file": true,
+      "staged": false
+     },
+     "published_files_have_the_journal_hashes": true,
+     "further_call_returns_the_same_result": true,
+     "further_call_changed_nothing": true,
+     "ok": true
+    },
+    "interrupted after 6 of 7 moves, kept_chain": {
+     "interrupted": true,
+     "files_in_the_output_folder_at_the_interruption": 6,
+     "result_published_at_the_interruption": false,
+     "after_interruption": {
+      "journal": true,
+      "archive": true,
+      "retention_log": false,
+      "retention_completed": false,
+      "scratch": true,
+      "chain_file": true,
+      "staged": true
+     },
+     "next_call": "ok",
+     "next_call_error": "",
+     "after_next_call": {
+      "journal": false,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": true,
+      "chain_file": true,
+      "staged": false
+     },
+     "published_files_have_the_journal_hashes": true,
+     "further_call_returns_the_same_result": true,
+     "further_call_changed_nothing": true,
+     "ok": true
+    },
+    "interrupted after every move, kept_chain": {
+     "interrupted": true,
+     "files_in_the_output_folder_at_the_interruption": 7,
+     "result_published_at_the_interruption": true,
+     "after_interruption": {
+      "journal": true,
+      "archive": true,
+      "retention_log": false,
+      "retention_completed": false,
+      "scratch": true,
+      "chain_file": true,
+      "staged": true
+     },
+     "next_call": "ok",
+     "next_call_error": "",
+     "after_next_call": {
+      "journal": false,
+      "archive": true,
+      "retention_log": true,
+      "retention_completed": true,
+      "scratch": true,
+      "chain_file": true,
+      "staged": false
+     },
+     "published_files_have_the_journal_hashes": true,
+     "further_call_returns_the_same_result": true,
+     "further_call_changed_nothing": true,
+     "ok": true
+    },
+    "after 3 moves: entry of a staged file omitted (archive)": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list the archive records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz, which the case requires",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 10,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 3,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "after 3 moves: entry of a published file omitted (continuation record)": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list the continuation record continuation/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json, which the case requires",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 10,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 3,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "after 3 moves: entry of a published file repeated (pinned means)": {
+     "status": "refused",
+     "reason": "publish: the publication journal lists norm/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json 2 times",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 10,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 3,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "after 3 moves: staged result names another continuation record than the published one": {
+     "status": "refused",
+     "reason": "publish: the continuation record that the result names is not continuation/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json as the publication journal lists it",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 10,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 3,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "refused",
+     "accepted_result_unchanged": null,
+     "ok": true
+    },
+    "after every move: entry of the archive omitted": {
+     "status": "refused",
+     "reason": "publish: the publication journal does not list the archive records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz, which the case requires",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 6,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 7,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "ok",
+     "accepted_result_unchanged": true,
+     "ok": true
+    },
+    "after every move: published result names another archive": {
+     "status": "refused",
+     "reason": "publish: the archive that the result names is not records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz as the publication journal lists it",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 6,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 7,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "ok",
+     "accepted_result_unchanged": true,
+     "ok": true
+    },
+    "ok": true
+   },
+   "completed_publication": {
+    "completed publication, archive entry omitted, scratch_removed": {
+     "status": "refused",
+     "reason": "published record: the completed publication does not list the archive records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz, which the case requires; refusing to overwrite the archive of s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 0,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [],
+     "files_of_the_output_folder": 8,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "ok",
+     "accepted_result_unchanged": true,
+     "ok": true,
+     "first_call": "ok"
+    },
+    "completed publication, result entry repeated, scratch_removed": {
+     "status": "refused",
+     "reason": "published record: the completed publication lists results/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json 2 times; refusing to overwrite the archive of s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 0,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [],
+     "files_of_the_output_folder": 8,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "ok",
+     "accepted_result_unchanged": true,
+     "ok": true,
+     "first_call": "ok"
+    },
+    "completed publication, result names another archive, scratch_removed": {
+     "status": "refused",
+     "reason": "published record: the archive that the result names is not records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz as the completed publication lists it; refusing to overwrite the archive of s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 0,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [],
+     "files_of_the_output_folder": 8,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "ok",
+     "accepted_result_unchanged": true,
+     "ok": true,
+     "first_call": "ok"
+    },
+    "completed publication, archive entry omitted, kept_chain": {
+     "status": "refused",
+     "reason": "published record: the completed publication does not list the archive records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz, which the case requires; refusing to overwrite the archive of s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 5,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 8,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "ok",
+     "accepted_result_unchanged": true,
+     "ok": true,
+     "first_call": "ok"
+    },
+    "completed publication, result entry repeated, kept_chain": {
+     "status": "refused",
+     "reason": "published record: the completed publication lists results/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json 2 times; refusing to overwrite the archive of s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 5,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 8,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "ok",
+     "accepted_result_unchanged": true,
+     "ok": true,
+     "first_call": "ok"
+    },
+    "completed publication, result names another archive, kept_chain": {
+     "status": "refused",
+     "reason": "published record: the archive that the result names is not records/s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz as the completed publication lists it; refusing to overwrite the archive of s3b_tdcslongPBnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "reason_as_expected": true,
+     "files_of_the_record_folder": 5,
+     "record_folder_unchanged": true,
+     "added_to_the_record_folder": [
+      "refusal_000.json"
+     ],
+     "files_of_the_output_folder": 8,
+     "output_folder_unchanged": true,
+     "result_in_the_output_folder": "ok",
+     "accepted_result_unchanged": true,
+     "ok": true,
+     "first_call": "ok"
+    },
+    "ok": true
+   },
+   "pass_": true
+  },
+  "loop": {
+   "case": "s3b_tdcslongLnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+   "steps": 280000,
+   "segments": 7,
+   "streams_bitwise": {
+    "r": true,
+    "zp": true,
+    "raw": true,
+    "c": true,
+    "y": true
+   },
+   "states_bitwise": {
+    "final": true,
+    "Q_final": true,
+    "filter_init": true,
+    "filter_final": true,
+    "fc_final": true,
+    "nnegdeliv": true,
+    "nnegtot": true,
+    "nneg_onset": true,
+    "nneg_retained": true,
+    "c_last": true,
+    "c_samples_idx": true,
+    "c_samples": true,
+    "dmin_onset": true,
+    "dmin_retained": true,
+    "fx_final": true,
+    "stage_min_onset": true,
+    "stage_min_retained": true,
+    "stage_neg_onset": true,
+    "stage_neg_retained": true
+   },
+   "accumulators_bitwise": {
+    "usum": true,
+    "usq": true,
+    "umin": true,
+    "umax": true,
+    "rmin": true,
+    "rmax": true,
+    "pvmin": true,
+    "pvmax": true,
+    "nneg": true,
+    "nhigh": true
+   },
+   "onset_diagnostics_bitwise": {
+    "t_end": true,
+    "env_mean": true,
+    "rate_mean": true,
+    "a_end": true,
+    "neg": true,
+    "u_end": true,
+    "stage_neg": true
+   },
+   "counts_equal": true,
+   "accepted_loop_s": 6.579759120941162,
+   "new_loop_s": 7.572490930557251,
+   "field_end_mv": 0.0,
+   "pass_": true
+  },
+  "demodulation": {
+   "bitwise_with_accepted_means": {
+    "committed_segments": {
+     "blocks": 5,
+     "samples": 950,
+     "a": true,
+     "c": true,
+     "s": true,
+     "sC": true,
+     "t": true,
+     "leftover_columns": 260,
+     "leftover_stage_a": 487,
+     "ok": true
+    },
+    "committed_segments_reloaded_context": {
+     "blocks": 5,
+     "samples": 950,
+     "a": true,
+     "c": true,
+     "s": true,
+     "sC": true,
+     "t": true,
+     "leftover_columns": 260,
+     "leftover_stage_a": 487,
+     "ok": true
+    },
+    "blocks_of_12345_columns": {
+     "blocks": 17,
+     "samples": 950,
+     "a": true,
+     "c": true,
+     "s": true,
+     "sC": true,
+     "t": true,
+     "leftover_columns": 260,
+     "leftover_stage_a": 487,
+     "ok": true
+    },
+    "one_block": {
+     "blocks": 1,
+     "samples": 950,
+     "a": true,
+     "c": true,
+     "s": true,
+     "sC": true,
+     "t": true,
+     "leftover_columns": 260,
+     "leftover_stage_a": 487,
+     "ok": true
+    }
+   },
+   "production_form_against_accepted": {
+    "waveform_max_rel": {
+     "a": 3.235779201400965e-15,
+     "c": 3.0426535139801334e-15,
+     "s": 2.0844216987834118e-13,
+     "sC": 1.689348772837732e-14
+    },
+    "record_means_max_rel": {
+     "mean_r": 1.7779871684640927e-16,
+     "mean_C": 4.167548269115325e-17
+    },
+    "per_window_max_rel": {
+     "envelope_window_1": {
+      "coefficients": 3.8234356380164965e-15,
+      "power": 6.350475700855895e-14
+     },
+     "slow_rate_window_1": {
+      "coefficients": 7.119993086266807e-14,
+      "power": 6.659561790911539e-12
+     },
+     "incoming_envelope_window_1": {
+      "coefficients": 8.244985684304528e-16,
+      "power": 4.884981308350689e-15
+     },
+     "slow_incoming_window_1": {
+      "coefficients": 3.2643831504929827e-15,
+      "power": 2.398081733190338e-14
+     },
+     "envelope_window_2": {
+      "coefficients": 2.4671576857251695e-15,
+      "power": 8.748557434046234e-14
+     },
+     "slow_rate_window_2": {
+      "coefficients": 6.097026473170235e-14,
+      "power": 7.08988423525625e-13
+     },
+     "incoming_envelope_window_2": {
+      "coefficients": 1.0907638695558485e-15,
+      "power": 1.021405182655144e-14
+     },
+     "slow_incoming_window_2": {
+      "coefficients": 3.3035414927066257e-15,
+      "power": 7.30526750203353e-14
+     }
+    },
+    "compact_diagnostics_max_rel": {
+     "beat_coh_imp_s": 4.440892098500625e-16,
+     "beat_coh_rep_s": 5.551115123125782e-16,
+     "beat_fa": 0.0,
+     "beat_fc": 0.0,
+     "beat_iso_imp": 1.833844919092265e-15,
+     "beat_iso_pneg": 1.3646898428734981e-15,
+     "beat_iso_ppos": 1.2999386693206908e-15,
+     "beat_iso_rep": 1.1412484202720381e-15,
+     "beat_iso_s": 4.249553293454535e-14,
+     "beat_iso_sC": 4.1523788449946595e-15,
+     "beat_iso_x": 4.297292977174724e-14,
+     "beat_pa": 2.0007043625494304e-16,
+     "beat_pc": 2.6423742807720997e-16,
+     "beat_x_imp_s": 4.60125607726994e-14,
+     "beat_x_rep_s": 2.7785763316147774e-14,
+     "blk_f": 1.7027919702749049e-16,
+     "blk_f_slope": 0.0,
+     "blk_inc_f_t": 0.0,
+     "blk_inc_rel_t": 0.0,
+     "blk_low": 0.0,
+     "blk_rel": 0.0,
+     "car_amp": 4.473404729358105e-16,
+     "car_amp_cv": 6.005230167888062e-16,
+     "car_f": 1.7027919702749049e-16,
+     "car_f_slope": 0.0,
+     "car_kur_rel": 1.706822535549183e-16,
+     "car_low": 0.0,
+     "car_plv_t": 3.885780586188048e-16,
+     "car_rel": 0.0,
+     "car_slips": 0.0,
+     "car_valid": 0.0,
+     "inc_f": 0.0,
+     "inc_f_slope": 0.0,
+     "inc_low": 0.0,
+     "inc_rel": 0.0,
+     "tgt_a": 3.0966429749266584e-15,
+     "tgt_c": 3.0020720906407364e-15,
+     "tgt_demod_t": 0.0
+    },
+    "status_fields_equal": true,
+    "unit_carrier_max": 1.0741249236274731e-10,
+    "unit_constant": [
+     0.9999999999999988,
+     0.9999999999999988
+    ],
+    "stopband_amplitude": 7.837076360732696e-10,
+    "largest": 6.659561790911539e-12
+   },
+   "incoming_row_order_against_blas": {
+    "max_abs": 3.552713678800501e-14,
+    "max_abs_C": 50.92693363082949,
+    "max_rel": 6.976099728591955e-16,
+    "bitwise": false,
+    "parcels_compared": 82,
+    "parcels_demodulated": 32,
+    "demodulate_max_rel": {
+     "c": 3.4834290714663974e-16,
+     "sC": 3.3178699302868693e-15
+    },
+    "rate_outputs_bitwise": true,
+    "compact_incoming_max_rel": {
+     "beat_fc": 0.0,
+     "beat_iso_sC": 6.388275146145632e-16,
+     "beat_iso_x": 3.2380033197226127e-16,
+     "beat_pc": 1.3211871403860498e-16,
+     "blk_inc_f_t": 0.0,
+     "inc_f": 1.7031577501047526e-16,
+     "inc_f_slope": 0.0,
+     "inc_low": 0.0,
+     "inc_rel": 0.0,
+     "tgt_c": 3.7703050352719353e-16
+    },
+    "kernel_row_order_equals_kernel": true
+   },
+   "synthetic": {
+    "large_mean_weak_carrier": {
+     "input_scale": 0.21981820640506555,
+     "mean": 5.000000489821043,
+     "waveform_max_rel": {
+      "a": 3.666817919106895e-12,
+      "c": 4.873039776763982e-12,
+      "s": 1.0397128002037337e-13,
+      "sC": 1.1665070441310183e-13
+     },
+     "waveform_on_input_scale": {
+      "a": 2.1685475781859324e-14,
+      "c": 1.4409521878958053e-14,
+      "s": 1.0353815717555245e-13,
+      "sC": 5.808238085457821e-14
+     },
+     "per_window": {
+      "window_1": {
+       "envelope_power": 2.1893598045608087e-13,
+       "envelope_coefficients": 1.2493407140379606e-12,
+       "slow_coefficients": 3.4362620589241045e-15,
+       "envelope_mean": [
+        0.0009652544622164878,
+        0.0009406577152597011,
+        0.0009706199919804155
+       ],
+       "envelope_coefficients_on_input_scale": 1.900893805233234e-15,
+       "slow_coefficients_on_input_scale": 2.7799577661189396e-15,
+       "slow_power_accepted": 0.7543972293343576
+      },
+      "window_2": {
+       "envelope_power": 1.701971896750365e-13,
+       "envelope_coefficients": 7.017447449739367e-13,
+       "slow_coefficients": 2.5377280792887514e-15,
+       "envelope_mean": [
+        0.0009648844100869883,
+        0.0010213699194766017,
+        0.001058208023933012
+       ],
+       "envelope_coefficients_on_input_scale": 1.0629150580862576e-15,
+       "slow_coefficients_on_input_scale": 2.0861263187493444e-15,
+       "slow_power_accepted": 0.7768118592936335
+      }
+     },
+     "without_correction_on_input_scale": {
+      "a": 2.4524424035641548e-09,
+      "s": 22.832061751725377
+     },
+     "slow_series_max_abs_accepted": 0.21890248922929417,
+     "note": "deviations are gated on the input scale: |difference| over the largest |input - mean| (waveforms) or over the Hann coefficient of an in-band sinusoid of that amplitude (coefficients); a slow series that is itself stopband residue has no meaningful relative deviation, which is listed and not gated",
+     "largest": 2.1893598045608087e-13
+    },
+    "two_tones": {
+     "input_scale": 1.6,
+     "mean": 0.5,
+     "waveform_max_rel": {
+      "a": 3.747163450747779e-15,
+      "c": 3.1966017479411133e-15,
+      "s": 2.3340225582573637e-05,
+      "sC": 0.00010865876069888835
+     },
+     "waveform_on_input_scale": {
+      "a": 3.747163327211423e-15,
+      "c": 1.5983008212778289e-15,
+      "s": 1.3272939698363827e-15,
+      "sC": 3.089561627706429e-15
+     },
+     "per_window": {
+      "window_1": {
+       "envelope_power": 4.440892098500626e-16,
+       "envelope_coefficients": 4.89182461799082e-14,
+       "slow_coefficients": 0.00017286635297853419,
+       "envelope_mean": [
+        1.090648642628356,
+        1.0938256715006824,
+        1.0955655295633997
+       ],
+       "envelope_coefficients_on_input_scale": 1.0165393505675994e-16,
+       "slow_coefficients_on_input_scale": 2.105743320982616e-17,
+       "slow_power_accepted": 1.4838552771848757e-26
+      },
+      "window_2": {
+       "envelope_power": 6.661338147750939e-16,
+       "envelope_coefficients": 5.127060695288023e-14,
+       "slow_coefficients": 0.0005411952476850257,
+       "envelope_mean": [
+        1.0915778289195124,
+        1.0893992251825038,
+        1.0896059413943475
+       ],
+       "envelope_coefficients_on_input_scale": 9.09176310443946e-17,
+       "slow_coefficients_on_input_scale": 5.809406646353669e-17,
+       "slow_power_accepted": 1.1522757056641043e-26
+      }
+     },
+     "without_correction_on_input_scale": {
+      "a": 3.356742442965718e-11,
+      "s": 0.31250000000000094
+     },
+     "slow_series_max_abs_accepted": 9.098756754621063e-11,
+     "note": "deviations are gated on the input scale: |difference| over the largest |input - mean| (waveforms) or over the Hann coefficient of an in-band sinusoid of that amplitude (coefficients); a slow series that is itself stopband residue has no meaningful relative deviation, which is listed and not gated",
+     "largest": 3.747163327211423e-15
+    }
+   },
+   "pass_": true
+  },
+  "continuation": {
+   "case": "s3b_tdcslongWnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+   "schedule": {
+    "shadow_end": 20.0,
+    "ramp_end": 40.0,
+    "t_total": 260.0,
+    "windows": 10,
+    "window_s": 20.0,
+    "checkpoint_s": 10.0
+   },
+   "identities": {
+    "U": "witness-U",
+    "R": "witness-R",
+    "case_hashes_differ": true,
+    "manifests_differ": true
+   },
+   "checkpoints": 26,
+   "objects": {
+    "U": 1,
+    "R": 27
+   },
+   "boundaries": {
+    "inside the shadow interval": {
+     "checkpoints": 1,
+     "state_bitwise": 1,
+     "files_bitwise": 1
+    },
+    "end of the shadow interval": {
+     "checkpoints": 1,
+     "state_bitwise": 1,
+     "files_bitwise": 1
+    },
+    "inside the ramp": {
+     "checkpoints": 1,
+     "state_bitwise": 1,
+     "files_bitwise": 1
+    },
+    "end of the ramp and start of retention": {
+     "checkpoints": 1,
+     "state_bitwise": 1,
+     "files_bitwise": 1
+    },
+    "retained interval before scoring": {
+     "checkpoints": 1,
+     "state_bitwise": 1,
+     "files_bitwise": 1
+    },
+    "start of the first scoring window": {
+     "checkpoints": 1,
+     "state_bitwise": 1,
+     "files_bitwise": 1
+    },
+    "inside a scoring window": {
+     "checkpoints": 10,
+     "state_bitwise": 10,
+     "files_bitwise": 10
+    },
+    "boundary between scoring windows": {
+     "checkpoints": 9,
+     "state_bitwise": 9,
+     "files_bitwise": 9
+    },
+    "end of the record": {
+     "checkpoints": 1,
+     "state_bitwise": 1,
+     "files_bitwise": 1
+    }
+   },
+   "target_diagnostic_against_continuous_reference": {
+    "samples": 4350,
+    "raw_samples": 880000,
+    "time_equal": true,
+    "a_max_rel": 3.377137387115886e-15,
+    "c_max_rel": 2.7819588849459435e-15,
+    "export": "s3b_tdcslongWnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz",
+    "slow_compared": true,
+    "m_local": 270.0,
+    "windows": [
+     {
+      "envelope": {
+       "bins": 1,
+       "coefficients": 1.5593547657327265e-15,
+       "power": 1.2212453270876722e-15,
+       "mean_power": 2.220446049250313e-16
+      },
+      "incoming_envelope": {
+       "bins": 1,
+       "coefficients": 1.4672337852657646e-15,
+       "power": 2.220446049250313e-16,
+       "mean_power": 0.0
+      },
+      "slow_rate": {
+       "bins": 1,
+       "coefficients": 8.562844551455792e-14,
+       "power": 1.6564527527407336e-13
+      },
+      "slow_incoming": {
+       "bins": 1,
+       "coefficients": 8.911946322896282e-15,
+       "power": 1.6986412276764895e-14
+      },
+      "slow_drive": {
+       "bins": 1,
+       "coefficients": 8.713862300398873e-14,
+       "power": 1.73749903353837e-13
+      }
+     },
+     {
+      "envelope": {
+       "bins": 1,
+       "coefficients": 1.5213067761413243e-14,
+       "power": 5.773159728050814e-15,
+       "mean_power": 0.0
+      },
+      "incoming_envelope": {
+       "bins": 1,
+       "coefficients": 1.1465765204717471e-15,
+       "power": 2.3314683517128287e-15,
+       "mean_power": 0.0
+      },
+      "slow_rate": {
+       "bins": 1,
+       "coefficients": 4.4395522952618664e-14,
+       "power": 1.5654144647214707e-14
+      },
+      "slow_incoming": {
+       "bins": 1,
+       "coefficients": 6.953653726206784e-15,
+       "power": 1.199040866595169e-14
+      },
+      "slow_drive": {
+       "bins": 1,
+       "coefficients": 4.4215455581480964e-14,
+       "power": 1.6653345369377348e-14
+      }
+     },
+     {
+      "envelope": {
+       "bins": 1,
+       "coefficients": 6.7936466565802975e-15,
+       "power": 8.881784197001252e-15,
+       "mean_power": 0.0
+      },
+      "incoming_envelope": {
+       "bins": 1,
+       "coefficients": 3.496430006447245e-15,
+       "power": 6.217248937900877e-15,
+       "mean_power": 0.0
+      },
+      "slow_rate": {
+       "bins": 1,
+       "coefficients": 4.65777816669384e-14,
+       "power": 1.865174681370263e-14
+      },
+      "slow_incoming": {
+       "bins": 1,
+       "coefficients": 5.374523727557005e-15,
+       "power": 1.0658141036401503e-14
+      },
+      "slow_drive": {
+       "bins": 1,
+       "coefficients": 4.0962615395245396e-14,
+       "power": 2.5757174171303632e-14
+      }
+     },
+     {
+      "envelope": {
+       "bins": 1,
+       "coefficients": 1.6278523218546835e-14,
+       "power": 2.220446049250313e-14,
+       "mean_power": 2.220446049250313e-16
+      },
+      "incoming_envelope": {
+       "bins": 1,
+       "coefficients": 6.307637271906171e-15,
+       "power": 1.1879386363489175e-14,
+       "mean_power": 1.1102230246251565e-16
+      },
+      "slow_rate": {
+       "bins": 1,
+       "coefficients": 5.324969050780151e-14,
+       "power": 9.57012247226885e-14
+      },
+      "slow_incoming": {
+       "bins": 1,
+       "coefficients": 2.570808181816933e-15,
+       "power": 4.9960036108132044e-15
+      },
+      "slow_drive": {
+       "bins": 1,
+       "coefficients": 6.208639592954593e-14,
+       "power": 3.697042672001771e-14
+      }
+     },
+     {
+      "envelope": {
+       "bins": 1,
+       "coefficients": 9.241460625224308e-15,
+       "power": 1.8207657603852567e-14,
+       "mean_power": 2.220446049250313e-16
+      },
+      "incoming_envelope": {
+       "bins": 1,
+       "coefficients": 8.479971732558024e-16,
+       "power": 1.7763568394002505e-15,
+       "mean_power": 1.1102230246251565e-16
+      },
+      "slow_rate": {
+       "bins": 1,
+       "coefficients": 5.002252979721121e-14,
+       "power": 8.471001677889944e-14
+      },
+      "slow_incoming": {
+       "bins": 1,
+       "coefficients": 3.65725885114268e-15,
+       "power": 8.881784197001252e-16
+      },
+      "slow_drive": {
+       "bins": 1,
+       "coefficients": 8.441899941001331e-14,
+       "power": 1.6464607455191071e-13
+      }
+     },
+     {
+      "envelope": {
+       "bins": 1,
+       "coefficients": 2.3227886997240465e-14,
+       "power": 1.7319479184152442e-14,
+       "mean_power": 2.220446049250313e-16
+      },
+      "incoming_envelope": {
+       "bins": 1,
+       "coefficients": 1.7534504216791496e-14,
+       "power": 4.107825191113079e-15,
+       "mean_power": 0.0
+      },
+      "slow_rate": {
+       "bins": 1,
+       "coefficients": 3.9119921587647994e-14,
+       "power": 7.549516567451064e-14
+      },
+      "slow_incoming": {
+       "bins": 1,
+       "coefficients": 8.734331939518169e-15,
+       "power": 1.7208456881689926e-14
+      },
+      "slow_drive": {
+       "bins": 1,
+       "coefficients": 5.532120683030204e-14,
+       "power": 1.1035616864774056e-13
+      }
+     },
+     {
+      "envelope": {
+       "bins": 1,
+       "coefficients": 3.9198371925594954e-15,
+       "power": 7.549516567451064e-15,
+       "mean_power": 2.220446049250313e-16
+      },
+      "incoming_envelope": {
+       "bins": 1,
+       "coefficients": 2.393614210534825e-16,
+       "power": 5.551115123125783e-16,
+       "mean_power": 0.0
+      },
+      "slow_rate": {
+       "bins": 1,
+       "coefficients": 2.386678514185677e-14,
+       "power": 4.6407322429331543e-14
+      },
+      "slow_incoming": {
+       "bins": 1,
+       "coefficients": 5.74621853877055e-15,
+       "power": 8.43769498715119e-15
+      },
+      "slow_drive": {
+       "bins": 1,
+       "coefficients": 2.4913794150570723e-14,
+       "power": 4.907185768843192e-14
+      }
+     },
+     {
+      "envelope": {
+       "bins": 1,
+       "coefficients": 2.7151479650664423e-14,
+       "power": 5.417888360170764e-14,
+       "mean_power": 0.0
+      },
+      "incoming_envelope": {
+       "bins": 1,
+       "coefficients": 1.5238707850652539e-15,
+       "power": 2.55351295663786e-15,
+       "mean_power": 3.3306690738754696e-16
+      },
+      "slow_rate": {
+       "bins": 1,
+       "coefficients": 8.18351516720993e-14,
+       "power": 1.6209256159527285e-13
+      },
+      "slow_incoming": {
+       "bins": 1,
+       "coefficients": 1.6387719382719547e-15,
+       "power": 2.220446049250313e-16
+      },
+      "slow_drive": {
+       "bins": 1,
+       "coefficients": 4.998832033693349e-14,
+       "power": 9.9253938401489e-14
+      }
+     },
+     {
+      "envelope": {
+       "bins": 1,
+       "coefficients": 2.4798839620249926e-15,
+       "power": 2.220446049250313e-16,
+       "mean_power": 0.0
+      },
+      "incoming_envelope": {
+       "bins": 1,
+       "coefficients": 4.3176569099909366e-15,
+       "power": 4.440892098500626e-16,
+       "mean_power": 0.0
+      },
+      "slow_rate": {
+       "bins": 1,
+       "coefficients": 2.8306970412076048e-14,
+       "power": 3.086420008457935e-14
+      },
+      "slow_incoming": {
+       "bins": 1,
+       "coefficients": 4.29381404646925e-15,
+       "power": 8.215650382226158e-15
+      },
+      "slow_drive": {
+       "bins": 1,
+       "coefficients": 2.038098514621725e-14,
+       "power": 2.919886554764162e-14
+      }
+     },
+     {
+      "envelope": {
+       "bins": 1,
+       "coefficients": 9.00018243061482e-15,
+       "power": 1.7985612998927536e-14,
+       "mean_power": 2.220446049250313e-16
+      },
+      "incoming_envelope": {
+       "bins": 1,
+       "coefficients": 8.470442693897629e-16,
+       "power": 1.7763568394002505e-15,
+       "mean_power": 0.0
+      },
+      "slow_rate": {
+       "bins": 1,
+       "coefficients": 1.4310086295807445e-14,
+       "power": 2.2648549702353193e-14
+      },
+      "slow_incoming": {
+       "bins": 1,
+       "coefficients": 6.2234316286697154e-15,
+       "power": 1.887379141862766e-15
+      },
+      "slow_drive": {
+       "bins": 1,
+       "coefficients": 1.7531104518181548e-14,
+       "power": 2.808864252301646e-14
+      }
+     }
+    ],
+    "export_time_equal": true,
+    "export_equals_archive": true,
+    "s_max_rel": 2.643579752568532e-13,
+    "sC_max_rel": 2.1149410334576994e-14,
+    "drive_max_rel": 2.1768822710461222e-13,
+    "windows_declared": 10,
+    "windows_compared": 10,
+    "largest": 2.643579752568532e-13,
+    "pass_": true
+   },
+   "twins_by_the_benchmark_comparison": {
+    "first": "s3b_tdcslongWnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "second": "s3b_tdcslongWnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "intervals": 26,
+    "intervals_equal": 26,
+    "windows_equal": true,
+    "numeric_sha256": [
+     "87b19afe2345377a8261f7f45efdbcb55f9728adcd7b17049d8ea999c9210e1a",
+     "87b19afe2345377a8261f7f45efdbcb55f9728adcd7b17049d8ea999c9210e1a"
+    ],
+    "archive_arrays": 167,
+    "archive_arrays_differing": [],
+    "identities_differ": true,
+    "attempts": [
+     1,
+     27
+    ],
+    "attempt_head_steps": [
+     [
+      0
+     ],
+     [
+      0,
+      40000,
+      80000,
+      120000,
+      160000,
+      200000,
+      240000,
+      280000,
+      320000,
+      360000,
+      400000,
+      440000,
+      480000,
+      520000,
+      560000,
+      600000,
+      640000,
+      680000,
+      720000,
+      760000,
+      800000,
+      840000,
+      880000,
+      920000,
+      960000,
+      1000000,
+      1040000
+     ]
+    ],
+    "shadow_equal": true,
+    "pass_": true
+   },
+   "window_diagnostics_bitwise": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "waveforms": {
+    "25": {
+     "mean_equal": true,
+     "waveforms_bitwise": true,
+     "states_bitwise": true,
+     "accepted_total_bitwise": true
+    },
+    "0": {
+     "mean_equal": true,
+     "waveforms_bitwise": true,
+     "states_bitwise": true,
+     "accepted_total_bitwise": true
+    },
+    "60": {
+     "mean_equal": true,
+     "waveforms_bitwise": true,
+     "states_bitwise": true,
+     "accepted_total_bitwise": true
+    }
+   },
+   "archives": {
+    "arrays": 167,
+    "only_first": [],
+    "only_second": [],
+    "differ": [],
+    "pass_": true
+   },
+   "numeric_sha256": {
+    "U": "87b19afe2345377a8261f7f45efdbcb55f9728adcd7b17049d8ea999c9210e1a",
+    "R": "87b19afe2345377a8261f7f45efdbcb55f9728adcd7b17049d8ea999c9210e1a"
+   },
+   "status": {
+    "U": "ok",
+    "R": "ok"
+   },
+   "witnesses": {
+    "U": {
+     "archive_identity": true,
+     "component_closure": true,
+     "fixed_normalization": true,
+     "bypass": true,
+     "delivery": true,
+     "observer_identity": true,
+     "continuation": true,
+     "diagnostic_export": true,
+     "target_traces": true
+    },
+    "R": {
+     "archive_identity": true,
+     "component_closure": true,
+     "fixed_normalization": true,
+     "bypass": true,
+     "delivery": true,
+     "observer_identity": true,
+     "continuation": true,
+     "diagnostic_export": true,
+     "target_traces": true
+    }
+   },
+   "attempts": {
+    "U": 1,
+    "R": 27
+   },
+   "observer_identity": {
+    "U": {
+     "nodes": 82,
+     "mean_equal": 82,
+     "total": 82,
+     "local": 82,
+     "incoming": 82,
+     "reference_total": 0,
+     "checked": true,
+     "unit_step_equal": true,
+     "observe_s": 1.2710585594177246,
+     "accepted_s": 1.2895820140838623,
+     "pass_": true
+    },
+    "R": {
+     "nodes": 82,
+     "mean_equal": 82,
+     "total": 82,
+     "local": 82,
+     "incoming": 82,
+     "reference_total": 0,
+     "checked": true,
+     "unit_step_equal": true,
+     "observe_s": 1.2744407653808594,
+     "accepted_s": 1.2920339107513428,
+     "pass_": true
+    }
+   },
+   "closure": {
+    "U": {
+     "waveform_max_rel": 5.430977037436049e-14,
+     "windows": [
+      {
+       "window": [
+        20.0,
+        40.0
+       ],
+       "cov_rel_frobenius": 1.938505056548074e-14,
+       "coef_max_abs_rel": 2.181668381875736e-14
+      },
+      {
+       "window": [
+        40.0,
+        60.0
+       ],
+       "cov_rel_frobenius": 2.2575332508339466e-14,
+       "coef_max_abs_rel": 2.204963175353417e-14
+      },
+      {
+       "window": [
+        60.0,
+        80.0
+       ],
+       "cov_rel_frobenius": 1.995631742138051e-14,
+       "coef_max_abs_rel": 3.183928790179393e-14
+      },
+      {
+       "window": [
+        80.0,
+        100.0
+       ],
+       "cov_rel_frobenius": 1.826657685666821e-14,
+       "coef_max_abs_rel": 1.6609646886622953e-14
+      },
+      {
+       "window": [
+        100.0,
+        120.0
+       ],
+       "cov_rel_frobenius": 1.6831675883045673e-14,
+       "coef_max_abs_rel": 2.3861211588059756e-14
+      },
+      {
+       "window": [
+        120.0,
+        140.0
+       ],
+       "cov_rel_frobenius": 2.0638908252101844e-14,
+       "coef_max_abs_rel": 1.979973892026464e-14
+      },
+      {
+       "window": [
+        140.0,
+        160.0
+       ],
+       "cov_rel_frobenius": 1.7800186380490175e-14,
+       "coef_max_abs_rel": 1.4102043681577167e-14
+      },
+      {
+       "window": [
+        160.0,
+        180.0
+       ],
+       "cov_rel_frobenius": 2.1161009153080768e-14,
+       "coef_max_abs_rel": 1.6801573546108465e-14
+      },
+      {
+       "window": [
+        180.0,
+        200.0
+       ],
+       "cov_rel_frobenius": 2.346614967615282e-14,
+       "coef_max_abs_rel": 4.045433867820388e-14
+      },
+      {
+       "window": [
+        200.0,
+        220.0
+       ],
+       "cov_rel_frobenius": 1.7052783443857256e-14,
+       "coef_max_abs_rel": 2.1330077539310634e-14
+      }
+     ],
+     "nodes": 82,
+     "tol": 1e-09,
+     "pass_": true,
+     "pass": true
+    },
+    "reference": {
+     "waveform_max_rel": 5.430977037436049e-14,
+     "windows": [
+      {
+       "window": [
+        20.0,
+        40.0
+       ],
+       "cov_rel_frobenius": 1.938505056548074e-14,
+       "coef_max_abs_rel": 2.181668381875736e-14
+      },
+      {
+       "window": [
+        40.0,
+        60.0
+       ],
+       "cov_rel_frobenius": 2.2575332508339466e-14,
+       "coef_max_abs_rel": 2.204963175353417e-14
+      },
+      {
+       "window": [
+        60.0,
+        80.0
+       ],
+       "cov_rel_frobenius": 1.995631742138051e-14,
+       "coef_max_abs_rel": 3.183928790179393e-14
+      },
+      {
+       "window": [
+        80.0,
+        100.0
+       ],
+       "cov_rel_frobenius": 1.826657685666821e-14,
+       "coef_max_abs_rel": 1.6609646886622953e-14
+      },
+      {
+       "window": [
+        100.0,
+        120.0
+       ],
+       "cov_rel_frobenius": 1.6831675883045673e-14,
+       "coef_max_abs_rel": 2.3861211588059756e-14
+      },
+      {
+       "window": [
+        120.0,
+        140.0
+       ],
+       "cov_rel_frobenius": 2.0638908252101844e-14,
+       "coef_max_abs_rel": 1.979973892026464e-14
+      },
+      {
+       "window": [
+        140.0,
+        160.0
+       ],
+       "cov_rel_frobenius": 1.7800186380490175e-14,
+       "coef_max_abs_rel": 1.4102043681577167e-14
+      },
+      {
+       "window": [
+        160.0,
+        180.0
+       ],
+       "cov_rel_frobenius": 2.1161009153080768e-14,
+       "coef_max_abs_rel": 1.6801573546108465e-14
+      },
+      {
+       "window": [
+        180.0,
+        200.0
+       ],
+       "cov_rel_frobenius": 2.346614967615282e-14,
+       "coef_max_abs_rel": 4.045433867820388e-14
+      },
+      {
+       "window": [
+        200.0,
+        220.0
+       ],
+       "cov_rel_frobenius": 1.7052783443857256e-14,
+       "coef_max_abs_rel": 2.1330077539310634e-14
+      }
+     ],
+     "nodes": 82,
+     "tol": 1e-09,
+     "pass_": true,
+     "pass": true
+    }
+   },
+   "mean_exact_max_rel": 2.220446049250313e-16,
+   "incoming_blas_max_abs_diff": 4.263256414560601e-14,
+   "c_witness": {
+    "n_samples": 22,
+    "kernel_order_mismatches": 0,
+    "blas_max_abs_err": 4.263256414560601e-14,
+    "max_abs_C": 54.71392518476569,
+    "within_bound": true,
+    "note": "the incoming input rebuilt from the stored delivered deviation at the last step of every retained segment: bitwise equal to the kernel's in the kernel's row order; the BLAS product of the accepted witness within rounding"
+   },
+   "window_verification": [
+    {
+     "rate_extrema_equal": true,
+     "rate_mean": 0.0,
+     "rate_rms": 2.407112166339269e-15,
+     "target_periodogram_25_60": 0.0,
+     "target_welch_25_60": 2.220446049250313e-16
+    },
+    {
+     "rate_extrema_equal": true,
+     "rate_mean": 0.0,
+     "rate_rms": 1.9871404568079135e-15,
+     "target_periodogram_25_60": 0.0,
+     "target_welch_25_60": 2.220446049250313e-16
+    },
+    {
+     "rate_extrema_equal": true,
+     "rate_mean": 0.0,
+     "rate_rms": 1.8835615198720064e-15,
+     "target_periodogram_25_60": 0.0,
+     "target_welch_25_60": 2.220446049250313e-16
+    },
+    {
+     "rate_extrema_equal": true,
+     "rate_mean": 0.0,
+     "rate_rms": 2.115958271956849e-15,
+     "target_periodogram_25_60": 0.0,
+     "target_welch_25_60": 4.440892098500626e-16
+    },
+    {
+     "rate_extrema_equal": true,
+     "rate_mean": 0.0,
+     "rate_rms": 3.676336302798415e-15,
+     "target_periodogram_25_60": 0.0,
+     "target_welch_25_60": 1.1102230246251565e-15
+    },
+    {
+     "rate_extrema_equal": true,
+     "rate_mean": 0.0,
+     "rate_rms": 3.665509299886896e-15,
+     "target_periodogram_25_60": 0.0,
+     "target_welch_25_60": 2.220446049250313e-16
+    },
+    {
+     "rate_extrema_equal": true,
+     "rate_mean": 0.0,
+     "rate_rms": 2.463732389049186e-15,
+     "target_periodogram_25_60": 0.0,
+     "target_welch_25_60": 4.440892098500626e-16
+    },
+    {
+     "rate_extrema_equal": true,
+     "rate_mean": 0.0,
+     "rate_rms": 2.5760723491089327e-15,
+     "target_periodogram_25_60": 0.0,
+     "target_welch_25_60": 4.440892098500626e-16
+    },
+    {
+     "rate_extrema_equal": true,
+     "rate_mean": 0.0,
+     "rate_rms": 2.9907186867393035e-15,
+     "target_periodogram_25_60": 0.0,
+     "target_welch_25_60": 4.440892098500626e-16
+    },
+    {
+     "rate_extrema_equal": true,
+     "rate_mean": 0.0,
+     "rate_rms": 2.087909996300662e-15,
+     "target_periodogram_25_60": 0.0,
+     "target_welch_25_60": 2.220446049250313e-16
+    }
+   ],
+   "scratch_bytes_before_final": {
+    "U": 747175763,
+    "R": 747182915
+   },
+   "timings_s": {
+    "U": {
+     "integration": 28.942402601242065,
+     "commit": 1.6625487804412842,
+     "windows": 8.16700792312622,
+     "verify_final": 0.4089341163635254,
+     "carrier": 0.6563332080841064,
+     "analysis": 10.29624319076538,
+     "archive": 0.026578903198242188
+    },
+    "R": {
+     "verify_final": 0.4110231399536133,
+     "carrier": 0.6609959602355957,
+     "analysis": 10.33007264137268,
+     "archive": 0.026098966598510742
+    }
+   },
+   "wall_s": {
+    "U": 51.29259729385376,
+    "R": 70.01606822013855
+   },
+   "scratch_retired": true,
+   "pass_": true
+  },
+  "interruptions": {
+   "case": "s3b_tdcslongWnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+   "release": "witness-I",
+   "interruptions": [
+    {
+     "interval": 1,
+     "action": "unfinished_write"
+    },
+    {
+     "interval": 3,
+     "action": "unpublished",
+     "quarantined": "001_0000120000_0000160000.partial",
+     "recomputed_equals_quarantined": true
+    },
+    {
+     "interval": 7,
+     "action": "published_no_diagnostics",
+     "due_at_interruption": [
+      0
+     ],
+     "due_after_restart": [
+      0
+     ]
+    },
+    {
+     "interval": 9,
+     "action": "diagnostics_no_retirement",
+     "released": 15,
+     "still_present_at_interruption": 6
+    },
+    {
+     "interval": 11,
+     "action": "unfinished_diagnostics",
+     "window": 2
+    },
+    {
+     "interval": 13,
+     "action": "unpublished",
+     "quarantined": "003_0000520000_0000560000.partial",
+     "recomputed_equals_quarantined": true
+    },
+    {
+     "interval": 20,
+     "action": "unfinished_write"
+    }
+   ],
+   "final_stage": [
+    {
+     "at": "before the archive",
+     "chain_intact": true,
+     "archive_written": false
+    },
+    {
+     "at": "after the journal, before publication",
+     "journal": true,
+     "staged": 7,
+     "published": false,
+     "quarantined_first_attempt": true
+    },
+    {
+     "at": "during publication",
+     "files_moved": 2,
+     "result_published": false
+    }
+   ],
+   "attempts": 10,
+   "attempt_head_steps": [
+    0,
+    40000,
+    120000,
+    320000,
+    400000,
+    480000,
+    520000,
+    800000,
+    1040000,
+    1040000
+   ],
+   "quarantined": [
+    "000_0000040000_0000080000.partial",
+    "001_0000120000_0000160000.partial",
+    "002_win_02.partial",
+    "003_0000520000_0000560000.partial",
+    "004_0000800000_0000840000.partial",
+    "005_final.partial"
+   ],
+   "status": "ok",
+   "witnesses": {
+    "archive_identity": true,
+    "component_closure": true,
+    "fixed_normalization": true,
+    "bypass": true,
+    "delivery": true,
+    "observer_identity": true,
+    "continuation": true,
+    "diagnostic_export": true,
+    "target_traces": true
+   },
+   "last_call": {
+    "wall_s": 0.27665114402770996,
+    "integration_s": null,
+    "completed_by": "publication of the staged outputs"
+   },
+   "final_stage_attempts_start_at_record_end": true,
+   "numeric_sha256": "87b19afe2345377a8261f7f45efdbcb55f9728adcd7b17049d8ea999c9210e1a",
+   "reference_numeric_sha256": "87b19afe2345377a8261f7f45efdbcb55f9728adcd7b17049d8ea999c9210e1a",
+   "archive_vs_uninterrupted": {
+    "arrays": 167,
+    "only_first": [],
+    "only_second": [],
+    "differ": [],
+    "pass_": true
+   },
+   "scratch_retired": true,
+   "retired_log": 63,
+   "retired_all_released": true,
+   "pass_": true
+  },
+  "arm": {
+   "case": "s3b_tdcslongWpol050_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+   "reference": "s3b_tdcslongWnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+   "means_sha256": "f512164f5a8d2c35e6936ea98e5d5f93acf4091a8448d19c5dbff04c0049edd0",
+   "objects": 10,
+   "status": "ok",
+   "witnesses": {
+    "archive_identity": true,
+    "component_closure": true,
+    "fixed_normalization": true,
+    "bypass": true,
+    "delivery": true,
+    "observer_identity": true,
+    "continuation": true,
+    "diagnostic_export": true,
+    "target_traces": true
+   },
+   "shadow": {
+    "chain_equal": true,
+    "links": 3,
+    "field_zero": true,
+    "onset_diagnostics_bitwise": true,
+    "differs_after_onset": true,
+    "segments": 2
+   },
+   "normalization": {
+    "cn_mu_equals_baseline_mean": true,
+    "own_mean_differs": true,
+    "target_own_over_reference": 1.0136145901413718,
+    "reference_gate_parcels": 82
+   },
+   "affine": {
+    "nodes": 82,
+    "a_minus_1_max": 0.013614590141371785,
+    "affine_max_rel": 1.3750609414180229e-12,
+    "plain_rescaling_max_rel": 0.0009917995550124583,
+    "note": "max |difference| of band coefficients over windows, parcels and bins, relative to the largest reference coefficient; plain rescaling omits the unit-constant response"
+   },
+   "closure_reference": {
+    "waveform_max_rel": 4.15108728086174e-14,
+    "windows": [
+     {
+      "window": [
+       20.0,
+       40.0
+      ],
+      "cov_rel_frobenius": 2.6319130358241702e-14,
+      "coef_max_abs_rel": 2.883089560144716e-14
+     },
+     {
+      "window": [
+       40.0,
+       60.0
+      ],
+      "cov_rel_frobenius": 1.870368447445786e-14,
+      "coef_max_abs_rel": 1.9484636912771e-14
+     },
+     {
+      "window": [
+       60.0,
+       80.0
+      ],
+      "cov_rel_frobenius": 1.545669709011743e-14,
+      "coef_max_abs_rel": 1.9343682641156393e-14
+     },
+     {
+      "window": [
+       80.0,
+       100.0
+      ],
+      "cov_rel_frobenius": 4.356343616574124e-14,
+      "coef_max_abs_rel": 9.601012133008852e-14
+     },
+     {
+      "window": [
+       100.0,
+       120.0
+      ],
+      "cov_rel_frobenius": 2.159287732703747e-14,
+      "coef_max_abs_rel": 3.490854606559438e-14
+     },
+     {
+      "window": [
+       120.0,
+       140.0
+      ],
+      "cov_rel_frobenius": 3.637783181057853e-14,
+      "coef_max_abs_rel": 6.826945758760959e-14
+     },
+     {
+      "window": [
+       140.0,
+       160.0
+      ],
+      "cov_rel_frobenius": 3.0171248198618485e-14,
+      "coef_max_abs_rel": 4.3943494206590493e-14
+     },
+     {
+      "window": [
+       160.0,
+       180.0
+      ],
+      "cov_rel_frobenius": 1.7858369338517323e-14,
+      "coef_max_abs_rel": 2.894714567256231e-14
+     },
+     {
+      "window": [
+       180.0,
+       200.0
+      ],
+      "cov_rel_frobenius": 2.451422601919275e-14,
+      "coef_max_abs_rel": 3.021102132522992e-14
+     },
+     {
+      "window": [
+       200.0,
+       220.0
+      ],
+      "cov_rel_frobenius": 2.4445614943093726e-14,
+      "coef_max_abs_rel": 5.006204201881915e-14
+     }
+    ],
+    "nodes": 82,
+    "tol": 1e-09,
+    "pass_": true,
+    "pass": true
+   },
+   "field_end_mv": 0.5,
+   "refusals": {
+    "means_hash_altered": {
+     "refused": true,
+     "reason": "reference means file differs from the hash pinned in the case",
+     "ok": true
+    },
+    "field_arm_without_reference": {
+     "refused": true,
+     "reason": "a record with a field needs the pinned means of its zero-field baseline",
+     "ok": true
+    },
+    "baseline_of_another_tonic_state": {
+     "refused": true,
+     "reason": "reference means do not match the case in ['field.tonic']",
+     "ok": true
+    },
+    "baseline_of_another_key": {
+     "refused": true,
+     "reason": "reference means do not match the case in ['x0_sha', 'ic']",
+     "ok": true
+    }
+   },
+   "attempts": 10,
+   "pass_": true
+  },
+  "refusals": {
+   "set": {
+    "case": "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "intervals": [
+     "0000000000_0000040000",
+     "0000040000_0000080000",
+     "0000080000_0000120000",
+     "0000120000_0000160000"
+    ],
+    "released": [
+     [
+      "0000080000_0000120000",
+      "raw.npy"
+     ],
+     [
+      "0000080000_0000120000",
+      "y.npy"
+     ],
+     [
+      "0000080000_0000120000",
+      "zp.npy"
+     ]
+    ],
+    "retired": 3,
+    "windows_committed": [
+     "win_00"
+    ]
+   },
+   "unaltered_copy": {
+    "head_step": 160000,
+    "expected": 160000,
+    "ok": true
+   },
+   "refusals": {
+    "state_byte_flipped": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_chain: 0000120000_0000160000/state.bin: content hash differs from the manifest",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "data_byte_flipped": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_chain: 0000080000_0000120000/r.npy: content hash differs from the manifest",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "manifest_byte_flipped": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_chain: 0000040000_0000080000: format, record or step range differs from the plan",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "state_truncated": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_chain: 0000120000_0000160000/state.bin: 1000 bytes, manifest 2953528",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "interval_missing": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_chain: chain directories are not the planned intervals from step 0 without gap, overlap or extra entry: found ['0000000000_0000040000', '0000080000_0000120000', '0000120000_0000160000']...['0000080000_0000120000', '0000120000_0000160000'] (3), unexpected [], first missing 0000040000_000008000",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "interval_duplicated_overlapping": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_chain: chain directories are not the planned intervals from step 0 without gap, overlap or extra entry: found ['0000000000_0000040000', '0000040000_0000080000', '0000040000_0000120000']...['0000080000_0000120000', '0000120000_0000160000'] (5), unexpected ['0000040000_0000120000'], first missi",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "interval_of_another_case": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_chain: 0000120000_0000160000: case_sha256 differs from the genesis of this run; 0000120000_0000160000: references_sha256 differs from the genesis of this run; 0000120000_0000160000: genesis hash differs; 0000120000_0000160000: predecessor differs from the preceding manifest",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "genesis_of_other_sources": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "open: genesis of the record on disk differs from this run in ['pins', 'pins_sha256']",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "interval_of_other_sources": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_chain: 0000120000_0000160000: pins_sha256 differs from the genesis of this run",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "interval_of_other_references": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_chain: 0000120000_0000160000: references_sha256 differs from the genesis of this run",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "predecessor_altered": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_chain: 0000120000_0000160000: predecessor differs from the preceding manifest",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "other_format": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_chain: 0000120000_0000160000: format, record or step range differs from the plan",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "file_missing_not_released": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_chain: 0000120000_0000160000/raw.npy: missing and not released by a committed diagnostics stage",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "state_file_missing": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_chain: 0000120000_0000160000/state.bin: missing and not released by a committed diagnostics stage",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "retirement_log_without_release": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_chain: 0000120000_0000160000/y.npy: missing and not released by a committed diagnostics stage",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "released_by_unverified_diagnostics": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_chain: 0000080000_0000120000/raw.npy: missing and not released by a committed diagnostics stage; 0000080000_0000120000/y.npy: missing and not released by a committed diagnostics stage; 0000080000_0000120000/zp.npy: missing and not released by a committed diagnostics stage",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "unlisted_file": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_chain: 0000120000_0000160000: unlisted files ['extra.npy']",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "other_case_file": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "open: genesis of the record on disk differs from this run in ['case', 'case_sha256', 'genesis_sha256', 'p_target', 'references', 'references_sha256']",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "rejected_diagnostics_left": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "open: window diagnostics rejected by their verification remain: win_01.rejected",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "window_diagnostics_byte_flipped": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_derived: win_00: diagnostics file is missing or differs from the manifest",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "window_diagnostics_of_other_inputs": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_derived: win_00: 0000080000_0000120000/c.npy differs from the committed interval",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "release_of_a_slow_stream_under_its_hash": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_derived: win_00: releases 0000080000_0000120000/r.npy: not a fast trace",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "release_of_the_boundary_interval_under_its_hash": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_derived: win_00: releases 0000120000_0000160000/raw.npy: the last interval of the window, which holds the first sample of the next window",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "release_of_a_state_file_under_its_hash": {
+     "refused": true,
+     "exception": "Refused",
+     "reason": "verify_derived: win_00: releases 0000120000_0000160000/state.bin: not a fast trace",
+     "reason_as_expected": true,
+     "files_changed": [],
+     "files_added": [
+      "s3b_tdcslongSnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms/refusal_000.json"
+     ],
+     "ok": true
+    },
+    "unfinished_directory_alone": {
+     "refused": true,
+     "start_step": 0,
+     "quarantined": [
+      "000_0000000000_0000040000.partial"
+     ],
+     "evidence_preserved": true,
+     "chain_empty": true,
+     "ok": true
+    }
+   },
+   "pass_": true
+  },
+  "repair": {
+   "case": "s3b_tdcslongRPnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+   "set": {
+    "intervals": [
+     "0000000000_0000040000",
+     "0000040000_0000080000",
+     "0000080000_0000120000",
+     "0000120000_0000160000",
+     "0000160000_0000200000"
+    ],
+    "windows_committed": [
+     "win_00",
+     "win_01"
+    ],
+    "intervals_with_retired_traces": [
+     "0000080000_0000120000",
+     "0000120000_0000160000"
+    ]
+   },
+   "uninterrupted": {
+    "status": "ok",
+    "numeric_sha256": "d72121dc0e05474620844eed5230bad9a992fbf258794cae03924f35ffc607e1"
+   },
+   "scenarios": {
+    "tail_data_altered": {
+     "first_call": "refused",
+     "reason": "verify_chain: 0000160000_0000200000/r.npy: content hash differs from the manifest",
+     "refusal_changed_nothing": true,
+     "repair": "repaired",
+     "repair_problems": null,
+     "intervals_kept": 4,
+     "windows_kept": 2,
+     "moved": [
+      "chain/0000160000_0000200000"
+     ],
+     "no_file_lost": true,
+     "folder_unchanged_by_refused_repair": false,
+     "second_call": "ok",
+     "second_call_error": "",
+     "archive_vs_uninterrupted": {
+      "arrays": 167,
+      "only_first": [],
+      "only_second": [],
+      "differ": [],
+      "pass_": true
+     },
+     "numeric_equal": true,
+     "attempts": 2,
+     "repairs_in_result": 1,
+     "attempt_head_steps": [
+      0,
+      160000
+     ],
+     "kept_after_publication": [
+      "events.json",
+      "quarantine",
+      "record.json",
+      "refusal_000.json",
+      "repair_000.json",
+      "retired.json"
+     ],
+     "quarantine_after_publication": [
+      "000_0000160000_0000200000.repair"
+     ],
+     "third_call": "ok",
+     "result_kept_by_third_call": true,
+     "third_call_returns_the_published_result": true,
+     "third_call_changed_nothing": true,
+     "ok": true
+    },
+    "interval_with_retired_traces_altered": {
+     "first_call": "refused",
+     "reason": "verify_chain: 0000120000_0000160000/c.npy: content hash differs from the manifest",
+     "refusal_changed_nothing": true,
+     "repair": "repaired",
+     "repair_problems": null,
+     "intervals_kept": 3,
+     "windows_kept": 2,
+     "moved": [
+      "chain/0000120000_0000160000",
+      "chain/0000160000_0000200000"
+     ],
+     "no_file_lost": true,
+     "folder_unchanged_by_refused_repair": false,
+     "second_call": "ok",
+     "second_call_error": "",
+     "archive_vs_uninterrupted": {
+      "arrays": 167,
+      "only_first": [],
+      "only_second": [],
+      "differ": [],
+      "pass_": true
+     },
+     "numeric_equal": true,
+     "attempts": 2,
+     "repairs_in_result": 1,
+     "attempt_head_steps": [
+      0,
+      120000
+     ],
+     "kept_after_publication": [
+      "events.json",
+      "quarantine",
+      "record.json",
+      "refusal_000.json",
+      "repair_000.json",
+      "retired.json"
+     ],
+     "quarantine_after_publication": [
+      "000_0000120000_0000160000.repair",
+      "001_0000160000_0000200000.repair"
+     ],
+     "third_call": "ok",
+     "result_kept_by_third_call": true,
+     "third_call_returns_the_published_result": true,
+     "third_call_changed_nothing": true,
+     "ok": true
+    },
+    "window_diagnostics_altered": {
+     "first_call": "refused",
+     "reason": "verify_derived: win_00: diagnostics file is missing or differs from the manifest",
+     "refusal_changed_nothing": true,
+     "repair": "repaired",
+     "repair_problems": null,
+     "intervals_kept": 2,
+     "windows_kept": 0,
+     "moved": [
+      "chain/0000080000_0000120000",
+      "chain/0000120000_0000160000",
+      "chain/0000160000_0000200000",
+      "derived/win_00",
+      "derived/win_01"
+     ],
+     "no_file_lost": true,
+     "folder_unchanged_by_refused_repair": false,
+     "second_call": "ok",
+     "second_call_error": "",
+     "archive_vs_uninterrupted": {
+      "arrays": 167,
+      "only_first": [],
+      "only_second": [],
+      "differ": [],
+      "pass_": true
+     },
+     "numeric_equal": true,
+     "attempts": 2,
+     "repairs_in_result": 1,
+     "attempt_head_steps": [
+      0,
+      80000
+     ],
+     "kept_after_publication": [
+      "events.json",
+      "quarantine",
+      "record.json",
+      "refusal_000.json",
+      "repair_000.json",
+      "retired.json"
+     ],
+     "quarantine_after_publication": [
+      "000_0000080000_0000120000.repair",
+      "001_0000120000_0000160000.repair",
+      "002_0000160000_0000200000.repair",
+      "003_win_00.repair",
+      "004_win_01.repair"
+     ],
+     "third_call": "ok",
+     "result_kept_by_third_call": true,
+     "third_call_returns_the_published_result": true,
+     "third_call_changed_nothing": true,
+     "ok": true
+    },
+    "interval_missing": {
+     "first_call": "refused",
+     "reason": "verify_chain: chain directories are not the planned intervals from step 0 without gap, overlap or extra entry: found ['0000000000_0000040000', '0000040000_0000080000', '0000120000_0000160000']...['0000120000_0000160000', '0000160000_0000200",
+     "refusal_changed_nothing": true,
+     "repair": "repaired",
+     "repair_problems": null,
+     "intervals_kept": 2,
+     "windows_kept": 2,
+     "moved": [
+      "chain/0000120000_0000160000",
+      "chain/0000160000_0000200000"
+     ],
+     "no_file_lost": true,
+     "folder_unchanged_by_refused_repair": false,
+     "second_call": "ok",
+     "second_call_error": "",
+     "archive_vs_uninterrupted": {
+      "arrays": 167,
+      "only_first": [],
+      "only_second": [],
+      "differ": [],
+      "pass_": true
+     },
+     "numeric_equal": true,
+     "attempts": 2,
+     "repairs_in_result": 1,
+     "attempt_head_steps": [
+      0,
+      80000
+     ],
+     "kept_after_publication": [
+      "events.json",
+      "quarantine",
+      "record.json",
+      "refusal_000.json",
+      "repair_000.json",
+      "retired.json"
+     ],
+     "quarantine_after_publication": [
+      "000_0000120000_0000160000.repair",
+      "001_0000160000_0000200000.repair"
+     ],
+     "third_call": "ok",
+     "result_kept_by_third_call": true,
+     "third_call_returns_the_published_result": true,
+     "third_call_changed_nothing": true,
+     "ok": true
+    },
+    "overlapping_entry_added": {
+     "first_call": "refused",
+     "reason": "verify_chain: chain directories are not the planned intervals from step 0 without gap, overlap or extra entry: found ['0000000000_0000040000', '0000040000_0000080000', '0000040000_0000120000']...['0000120000_0000160000', '0000160000_0000200",
+     "refusal_changed_nothing": true,
+     "repair": "repaired",
+     "repair_problems": null,
+     "intervals_kept": 5,
+     "windows_kept": 2,
+     "moved": [
+      "chain/0000040000_0000120000"
+     ],
+     "no_file_lost": true,
+     "folder_unchanged_by_refused_repair": false,
+     "second_call": "ok",
+     "second_call_error": "",
+     "archive_vs_uninterrupted": {
+      "arrays": 167,
+      "only_first": [],
+      "only_second": [],
+      "differ": [],
+      "pass_": true
+     },
+     "numeric_equal": true,
+     "attempts": 2,
+     "repairs_in_result": 1,
+     "attempt_head_steps": [
+      0,
+      200000
+     ],
+     "kept_after_publication": [
+      "events.json",
+      "quarantine",
+      "record.json",
+      "refusal_000.json",
+      "repair_000.json",
+      "retired.json"
+     ],
+     "quarantine_after_publication": [
+      "000_0000040000_0000120000.repair"
+     ],
+     "third_call": "ok",
+     "result_kept_by_third_call": true,
+     "third_call_returns_the_published_result": true,
+     "third_call_changed_nothing": true,
+     "ok": true
+    },
+    "record_of_other_sources": {
+     "first_call": "refused",
+     "reason": "open: genesis of the record on disk differs from this run in ['pins', 'pins_sha256']",
+     "refusal_changed_nothing": true,
+     "repair": "repair_refused",
+     "repair_problems": [
+      "the genesis on disk differs from the genesis of this case under the current sources: the tail cannot be recomputed under the original pins"
+     ],
+     "intervals_kept": null,
+     "windows_kept": null,
+     "moved": [],
+     "no_file_lost": true,
+     "folder_unchanged_by_refused_repair": true,
+     "ok": true
+    },
+    "hash_of_another_refusal": {
+     "first_call": "refused",
+     "reason": "verify_chain: 0000160000_0000200000/r.npy: content hash differs from the manifest",
+     "refusal_changed_nothing": true,
+     "repair": "repair_refused",
+     "repair_problems": [
+      "the given hash is not that of the newest refusal report refusal_000.json"
+     ],
+     "intervals_kept": null,
+     "windows_kept": null,
+     "moved": [],
+     "no_file_lost": true,
+     "folder_unchanged_by_refused_repair": true,
+     "ok": true
+    },
+    "record_without_refusal": {
+     "first_call": "not called",
+     "reason": "",
+     "refusal_changed_nothing": true,
+     "repair": "repair_refused",
+     "repair_problems": [
+      "the record has no refusal report"
+     ],
+     "intervals_kept": null,
+     "windows_kept": null,
+     "moved": [],
+     "no_file_lost": true,
+     "folder_unchanged_by_refused_repair": true,
+     "ok": true
+    },
+    "recomputed_interval_differs_from_kept_diagnostics": {
+     "first_call": "refused",
+     "repair": "repaired",
+     "second_call": "refused",
+     "reason": "write_partial: 0000080000_0000120000: recomputed ['r.npy'] differ from the files that committed window diagnostics read",
+     "interval_committed": false,
+     "ok": true
+    }
+   },
+   "pass_": true
+  },
+  "accepted": {
+   "case": "s3b_tdcslongAnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+   "accepted_case": "s3b_tdcslongAaccnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+   "tonic": {
+    "target": 25,
+    "state": "A",
+    "mv_equivalent": 2.0,
+    "p_target_native": 364.5889893412162,
+    "dp_per_s": 61.53846153846154,
+    "p_target": 426.1274508796777,
+    "others_unchanged": true,
+    "native_p_sha": "934bebf502c8143251dd3b3066123ffcce4c9b2cdc8640b03178cacbc6656c61",
+    "case_p_sha": "934bebf502c8143251dd3b3066123ffcce4c9b2cdc8640b03178cacbc6656c61"
+   },
+   "shared_arrays": 152,
+   "bitwise": 132,
+   "rounding": {
+    "beat_fa": 1.701138930459127e-16,
+    "beat_fc": 1.7014205799137344e-16,
+    "beat_pa": 3.981007882000232e-16,
+    "beat_pc": 2.6106252639711613e-16,
+    "blk_f": 1.7032295786294296e-16,
+    "blk_f_slope": 1.701138930459127e-16,
+    "car_amp": 4.460692278172548e-16,
+    "car_amp_cv": 8.68984494389881e-16,
+    "car_f": 1.7032295786294296e-16,
+    "car_f_slope": 1.701138930459127e-16,
+    "car_kur_rel": 4.4050368277274564e-16,
+    "car_plv_t": 5.551115123125783e-16,
+    "fast_bandpow": 1.228179796665174e-16,
+    "fast_fullpow": 2.422098046218969e-16,
+    "fast_segvar": 1.2752243995508769e-16,
+    "inc_f": 1.7026601237248424e-16,
+    "inc_f_slope": 1.7014205799137344e-16,
+    "incoming_rms_filtered_diag": 3.965456681097936e-15,
+    "tgt_a": 3.2409306559693553e-15,
+    "tgt_c": 3.9293630804407585e-15
+   },
+   "rounding_largest": 3.965456681097936e-15,
+   "other_differences": {},
+   "primary_arrays_bitwise": true,
+   "primary_arrays": 65,
+   "only_in_accepted": [
+    "cf_coef",
+    "cf_flag",
+    "cf_mu",
+    "cf_power",
+    "cf_status",
+    "crossing_lengths",
+    "crossing_times",
+    "drive_cf_power",
+    "e_const",
+    "e_const_status",
+    "kuramoto",
+    "phase_runs",
+    "phase_valid",
+    "plv",
+    "raw_sources",
+    "y_quant_max"
+   ],
+   "only_in_accepted_are_the_declared_absent_or_bookkeeping": true,
+   "only_in_long": [
+    "cn_component_coef",
+    "fc_status",
+    "meanwin_fc",
+    "meanwin_fc_count",
+    "mu_exact",
+    "observer_state",
+    "step_coef",
+    "step_mean",
+    "step_power",
+    "tgt_crossing_lengths",
+    "tgt_crossing_times",
+    "traj_cov",
+    "traj_fc",
+    "traj_power",
+    "win_cov"
+   ],
+   "component_closure": {
+    "accepted": 1.1580739321088688e-13,
+    "long": 1.1580739321088688e-13,
+    "equal": true
+   },
+   "accepted_worker": {
+    "wall_s": 9.464679956436157,
+    "timings_s": {
+     "integration": 4.521547079086304,
+     "carrier": 1.0231530666351318,
+     "fast_spectra": 0.18911194801330566,
+     "analysis": 2.5690901279449463,
+     "component_bold": 0.42647790908813477
+    },
+    "peak_rss_gb": 1.680490496,
+    "process_peak_before_gb": 1.104740352
+   },
+   "long_worker": {
+    "timings_s": {
+     "integration": 5.169848203659058,
+     "commit": 0.2274329662322998,
+     "windows": 0.8474521636962891,
+     "verify_final": 0.08437299728393555,
+     "carrier": 0.3330650329589844,
+     "analysis": 1.2090880870819092,
+     "archive": 0.01593804359436035
+    },
+    "status": "ok"
+   },
+   "pass_": true
+  },
+  "options": {
+   "variant_options": {
+    "identity_check": false,
+    "demod_export": false,
+    "modal_plv": true,
+    "target_crossing_times": false
+   },
+   "intervals": 6,
+   "intervals_equal": 6,
+   "window_files_equal": false,
+   "shared_arrays": 167,
+   "arrays_only_in_default": [],
+   "arrays_only_in_variant": [
+    "kuramoto",
+    "phase_runs",
+    "phase_valid",
+    "plv"
+   ],
+   "arrays_differing": [
+    "tgt_crossing_times"
+   ],
+   "target_crossing_times_stored": [
+    1251,
+    0
+   ],
+   "plv_shape": [
+    3,
+    82,
+    82
+   ],
+   "identity_checked": [
+    true,
+    false
+   ],
+   "demodulation_export": [
+    true,
+    false
+   ],
+   "accepted": [
+    true,
+    true
+   ],
+   "acceptance_problems": [
+    [],
+    []
+   ],
+   "witnesses": [
+    {
+     "archive_identity": true,
+     "component_closure": true,
+     "fixed_normalization": true,
+     "bypass": true,
+     "delivery": true,
+     "observer_identity": true,
+     "continuation": true,
+     "diagnostic_export": true,
+     "target_traces": true
+    },
+    {
+     "archive_identity": true,
+     "component_closure": true,
+     "fixed_normalization": true,
+     "bypass": true,
+     "delivery": true,
+     "observer_identity": true,
+     "continuation": true,
+     "diagnostic_export": true,
+     "target_traces": true
+    }
+   ],
+   "final_stage_s": [
+    2.4171502590179443,
+    2.188616991043091
+   ],
+   "pass_": true
+  },
+  "process": {
+   "uninterrupted": {
+    "id": "s3b_tdcslongPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+    "status": "ok"
+   },
+   "restarted_as_new_process": {
+    "exit_code": 0,
+    "attempts": 4,
+    "attempt_head_steps": [
+     0,
+     80000,
+     160000,
+     280000
+    ],
+    "one_process_id": true,
+    "twins": {
+     "first": "s3b_tdcslongPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "second": "s3b_tdcslongPXnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "intervals": 7,
+     "intervals_equal": 7,
+     "windows_equal": true,
+     "numeric_sha256": [
+      "e1bb3f14a90620f82fd01d404b2357ac9ff6d4276edc0805183e55fe00f43813",
+      "e1bb3f14a90620f82fd01d404b2357ac9ff6d4276edc0805183e55fe00f43813"
+     ],
+     "archive_arrays": 167,
+     "archive_arrays_differing": [],
+     "identities_differ": true,
+     "attempts": [
+      1,
+      4
+     ],
+     "attempt_head_steps": [
+      [
+       0
+      ],
+      [
+       0,
+       80000,
+       160000,
+       280000
+      ]
+     ],
+     "shadow_equal": true,
+     "pass_": true
+    },
+    "wall_s": 18.099661827087402,
+    "chains_on_disk": {
+     "records": [
+      {
+       "id": "s3b_tdcslongPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+       "intervals": 7,
+       "planned": 7,
+       "windows": 2,
+       "files_hashed": 30,
+       "bytes": 220060831,
+       "problems": []
+      },
+      {
+       "id": "s3b_tdcslongPXnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+       "intervals": 7,
+       "planned": 7,
+       "windows": 2,
+       "files_hashed": 30,
+       "bytes": 220061687,
+       "problems": []
+      }
+     ],
+     "intervals_with_equal_files": 7,
+     "windows_equal": true,
+     "pass_": true
+    },
+    "retention": [
+     {
+      "retired": true,
+      "chain_kept": true
+     },
+     {
+      "retired": true,
+      "chain_kept": true
+     }
+    ]
+   },
+   "terminated_and_continued": {
+    "first_exit_code": -15,
+    "intervals_committed_at_signal": 3,
+    "intervals_kept": 3,
+    "result_after_signal": false,
+    "unfinished_directories_left": [],
+    "second_exit_code": 0,
+    "attempts": 2,
+    "attempt_head_steps": [
+     0,
+     120000
+    ],
+    "quarantined": 0,
+    "twins": {
+     "first": "s3b_tdcslongPUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "second": "s3b_tdcslongPKnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+     "intervals": 7,
+     "intervals_equal": 7,
+     "windows_equal": true,
+     "numeric_sha256": [
+      "e1bb3f14a90620f82fd01d404b2357ac9ff6d4276edc0805183e55fe00f43813",
+      "e1bb3f14a90620f82fd01d404b2357ac9ff6d4276edc0805183e55fe00f43813"
+     ],
+     "archive_arrays": 167,
+     "archive_arrays_differing": [],
+     "identities_differ": true,
+     "attempts": [
+      1,
+      2
+     ],
+     "attempt_head_steps": [
+      [
+       0
+      ],
+      [
+       0,
+       120000
+      ]
+     ],
+     "shadow_equal": true,
+     "pass_": true
+    },
+    "scratch_removed": true
+   },
+   "largest_child_peak_rss_gb": 1.29417216,
+   "command": "../.venv/bin/python r1_tdcslong.py record <case> <out_dir> <scratch_root>",
+   "pass_": true
+  }
+ },
+ "cost": {
+  "index": {
+   "wall_s": 2.6707677841186523,
+   "process_peak_rss_gb": 1.566359552,
+   "process_peak_rss_before_gb": 0.156499968,
+   "group_process_peak_rss_gb": 1.566507008
+  },
+  "observer": {
+   "wall_s": 0.13459181785583496,
+   "process_peak_rss_gb": 0.190005248,
+   "process_peak_rss_before_gb": 0.157483008,
+   "group_process_peak_rss_gb": 0.3072
+  },
+  "store": {
+   "wall_s": 0.18492507934570312,
+   "process_peak_rss_gb": 0.192577536,
+   "process_peak_rss_before_gb": 0.190005248,
+   "group_process_peak_rss_gb": 0.3072
+  },
+  "geometry": {
+   "wall_s": 3.759463310241699,
+   "process_peak_rss_gb": 0.379404288,
+   "process_peak_rss_before_gb": 0.157384704,
+   "group_process_peak_rss_gb": 0.383664128
+  },
+  "publication": {
+   "wall_s": 43.48631691932678,
+   "process_peak_rss_gb": 0.383664128,
+   "process_peak_rss_before_gb": 0.379404288,
+   "group_process_peak_rss_gb": 0.383664128
+  },
+  "loop": {
+   "wall_s": 15.209665060043335,
+   "process_peak_rss_gb": 1.883439104,
+   "group_process_peak_rss_gb": 1.883439104
+  },
+  "demodulation": {
+   "wall_s": 17.57309317588806,
+   "process_peak_rss_gb": 1.883439104,
+   "process_peak_rss_before_gb": 1.883439104,
+   "group_process_peak_rss_gb": 1.883439104
+  },
+  "continuation": {
+   "wall_s": 121.98157382011414,
+   "process_peak_rss_gb": 1.478049792,
+   "group_process_peak_rss_gb": 1.646133248
+  },
+  "interruptions": {
+   "wall_s": 72.92613506317139,
+   "process_peak_rss_gb": 1.646133248,
+   "process_peak_rss_before_gb": 1.478049792,
+   "group_process_peak_rss_gb": 1.646133248
+  },
+  "arm": {
+   "wall_s": 60.23776817321777,
+   "process_peak_rss_gb": 1.646133248,
+   "process_peak_rss_before_gb": 1.646133248,
+   "group_process_peak_rss_gb": 1.646133248
+  },
+  "refusals": {
+   "wall_s": 21.14670705795288,
+   "process_peak_rss_gb": 1.238532096,
+   "process_peak_rss_before_gb": 0.15654912,
+   "group_process_peak_rss_gb": 1.238532096
+  },
+  "repair": {
+   "wall_s": 63.178075075149536,
+   "process_peak_rss_gb": 1.269940224,
+   "process_peak_rss_before_gb": 0.156598272,
+   "group_process_peak_rss_gb": 1.269940224
+  },
+  "accepted": {
+   "wall_s": 18.15753698348999,
+   "process_peak_rss_gb": 1.680490496,
+   "process_peak_rss_before_gb": 0.156401664,
+   "group_process_peak_rss_gb": 1.680490496
+  },
+  "options": {
+   "wall_s": 22.144554138183594,
+   "process_peak_rss_gb": 1.201569792,
+   "process_peak_rss_before_gb": 0.156368896,
+   "group_process_peak_rss_gb": 1.201569792
+  },
+  "process": {
+   "wall_s": 47.699828147888184,
+   "process_peak_rss_gb": 0.604930048,
+   "process_peak_rss_before_gb": 0.15704064,
+   "group_process_peak_rss_gb": 0.65937408
+  }
+ },
+ "groups": [
+  {
+   "names": [
+    "index"
+   ],
+   "pass_all": true,
+   "exit_code": 0,
+   "process_peak_rss_gb": 1.566507008,
+   "wall_s": 2.6707677841186523
+  },
+  {
+   "names": [
+    "observer",
+    "store"
+   ],
+   "pass_all": true,
+   "exit_code": 0,
+   "process_peak_rss_gb": 0.3072,
+   "wall_s": 0.3195168972015381
+  },
+  {
+   "names": [
+    "geometry",
+    "publication"
+   ],
+   "pass_all": true,
+   "exit_code": 0,
+   "process_peak_rss_gb": 0.383664128,
+   "wall_s": 47.24578022956848
+  },
+  {
+   "names": [
+    "loop",
+    "demodulation"
+   ],
+   "pass_all": true,
+   "exit_code": 0,
+   "process_peak_rss_gb": 1.883439104,
+   "wall_s": 32.7827582359314
+  },
+  {
+   "names": [
+    "continuation",
+    "interruptions",
+    "arm"
+   ],
+   "pass_all": true,
+   "exit_code": 0,
+   "process_peak_rss_gb": 1.646133248,
+   "wall_s": 255.1454770565033
+  },
+  {
+   "names": [
+    "refusals"
+   ],
+   "pass_all": true,
+   "exit_code": 0,
+   "process_peak_rss_gb": 1.238532096,
+   "wall_s": 21.14670705795288
+  },
+  {
+   "names": [
+    "repair"
+   ],
+   "pass_all": true,
+   "exit_code": 0,
+   "process_peak_rss_gb": 1.269940224,
+   "wall_s": 63.178075075149536
+  },
+  {
+   "names": [
+    "accepted"
+   ],
+   "pass_all": true,
+   "exit_code": 0,
+   "process_peak_rss_gb": 1.680490496,
+   "wall_s": 18.15753698348999
+  },
+  {
+   "names": [
+    "options"
+   ],
+   "pass_all": true,
+   "exit_code": 0,
+   "process_peak_rss_gb": 1.201569792,
+   "wall_s": 22.144554138183594
+  },
+  {
+   "names": [
+    "process"
+   ],
+   "pass_all": true,
+   "exit_code": 0,
+   "process_peak_rss_gb": 0.65937408,
+   "wall_s": 47.699828147888184
+  }
+ ],
+ "pins": {
+  "manuscript/code/data/sc_enigma82/strucLabels_with_sctx.csv": "331333840228ccb9489d7b63f6d12c08bef9ee12ec0fbe95e27b7d86759ce97a",
+  "manuscript/code/data/sc_enigma82/strucMatrix_with_sctx.csv": "ee3825eed9d83786fbfa4804c13c78ef4b94267ad48b517e2a732f2c05300634",
+  "manuscript/code/ping/hemodynamics.py": "3a03f07daf80200dd2f0dae240856d4293a50b4273ef71e07d8390179be9ca0a",
+  "manuscript/code/ping/network82.py": "004e584aea2b66f4809a02d958b2aba20c7701b80aa1de0672ce426db13bac19",
+  "manuscript/code/ping/network82_auto.py": "7d81c57a9384ec2a4cc1b5d2468aa4a978ae2d4d4e11acbec0ad9a7f5b14a9c8",
+  "manuscript/code/ping/network82_calib.py": "ce7f2d90517ba525f55f60c04919ebc19a846f3f5244e9be0c9b3bddd8e8d585",
+  "manuscript/code/ping/network82_het.py": "fffa799bb53abaf18fecf92abee0666ba40a733ac452346c653c1d5a3b7731a7",
+  "manuscript/code/ping/network82_overnight.py": "060f68ddb1f419a13930bbff8c158f813d849951a1a393cad1986a279709141b",
+  "manuscript/code/ping/network_compare.py": "10e79c2ff80b78fc66d025ad74d2805da1987b3b2924edaba33cc9450a670eab",
+  "manuscript/code/ping/network_fields.py": "4bb50d7f4f5aee1ce659d898487386849332ac10b41c026a6d25e6d1c51318ec",
+  "manuscript/code/ping/network_full.py": "8d7ae6c60586efd90f5ec87e00ed526e5eefe7637d797b7af0c4528a4ea8cdfa",
+  "manuscript/code/ping/nodes.py": "2d1d7abc01440c9f49a3a521d9272ad440fe41f671a42cd4eba39a86b248d97a",
+  "manuscript/code/ping/noise_compare.py": "2852140d27edf147571254ff3e719382c6f7c9757ce36b4908116b49680716f0",
+  "manuscript/code/ping/normal_form.py": "35426582fb2d21445c14b9390273da57457c4adbed92300c05e591314ed10c04",
+  "manuscript/code/ping/r1_core.py": "34c43de637fa3a500ce758fc951d2efd0f13f6b843671c44a70a4bf5d7a4f2f0",
+  "manuscript/code/ping/r1_observe.py": "4680b6ddc675ae3c0a6ef68d2f13d51976b2f3057b080a60dee6361d418da40a",
+  "manuscript/code/ping/r1_preflight5.py": "8e47cab8a84aa2179946f096ca0e23b2b980f2a7c41fecc0eabf260b5919e428",
+  "manuscript/code/ping/r1_queue.py": "32e1abee3f0c8667f1f8bfea8af6b71ac7090ad00745d0f246f0e9dc3e0762b9",
+  "manuscript/code/ping/r1_stage1.py": "8c12edc9fa87380d57eb8c00c0486ce05b48b71db06a4556510f0cf0f3e740bd",
+  "manuscript/code/ping/r1_stage1_launch.py": "b8884e1712e4a35bb689fd49d4827fab481ad2e6d37115b754301c9da5864dda",
+  "manuscript/code/ping/r1_stage2.py": "80581d4dfd433d3da7303f6a5c136b93f5cef4f0ca487548b5eefbc003dfc0d5",
+  "manuscript/code/ping/r1_stage3.py": "ced502214f046926f187a03774cc8f98108fca0c6cd4d58113c7dd2d578bfae8",
+  "manuscript/code/ping/r1_stage3_fixtures.py": "b6b41bb1ba0f757f98ddce958fe2cec79612a6c04f134d6bc724f204da91dac4",
+  "manuscript/code/ping/r1_stage3_fixtures2.py": "6a670f62955453d8eb8c258cb91f6912ec0b2d3d37f79187add833548fa4f9fb",
+  "manuscript/code/ping/r1_stage3_launch.py": "6798edc5448540c24d7145d34d132fcf93757ecf6f0ff75689145dd2ff9e509b",
+  "manuscript/code/ping/r1_store.py": "055434da64ead086b2c9aefa0c9648e94acdef974381fc0dd671aa0d0969ff25",
+  "manuscript/code/ping/receptor_crosswalk_scale033.csv": "5e15d5a4d03580c79d1305d2678a21bcf175bc55e5beafdc77b9c863c21b5c57",
+  "manuscript/code/ping/sampler_nb.py": "3dbe4ac97cbb4263f36b50f8c18f383b481c5faca87276594d140a04cceb185a",
+  "notes/2026-10-17_kaiti_campaign_review/R1_release.json": "915264cc0c9c7e9ddb71c37110e31561c9439f1d6ea3e7873a6544dfc8a0d68d",
+  "notes/2026-10-17_kaiti_campaign_review/R1_release.md": "d7446e558a1e7da2204efcb79bae3a2e8eb7f7f2f3c8ca09453e6b15cbf24611",
+  "notes/2026-10-17_kaiti_campaign_review/R1_specification_draft.md": "a2f2327264e9b7160db2f2af1a10d526f59dad1c8112ed3efa30b074c98f265a",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage2_acceptance.json": "d44198197cc41f691884431f253889d73d64b5050999b36f39cbd1b54cca94f7",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage2_results_audit.json": "328d10a1859170cef2c68d4d01b3f4815ec01b47b497ce4dcc89a079a61bd1d1",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage2_results_review.md": "d7ff7f83c133108f3912d226caa3413f5c656781cd282600ff8697768f89cb3a",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_acceptance.json": "8114ff277a5e0fdee4faa1f6eba53b5997231f335cb800f8323cdf79a4d88587",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_acceptance_review.md": "8523b880bd8ce253c6f7d5ec46e058699260ffaf85c3d2e4d27302192ab8706e",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_acceptance_v2_review.md": "78d1d17b0f7f19066ad80490708220020a2530de82f10c88ae119c1a60098151",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_design_clarification.md": "b0b6a26350f95442e6c4f68a306fbc7301575084a4bba65f0d0bb2973e89f199",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_implementation_review.md": "c9b340fc3801eeddbe28cc002c907940b33cf09dc46ab39530c5cfbd66e4c2b8",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_launcher_audit.json": "82ed6878f3a90e2e9f48df1943688e7c323f0657045b07f45255fd2b07c35dbd",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_launcher_audit.py": "850b576eb00675793bf4474ef261686cea93ff283c35a486c20ab5cfeab5e47d",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_manifest_audit.json": "3b98393b8f606fa2ccb098f9759a1857c2bfdb1a928a3f0f80de4624b4df552b",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_manifest_audit.log": "cb90a9364a29349e868289d93251ed031b4a82ad24f530674e8ecdaacfc859c3",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_manifest_audit.py": "627a08317998dba2334d8dafe0496945b76c3756886db4106bfc57080946090b",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_repair_audit.json": "84fb2270f98b81c5990206326285efcaa390fcb68f967a5d7a1b204c79debf69",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_repair_review.md": "3ea9c5c3f7e94514e195e7b80cf9707dcfa1075467a0be491bf1ef0c64fbdae7",
+  "notes/2026-10-17_kaiti_campaign_review/R1_stage3_review_witnesses.json": "6677e2835bfd80d072368eb3b25e47a24618cae0ae6085301a5a03e043e6d4df",
+  "notes/2026-10-17_klaus_R1/R1_stage2_processing_ledger.json": "809ddd3521880170f24dbf15b53108547a3570bd2cae5c54fa463b89a12e140d",
+  "notes/2026-10-17_klaus_R1/stage0f_run2/stage0f_preflight.json": "0402f73429c215c754292e27f8be54006a759ab92740011c5209767f2cddd79c",
+  "notes/2026-10-17_klaus_R1/stage0g_run3/forecast_corrected.json": "19b92c15b457b79afb8effcc3320529e323df743e2923277860497cc4658941d",
+  "notes/2026-10-17_klaus_R1/stage0g_run3/stage0g_fixtures.json": "2503aba3b77cc2cd7c1c628f666ce18aeea1169ef52606c5a9ff83d539ed8b12",
+  "notes/2026-10-17_klaus_R1/stage0g_run3/stage3_manifest_v2.json": "9c088e539a142bee9a9f1b34e8483af92110d48fc7c5c72ec07be2cdbda6af3f",
+  "notes/2026-10-17_klaus_R1/stage0h/stage0h_fixtures.json": "3a7ef760add3bf301e732067b1996095da611e20e5d15bb4a2313724fe2725a4",
+  "notes/2026-10-17_klaus_R1/stage1/T05_local_validity.json": "c321237469f4258d9903b7721f08a4c0b3fe15ac0ef4333e48d43398f34ea988",
+  "notes/2026-10-17_klaus_R1/stage1/stage1_manifest.json": "ee6276af382cf6543fc572c9efdbe5ebe04b28268f90698ea9ccb989dbf4bbb1",
+  "notes/2026-10-17_klaus_R1/stage2/T03_regime_map.json": "c44c05139c2291427d9dd2ff607125e9475ea169133dee55794d01652c0672ce",
+  "notes/2026-10-17_klaus_R1/stage2/T04_selection.json": "482c5631d40ff14b08fed73a5b528c0bdd3c19a94f6a9524eea2f3346275a3d9",
+  "notes/2026-10-17_klaus_R1/stage2/T04_transfer_atlas.json": "e03ff3ce61d388b92a4f71b52f08fa18fb1163870e604e73be92cb46b25d8bd3",
+  "notes/2026-10-17_klaus_R1/stage2/records/s2_mu-4_a0_b0_ell0.01.json": "b9adc3cc82e6cb684df7afdce9c45bbdedaeb9f69f8021a23192ec08ec7c0223",
+  "notes/2026-10-17_klaus_R1/stage2/records/s2_mu-4_a0_b0_ell0.01.npz": "d35c2feb4a83cd2209b2ced8ac80eb54e44859c63c68fd574a43be3d3dcb2810",
+  "notes/2026-10-17_klaus_R1/stage2/records/s2_mu-4_a1_b0_ell0.9.json": "01d1438859511a549210c0065f4c5b492172778123ed44d417ee6ff6f333f785",
+  "notes/2026-10-17_klaus_R1/stage2/records/s2_mu-4_a1_b0_ell0.9.npz": "54d9c006ef9d16f6568fbe55a446c0366c2df023deabc88370eff961c5f281aa",
+  "notes/2026-10-17_klaus_R1/stage2/stage2_launch_record.json": "4ca9b3316f6981d715eafd4209fe2c568a4c550b87406b0df4f9f175481ee1b3",
+  "notes/2026-10-17_klaus_R1/stage2_wrapper_receipt.json": "8f51c25031bcc514261c913c7d3f0fbbe1209cad3ed285c00d79b89c834368bc",
+  "notes/2026-10-17_klaus_R1/stage3_attempt1/PRESERVATION.json": "7c76a155d970bebe11f7316bac5a0f70c96ad7006a2238665e5e7a3535a0b810",
+  "notes/2026-10-17_klaus_R1/stage3_attempt1/R1_stage3_processing_ledger.json": "5fa2d0f21d623f0f21269c076b770b49ce46ed8d478906a357f3e0356ec7e0f4",
+  "notes/2026-10-17_klaus_R1/stage3_attempt1/stage3/stage3_launch_record.json": "ebed8109898ce5bc89422d135f4b796482ba03c3d3ea0207657d7c7ef512e9e1",
+  "notes/2026-10-17_klaus_R1/stage3_attempt1/stage3_wrapper_receipt.json": "dd1fa44c1ef35e40747d28d162675cca78d80f447037c52634e9c301f05a7a47",
+  "notes/2026-10-17_klaus_R1/stage3_design.md": "ec9e6659e7f88e00f80ef1a6de24c4dd4c09479f48826a8028f435592109e3c1",
+  "notes/2026-10-17_klaus_campaign_review/R0/family_atlas.json": "8538e3baa74c290f6e58a2f4e06a1e2e8a5520e2455544ea23eaa7664ec5bb39",
+  "references/receptor_maps_hansen2022/5HT2a_cimbi_hc29_beliveau.csv": "5b724b1575e3f5bff256dbe2c9ad30bd5bfc8b77b805f56db07348a6ecda651e",
+  "manuscript/code/ping/r1_stage3b.py": "4488b91f0c6de0ace5de1571159927a4b21c7be93ba3ed771e98c2e7d6b2a869",
+  "manuscript/code/ping/r1_fc_score_saved.py": "6267621fb242914a6552b8efade55d697d8ecca1938f77baccf903965dcd8972",
+  "notes/2026-10-18_kaiti_fit_first/decision.md": "7be055ade8e165381759696f746abe922cac02b3c6ae26a4da3168fa7fac0909",
+  "notes/2026-10-18_kaiti_fit_first/first_queue.md": "dfd7d1b7b56285c04101d043813bff1f04dcd8610fbda074377065efe800d885",
+  "notes/2026-10-18_kaiti_fit_first/second_queue.md": "517e92ac7773bc1dcc1de4b454667e021916d122f6cd3503df2dd67fe466c107",
+  "notes/2026-10-18_kaiti_fit_first/third_queue.md": "5c19507c92442ed1d983ecafc9d0fc8934aa53487f90a216b374c768995ccfdf",
+  "notes/2026-10-18_kaiti_fit_first/fourth_queue.md": "9056d7c7eb72e53bf1aee74044e9050e99cb926ae7e433388d183d7eaab7326d",
+  "notes/2026-10-18_kaiti_fit_first/fifth_queue.md": "7521d2be45d84c67d82290874dec1289eef81c17ec8405d1cde161649e27cc28",
+  "notes/2026-10-18_kaiti_fit_first/sixth_queue.md": "415b419b25b1c320ce76a93b94ba5238a078cc29c38f2d81b742f2097903475c",
+  "notes/2026-10-19_kaiti_fit_review/seventh_queue.md": "d4ff7ea732b348deb23dd77e1b5ed3e8c973e1883177cc04c3cb3d9232083d69",
+  "notes/2026-10-19_kaiti_fit_review/eighth_queue.md": "de03b74d15ba02655983ef35d37a977470ffb92852c1bc277928fd0aacf34e65",
+  "manuscript/code/ping/r1_variants.py": "b34693b412030098c5e5c2ca2add895368178e929a201da5c5bb442af45810e9",
+  "notes/2026-10-19_kaiti_fit_next/ninth_queue.md": "6f148e1d6b03f12a590898e1a2b84ef6c67791803dc8705ef2f5c484c092045a",
+  "notes/2026-10-19_kaiti_fit_next/noisy_ell075_equilibrium.json": "1779675965ae2d9a6deda0e4072994dcf291f836aab8a926eed9914b04dafe0f",
+  "notes/2026-10-19_kaiti_fit_next/noisy_saved_equilibria.json": "8011133a87d0c5925a5023ae07431dfca5c8948766912fa64c61bd9f4cb2ebb8",
+  "manuscript/code/ping/r1_signal_io.py": "fb45ecd3f04f72fe828ed771ec35f1d2466ad9b7adedebc45ba268b673dbad3b",
+  "notes/2026-10-19_kaiti_fit_next/tenth_queue.md": "7c13dfc60e4aadb7c1971047ace7d48b1ab5f7eb1ab4ed82582cd3212db982d7",
+  "notes/2026-10-19_klaus_feasibility/block10_feasibility.json": "f8749e3390db99c941e1089ba9c68207cfa3a88c560a26aa11a949c63d6d3d32",
+  "notes/2026-10-19_klaus_feasibility/fixed_points.json": "1e3721b616035e73bdee36bab504c627eef8e65415f25d96770ffe19f30d77ad",
+  "notes/2026-10-19_kaiti_fit_next/local_refinement_proposal.md": "453cca1263b304b35507313ef7ffbb1b9f69022250abb030d58581f0c28dace1",
+  "notes/2026-10-19_kaiti_fit_next/local_refinement_inputs.json": "8d00c325ff20b61e31c8f9a92c4d7466ee090acf708af44433dbc97a9f342a78",
+  "manuscript/code/ping/r1_delay.py": "6452ba87c3954d6c8d3bd0fdec2b2e989f167164300fd07c6e11b18cf7e2bdcc",
+  "manuscript/code/ping/r1_q2.py": "51575d0cb110463d21e7e7062e914d0f03815b5dd847e5f86ec3d7634fe55f4d",
+  "manuscript/code/ping/r1_q2onset.py": "3f5ac9b31aa11e01eddd4abdf12f8821d28ad54378f453f8add6396c57ca5a46",
+  "manuscript/code/ping/r1_q2fast.py": "11f068d5481e7258a6c61e799e645cda819b24b71929d6da09ffce21133fbd72",
+  "manuscript/code/ping/r1_q2comp.py": "cf1dab0aab0cf349051d4e86402cafbb987a35d0e1bbfa8417191b2f3cfafea4",
+  "manuscript/code/ping/r1_q2natc.py": "12c7b12f94689b4758b0b5fb3a7e64cb614986193041be47c2c8255c9180de8d",
+  "manuscript/code/ping/r1_q2noisyf.py": "c2ba9808595ec5013ff09e2f336b0e1823d5534bd59823e6bc33a64feee11f12",
+  "manuscript/code/ping/r1_q2isominus.py": "27c36d0aff584c3aa34a7073dfd135c30175aa08168e4d605ee4b8d68b9b7a80",
+  "manuscript/code/ping/r1_slcal.py": "4cb2e2d2552fb2c0b4634bf1c8053da23fa368d581b063c1d7eed8b3e13e74ac",
+  "manuscript/code/ping/r1_noise_ens.py": "72134510d751d16892282e8e73400871eabc812b8e75168c9ca21e6c5e3a2478",
+  "manuscript/code/ping/r1_tdcs.py": "89b53322263f29fd329474bda9824aec318a22c06568f9a00f16e272d4181c3b",
+  "notes/2026-10-22_klaus_natc/records/s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.npz": "f9df43a4448b596aff9518290e59c98e1ab0b9ecdd5433c5d8aee74f3bc41dba",
+  "notes/2026-10-22_klaus_natc/cases/s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json": "c84d36ec9f1033aa2538a7ee77aa64ee135f88f03ee0bdc6d500353ff1cd88d7",
+  "notes/2026-10-22_klaus_natc/records/s3b_q2nnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.json": "b04ec0a2d99f3d251d55d848ed8b49b9dd9e4be5120c7e921c9a2ddc71bc148f",
+  "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.npz": "d6251774a0b8b7534f8cd5764667bade5e5ef661f20e8f20e6091fed12567ad3",
+  "notes/2026-10-23_klaus_noiseens/cases/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.json": "5afa2367d0929b5ee11495f5044b5e19a97fcbfe20844788ff6341e6d8f19ccd",
+  "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.json": "ed228e9208c353f8e30da3b178ed43e8b1d40aedb59c3fd39a7597c115bbec69",
+  "notes/2026-10-22_klaus_natc/records/s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms.npz": "0e72935a7e0b0a9a067f0b148bdcbd1205e2ee7cfea1d65ff4a33e1c117fb03b",
+  "notes/2026-10-22_klaus_natc/cases/s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms.json": "a72d4afce77a27663b2ca379aa6f6eff74eb81a70f4f1bd4b771983d2e639a30",
+  "notes/2026-10-22_klaus_natc/records/s3b_q2nnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms.json": "d0f1c105bf5a13f4bb2809c405ee7a8a8e7847ff9cfad52616a99adf03a869fc",
+  "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms.npz": "29434a22d562f88ae9c23e41cfb30980a42590b1d259e798ae2e82d8a558a7c9",
+  "notes/2026-10-23_klaus_noiseens/cases/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms.json": "0d729b2be09738349ac83c21525df89ceef1a3aadf87ea9f7effc884993318a3",
+  "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms.json": "dc8d3828f2ea4a82de4ed85b90f88bc5c931615f1fae53bc113abd0bb90b4580",
+  "manuscript/code/ping/r1_tdcsdose.py": "15759e4f763347b368ebae69c429ffaa7f615189f93f5f4064dfac13f0fcc593",
+  "manuscript/code/ping/r1_tdcsdeep.py": "4504818f23a9ca427dae732bc7a32d443cc540b09235897b41dd8fbc7b0a00e4",
+  "manuscript/code/ping/r1_tdcslong.py": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a"
+ },
+ "frozen": {
+  "manuscript/code/ping/r1_tdcs.py": "89b53322263f29fd329474bda9824aec318a22c06568f9a00f16e272d4181c3b",
+  "manuscript/code/ping/r1_tdcsdose.py": "15759e4f763347b368ebae69c429ffaa7f615189f93f5f4064dfac13f0fcc593",
+  "manuscript/code/ping/r1_tdcsdose_run.py": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff",
+  "manuscript/code/ping/r1_tdcsdose_report.py": "0ad6efe834a101885caa246a34a74116a194ce15ad1364051b4a00b2ed96c9c1",
+  "manuscript/code/ping/r1_tdcs_report.py": "7c5efece4a5b44bf1e604210242c18e43d220f50dc9c37f16726bbfb725ea51a",
+  "manuscript/code/ping/r1_tdcsext.py": "5610db5a2893de1598927af748eb31468e58305aad21a22a2669ee4ba57a7b16",
+  "manuscript/code/ping/r1_tdcsext_run.py": "2e6fdf933a806ce8c541a876ecab68820ee8af9ce340234170d115f28bf252e5",
+  "manuscript/code/ping/r1_tdcsext_report.py": "635fe24e36968b9923a580406b4c9164fef0d7b5b2c841fa5c31ab48e9c14330",
+  "manuscript/code/ping/r1_tdcsbrk.py": "0da9a4cd44efe526598f3de8454d33eb93dc66ad155acad214047122f92fcb77",
+  "manuscript/code/ping/r1_tdcsbrk_run.py": "17321efbe7d11942958677368564a61ec9858ebcaf15764dede0b3af6da40456",
+  "manuscript/code/ping/r1_tdcsbrk_report.py": "c6cf569eb70b65ec0ad3f1b9c5754ba73dd8efecc5f203aa4a55a4f8c7191cb0",
+  "manuscript/code/ping/r1_tdcsdeep.py": "4504818f23a9ca427dae732bc7a32d443cc540b09235897b41dd8fbc7b0a00e4",
+  "manuscript/code/ping/r1_tdcsdeep_run.py": "6f7198b3a96541cd009d4a585ba141e6c9745931a18f04622bebf308eafe420a",
+  "manuscript/code/ping/r1_tdcsdeep_report.py": "c321532dda29fbb96b5bf2628ae73f02147afeec68e80bbee2182a1755452f87"
+ },
+ "frozen_ok": true,
+ "sources": {
+  "manuscript/code/ping/r1_tdcslong.py": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+  "manuscript/code/ping/r1_tdcslong_check.py": "12b4bfc4bcde397bd0356d71f0d33aac1c1db90acc6e50a5ce2e893f8cfbb8d6",
+  "manuscript/code/ping/r1_tdcslong_run.py": "4b5d5d41f6daefffcd0f509a02af1e4c19e6ea478940a2e49c4de49db9392afc",
+  "manuscript/code/ping/r1_tdcslong_report.py": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1"
+ },
+ "spec": {
+  "notes/2026-11-28_kaiti_tdcs_state/CONTINUATION_PROTOCOL.md": "0b48a637f2c3bf4c8afe25294c36f65a4e1d54424a174f6494ee71d3d438051e",
+  "notes/2026-11-28_kaiti_tdcs_state/PLAN.md": "bb39d54a9c035d03d768b75f0f4629ed2fbcb80a3d80076e2d354c3cd49285da",
+  "notes/2026-11-28_kaiti_tdcs_state/execution_and_paper.md": "2b8814e858e160491c94b499ae344302eadd19023fced25cdc3e070bc1ad66e0",
+  "notes/2026-11-28_klaus_tdcslong/DESIGN.md": "a06c2e018518f07d2ef02a2e500ac022164a39714e6f56019b6dc31645a748b7",
+  "notes/2026-11-28_kaiti_tdcs_state/long_design_review.md": "95d8d54b77f8b1ace0184e77606a5001a3a95cedb799906e0500680e2f027785"
+ },
+ "witness_schedule": {
+  "W": {
+   "shadow_end": 20.0,
+   "ramp_end": 40.0,
+   "t_total": 260.0,
+   "retain": 220.0,
+   "win_abs": [
+    [
+     60.0,
+     80.0
+    ],
+    [
+     80.0,
+     100.0
+    ],
+    [
+     100.0,
+     120.0
+    ],
+    [
+     120.0,
+     140.0
+    ],
+    [
+     140.0,
+     160.0
+    ],
+    [
+     160.0,
+     180.0
+    ],
+    [
+     180.0,
+     200.0
+    ],
+    [
+     200.0,
+     220.0
+    ],
+    [
+     220.0,
+     240.0
+    ],
+    [
+     240.0,
+     260.0
+    ]
+   ],
+   "norm_abs": [
+    60.0,
+    260.0
+   ]
+  },
+  "S": {
+   "shadow_end": 10.0,
+   "ramp_end": 20.0,
+   "t_total": 60.0,
+   "retain": 40.0,
+   "win_abs": [
+    [
+     30.0,
+     40.0
+    ],
+    [
+     40.0,
+     50.0
+    ],
+    [
+     50.0,
+     60.0
+    ]
+   ],
+   "norm_abs": [
+    30.0,
+    60.0
+   ]
+  },
+  "A": {
+   "shadow_end": 10.0,
+   "ramp_end": 20.0,
+   "t_total": 70.0,
+   "retain": 50.0,
+   "win_abs": [
+    [
+     30.0,
+     50.0
+    ],
+    [
+     50.0,
+     70.0
+    ]
+   ],
+   "norm_abs": [
+    30.0,
+    70.0
+   ]
+  },
+  "B": {
+   "shadow_end": 10.0,
+   "ramp_end": 20.0,
+   "t_total": 50.0,
+   "retain": 30.0,
+   "win_abs": [
+    [
+     30.0,
+     40.0
+    ],
+    [
+     40.0,
+     50.0
+    ]
+   ],
+   "norm_abs": [
+    30.0,
+    50.0
+   ]
+  },
+  "checkpoint_s": 10.0,
+  "tonic_mv": 2.0
+ },
+ "wall_s": 520.1008970737457,
+ "largest_process_peak_rss_gb": 1.883439104,
+ "command": "cd manuscript/code/ping && ../.venv/bin/python r1_tdcslong_check.py check",
+ "group_command": "../.venv/bin/python r1_tdcslong_check.py check <names of one group>",
+ "complete": true,
+ "pass_all": true
+}

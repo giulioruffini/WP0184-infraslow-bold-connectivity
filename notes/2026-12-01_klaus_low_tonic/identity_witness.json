@@ -1,0 +1,408 @@
+{
+ "created": "2026-12-01 18:12:42 CET",
+ "sources": {
+  "manuscript/code/ping/r1_tdcslong.py": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+  "manuscript/code/ping/r1_tdcslow_check.py": "15b2bcb34dce7d71a560d134ab461cb2910f8e3c78684dd69a5f5b5ae28e1fda",
+  "manuscript/code/ping/r1_tdcslow_run.py": "13e3ae4aff00912634572f09cece9c5895f6d0c93d482a59180e6b07cda6376a",
+  "manuscript/code/ping/r1_tdcslong_report.py": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1",
+  "manuscript/code/ping/r1_tdcslow_report.py": "d41d32058944854eee4d7ecd0b49e181adae1fefbe49001efd61a19830557ba2",
+  "manuscript/code/ping/r1_tdcslow.py": "ae8244622c04084df8f12e810ad6ed5576e0528f25ffe8b02a8471abd3339f44"
+ },
+ "pins_sha256": "2da230602d86abc971b83e76b00c8d9cdf3a5aeb6b50650571eafe5b5d5da0b3",
+ "configuration_sha256": "d6baa14df2cd93eddc60375a8274e08d2d738805f8fc0c1e521232677da56bdc",
+ "witnesses": {
+  "declared_reuse_admitted": {
+   "keys": [
+    1405,
+    1406,
+    1407,
+    1408,
+    1409,
+    1410,
+    1411,
+    1412
+   ],
+   "source": {
+    "configuration": "notes/2026-11-28_klaus_tdcslong/confirmation_config.json",
+    "sha256": "e6321338b5154f01998bfb1b1298afb6d76e0fbf36a1cbf9a713084a780a5b05",
+    "folders": {
+     "ROOT_DIR": "notes/2026-11-28_klaus_tdcslong",
+     "SCRATCH": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong",
+     "FIX_DIR": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_tdcslong",
+     "FIX_SCRATCH": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong_fixture",
+     "WIT_DIR": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/witness_tdcslong"
+    }
+   },
+   "same_vector": {
+    "1405": true,
+    "1406": true,
+    "1407": true,
+    "1408": true,
+    "1409": true,
+    "1410": true,
+    "1411": true,
+    "1412": true
+   },
+   "files_inside_the_completed_study": {
+    "1405": 84,
+    "1406": 84,
+    "1407": 84,
+    "1408": 84,
+    "1409": 84,
+    "1410": 84,
+    "1411": 84,
+    "1412": 84
+   },
+   "undeclared": {
+    "1405": [],
+    "1406": [],
+    "1407": [],
+    "1408": [],
+    "1409": [],
+    "1410": [],
+    "1411": [],
+    "1412": []
+   },
+   "declared_identifiers": 24,
+   "records_of_the_completed_study": 74,
+   "problems": [],
+   "ok": true
+  },
+  "reuse_that_is_not_the_declared_one": {
+   "the_same_key_with_another_vector": {
+    "expected": "not declared by the completed configuration with the same initial vector",
+    "matched": [
+     "key 1405: not declared by the completed configuration with the same initial vector"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true,
+    "same_vector": false
+   },
+   "a_key_that_the_completed_configuration_does_not_declare": {
+    "expected": "not declared by the completed configuration with the same initial vector",
+    "matched": [
+     "key 1405: not declared by the completed configuration with the same initial vector"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true,
+    "declared": false
+   },
+   "a_file_that_carries_the_key_in_another_folder": {
+    "expected": "in use outside the declared source",
+    "matched": [
+     "key 1405: in use outside the declared source: ['notes/2026-12-01_klaus_gamma_sweep/records/x_ic1405_y.npz']"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true,
+    "added_use": "notes/2026-12-01_klaus_gamma_sweep/records/x_ic1405_y.npz",
+    "undeclared": [
+     "notes/2026-12-01_klaus_gamma_sweep/records/x_ic1405_y.npz"
+    ],
+    "no_file_written": true
+   },
+   "a_file_that_carries_the_key_in_another_scratch_root": {
+    "expected": "in use outside the declared source",
+    "matched": [
+     "key 1405: in use outside the declared source: ['manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcs/x_ic1405_y/record.json']"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true,
+    "added_use": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcs/x_ic1405_y/record.json",
+    "undeclared": [
+     "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcs/x_ic1405_y/record.json"
+    ],
+    "no_file_written": true
+   },
+   "a_source_outside_the_two_blocks_that_names_the_key": {
+    "expected": "in use outside the declared source",
+    "matched": [
+     "key 1405: in use outside the declared source: ['manuscript/code/ping/r1_other.py']"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true,
+    "added_use": "manuscript/code/ping/r1_other.py",
+    "undeclared": [
+     "manuscript/code/ping/r1_other.py"
+    ],
+    "no_file_written": true
+   },
+   "a_completed_configuration_of_another_hash": {
+    "reason": "the configuration of the completed study is absent or is not the file of the SHA-256 that this launcher names",
+    "ok": true
+   },
+   "ok": true
+  },
+  "record_identifier_collisions": {
+   "an_identifier_of_the_completed_study": {
+    "expected": "is a record of the completed study",
+    "matched": [
+     "record identifier collision: s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms is a record of the completed study"
+    ],
+    "problems": 11,
+    "other_problems": [
+     "record identifier collision: notes/2026-11-28_klaus_tdcslong/base/records/s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms.json carries s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms outsi",
+     "record identifier collision: notes/2026-11-28_klaus_tdcslong/base/records/s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms_retention.json carries s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0."
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true,
+    "identifier": "s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms"
+   },
+   "the_plan_under_the_block_name_and_a_state_label_of_the_completed_study": {
+    "expected": "is a record of the completed study",
+    "matched": [
+     "record identifier collision: s3b_tdcslongT1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms is a record of the completed study"
+    ],
+    "problems": 11,
+    "other_problems": [
+     "record identifier collision: notes/2026-11-28_klaus_tdcslong/base/records/s3b_tdcslongT1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms.npz carries s3b_tdcslongT1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms outsid",
+     "record identifier collision: notes/2026-11-28_klaus_tdcslong/base/records/s3b_tdcslongT1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms_retention.json carries s3b_tdcslongT1native_a1_b-1.5_ell0.45_ic1405_dt0."
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true,
+    "identifier": "s3b_tdcslongT1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms",
+    "is_a_record_of_the_completed_study": true
+   },
+   "an_identifier_twice_in_the_plan": {
+    "expected": "occurs twice in the plan",
+    "matched": [
+     "record identifier collision: an identifier occurs twice in the plan"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "a_file_named_for_a_planned_record_in_another_folder": {
+    "expected": "outside the folders of the extension",
+    "matched": [
+     "record identifier collision: ../../../../../var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_tdcslow_id_07013cdh/elsewhere/records/s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms.npz carries s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1405_dt0.25ms outside the folders of the extension"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "a_folder_named_for_a_planned_record_in_another_scratch_root": {
+    "expected": "outside the folders of the extension",
+    "matched": [
+     "record identifier collision: ../../../../../var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_tdcslow_id_07013cdh/scratch_of_another_block/s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1406_dt0.25ms carries s3b_tdcslowTm1native_a1_b-1.5_ell0.45_ic1406_dt0.25ms outside the folders of the extension"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "a_kept_attempt_of_the_fixture_is_a_folder_of_the_extension": {
+    "problems_beside_its_own_fixture_folder": [],
+    "problems_beside_another_folder": 1,
+    "ok": true
+   },
+   "ok": true
+  },
+  "folder_and_block_collisions": {
+   "the_block_folder_of_the_completed_study": {
+    "expected": "is, lies inside or contains ROOT_DIR of the completed study",
+    "matched": [
+     "folder collision: ROOT_DIR of the extension (notes/2026-11-28_klaus_tdcslong) is, lies inside or contains ROOT_DIR of the completed study (notes/2026-11-28_klaus_tdcslong)"
+    ],
+    "problems": 5,
+    "other_problems": [
+     "block folder collision: notes/2026-11-28_klaus_tdcslong/base/manifest.json is the manifest of another block",
+     "block folder collision: notes/2026-11-28_klaus_tdcslong/base/ledger.json holds rows of another block"
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "a_folder_inside_the_block_folder_of_the_completed_study": {
+    "expected": "is, lies inside or contains ROOT_DIR of the completed study",
+    "matched": [
+     "folder collision: ROOT_DIR of the extension (notes/2026-11-28_klaus_tdcslong/low_tonic) is, lies inside or contains ROOT_DIR of the completed study (notes/2026-11-28_klaus_tdcslong)"
+    ],
+    "problems": 2,
+    "other_problems": [
+     "folder collision: the block folder is no folder of notes/, or a scratch root is no folder of the scratch folder"
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "the_production_scratch_root_of_the_completed_study": {
+    "expected": "is, lies inside or contains SCRATCH of the completed study",
+    "matched": [
+     "folder collision: SCRATCH of the extension (manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong) is, lies inside or contains SCRATCH of the completed study (manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong)"
+    ],
+    "problems": 3,
+    "other_problems": [
+     "scratch root collision: manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong holds s3b_tdcslongBRnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms, which is no record of the configuration",
+     "scratch root collision: manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong holds s3b_tdcslongBUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms, which is no record of the configuration"
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "a_scratch_root_inside_that_of_the_completed_study": {
+    "expected": "is, lies inside or contains SCRATCH of the completed study",
+    "matched": [
+     "folder collision: SCRATCH of the extension (manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong/low) is, lies inside or contains SCRATCH of the completed study (manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong)"
+    ],
+    "problems": 2,
+    "other_problems": [
+     "folder collision: the block folder is no folder of notes/, or a scratch root is no folder of the scratch folder"
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "the_fixture_scratch_of_the_completed_study": {
+    "expected": "is, lies inside or contains FIX_SCRATCH of the completed study",
+    "matched": [
+     "folder collision: FIX_SCRATCH of the extension (manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong_fixture) is, lies inside or contains FIX_SCRATCH of the completed study (manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong_fixture)"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "the_witness_scratch_of_the_completed_study": {
+    "expected": "is, lies inside or contains WIT_DIR of the completed study",
+    "matched": [
+     "folder collision: WIT_DIR of the extension (manuscript/code/ping/cache_noise_ensemble/r1_scratch/witness_tdcslong) is, lies inside or contains WIT_DIR of the completed study (manuscript/code/ping/cache_noise_ensemble/r1_scratch/witness_tdcslong)"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "one_folder_for_the_production_scratch_and_the_fixture_scratch": {
+    "expected": "are one folder or lie inside one another",
+    "matched": [
+     "folder collision: SCRATCH and FIX_SCRATCH of the extension are one folder or lie inside one another (manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslow, manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslow)"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "a_block_folder_outside_notes": {
+    "expected": "is no folder of notes/",
+    "matched": [
+     "folder collision: the block folder is no folder of notes/, or a scratch root is no folder of the scratch folder"
+    ],
+    "problems": 1,
+    "other_problems": [],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "the_block_name_of_the_completed_study": {
+    "expected": "block name collision",
+    "matched": [
+     "block name collision: the block name tdcslong is that of the completed study"
+    ],
+    "problems": 2,
+    "other_problems": [
+     "block folder collision: notes/2026-12-01_klaus_low_tonic/base/manifest.json is the manifest of another block"
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "a_production_scratch_root_that_holds_a_record_of_another_block": {
+    "expected": "is no record of the configuration",
+    "matched": [
+     "scratch root collision: ../../../../../var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_tdcslow_id_07013cdh/fit_x holds s3b_tdcslongT0native_a1_b-1.5_ell0.45_ic1405_dt0.25ms, which is no record of the configuration"
+    ],
+    "problems": 2,
+    "other_problems": [
+     "folder collision: the block folder is no folder of notes/, or a scratch root is no folder of the scratch folder"
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true,
+    "problems_with_only_a_declared_record": []
+   },
+   "a_phase_folder_that_holds_the_manifest_of_another_block": {
+    "expected": "is the manifest of another block",
+    "matched": [
+     "block folder collision: ../../../../../var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_tdcslow_id_07013cdh/block/base/manifest.json is the manifest of another block"
+    ],
+    "problems": 2,
+    "other_problems": [
+     "folder collision: the block folder is no folder of notes/, or a scratch root is no folder of the scratch folder"
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "a_phase_folder_that_holds_ledger_rows_of_another_block": {
+    "expected": "holds rows of another block",
+    "matched": [
+     "block folder collision: ../../../../../var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/tn0486_tdcslow_id_07013cdh/block/base/ledger.json holds rows of another block"
+    ],
+    "problems": 2,
+    "other_problems": [
+     "folder collision: the block folder is no folder of notes/, or a scratch root is no folder of the scratch folder"
+    ],
+    "refused": true,
+    "reason_as_expected": true,
+    "ok": true
+   },
+   "ok": true
+  },
+  "folders": {
+   "extension": {
+    "ROOT_DIR": "notes/2026-12-01_klaus_low_tonic",
+    "SCRATCH": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslow",
+    "FIX_DIR": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_tdcslow",
+    "FIX_SCRATCH": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslow_fixture",
+    "WIT_DIR": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/witness_tdcslow"
+   },
+   "completed_study": {
+    "ROOT_DIR": "notes/2026-11-28_klaus_tdcslong",
+    "SCRATCH": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong",
+    "FIX_DIR": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_tdcslong",
+    "FIX_SCRATCH": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong_fixture",
+    "WIT_DIR": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/witness_tdcslong"
+   },
+   "block_names": {
+    "extension": "tdcslow",
+    "completed_study": "tdcslong"
+   },
+   "exist_now": {
+    "ROOT_DIR": true,
+    "SCRATCH": false,
+    "FIX_DIR": true,
+    "FIX_SCRATCH": true,
+    "WIT_DIR": true
+   },
+   "ok": true
+  },
+  "pass_": true
+ },
+ "wall_s": 11.856373071670532,
+ "pass_all": true
+}

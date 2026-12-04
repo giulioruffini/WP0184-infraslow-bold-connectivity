@@ -1,0 +1,120 @@
+{
+ "status": "ok",
+ "id": "s3b_q2istate4204_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms",
+ "arm": "native",
+ "initial_state_kind": "final_state",
+ "initial_state_check": {
+  "kind": "final_state",
+  "x_init_sha": "9d21f64318ea34c43e8584f63df9b4f80dfadcf73c20581c02363d65385337f9",
+  "source_npz_sha256": "0db9a460175de55ec6d84008b8671a9f7c3807b9fceab7db57160818741ec5a2",
+  "equals_equilibrium": false,
+  "pass_": true
+ },
+ "startup": {
+  "seconds": 60,
+  "replay_first10_rate_mean": 0.48008688668659305,
+  "archived_onset_rate_mean_first": 0.48008688668659305,
+  "witness_abs_diff": 0.0,
+  "witness_tolerance": 1e-12,
+  "witness_finite": true,
+  "witness_equal": true,
+  "equilibrium_replay_first10_rate_mean": 0.4799028595668619
+ },
+ "retention": {
+  "retired": true
+ },
+ "run_s": 268.1910488605499,
+ "startup_s": 10.416728734970093,
+ "fast_s": 22.178524017333984,
+ "component_bold_s": 51.61961388587952,
+ "component_bold_closure": {
+  "waveform_max_rel": 3.041883021050261e-14,
+  "windows": [
+   {
+    "window": [
+     400.0,
+     1400.0
+    ],
+    "cov_rel_frobenius": 1.0960479391721825e-14,
+    "coef_max_abs_rel": 2.0089913085252314e-14
+   },
+   {
+    "window": [
+     1400.0,
+     2400.0
+    ],
+    "cov_rel_frobenius": 1.0394951827797346e-14,
+    "coef_max_abs_rel": 1.848120399983632e-14
+   }
+  ],
+  "nodes": 82,
+  "tol": 1e-09,
+  "pass": true
+ },
+ "onset_delivered_min": 0.02845662877155558,
+ "window_delivered_min": [
+  0.028704162197474348,
+  0.02239715376781476
+ ],
+ "analysis_s": 199.6280860900879,
+ "wall_s": 590.163724899292,
+ "archive_bytes": 54723107,
+ "scratch_bytes": 25190400000,
+ "peak_rss_bytes": 37482921984,
+ "rss_after_phase_bytes": {
+  "integration": 25404260352,
+  "fast_spectra": 25952157696,
+  "analysis": 37482921984,
+  "export": 37482921984
+ },
+ "scratch_provenance": {
+  "y": {
+   "dtype": "float64",
+   "shape": [
+    82,
+    9600000
+   ],
+   "clock": "post-step values at the 0.25-ms integration step, sample k at retained time (k + 1) dt",
+   "bytes": 6297600000,
+   "content": "delivered deviation y_j = (1 - a) d_j + a F[d_j] (native: d_j), measurement only"
+  }
+ },
+ "n_steps": 12000000,
+ "npz_sha256": "800c555d7ed0e18a82eb7f9ab2f483ce505c4961b1012a015cfa00160463d5fb",
+ "c_witness": {
+  "n_samples": 240,
+  "max_abs_err": 2.842170943040401e-14,
+  "max_abs_C": 99.20011592431459,
+  "bound_max": 0.0,
+  "within_bound": true,
+  "y_quant_max": 0.0,
+  "y_quant_median": 0.0
+ },
+ "bold_unassessed_nodes": 0,
+ "physical_ok_nodes": 82,
+ "carrier_assessed": 0,
+ "negative_delivered_rate_samples": {
+  "total": 0,
+  "onset_phase": 0,
+  "retained": 0,
+  "per_window": [
+   0,
+   0,
+   0
+  ]
+ },
+ "delivered_min": {
+  "min": 0.02239715376781476,
+  "median": 0.04049395066385955,
+  "n_negative_nodes": 0
+ },
+ "common_normalization": false,
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMBA_NUM_THREADS": "1",
+  "numba_get_num_threads": 1
+ }
+}

@@ -1,0 +1,856 @@
+{
+  "phase": "arm",
+  "script_sha256": "c321532dda29fbb96b5bf2628ae73f02147afeec68e80bbee2182a1755452f87",
+  "frozen_report_scripts": {
+    "manuscript/code/ping/r1_tdcsdose_report.py": "0ad6efe834a101885caa246a34a74116a194ce15ad1364051b4a00b2ed96c9c1",
+    "manuscript/code/ping/r1_tdcs_report.py": "7c5efece4a5b44bf1e604210242c18e43d220f50dc9c37f16726bbfb725ea51a"
+  },
+  "assignments": {
+    "BLOCK": "fit_tdcsdeep",
+    "REPORT_FILES": [
+      "manuscript/code/ping/r1_tdcsdeep_report.py",
+      "manuscript/code/ping/r1_tdcsdose_report.py",
+      "manuscript/code/ping/r1_tdcs_report.py"
+    ],
+    "DOSES": [
+      [
+        "neg100",
+        -1.0
+      ]
+    ]
+  },
+  "kept_functions": {
+    "source": "manuscript/code/ping/r1_tdcsbrk_report.py",
+    "sha256": "c6cf569eb70b65ec0ad3f1b9c5754ba73dd8efecc5f203aa4a55a4f8c7191cb0",
+    "textually_equal": {
+      "band_power": true,
+      "export_stats": true,
+      "export_admission": true,
+      "covariance_terms": true,
+      "covariance_contrast": true
+    }
+  },
+  "tonic_increment": {
+    "dp_per_s": 61.53846153846154,
+    "a3": 100.0,
+    "A3": 3.25,
+    "J3": 1.0,
+    "rule": "2 a3 / (A3 J3) from nodes.py"
+  },
+  "frozen_admission_rules": {
+    "status": "pass",
+    "consistent_two_worker_block_admitted": true,
+    "refusal_witnesses": {
+      "wrong_release": "ValueError: Release/block boundary mismatch",
+      "incomplete_block": "ValueError: Exactly one block opening and completion required",
+      "stopped_block": "ValueError: Stopped/incomplete block cannot be reported as complete",
+      "skipped_job": "ValueError: Failed/skipped jobs in complete report",
+      "start_order_differs": "ValueError: Starts do not follow the declared queue order",
+      "completion_before_start": "ValueError: Job completion precedes submission",
+      "ledger_worker_count": "ValueError: Ledger worker count differs from the manifest",
+      "failed_worker": "ValueError: Worker id/status invalid",
+      "negative_delivery": "ValueError: Physical or delivery acceptance failed: result negative_total 3 differs from archive 0",
+      "nonphysical_nodes": "ValueError: Physical or delivery acceptance failed: result physical_ok_nodes 81 differs from archive 82",
+      "submitted_dose_differs_from_queue": "ValueError: Submitted case differs from queue/release/start hash",
+      "dose_not_in_table": "ValueError: Queued IC/arm/dose order differs from the dose table",
+      "native_not_block_n": "ValueError: Native reference differs from the matched block-N native",
+      "wrong_report_pin": "ValueError: Report pins differ from this report",
+      "wrong_accepted_driver_pin": "ValueError: Source pin differs: manuscript/code/ping/r1_tdcs.py",
+      "missing_checks": "ValueError: checks did not pass on the release pins",
+      "wrong_archive_hash": "ValueError: Archive hashes differ",
+      "undeclared_result": "ValueError: Undeclared or missing results",
+      "consistent_wrong_target": "ValueError: Branch/block/target/filter differs",
+      "consistent_wrong_windows": "ValueError: Windows, normalization, length or onset differ",
+      "consistent_wrong_onset": "ValueError: Windows, normalization, length or onset differ",
+      "consistent_filter_arm": "ValueError: Branch/block/target/filter differs",
+      "concurrency_above_declared": "ValueError: 2 concurrent jobs exceed the declared 1",
+      "undeclared_job_start": "ValueError: Starts do not follow the declared queue order",
+      "nonphysical_node_in_archive": "ValueError: Physical or delivery acceptance failed: 81 of 82 nodes physical in the archive",
+      "stage_negative_delivery_in_archive": "ValueError: Physical or delivery acceptance failed: archive stage_neg_retained nonzero",
+      "nonpositive_delivered_minimum_in_archive": "ValueError: Physical or delivery acceptance failed: archive dmin_retained not finite and positive",
+      "archived_dose_differs": "ValueError: Archived field amplitude differs",
+      "result_differs_from_archive": "ValueError: Physical or delivery acceptance failed: result delivered_min 0.5 differs from archive 0.0762739919134745"
+    },
+    "scope": "Temporary metadata around saved native arrays; no simulations, no intervention evidence"
+  },
+  "summary_rules_reused": {
+    "file": "notes/2026-11-27_klaus_tdcsdose/report_witness.json",
+    "sha256": "1fa46a3b1c022f53e9f240e66768c53085dbc83a8f50e3af3eaad251b40cc304",
+    "script_sha256": "0ad6efe834a101885caa246a34a74116a194ce15ad1364051b4a00b2ed96c9c1",
+    "status": "pass",
+    "note": "the IC-estimate, regime-label and cross-IC rules of r1_tdcsdose_report are dose-independent code of the frozen script; its own witnesses name the dose-sweep arms and are not rerun here"
+  },
+  "history_comparison": {
+    "source": {
+      "report": "notes/2026-11-28_klaus_tdcsext/analysis_report.json",
+      "sha256": "d580b0be8058f0ec73788acc8180c941ef53d08b332ee97cf95e0c950ea70ef9",
+      "release": "0cbd518",
+      "folder": "notes/2026-11-28_klaus_tdcsext",
+      "u_mv": 2.0
+    },
+    "records": {
+      "1402": {
+        "id": "s3b_tdcsextpol200_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+        "sha256": "b78cdb6dc9153bf17263bbc440d4c6c329edd496db9e817cdbd482d89357ec16",
+        "self_comparison_null": true,
+        "bold_native_normalization_log_ratio_ramped_over_native": [
+          0.17009949952458814,
+          0.37415707526336844
+        ],
+        "observation_transient_ratios": [
+          0.15004895834109958,
+          0.15004895834109958,
+          0.15003400137471443,
+          0.15003400137471443
+        ],
+        "observation_transient_relative_spread": 9.968554295327933e-05
+      },
+      "1401": {
+        "id": "s3b_tdcsextpol200_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+        "sha256": "cbaf61dcca24875239bb21efafe4a2c56e25080647123b5e5dc70d1c36e9a06a",
+        "self_comparison_null": true,
+        "bold_native_normalization_log_ratio_ramped_over_native": [
+          0.07413192393270149,
+          0.020156532863630332
+        ],
+        "observation_transient_ratios": [
+          0.1500460258777931,
+          0.1500460258777931,
+          0.15004552572776703,
+          0.15004552572776703
+        ],
+        "observation_transient_relative_spread": 3.333316272221587e-06
+      }
+    },
+    "scope": "rule test on the accepted ramped +2.00 mV records of 0cbd518: each against itself gives null ratios and a null mean-drive difference; the listed ratios to the native are values of those accepted records, recomputed from their archives, and no evidence on the tonic state"
+  },
+  "fixture_records": {
+    "status": "pass",
+    "folder": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_tdcsdeep",
+    "fixture_pins_equal_current_sources": true,
+    "records": [
+      {
+        "id": "s3b_tdcsdeepNnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+        "kind": "untreated_native",
+        "ic": 1402,
+        "arm": "native",
+        "u_mv": 0.0,
+        "tonic": false,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "7c55f794ffff1c0d7454a2585edaf9f62e9e379c9eb380785353091bbeeeaed4"
+      },
+      {
+        "id": "s3b_tdcsdeepNnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+        "kind": "untreated_native",
+        "ic": 1401,
+        "arm": "native",
+        "u_mv": 0.0,
+        "tonic": false,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "ddc759749a19abbbcfc305668d9bdaba86544ea245d3a8c9797b103597b8ae2a"
+      },
+      {
+        "id": "s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+        "kind": "D",
+        "ic": 1402,
+        "arm": "native",
+        "u_mv": 0.0,
+        "tonic": true,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "d54f902bd3592a2530266a89787ab0d0c5740407325305405839e3eeaef2d1a6",
+        "tonic_admission": {
+          "target": 25,
+          "p_target_native": 364.5889893412162,
+          "dp_per_s": 61.53846153846154,
+          "p_target": 426.1274508796777,
+          "kernel_par_target": 426.1274508796777,
+          "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+          "reference_tonic": null
+        },
+        "export_sha256": "27c16d02a330b977359ae9a5841592f66364b02b9f9682a573cc8d282f39f3fc",
+        "export_bytes": 18743498,
+        "export_max_dev": {
+          "car_amp": 0.0,
+          "car_amp_cv": 0.0,
+          "car_slips": 0,
+          "beat_pa": 3.1086244689504383e-15,
+          "beat_pc": 4.884981308350689e-15,
+          "beat_iso_s": 3.3306690738754696e-16,
+          "beat_iso_sC": 4.440892098500626e-16
+        },
+        "target_traces_bitwise": true,
+        "stage_sha256": "5c06cdcf953ba4b1bc9f9ccd05d9c649b75dce95d622cd4d1944cae92bdb6197",
+        "stage_bytes": 48034650,
+        "stage_admission": {
+          "steps": 1200000,
+          "chunks": 300,
+          "par_t": 426.1274508796777,
+          "delivered_mean_max_rel_dev": 2.7755575615628914e-15,
+          "exported_mean_incoming_rel_dev": 0.0,
+          "independent_chunk_replay": {
+            "chunks": 300,
+            "steps": 1200000,
+            "all_bitwise": true,
+            "max_abs": 0.0,
+            "whole_record": true,
+            "seconds": 6.921565055847168
+          },
+          "independent_chunks_replayed": 300,
+          "post_step_equals_next_first_stage_at_every_step": true,
+          "worker_self_replay": {
+            "x_end": true,
+            "fst_end": true,
+            "fc_end": true,
+            "raw": true,
+            "r": true,
+            "c": true
+          }
+        }
+      },
+      {
+        "id": "s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+        "kind": "D",
+        "ic": 1401,
+        "arm": "native",
+        "u_mv": 0.0,
+        "tonic": true,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "5b7c3d9f3a49687793c0601185f911f39ebbef229b8db5b23624efcc27e5e25c",
+        "tonic_admission": {
+          "target": 25,
+          "p_target_native": 364.5889893412162,
+          "dp_per_s": 61.53846153846154,
+          "p_target": 426.1274508796777,
+          "kernel_par_target": 426.1274508796777,
+          "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+          "reference_tonic": null
+        },
+        "export_sha256": "0ffa0e1166be7c3efb1d3f80a5101f0c9324bccd5c005f4dbc584ef62d55a96a",
+        "export_bytes": 18743498,
+        "export_max_dev": {
+          "car_amp": 0.0,
+          "car_amp_cv": 0.0,
+          "car_slips": 0,
+          "beat_pa": 3.3306690738754696e-15,
+          "beat_pc": 3.552713678800501e-15,
+          "beat_iso_s": 4.440892098500626e-16,
+          "beat_iso_sC": 4.440892098500626e-16
+        },
+        "target_traces_bitwise": true,
+        "stage_sha256": "c37965499c34175fbd56df95ed066dd8eebc92ec46b9f3d600649377eb1b3808",
+        "stage_bytes": 48034650,
+        "stage_admission": {
+          "steps": 1200000,
+          "chunks": 300,
+          "par_t": 426.1274508796777,
+          "delivered_mean_max_rel_dev": 2.1094237467877974e-15,
+          "exported_mean_incoming_rel_dev": 0.0,
+          "independent_chunk_replay": {
+            "chunks": 300,
+            "steps": 1200000,
+            "all_bitwise": true,
+            "max_abs": 0.0,
+            "whole_record": true,
+            "seconds": 6.855405807495117
+          },
+          "independent_chunks_replayed": 300,
+          "post_step_equals_next_first_stage_at_every_step": true,
+          "worker_self_replay": {
+            "x_end": true,
+            "fst_end": true,
+            "fc_end": true,
+            "raw": true,
+            "r": true,
+            "c": true
+          }
+        }
+      },
+      {
+        "id": "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+        "kind": "D_minus1",
+        "ic": 1402,
+        "arm": "neg100",
+        "u_mv": -1.0,
+        "tonic": true,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "d6f161d0f143fcff90685989ab4873dfea02e7c62c83945d33e9ae9013ca41a2",
+        "tonic_admission": {
+          "target": 25,
+          "p_target_native": 364.5889893412162,
+          "dp_per_s": 61.53846153846154,
+          "p_target": 426.1274508796777,
+          "kernel_par_target": 426.1274508796777,
+          "x0_sha": "b568e5035eb52ececd940ed7bb0833463660c0d34cdf4363ddd28231a1802833",
+          "reference_tonic": 61.53846153846154
+        },
+        "export_sha256": "849a7d441703a8ab2430c78a413aaa1c84de77f6a94ae12cffad87e989c548a3",
+        "export_bytes": 18743498,
+        "export_max_dev": {
+          "car_amp": 0.0,
+          "car_amp_cv": 0.0,
+          "car_slips": 0,
+          "beat_pa": 4.440892098500626e-15,
+          "beat_pc": 3.1086244689504383e-15,
+          "beat_iso_s": 4.440892098500626e-16,
+          "beat_iso_sC": 3.3306690738754696e-16
+        },
+        "target_traces_bitwise": true,
+        "shadow_admission": {
+          "chain_sha256": "46eb676ea541d66164f29b4d907ca47322af390eb8d68aeb007bd09a8eb584c6",
+          "links": 41,
+          "t": 40.0,
+          "segments": 4,
+          "onset_diagnostics_bitwise": {
+            "onset_t": true,
+            "onset_rate_mean": true,
+            "onset_env_mean": true,
+            "onset_neg": true,
+            "onset_stage_neg": true
+          },
+          "field_zero_in_shadow": true,
+          "initial_rates_equal": true,
+          "differs_after_onset": true
+        }
+      },
+      {
+        "id": "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1401_dt0.25ms",
+        "kind": "D_minus1",
+        "ic": 1401,
+        "arm": "neg100",
+        "u_mv": -1.0,
+        "tonic": true,
+        "frozen_record_admission": true,
+        "frozen_physical_check": true,
+        "npz_sha256": "6066c6130bb45e494ccc0f67da303557588985c2f8d819e8d0d50c39ed97ddaf",
+        "tonic_admission": {
+          "target": 25,
+          "p_target_native": 364.5889893412162,
+          "dp_per_s": 61.53846153846154,
+          "p_target": 426.1274508796777,
+          "kernel_par_target": 426.1274508796777,
+          "x0_sha": "e8f4fa0d0ea3d194df8e4723aa1bca9277c74c93eaa1f1cb8fdb54d26222125f",
+          "reference_tonic": 61.53846153846154
+        },
+        "export_sha256": "f60f46113c73ccb76ed5c909e19b11c8e9ebc5ec1a542d58def1e5fe2666930a",
+        "export_bytes": 18743498,
+        "export_max_dev": {
+          "car_amp": 0.0,
+          "car_amp_cv": 0.0,
+          "car_slips": 0,
+          "beat_pa": 3.885780586188048e-15,
+          "beat_pc": 3.6637359812630166e-15,
+          "beat_iso_s": 4.440892098500626e-16,
+          "beat_iso_sC": 4.440892098500626e-16
+        },
+        "target_traces_bitwise": true,
+        "shadow_admission": {
+          "chain_sha256": "7ea7ab58d0507adcc80aee1886dbfe2571d8b30688e44c879be59c56f73e85d3",
+          "links": 41,
+          "t": 40.0,
+          "segments": 4,
+          "onset_diagnostics_bitwise": {
+            "onset_t": true,
+            "onset_rate_mean": true,
+            "onset_env_mean": true,
+            "onset_neg": true,
+            "onset_stage_neg": true
+          },
+          "field_zero_in_shadow": true,
+          "initial_rates_equal": true,
+          "differs_after_onset": true
+        }
+      }
+    ],
+    "scratch_streams": {
+      "s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+        "kind": "D",
+        "ic": 1402,
+        "streams": [
+          "c.dat",
+          "r.dat",
+          "raw.dat",
+          "y.dat",
+          "zp.dat"
+        ],
+        "bytes": 2204160000,
+        "equal_with_and_without_adapters": true
+      },
+      "s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+        "kind": "D",
+        "ic": 1401,
+        "streams": [
+          "c.dat",
+          "r.dat",
+          "raw.dat",
+          "y.dat",
+          "zp.dat"
+        ],
+        "bytes": 2204160000,
+        "equal_with_and_without_adapters": true
+      },
+      "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms": {
+        "kind": "D_minus1",
+        "ic": 1402,
+        "streams": [
+          "c.dat",
+          "r.dat",
+          "raw.dat",
+          "y.dat",
+          "zp.dat"
+        ],
+        "bytes": 2204160000,
+        "equal_with_and_without_adapters": true
+      },
+      "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1401_dt0.25ms": {
+        "kind": "D_minus1",
+        "ic": 1401,
+        "streams": [
+          "c.dat",
+          "r.dat",
+          "raw.dat",
+          "y.dat",
+          "zp.dat"
+        ],
+        "bytes": 2204160000,
+        "equal_with_and_without_adapters": true
+      }
+    },
+    "frozen_scorer_on_fixture": [
+      {
+        "kind": "D",
+        "ic": 1402,
+        "reference": "untreated_native",
+        "bold_fixed_iso_log_ratio": [
+          0.22583224141061067,
+          0.3874026482780397
+        ],
+        "rate_iso_log_ratio": [
+          0.47443167010250176,
+          1.4591392461001054
+        ],
+        "target_mean_rel": [
+          0.2254864342765408,
+          0.22471789766567385
+        ],
+        "target_gamma_ratio": [
+          9.229116429154166,
+          8.788040112970291
+        ],
+        "regime_review_screen": [
+          false,
+          false
+        ],
+        "compact_target_f_hz": [
+          41.71475567422653,
+          41.71554375479498
+        ],
+        "frozen_transmission_identity_max_abs": [
+          61.53846153846259,
+          61.53846153846115
+        ],
+        "delivered_input": [
+          {
+            "window": 1,
+            "target_change": 63.040610095690226,
+            "tonic_term": 61.53846153846154,
+            "target_incoming_change": 1.5021485572286863,
+            "transmitted_change_target": 1.5021485572276319,
+            "identity_without_tonic_term_max_abs": 61.53846153846259,
+            "identity_with_tonic_term_max_abs": 1.9555468355747507e-12
+          },
+          {
+            "window": 2,
+            "target_change": 62.97268300319166,
+            "tonic_term": 61.53846153846154,
+            "target_incoming_change": 1.434221464730122,
+            "transmitted_change_target": 1.4342214647305163,
+            "identity_without_tonic_term_max_abs": 61.53846153846115,
+            "identity_with_tonic_term_max_abs": 3.1659119770210964e-12
+          }
+        ],
+        "mean_drive_log_ratio": 0.17283416965335488,
+        "settling_blocks": {
+          "all_parcel": 15,
+          "target_export": 12,
+          "target_summary": {
+            "last_shadow_block": {
+              "t_end": 40.0,
+              "rate_mean": 0.6241101406307588,
+              "incoming_mean": -2.6897513149349357
+            },
+            "scored_blocks": {
+              "rate_mean_min": 0.6226156547152069,
+              "rate_mean_max": 0.6252899093094376,
+              "incoming_mean_min": -2.750040294586604,
+              "incoming_mean_max": -2.553432396789235
+            },
+            "last_shadow_block_inside_scored_range": true,
+            "rate_slope_per_s": {
+              "second_half_of_shadow": null,
+              "scored_windows": -2.2998480271776905e-07
+            },
+            "incoming_slope_per_s": {
+              "second_half_of_shadow": null,
+              "scored_windows": -0.0004270106138658697
+            },
+            "note": "block means of the target's raw rate and incoming input; the range of the scored blocks is descriptive context and not an equivalence margin"
+          }
+        }
+      },
+      {
+        "kind": "D",
+        "ic": 1401,
+        "reference": "untreated_native",
+        "bold_fixed_iso_log_ratio": [
+          1.01318321063122,
+          0.03004337655219672
+        ],
+        "rate_iso_log_ratio": [
+          0.8250065633466876,
+          0.5825341716444301
+        ],
+        "target_mean_rel": [
+          0.22492727639305587,
+          0.22528858655106432
+        ],
+        "target_gamma_ratio": [
+          8.842612047947531,
+          8.80916654088202
+        ],
+        "regime_review_screen": [
+          false,
+          false
+        ],
+        "compact_target_f_hz": [
+          41.728883180180965,
+          41.7209570091782
+        ],
+        "frozen_transmission_identity_max_abs": [
+          61.53846153846182,
+          61.53846153846232
+        ],
+        "delivered_input": [
+          {
+            "window": 1,
+            "target_change": 63.05497490516308,
+            "tonic_term": 61.53846153846154,
+            "target_incoming_change": 1.5165133667015382,
+            "transmitted_change_target": 1.5165133667012605,
+            "identity_without_tonic_term_max_abs": 61.53846153846182,
+            "identity_with_tonic_term_max_abs": 2.4291679778798425e-12
+          },
+          {
+            "window": 2,
+            "target_change": 63.025578906143835,
+            "tonic_term": 61.53846153846154,
+            "target_incoming_change": 1.4871173676822949,
+            "transmitted_change_target": 1.4871173676815133,
+            "identity_without_tonic_term_max_abs": 61.53846153846232,
+            "identity_with_tonic_term_max_abs": 2.1829205110179828e-12
+          }
+        ],
+        "mean_drive_log_ratio": 0.17290390693070062,
+        "settling_blocks": {
+          "all_parcel": 15,
+          "target_export": 12,
+          "target_summary": {
+            "last_shadow_block": {
+              "t_end": 40.0,
+              "rate_mean": 0.6238080740159031,
+              "incoming_mean": -2.6320370903113806
+            },
+            "scored_blocks": {
+              "rate_mean_min": 0.6225229152992009,
+              "rate_mean_max": 0.6250171623287786,
+              "incoming_mean_min": -2.774828232206897,
+              "incoming_mean_max": -2.53082538952871
+            },
+            "last_shadow_block_inside_scored_range": true,
+            "rate_slope_per_s": {
+              "second_half_of_shadow": null,
+              "scored_windows": 2.453230776390663e-06
+            },
+            "incoming_slope_per_s": {
+              "second_half_of_shadow": null,
+              "scored_windows": 0.00028062305398127634
+            },
+            "note": "block means of the target's raw rate and incoming input; the range of the scored blocks is descriptive context and not an equivalence margin"
+          }
+        }
+      },
+      {
+        "kind": "D_minus1",
+        "ic": 1402,
+        "reference": "D",
+        "bold_fixed_iso_log_ratio": [
+          0.763328480915299,
+          0.6844600539097305
+        ],
+        "rate_iso_log_ratio": [
+          0.5713534598706009,
+          0.027421655673802937
+        ],
+        "target_mean_rel": [
+          -0.09449783510337051,
+          -0.09354699065262972
+        ],
+        "target_gamma_ratio": [
+          0.49599807989791095,
+          0.5100421082790991
+        ],
+        "regime_review_screen": [
+          false,
+          false
+        ],
+        "compact_target_f_hz": [
+          41.56265672209413,
+          41.594410798109124
+        ],
+        "frozen_transmission_identity_max_abs": [
+          1.9050039323786905e-12,
+          2.0181634141636096e-12
+        ],
+        "delivered_input": [
+          {
+            "window": 1,
+            "target_change": -0.7217849608926485,
+            "tonic_term": 0.0,
+            "target_incoming_change": -0.7217849608926485,
+            "transmitted_change_target": -0.7217849608916748,
+            "identity_without_tonic_term_max_abs": 1.9050039323786905e-12,
+            "identity_with_tonic_term_max_abs": 1.9050039323786905e-12
+          },
+          {
+            "window": 2,
+            "target_change": -0.7397918765268514,
+            "tonic_term": 0.0,
+            "target_incoming_change": -0.7397918765268514,
+            "transmitted_change_target": -0.7397918765288696,
+            "identity_without_tonic_term_max_abs": 2.0181634141636096e-12,
+            "identity_with_tonic_term_max_abs": 2.0181634141636096e-12
+          }
+        ],
+        "mean_drive_log_ratio": -0.028376902956140072,
+        "settling_blocks": {
+          "all_parcel": 15,
+          "target_export": 12,
+          "target_summary": null
+        }
+      },
+      {
+        "kind": "D_minus1",
+        "ic": 1401,
+        "reference": "D",
+        "bold_fixed_iso_log_ratio": [
+          0.6539165695618666,
+          0.6621680120498942
+        ],
+        "rate_iso_log_ratio": [
+          0.6223629676192776,
+          0.2294280529086385
+        ],
+        "target_mean_rel": [
+          -0.09427775814046535,
+          -0.09414241047906091
+        ],
+        "target_gamma_ratio": [
+          0.4988229286051103,
+          0.5065378897179964
+        ],
+        "regime_review_screen": [
+          true,
+          false
+        ],
+        "compact_target_f_hz": [
+          41.57626101996632,
+          41.59504787164833
+        ],
+        "frozen_transmission_identity_max_abs": [
+          2.1731505484012814e-12,
+          2.3391288905827423e-12
+        ],
+        "delivered_input": [
+          {
+            "window": 1,
+            "target_change": -0.7526622760599366,
+            "tonic_term": 0.0,
+            "target_incoming_change": -0.7526622760599366,
+            "transmitted_change_target": -0.7526622760595187,
+            "identity_without_tonic_term_max_abs": 2.1731505484012814e-12,
+            "identity_with_tonic_term_max_abs": 2.1731505484012814e-12
+          },
+          {
+            "window": 2,
+            "target_change": -0.7868570001578519,
+            "tonic_term": 0.0,
+            "target_incoming_change": -0.7868570001578519,
+            "transmitted_change_target": -0.7868570001565516,
+            "identity_without_tonic_term_max_abs": 2.3391288905827423e-12,
+            "identity_with_tonic_term_max_abs": 2.3391288905827423e-12
+          }
+        ],
+        "mean_drive_log_ratio": -0.02850441136833571,
+        "settling_blocks": {
+          "all_parcel": 15,
+          "target_export": 12,
+          "target_summary": null
+        }
+      }
+    ],
+    "report_path_on_fixture": {
+      "base": {
+        "records": [
+          "s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+          "s3b_tdcsdeepDnative_a1_b-1.5_ell0.45_ic1401_dt0.25ms"
+        ],
+        "dose_entry": "native",
+        "regime_screens": {
+          "1402": {
+            "windows": [
+              false,
+              false
+            ],
+            "status": "unflagged"
+          },
+          "1401": {
+            "windows": [
+              false,
+              false
+            ],
+            "status": "unflagged"
+          }
+        },
+        "equal_ic_mean": {
+          "rate_iso": 0.8352779127984312,
+          "bold_fixed_iso": 0.4141153692180168,
+          "bold_own_iso": 0.0683792914845918,
+          "drive_iso": 0.5757281231537336,
+          "target_rate_rms": 1.1270435240864305
+        },
+        "equal_ic_mean_withheld": {},
+        "markdown_lines": 22,
+        "covariance_total_variance_ratio": [
+          [
+            1.2533674519599283,
+            1.473149532993348
+          ],
+          [
+            2.7543722460639763,
+            1.0304992324881823
+          ]
+        ],
+        "fc_mean_change": [
+          [
+            0.012741492564248842,
+            -0.24114711095075686
+          ],
+          [
+            0.07351531762741348,
+            -0.11079702261463256
+          ]
+        ]
+      },
+      "arm": {
+        "records": [
+          "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+          "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1401_dt0.25ms"
+        ],
+        "dose_entry": "neg100",
+        "regime_screens": {
+          "1402": {
+            "windows": [
+              false,
+              false
+            ],
+            "status": "unflagged"
+          },
+          "1401": {
+            "windows": [
+              true,
+              false
+            ],
+            "status": "mixed"
+          }
+        },
+        "equal_ic_mean": {
+          "rate_iso": null,
+          "bold_fixed_iso": null,
+          "bold_own_iso": null,
+          "drive_iso": null,
+          "target_rate_rms": null
+        },
+        "equal_ic_mean_withheld": {
+          "rate_iso": "regime-review screen set in IC 1401 window 1",
+          "bold_fixed_iso": "regime-review screen set in IC 1401 window 1",
+          "bold_own_iso": "regime-review screen set in IC 1401 window 1",
+          "drive_iso": "regime-review screen set in IC 1401 window 1",
+          "target_rate_rms": "regime-review screen set in IC 1401 window 1"
+        },
+        "markdown_lines": 22,
+        "covariance_total_variance_ratio": [
+          [
+            2.1454063371540952,
+            1.982700994815025
+          ],
+          [
+            1.923057147048841,
+            1.9389915378141458
+          ]
+        ],
+        "fc_mean_change": [
+          [
+            0.007496812210098978,
+            0.08977683256839741
+          ],
+          [
+            0.11607670138990635,
+            0.07247701226933852
+          ]
+        ]
+      }
+    },
+    "refusals": {
+      "rehashed_stage_input_in_a_replayed_chunk": "ValueError: Independent replay of a chunk differs from the recorded state at its end",
+      "rehashed_post_step_input": "ValueError: Retained post-step input differs from the first-stage input of the next step",
+      "rehashed_tonic_input": "ValueError: Tonic input or field of the stage file differs from the record",
+      "rehashed_final_state": "ValueError: Final target state of the stage file differs from the archive",
+      "rehashed_truncated": "ValueError: Stage inputs have another shape, type or nonfinite values",
+      "rehashed_missing_key": "ValueError: Stage file keys differ",
+      "stage_ledger_hash_differs": "ValueError: Stage file hash differs between file, result, sidecar and ledger",
+      "result_without_stage_inputs": "ValueError: Result carries no stage inputs",
+      "tonic_other_declared_increment": "ValueError: Case does not declare the tonic state D",
+      "tonic_result_native_input": "ValueError: Kernel did not integrate the declared tonic input, field and accepted initial vector",
+      "tonic_reference_with_tonic_state": "ValueError: Tonic state of the reference differs from the design of the phase",
+      "tonic_ledger_differs": "ValueError: Ledger tonic input differs from the result",
+      "arm_reference_without_tonic_state": "ValueError: Tonic state of the reference differs from the design of the phase",
+      "shadow_chain_differs": "ValueError: Shadow-state chain of the arm differs from that of its baseline",
+      "shadow_against_the_untreated_native": "ValueError: Archived onset diagnostics of the arm and its baseline differ in the shadow interval, or agree after it",
+      "shadow_arm_against_itself": "ValueError: Archived onset diagnostics of the arm and its baseline differ in the shadow interval, or agree after it"
+    },
+    "scope": "saved compressed fixture records of the worker, read only; evidence on the report's read path and checks, not on the tonic state: the fixture is one tenth of the production length and its numbers are implementation values"
+  },
+  "manifest_admission": {
+    "status": "pass",
+    "folder": "notes/2026-11-28_klaus_tdcsdeep/arm",
+    "phase": "arm",
+    "manifest_sha256": "8b2f84f4db5824cb7acc88132564d7ecfcd52465d6d9835789818119e155d15e",
+    "queue_sha256": "0cbdd520149bc9c1d7fea92fc94d7d52c4ca8dbfb33e83c3e9e216dc028a0e48",
+    "first_refusals": [
+      "ValueError: Undeclared or missing cases",
+      "ValueError: Undeclared or missing results"
+    ],
+    "workers": 2,
+    "ids": [
+      "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+      "s3b_tdcsdeepDneg100_a1_b-1.5_ell0.45_ic1401_dt0.25ms"
+    ],
+    "scope": "the phase's real manifest, queue, checks and fixture with a synthetic ledger of the launcher's shape; manifest- and ledger-level requirements only"
+  },
+  "status": "pass",
+  "scope": "Saved accepted records, the saved fixture records of the worker and temporary copies only; no simulations and no evidence on the tonic state."
+}

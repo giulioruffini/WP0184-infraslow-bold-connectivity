@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-10-23T18:57:03.931142+02:00",
+  "reviewed_commit": "ab68e2f",
+  "source_pins": 119,
+  "pin_mismatches": [],
+  "launch_problems": [],
+  "fixture_admission": {
+    "release": "fixture",
+    "declared": 2,
+    "admitted": 2,
+    "problems": [],
+    "partial": false,
+    "fixture": true
+  },
+  "report_integer_key_witness": {
+    "purpose": "Only indexing: the same accepted compressed record is deliberately reused under all four integer state/path keys. No new simulation or scientific replication is implied.",
+    "expected_dependence_rows": 32,
+    "actual_dependence_rows": 0,
+    "defect_reproduced": true
+  },
+  "startup_retirement_gate_source_review": {
+    "witness_computed": true,
+    "worker_raises_when_witness_false": false,
+    "scratch_retirement_depends_on_component_closure_only": true,
+    "parent_rejects_startup_after_retirement": true
+  },
+  "fixture_startup_labels": {
+    "requested_600s_outside_300s_fixture": true,
+    "nearest_time_is_silently_substituted": true
+  },
+  "release": false
+}

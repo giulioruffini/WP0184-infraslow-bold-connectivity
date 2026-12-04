@@ -1,0 +1,103 @@
+{
+ "rows": [
+  {
+   "kind": "block_open",
+   "block": "fit_slcal",
+   "release": "c8cf0b4",
+   "spec": "18105b0",
+   "t0": 1792693898.6337411,
+   "t_end": 1792701037.5453093,
+   "reused_benchmark_s": 61.08843183517456,
+   "workers": 1,
+   "rss_ceiling_gb": 40.0,
+   "checks_sha": "e4f9488cd99419325cc4ef9983ce33ebf61b877653e78a58c828194d4d843a9c",
+   "targets": {
+    "plus": "a0cd12171333a288ee1a474b749e542d27373eec37f58ecccc261b4c34112c4f",
+    "minus": "0929aa053be7bd20104315a97980b1bf89e838d2b8d1496fe8d9f718a9e475e0"
+   },
+   "driver_sha256": "efee61597320342710d9c21e61d3cb0d3f8b453d4aadb8cc2f5d7c5ffc21d971",
+   "time": 1792693898.634006
+  },
+  {
+   "kind": "calibration_done",
+   "exit_code": 0,
+   "rss_monitor_max_gb": 24.650760192,
+   "error": null,
+   "calibration_sha256": "ed9d434ad807e3af3c5411165045a099e0d7df014010d879049887a86e5ee1e8",
+   "selected": {
+    "plus": [
+     0.02209708691207961,
+     -0.004701610398038625
+    ],
+    "minus": [
+     1.0,
+     0.0
+    ]
+   },
+   "time": 1792694549.8868449
+  },
+  {
+   "kind": "production_queue",
+   "sha256": "e87e82f8d2d56d170a12467b6b17976c4bb8974b10769744d71f8ef5be06be5a",
+   "ids": [
+    "slcal_plus_ic1402",
+    "slcal_plus_ic1401",
+    "slcal_minus_seed4101",
+    "slcal_minus_seed4102"
+   ],
+   "problems": [],
+   "branches_without_selection": [],
+   "time": 1792694550.201545
+  },
+  {
+   "kind": "job_start",
+   "job": "slcal_plus_ic1402",
+   "t0": 1792694550.202077,
+   "free_gb": 143.175651328,
+   "time": 1792694550.202086
+  },
+  {
+   "kind": "job_failed",
+   "job": "slcal_plus_ic1402",
+   "wall_s": 162.48665499687195,
+   "exit_code": -15,
+   "rss_monitor_max_gb": 40.044363776,
+   "error": "rss 40.0 GB above the ceiling",
+   "acceptance": null,
+   "scratch_kept": null,
+   "time": 1792694712.68874
+  },
+  {
+   "kind": "submissions_stopped",
+   "reason": "stopped after slcal_plus_ic1402",
+   "time": 1792694712.689447
+  },
+  {
+   "kind": "job_skipped",
+   "job": "slcal_plus_ic1401",
+   "reason": "stopped after slcal_plus_ic1402",
+   "time": 1792694712.6902301
+  },
+  {
+   "kind": "job_skipped",
+   "job": "slcal_minus_seed4101",
+   "reason": "stopped after slcal_plus_ic1402",
+   "time": 1792694712.690836
+  },
+  {
+   "kind": "job_skipped",
+   "job": "slcal_minus_seed4102",
+   "reason": "stopped after slcal_plus_ic1402",
+   "time": 1792694712.691485
+  },
+  {
+   "kind": "block_done",
+   "block": "fit_slcal",
+   "release": "c8cf0b4",
+   "t1": 1792694712.69195,
+   "wall_s": 814.0582089424133,
+   "stopped": "stopped after slcal_plus_ic1402",
+   "time": 1792694712.6919549
+  }
+ ]
+}

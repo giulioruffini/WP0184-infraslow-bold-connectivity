@@ -1,0 +1,151 @@
+{
+ "kind": "benchmark",
+ "release": "ef92f93",
+ "release_commit": "ef92f938df7f7ab5daa8c7a54b7fb66d23b6e912",
+ "git_head": "ef92f938df7f7ab5daa8c7a54b7fb66d23b6e912",
+ "time": "2026-11-29 11:59:55 CET",
+ "t": 1795949995.574485,
+ "audit": {
+  "path": "notes/2026-11-29_kaiti_tdcslong_review/release_audit.json",
+  "sha256": "dec2a6ff135085afd19c7b795af804ec2383a7f7393eeb374de9cbe25e17fa84",
+  "pass_all": true,
+  "queue_sha256": "c5419cba562860d8946a91ff08cca5d1375e14aa942f090f9c46a93c90d54210",
+  "problems": []
+ },
+ "release_pins": {
+  "n": 147,
+  "mismatches": {}
+ },
+ "reads": {
+  "ps": {
+   "ok": true,
+   "error": null,
+   "cmd": "ps -axo pid=,ppid=,rss=,etime=,command="
+  },
+  "status": {
+   "ok": true,
+   "error": null,
+   "cmd": "git status --short --"
+  },
+  "power": {
+   "ok": true,
+   "error": null,
+   "cmd": "pmset -g batt"
+  },
+  "release_read": {
+   "ok": true,
+   "error": null,
+   "cmd": "git rev-parse --verify ef92f93^{commit}"
+  },
+  "head_read": {
+   "ok": true,
+   "error": null,
+   "cmd": "git rev-parse --verify HEAD^{commit}"
+  },
+  "diff": {
+   "ok": true,
+   "error": null,
+   "cmd": "git diff --name-only ef92f93"
+  }
+ },
+ "pinned_changed_since_release": [],
+ "pinned_modified_uncommitted": [],
+ "pinned_untracked": [
+  "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.json",
+  "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.npz",
+  "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms.json",
+  "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms.npz"
+ ],
+ "queue_sha256": "c5419cba562860d8946a91ff08cca5d1375e14aa942f090f9c46a93c90d54210",
+ "manifest_sha256": "2a2146811ee8f02ab822bfb2c5b34408e6d49a27e069eabba8d198a9665134b5",
+ "manifest_queue_sha256": "c5419cba562860d8946a91ff08cca5d1375e14aa942f090f9c46a93c90d54210",
+ "manifest_pin": "2a2146811ee8f02ab822bfb2c5b34408e6d49a27e069eabba8d198a9665134b5",
+ "queue_ids": [
+  "s3b_tdcslongBUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms",
+  "s3b_tdcslongBRnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms"
+ ],
+ "sources": {
+  "manuscript/code/ping/r1_tdcslong.py": "9a97f18138c5ad7e7851d6dd5b58d056e1de290965b60671ba4b0a0b74f34e4a",
+  "manuscript/code/ping/r1_tdcslong_check.py": "12b4bfc4bcde397bd0356d71f0d33aac1c1db90acc6e50a5ce2e893f8cfbb8d6",
+  "manuscript/code/ping/r1_tdcslong_run.py": "35ebd0abfb331f82b1bf9ff05f950ff5475f6292b08ff596a6dc8cd6fc5cc7a6",
+  "manuscript/code/ping/r1_tdcslong_report.py": "3364d6feb0633def1e3c9eb62dcc5c7127d94116289b83d8b3c56c8de9e4b6e1"
+ },
+ "worker_pins": 118,
+ "launch_problems": [],
+ "other_workers_frozen_call": [],
+ "workers_in_checked_listing": [],
+ "process_listing_problem": null,
+ "ledger": {
+  "exists": false,
+  "attempts_of_this_release": 0,
+  "problems": [],
+  "accepted": []
+ },
+ "budget": {
+  "budget_s": 9688.030090332031,
+  "spent_s": 0.0,
+  "problems": []
+ },
+ "production_scratch": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fit_tdcslong",
+ "production_scratch_files": 0,
+ "production_scratch_errors": [],
+ "fixture_flags": {
+  "notes/2026-11-28_klaus_tdcsup/FIXTURES_ALLOWED": false,
+  "notes/2026-11-28_klaus_tdcslong/FIXTURES_ALLOWED": false
+ },
+ "memory_level": 58,
+ "memory_level_required": 35,
+ "free_gb": 676.4,
+ "free_gb_required": 145.36608487,
+ "workers": 2,
+ "gates": {
+  "est_record_s": 4694.015045166016,
+  "block_ceiling_s": 9688.030090332031,
+  "min_free_gb": 72.683042435
+ },
+ "runtime": {
+  "workers": 2,
+  "coordinator": "manuscript/code/ping/r1_tdcsdose_run.py",
+  "coordinator_sha256": "0a87671de5de906761c4761273c43d6afcd6411739e2351b08d21836d383fcff",
+  "launcher": "manuscript/code/ping/r1_tdcslong_run.py",
+  "guards": {
+   "stagger_s": 300.0,
+   "memory_level_second_start": 35,
+   "memory_level_runtime": 15,
+   "rss_ceiling_gb": 45.0,
+   "rss_sum_ceiling_gb": 70.0,
+   "poll_s": 0.5,
+   "kill_wait_s": 60.0,
+   "accept_grace_s": 120.0,
+   "gate_timeout_s": 120.0,
+   "min_free_gb": 72.683042435,
+   "margin_gb": 10.0,
+   "block_ceiling_s": 9688.030090332031
+  },
+  "est_record_s": 4694.015045166016,
+  "gates_kind": "benchmark",
+  "budget": "guards.block_ceiling_s is the elapsed budget of the whole queue of this manifest, cumulative over the attempts of a release; a continuation attempt receives what the earlier attempts left"
+ },
+ "power": "Now drawing from 'AC Power'",
+ "conditions": {
+  "audit_usable": true,
+  "release_is_a_commit": true,
+  "pins_match": true,
+  "no_pinned_tracked_file_modified": true,
+  "queue_is_released": true,
+  "manifest_pinned": true,
+  "file_gate_clean": true,
+  "process_listing_known": true,
+  "no_other_worker": true,
+  "no_earlier_attempt": true,
+  "budget_available": true,
+  "production_scratch_readable": true,
+  "production_scratch_empty": true,
+  "fixture_permissions_withdrawn": true,
+  "memory": true,
+  "disk": true,
+  "mains": true
+ },
+ "pass_all": true,
+ "gate_sha256": "91ec5255ee20f852808b1d087adc6f0597bf45404c1d907186045ad76525368b"
+}

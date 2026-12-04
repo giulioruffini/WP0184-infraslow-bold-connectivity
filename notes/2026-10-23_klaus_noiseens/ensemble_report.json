@@ -1,0 +1,2821 @@
+{
+ "created": "2026-10-23 15:14:19 CEST",
+ "admission": {
+  "release": "496fdb6",
+  "declared": 8,
+  "admitted": 8,
+  "problems": [],
+  "partial": false
+ },
+ "sources": {
+  "ping_seed4201": {
+   "archive": "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.npz",
+   "sha256": "d6251774a0b8b7534f8cd5764667bade5e5ef661f20e8f20e6091fed12567ad3"
+  },
+  "ping_seed4202": {
+   "archive": "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms.npz",
+   "sha256": "29434a22d562f88ae9c23e41cfb30980a42590b1d259e798ae2e82d8a558a7c9"
+  },
+  "ping_seed4203": {
+   "archive": "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4203_dt0.25ms.npz",
+   "sha256": "bc4edd134c2fa17184d368a2827f3a619eff93c88655a2649fc4335e334be1de"
+  },
+  "ping_seed4204": {
+   "archive": "notes/2026-10-23_klaus_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4204_dt0.25ms.npz",
+   "sha256": "0db9a460175de55ec6d84008b8671a9f7c3807b9fceab7db57160818741ec5a2"
+  },
+  "sl_seed5201": {
+   "archive": "notes/2026-10-23_klaus_noiseens/records/slcal_minus_seed5201_X1.npz",
+   "sha256": "f4a7f22c8c30f9f1387a0f14043b1d3e36ac083bfd2b689ca6c4adcc49de583a"
+  },
+  "sl_seed5202": {
+   "archive": "notes/2026-10-23_klaus_noiseens/records/slcal_minus_seed5202_X1.npz",
+   "sha256": "156cc58c55c8b3cdb137b4689aad4b1f6238a60359a69e1e5d74b6649010eec6"
+  },
+  "sl_seed5203": {
+   "archive": "notes/2026-10-23_klaus_noiseens/records/slcal_minus_seed5203_X1.npz",
+   "sha256": "24c02f0705ce106362b5f58e6f1fa3db3423996f6067b56484dfe2aa3a8a6d7d"
+  },
+  "sl_seed5204": {
+   "archive": "notes/2026-10-23_klaus_noiseens/records/slcal_minus_seed5204_X1.npz",
+   "sha256": "58d7616fc5e5f96bcad7ddca028bcc0b993a337befe43ef8a4fdf8e5560250fe"
+  }
+ },
+ "inputs": {
+  "empirical_target": "manuscript/code/data/fc_enigma_hcp/funcMatrix_with_sctx.csv",
+  "empirical_target_sha256": "623b719ee4de65e2eed119e31ed400b4d21187978c5655a2d02ce21a72c75058",
+  "empirical_target_pinned_sha256": "623b719ee4de65e2eed119e31ed400b4d21187978c5655a2d02ce21a72c75058",
+  "sc_W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+  "report_script_sha256": "f127a6175c5f8c98a9a619d3fd93591eabed3e9ece126c22f00064f35600388f"
+ },
+ "scope": "Production ensemble records of fit_noiseens. Seeds per model: PING- [4201, 4202, 4203, 4204], SL- [5201, 5202, 5203, 5204]. Seeds are disjoint across models, so every cross-model pairing is a crossed path (different PCG64 paths of the same specified noise process). Signed FC over 82 nodes, 3,321 edges, primary ISO band, absolute windows [1000, 2000) and [2000, 3000) s. Ensemble mean FC is the mean of per-seed FCs; the FC of the averaged covariance is a labeled diagnostic. The empirical score uses the fitting target and convention (rectify, cap, Fisher), not held-out validation. Pairings share records and are not independent statistical replicates; ranges are not confidence intervals; four seeds bound an initial ensemble and do not certify equivalence.",
+ "closure_tolerance": 1e-09,
+ "records": [
+  {
+   "model": "ping",
+   "seed": 4201,
+   "window": 1,
+   "closure": 1.1816165441726608e-14,
+   "spectral_scale": 1.3333333333333334e-12,
+   "component_power_witness_max_rel": 9.114713476292042e-15,
+   "rate_flags": 0,
+   "drive_flags": 0,
+   "BOLD_flags": 0,
+   "rate_power_median": 3.031670510691416e-06,
+   "drive_power_median": 2.52806229624439,
+   "BOLD_power_median": 2.6390360879019776e-07,
+   "BOLD_local_incoming_power_median": 3.283348588282668e-08,
+   "BOLD_local_incoming_resolution": "unassessed: the inherited low-band flag needs the component's full-spectrum variance, which is not archived; finite coefficients, positive band variance and closure checked",
+   "rate_r_sc": 0.3044877712858868,
+   "drive_r_sc": 0.3062495097437465,
+   "BOLD_r_sc": 0.30089594905421463,
+   "BOLD_local_incoming_r_sc": 0.650674669805143
+  },
+  {
+   "model": "ping",
+   "seed": 4201,
+   "window": 2,
+   "closure": 1.1816165441726608e-14,
+   "spectral_scale": 1.3333333333333334e-12,
+   "component_power_witness_max_rel": 9.114713476292042e-15,
+   "rate_flags": 0,
+   "drive_flags": 0,
+   "BOLD_flags": 0,
+   "rate_power_median": 3.147552500452248e-06,
+   "drive_power_median": 2.6288134422376146,
+   "BOLD_power_median": 2.709678267125831e-07,
+   "BOLD_local_incoming_power_median": 3.4393440043938355e-08,
+   "BOLD_local_incoming_resolution": "unassessed: the inherited low-band flag needs the component's full-spectrum variance, which is not archived; finite coefficients, positive band variance and closure checked",
+   "rate_r_sc": 0.31102704534270625,
+   "drive_r_sc": 0.3193107033328538,
+   "BOLD_r_sc": 0.3190576993294258,
+   "BOLD_local_incoming_r_sc": 0.6700979412458957
+  },
+  {
+   "model": "ping",
+   "seed": 4202,
+   "window": 1,
+   "closure": 1.1780135995636675e-14,
+   "spectral_scale": 1.3333333333333334e-12,
+   "component_power_witness_max_rel": 7.5875895048219e-15,
+   "rate_flags": 0,
+   "drive_flags": 0,
+   "BOLD_flags": 0,
+   "rate_power_median": 3.1901371244335383e-06,
+   "drive_power_median": 2.620487871144489,
+   "BOLD_power_median": 2.708174532413756e-07,
+   "BOLD_local_incoming_power_median": 3.6255578852826026e-08,
+   "BOLD_local_incoming_resolution": "unassessed: the inherited low-band flag needs the component's full-spectrum variance, which is not archived; finite coefficients, positive band variance and closure checked",
+   "rate_r_sc": 0.35429563530772484,
+   "drive_r_sc": 0.358375265299336,
+   "BOLD_r_sc": 0.3546476847921498,
+   "BOLD_local_incoming_r_sc": 0.6456743422904088
+  },
+  {
+   "model": "ping",
+   "seed": 4202,
+   "window": 2,
+   "closure": 1.1780135995636675e-14,
+   "spectral_scale": 1.3333333333333334e-12,
+   "component_power_witness_max_rel": 7.5875895048219e-15,
+   "rate_flags": 0,
+   "drive_flags": 0,
+   "BOLD_flags": 0,
+   "rate_power_median": 3.102556886790479e-06,
+   "drive_power_median": 2.575315259612957,
+   "BOLD_power_median": 2.6972260577022885e-07,
+   "BOLD_local_incoming_power_median": 3.632829722080468e-08,
+   "BOLD_local_incoming_resolution": "unassessed: the inherited low-band flag needs the component's full-spectrum variance, which is not archived; finite coefficients, positive band variance and closure checked",
+   "rate_r_sc": 0.3239475765264597,
+   "drive_r_sc": 0.3336396696974051,
+   "BOLD_r_sc": 0.33599846631311375,
+   "BOLD_local_incoming_r_sc": 0.63765739145012
+  },
+  {
+   "model": "ping",
+   "seed": 4203,
+   "window": 1,
+   "closure": 1.1996470274292488e-14,
+   "spectral_scale": 1.3333333333333334e-12,
+   "component_power_witness_max_rel": 7.910119698118707e-15,
+   "rate_flags": 0,
+   "drive_flags": 0,
+   "BOLD_flags": 0,
+   "rate_power_median": 2.9812136818961883e-06,
+   "drive_power_median": 2.496294125937589,
+   "BOLD_power_median": 2.602618523728441e-07,
+   "BOLD_local_incoming_power_median": 3.533136489427612e-08,
+   "BOLD_local_incoming_resolution": "unassessed: the inherited low-band flag needs the component's full-spectrum variance, which is not archived; finite coefficients, positive band variance and closure checked",
+   "rate_r_sc": 0.27306232655926765,
+   "drive_r_sc": 0.27574108316216805,
+   "BOLD_r_sc": 0.271626261427229,
+   "BOLD_local_incoming_r_sc": 0.6318282577981857
+  },
+  {
+   "model": "ping",
+   "seed": 4203,
+   "window": 2,
+   "closure": 1.1996470274292488e-14,
+   "spectral_scale": 1.3333333333333334e-12,
+   "component_power_witness_max_rel": 7.910119698118707e-15,
+   "rate_flags": 0,
+   "drive_flags": 0,
+   "BOLD_flags": 0,
+   "rate_power_median": 2.9956837463186513e-06,
+   "drive_power_median": 2.4964068835262365,
+   "BOLD_power_median": 2.609695577385484e-07,
+   "BOLD_local_incoming_power_median": 3.365907378751165e-08,
+   "BOLD_local_incoming_resolution": "unassessed: the inherited low-band flag needs the component's full-spectrum variance, which is not archived; finite coefficients, positive band variance and closure checked",
+   "rate_r_sc": 0.29705801016461975,
+   "drive_r_sc": 0.2963964208469635,
+   "BOLD_r_sc": 0.2940011923360121,
+   "BOLD_local_incoming_r_sc": 0.612284805783286
+  },
+  {
+   "model": "ping",
+   "seed": 4204,
+   "window": 1,
+   "closure": 1.1852604925305687e-14,
+   "spectral_scale": 1.3333333333333334e-12,
+   "component_power_witness_max_rel": 8.754656186345734e-15,
+   "rate_flags": 0,
+   "drive_flags": 0,
+   "BOLD_flags": 0,
+   "rate_power_median": 3.156642244840682e-06,
+   "drive_power_median": 2.592387275314019,
+   "BOLD_power_median": 2.7060306145389207e-07,
+   "BOLD_local_incoming_power_median": 3.607813100150347e-08,
+   "BOLD_local_incoming_resolution": "unassessed: the inherited low-band flag needs the component's full-spectrum variance, which is not archived; finite coefficients, positive band variance and closure checked",
+   "rate_r_sc": 0.3167672762802877,
+   "drive_r_sc": 0.32270258402588053,
+   "BOLD_r_sc": 0.32242015028242627,
+   "BOLD_local_incoming_r_sc": 0.6363696480987905
+  },
+  {
+   "model": "ping",
+   "seed": 4204,
+   "window": 2,
+   "closure": 1.1852604925305687e-14,
+   "spectral_scale": 1.3333333333333334e-12,
+   "component_power_witness_max_rel": 8.754656186345734e-15,
+   "rate_flags": 0,
+   "drive_flags": 0,
+   "BOLD_flags": 0,
+   "rate_power_median": 2.9651341671842082e-06,
+   "drive_power_median": 2.4679622066979556,
+   "BOLD_power_median": 2.5434030279318253e-07,
+   "BOLD_local_incoming_power_median": 3.322963619615179e-08,
+   "BOLD_local_incoming_resolution": "unassessed: the inherited low-band flag needs the component's full-spectrum variance, which is not archived; finite coefficients, positive band variance and closure checked",
+   "rate_r_sc": 0.35322549458253083,
+   "drive_r_sc": 0.3445256700247121,
+   "BOLD_r_sc": 0.33937724210743525,
+   "BOLD_local_incoming_r_sc": 0.6574037004120474
+  },
+  {
+   "model": "sl",
+   "seed": 5201,
+   "window": 1,
+   "closure": 6.2390400433081e-15,
+   "spectral_scale": 1.3333333333333334e-12,
+   "component_power_witness_max_rel": 7.082326203943083e-15,
+   "rate_flags": 0,
+   "drive_flags": 0,
+   "BOLD_flags": 0,
+   "rate_power_median": 2.2434906759487916e-06,
+   "drive_power_median": 2.3907098333466896,
+   "BOLD_power_median": 2.559198696465585e-07,
+   "BOLD_local_incoming_power_median": 2.4933700006551175e-08,
+   "BOLD_local_incoming_resolution": "unassessed: the inherited low-band flag needs the component's full-spectrum variance, which is not archived; finite coefficients, positive band variance and closure checked",
+   "rate_r_sc": 0.27569213344871984,
+   "drive_r_sc": 0.2759899041989976,
+   "BOLD_r_sc": 0.2741182810242021,
+   "BOLD_local_incoming_r_sc": 0.637709829945074
+  },
+  {
+   "model": "sl",
+   "seed": 5201,
+   "window": 2,
+   "closure": 6.2390400433081e-15,
+   "spectral_scale": 1.3333333333333334e-12,
+   "component_power_witness_max_rel": 7.082326203943083e-15,
+   "rate_flags": 0,
+   "drive_flags": 0,
+   "BOLD_flags": 0,
+   "rate_power_median": 2.1366774682034957e-06,
+   "drive_power_median": 2.2712546579291777,
+   "BOLD_power_median": 2.452772383672436e-07,
+   "BOLD_local_incoming_power_median": 2.2992362643393605e-08,
+   "BOLD_local_incoming_resolution": "unassessed: the inherited low-band flag needs the component's full-spectrum variance, which is not archived; finite coefficients, positive band variance and closure checked",
+   "rate_r_sc": 0.2717662388536151,
+   "drive_r_sc": 0.271893516968252,
+   "BOLD_r_sc": 0.2690458262848741,
+   "BOLD_local_incoming_r_sc": 0.6584727325228715
+  },
+  {
+   "model": "sl",
+   "seed": 5202,
+   "window": 1,
+   "closure": 6.167168643463899e-15,
+   "spectral_scale": 1.3333333333333334e-12,
+   "component_power_witness_max_rel": 3.945348998679363e-15,
+   "rate_flags": 0,
+   "drive_flags": 0,
+   "BOLD_flags": 0,
+   "rate_power_median": 2.2020197787184074e-06,
+   "drive_power_median": 2.3429527792787592,
+   "BOLD_power_median": 2.536053909471855e-07,
+   "BOLD_local_incoming_power_median": 2.3268240302008086e-08,
+   "BOLD_local_incoming_resolution": "unassessed: the inherited low-band flag needs the component's full-spectrum variance, which is not archived; finite coefficients, positive band variance and closure checked",
+   "rate_r_sc": 0.2186821461783625,
+   "drive_r_sc": 0.21817902837810133,
+   "BOLD_r_sc": 0.21708871589405224,
+   "BOLD_local_incoming_r_sc": 0.6243835609199756
+  },
+  {
+   "model": "sl",
+   "seed": 5202,
+   "window": 2,
+   "closure": 6.167168643463899e-15,
+   "spectral_scale": 1.3333333333333334e-12,
+   "component_power_witness_max_rel": 3.945348998679363e-15,
+   "rate_flags": 0,
+   "drive_flags": 0,
+   "BOLD_flags": 0,
+   "rate_power_median": 2.109507080933329e-06,
+   "drive_power_median": 2.2427863581561676,
+   "BOLD_power_median": 2.4340813280792224e-07,
+   "BOLD_local_incoming_power_median": 2.3494266190363777e-08,
+   "BOLD_local_incoming_resolution": "unassessed: the inherited low-band flag needs the component's full-spectrum variance, which is not archived; finite coefficients, positive band variance and closure checked",
+   "rate_r_sc": 0.2635382074004317,
+   "drive_r_sc": 0.26351728803625646,
+   "BOLD_r_sc": 0.26137521506965694,
+   "BOLD_local_incoming_r_sc": 0.666035171139954
+  },
+  {
+   "model": "sl",
+   "seed": 5203,
+   "window": 1,
+   "closure": 6.126593641714323e-15,
+   "spectral_scale": 1.3333333333333334e-12,
+   "component_power_witness_max_rel": 4.600015792580804e-15,
+   "rate_flags": 0,
+   "drive_flags": 0,
+   "BOLD_flags": 0,
+   "rate_power_median": 2.1112970004077034e-06,
+   "drive_power_median": 2.2368287997244947,
+   "BOLD_power_median": 2.376685265429666e-07,
+   "BOLD_local_incoming_power_median": 2.2101186076376475e-08,
+   "BOLD_local_incoming_resolution": "unassessed: the inherited low-band flag needs the component's full-spectrum variance, which is not archived; finite coefficients, positive band variance and closure checked",
+   "rate_r_sc": 0.2175570451240406,
+   "drive_r_sc": 0.21787829137273776,
+   "BOLD_r_sc": 0.21401884448715494,
+   "BOLD_local_incoming_r_sc": 0.6312743425252753
+  },
+  {
+   "model": "sl",
+   "seed": 5203,
+   "window": 2,
+   "closure": 6.126593641714323e-15,
+   "spectral_scale": 1.3333333333333334e-12,
+   "component_power_witness_max_rel": 4.600015792580804e-15,
+   "rate_flags": 0,
+   "drive_flags": 0,
+   "BOLD_flags": 0,
+   "rate_power_median": 2.202072120294122e-06,
+   "drive_power_median": 2.341202624261938,
+   "BOLD_power_median": 2.534916863854273e-07,
+   "BOLD_local_incoming_power_median": 2.434028293973176e-08,
+   "BOLD_local_incoming_resolution": "unassessed: the inherited low-band flag needs the component's full-spectrum variance, which is not archived; finite coefficients, positive band variance and closure checked",
+   "rate_r_sc": 0.2542243415614419,
+   "drive_r_sc": 0.25451459948418054,
+   "BOLD_r_sc": 0.2532325782615458,
+   "BOLD_local_incoming_r_sc": 0.6247964018171441
+  },
+  {
+   "model": "sl",
+   "seed": 5204,
+   "window": 1,
+   "closure": 6.2107671557348195e-15,
+   "spectral_scale": 1.3333333333333334e-12,
+   "component_power_witness_max_rel": 4.706168026615189e-15,
+   "rate_flags": 0,
+   "drive_flags": 0,
+   "BOLD_flags": 0,
+   "rate_power_median": 2.2048527795913626e-06,
+   "drive_power_median": 2.34386403991971,
+   "BOLD_power_median": 2.508751731425957e-07,
+   "BOLD_local_incoming_power_median": 2.2087115209624575e-08,
+   "BOLD_local_incoming_resolution": "unassessed: the inherited low-band flag needs the component's full-spectrum variance, which is not archived; finite coefficients, positive band variance and closure checked",
+   "rate_r_sc": 0.2309499034601274,
+   "drive_r_sc": 0.23085198880444657,
+   "BOLD_r_sc": 0.22912848508037736,
+   "BOLD_local_incoming_r_sc": 0.672076590308587
+  },
+  {
+   "model": "sl",
+   "seed": 5204,
+   "window": 2,
+   "closure": 6.2107671557348195e-15,
+   "spectral_scale": 1.3333333333333334e-12,
+   "component_power_witness_max_rel": 4.706168026615189e-15,
+   "rate_flags": 0,
+   "drive_flags": 0,
+   "BOLD_flags": 0,
+   "rate_power_median": 2.1853025552197764e-06,
+   "drive_power_median": 2.3230678724604648,
+   "BOLD_power_median": 2.4546710804819875e-07,
+   "BOLD_local_incoming_power_median": 2.3469124641948883e-08,
+   "BOLD_local_incoming_resolution": "unassessed: the inherited low-band flag needs the component's full-spectrum variance, which is not archived; finite coefficients, positive band variance and closure checked",
+   "rate_r_sc": 0.27653462391641437,
+   "drive_r_sc": 0.2769672929577128,
+   "BOLD_r_sc": 0.2736575541292009,
+   "BOLD_local_incoming_r_sc": 0.6590275068544672
+  }
+ ],
+ "within": [
+  {
+   "model": "ping",
+   "observable": "rate",
+   "window": 1,
+   "seed_a": 4201,
+   "seed_b": 4202,
+   "r": 0.14851521327341075,
+   "rmse": 0.141411457515991
+  },
+  {
+   "model": "ping",
+   "observable": "rate",
+   "window": 1,
+   "seed_a": 4201,
+   "seed_b": 4203,
+   "r": 0.11169445067083474,
+   "rmse": 0.1432948890516752
+  },
+  {
+   "model": "ping",
+   "observable": "rate",
+   "window": 1,
+   "seed_a": 4201,
+   "seed_b": 4204,
+   "r": 0.1708012302998641,
+   "rmse": 0.14138151881584454
+  },
+  {
+   "model": "ping",
+   "observable": "rate",
+   "window": 1,
+   "seed_a": 4202,
+   "seed_b": 4203,
+   "r": 0.11946914830315568,
+   "rmse": 0.1456862594630824
+  },
+  {
+   "model": "ping",
+   "observable": "rate",
+   "window": 1,
+   "seed_a": 4202,
+   "seed_b": 4204,
+   "r": 0.12859682351162313,
+   "rmse": 0.14705565335126783
+  },
+  {
+   "model": "ping",
+   "observable": "rate",
+   "window": 1,
+   "seed_a": 4203,
+   "seed_b": 4204,
+   "r": 0.09399003565616292,
+   "rmse": 0.14887975512079876
+  },
+  {
+   "model": "sl",
+   "observable": "rate",
+   "window": 1,
+   "seed_a": 5201,
+   "seed_b": 5202,
+   "r": 0.07156877677499948,
+   "rmse": 0.14840078147521948
+  },
+  {
+   "model": "sl",
+   "observable": "rate",
+   "window": 1,
+   "seed_a": 5201,
+   "seed_b": 5203,
+   "r": 0.0998794329491519,
+   "rmse": 0.14395766452920747
+  },
+  {
+   "model": "sl",
+   "observable": "rate",
+   "window": 1,
+   "seed_a": 5201,
+   "seed_b": 5204,
+   "r": 0.08660357931064683,
+   "rmse": 0.14501829091836257
+  },
+  {
+   "model": "sl",
+   "observable": "rate",
+   "window": 1,
+   "seed_a": 5202,
+   "seed_b": 5203,
+   "r": 0.06058923330399297,
+   "rmse": 0.14551605460801997
+  },
+  {
+   "model": "sl",
+   "observable": "rate",
+   "window": 1,
+   "seed_a": 5202,
+   "seed_b": 5204,
+   "r": 0.09061665606224684,
+   "rmse": 0.1420977903081572
+  },
+  {
+   "model": "sl",
+   "observable": "rate",
+   "window": 1,
+   "seed_a": 5203,
+   "seed_b": 5204,
+   "r": 0.04953663216984895,
+   "rmse": 0.14376615886182903
+  },
+  {
+   "model": "ping",
+   "observable": "rate",
+   "window": 2,
+   "seed_a": 4201,
+   "seed_b": 4202,
+   "r": 0.18238314758166727,
+   "rmse": 0.14061749153820594
+  },
+  {
+   "model": "ping",
+   "observable": "rate",
+   "window": 2,
+   "seed_a": 4201,
+   "seed_b": 4203,
+   "r": 0.12551620822023557,
+   "rmse": 0.14386219841133002
+  },
+  {
+   "model": "ping",
+   "observable": "rate",
+   "window": 2,
+   "seed_a": 4201,
+   "seed_b": 4204,
+   "r": 0.12719316350946402,
+   "rmse": 0.14480425289769094
+  },
+  {
+   "model": "ping",
+   "observable": "rate",
+   "window": 2,
+   "seed_a": 4202,
+   "seed_b": 4203,
+   "r": 0.16577517156795477,
+   "rmse": 0.14070156003080106
+  },
+  {
+   "model": "ping",
+   "observable": "rate",
+   "window": 2,
+   "seed_a": 4202,
+   "seed_b": 4204,
+   "r": 0.13646601160413824,
+   "rmse": 0.14478229421309172
+  },
+  {
+   "model": "ping",
+   "observable": "rate",
+   "window": 2,
+   "seed_a": 4203,
+   "seed_b": 4204,
+   "r": 0.14879662351248835,
+   "rmse": 0.14219427861075032
+  },
+  {
+   "model": "sl",
+   "observable": "rate",
+   "window": 2,
+   "seed_a": 5201,
+   "seed_b": 5202,
+   "r": 0.09075104684967512,
+   "rmse": 0.1426169302498579
+  },
+  {
+   "model": "sl",
+   "observable": "rate",
+   "window": 2,
+   "seed_a": 5201,
+   "seed_b": 5203,
+   "r": 0.07417023590009801,
+   "rmse": 0.14763105845377963
+  },
+  {
+   "model": "sl",
+   "observable": "rate",
+   "window": 2,
+   "seed_a": 5201,
+   "seed_b": 5204,
+   "r": 0.09067432943201471,
+   "rmse": 0.14519649404641513
+  },
+  {
+   "model": "sl",
+   "observable": "rate",
+   "window": 2,
+   "seed_a": 5202,
+   "seed_b": 5203,
+   "r": 0.09750629071576847,
+   "rmse": 0.14472997855689057
+  },
+  {
+   "model": "sl",
+   "observable": "rate",
+   "window": 2,
+   "seed_a": 5202,
+   "seed_b": 5204,
+   "r": 0.08107178605672748,
+   "rmse": 0.1451036228359161
+  },
+  {
+   "model": "sl",
+   "observable": "rate",
+   "window": 2,
+   "seed_a": 5203,
+   "seed_b": 5204,
+   "r": 0.07890849425298742,
+   "rmse": 0.14851729390922755
+  },
+  {
+   "model": "ping",
+   "observable": "drive",
+   "window": 1,
+   "seed_a": 4201,
+   "seed_b": 4202,
+   "r": 0.15950395834351327,
+   "rmse": 0.140114362754806
+  },
+  {
+   "model": "ping",
+   "observable": "drive",
+   "window": 1,
+   "seed_a": 4201,
+   "seed_b": 4203,
+   "r": 0.1129754584870559,
+   "rmse": 0.14241514938033742
+  },
+  {
+   "model": "ping",
+   "observable": "drive",
+   "window": 1,
+   "seed_a": 4201,
+   "seed_b": 4204,
+   "r": 0.1750631982042677,
+   "rmse": 0.14139761836732898
+  },
+  {
+   "model": "ping",
+   "observable": "drive",
+   "window": 1,
+   "seed_a": 4202,
+   "seed_b": 4203,
+   "r": 0.11273057569660162,
+   "rmse": 0.14551219237578555
+  },
+  {
+   "model": "ping",
+   "observable": "drive",
+   "window": 1,
+   "seed_a": 4202,
+   "seed_b": 4204,
+   "r": 0.14632327459696484,
+   "rmse": 0.14592233480177222
+  },
+  {
+   "model": "ping",
+   "observable": "drive",
+   "window": 1,
+   "seed_a": 4203,
+   "seed_b": 4204,
+   "r": 0.10404146262097362,
+   "rmse": 0.14841457517733653
+  },
+  {
+   "model": "sl",
+   "observable": "drive",
+   "window": 1,
+   "seed_a": 5201,
+   "seed_b": 5202,
+   "r": 0.07189456865424133,
+   "rmse": 0.14838186560306044
+  },
+  {
+   "model": "sl",
+   "observable": "drive",
+   "window": 1,
+   "seed_a": 5201,
+   "seed_b": 5203,
+   "r": 0.09991479251888198,
+   "rmse": 0.14393371991932147
+  },
+  {
+   "model": "sl",
+   "observable": "drive",
+   "window": 1,
+   "seed_a": 5201,
+   "seed_b": 5204,
+   "r": 0.08648335099786382,
+   "rmse": 0.14502551719733203
+  },
+  {
+   "model": "sl",
+   "observable": "drive",
+   "window": 1,
+   "seed_a": 5202,
+   "seed_b": 5203,
+   "r": 0.06081731462717504,
+   "rmse": 0.1455248988118219
+  },
+  {
+   "model": "sl",
+   "observable": "drive",
+   "window": 1,
+   "seed_a": 5202,
+   "seed_b": 5204,
+   "r": 0.09011042882252121,
+   "rmse": 0.14217376972219453
+  },
+  {
+   "model": "sl",
+   "observable": "drive",
+   "window": 1,
+   "seed_a": 5203,
+   "seed_b": 5204,
+   "r": 0.050479617828485604,
+   "rmse": 0.14372228048331248
+  },
+  {
+   "model": "ping",
+   "observable": "drive",
+   "window": 2,
+   "seed_a": 4201,
+   "seed_b": 4202,
+   "r": 0.2021817758216591,
+   "rmse": 0.13921482134130964
+  },
+  {
+   "model": "ping",
+   "observable": "drive",
+   "window": 2,
+   "seed_a": 4201,
+   "seed_b": 4203,
+   "r": 0.12905889098615714,
+   "rmse": 0.14430469013403396
+  },
+  {
+   "model": "ping",
+   "observable": "drive",
+   "window": 2,
+   "seed_a": 4201,
+   "seed_b": 4204,
+   "r": 0.1383154707636491,
+   "rmse": 0.14501894655349817
+  },
+  {
+   "model": "ping",
+   "observable": "drive",
+   "window": 2,
+   "seed_a": 4202,
+   "seed_b": 4203,
+   "r": 0.1674809216292159,
+   "rmse": 0.140724598880935
+  },
+  {
+   "model": "ping",
+   "observable": "drive",
+   "window": 2,
+   "seed_a": 4202,
+   "seed_b": 4204,
+   "r": 0.14743932268841076,
+   "rmse": 0.14429637344213753
+  },
+  {
+   "model": "ping",
+   "observable": "drive",
+   "window": 2,
+   "seed_a": 4203,
+   "seed_b": 4204,
+   "r": 0.1362680079254494,
+   "rmse": 0.14404613904019395
+  },
+  {
+   "model": "sl",
+   "observable": "drive",
+   "window": 2,
+   "seed_a": 5201,
+   "seed_b": 5202,
+   "r": 0.09092054773268766,
+   "rmse": 0.14258367333135052
+  },
+  {
+   "model": "sl",
+   "observable": "drive",
+   "window": 2,
+   "seed_a": 5201,
+   "seed_b": 5203,
+   "r": 0.07397895063635668,
+   "rmse": 0.14762682086375392
+  },
+  {
+   "model": "sl",
+   "observable": "drive",
+   "window": 2,
+   "seed_a": 5201,
+   "seed_b": 5204,
+   "r": 0.09108908167661807,
+   "rmse": 0.14517468756427107
+  },
+  {
+   "model": "sl",
+   "observable": "drive",
+   "window": 2,
+   "seed_a": 5202,
+   "seed_b": 5203,
+   "r": 0.09768725094517636,
+   "rmse": 0.14466771887909108
+  },
+  {
+   "model": "sl",
+   "observable": "drive",
+   "window": 2,
+   "seed_a": 5202,
+   "seed_b": 5204,
+   "r": 0.08140114322280391,
+   "rmse": 0.1450645983354561
+  },
+  {
+   "model": "sl",
+   "observable": "drive",
+   "window": 2,
+   "seed_a": 5203,
+   "seed_b": 5204,
+   "r": 0.0785945629190319,
+   "rmse": 0.14852176096120448
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD",
+   "window": 1,
+   "seed_a": 4201,
+   "seed_b": 4202,
+   "r": 0.15064885166635567,
+   "rmse": 0.14157811700995962
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD",
+   "window": 1,
+   "seed_a": 4201,
+   "seed_b": 4203,
+   "r": 0.11157335574881597,
+   "rmse": 0.14352396718599028
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD",
+   "window": 1,
+   "seed_a": 4201,
+   "seed_b": 4204,
+   "r": 0.17351616039021892,
+   "rmse": 0.1424159577604737
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD",
+   "window": 1,
+   "seed_a": 4202,
+   "seed_b": 4203,
+   "r": 0.10731974876064164,
+   "rmse": 0.14672574132067326
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD",
+   "window": 1,
+   "seed_a": 4202,
+   "seed_b": 4204,
+   "r": 0.14788199278406358,
+   "rmse": 0.14654819923316614
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD",
+   "window": 1,
+   "seed_a": 4203,
+   "seed_b": 4204,
+   "r": 0.1042747022087506,
+   "rmse": 0.1494827026844085
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD",
+   "window": 1,
+   "seed_a": 5201,
+   "seed_b": 5202,
+   "r": 0.07171861665763013,
+   "rmse": 0.1487869856851347
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD",
+   "window": 1,
+   "seed_a": 5201,
+   "seed_b": 5203,
+   "r": 0.09473175497537578,
+   "rmse": 0.1448597777186682
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD",
+   "window": 1,
+   "seed_a": 5201,
+   "seed_b": 5204,
+   "r": 0.08366812374894195,
+   "rmse": 0.14568826320731082
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD",
+   "window": 1,
+   "seed_a": 5202,
+   "seed_b": 5203,
+   "r": 0.05944224526240744,
+   "rmse": 0.1465197192603734
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD",
+   "window": 1,
+   "seed_a": 5202,
+   "seed_b": 5204,
+   "r": 0.09107412055759354,
+   "rmse": 0.14292804619545738
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD",
+   "window": 1,
+   "seed_a": 5203,
+   "seed_b": 5204,
+   "r": 0.049243064369442965,
+   "rmse": 0.14478493687860486
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD",
+   "window": 2,
+   "seed_a": 4201,
+   "seed_b": 4202,
+   "r": 0.20072782406286982,
+   "rmse": 0.14046962214542077
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD",
+   "window": 2,
+   "seed_a": 4201,
+   "seed_b": 4203,
+   "r": 0.12383147968172886,
+   "rmse": 0.1458131672524894
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD",
+   "window": 2,
+   "seed_a": 4201,
+   "seed_b": 4204,
+   "r": 0.13282364772753602,
+   "rmse": 0.1460646089271295
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD",
+   "window": 2,
+   "seed_a": 4202,
+   "seed_b": 4203,
+   "r": 0.17009324013882915,
+   "rmse": 0.14161102052676508
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD",
+   "window": 2,
+   "seed_a": 4202,
+   "seed_b": 4204,
+   "r": 0.14513925637489275,
+   "rmse": 0.14531799560414999
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD",
+   "window": 2,
+   "seed_a": 4203,
+   "seed_b": 4204,
+   "r": 0.1319443294386025,
+   "rmse": 0.14520981778255562
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD",
+   "window": 2,
+   "seed_a": 5201,
+   "seed_b": 5202,
+   "r": 0.0902478354375821,
+   "rmse": 0.14335748449990893
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD",
+   "window": 2,
+   "seed_a": 5201,
+   "seed_b": 5203,
+   "r": 0.07411328289058688,
+   "rmse": 0.14853924593707712
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD",
+   "window": 2,
+   "seed_a": 5201,
+   "seed_b": 5204,
+   "r": 0.09433769402220174,
+   "rmse": 0.14530431875406233
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD",
+   "window": 2,
+   "seed_a": 5202,
+   "seed_b": 5203,
+   "r": 0.0965340366458028,
+   "rmse": 0.14575803779795457
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD",
+   "window": 2,
+   "seed_a": 5202,
+   "seed_b": 5204,
+   "r": 0.07452835909733171,
+   "rmse": 0.14605335690802812
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD",
+   "window": 2,
+   "seed_a": 5203,
+   "seed_b": 5204,
+   "r": 0.0757390270959452,
+   "rmse": 0.1494490214469117
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "seed_a": 4201,
+   "seed_b": 4202,
+   "r": 0.6894556096367638,
+   "rmse": 0.13664523881517038
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "seed_a": 4201,
+   "seed_b": 4203,
+   "r": 0.6881782783365324,
+   "rmse": 0.13158950859104754
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "seed_a": 4201,
+   "seed_b": 4204,
+   "r": 0.7201952160110573,
+   "rmse": 0.13526695282899132
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "seed_a": 4202,
+   "seed_b": 4203,
+   "r": 0.6896609559271955,
+   "rmse": 0.12561272533748155
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "seed_a": 4202,
+   "seed_b": 4204,
+   "r": 0.6868194722795053,
+   "rmse": 0.13035590292321003
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "seed_a": 4203,
+   "seed_b": 4204,
+   "r": 0.6645712608511273,
+   "rmse": 0.12930168232105382
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "seed_a": 5201,
+   "seed_b": 5202,
+   "r": 0.5645728398258715,
+   "rmse": 0.1444779378991755
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "seed_a": 5201,
+   "seed_b": 5203,
+   "r": 0.6445847813938673,
+   "rmse": 0.1266165135059612
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "seed_a": 5201,
+   "seed_b": 5204,
+   "r": 0.6342809807349847,
+   "rmse": 0.14241430766764576
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "seed_a": 5202,
+   "seed_b": 5203,
+   "r": 0.5795919586934114,
+   "rmse": 0.13389046165269192
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "seed_a": 5202,
+   "seed_b": 5204,
+   "r": 0.6109659817352682,
+   "rmse": 0.13203360882801476
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "seed_a": 5203,
+   "seed_b": 5204,
+   "r": 0.5907704704036187,
+   "rmse": 0.1368798724612116
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "seed_a": 4201,
+   "seed_b": 4202,
+   "r": 0.7281021399427725,
+   "rmse": 0.12284724778722965
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "seed_a": 4201,
+   "seed_b": 4203,
+   "r": 0.6797405038041436,
+   "rmse": 0.1326384135660934
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "seed_a": 4201,
+   "seed_b": 4204,
+   "r": 0.6578610242426903,
+   "rmse": 0.13312379373134647
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "seed_a": 4202,
+   "seed_b": 4203,
+   "r": 0.7288514928774189,
+   "rmse": 0.1169839359191219
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "seed_a": 4202,
+   "seed_b": 4204,
+   "r": 0.6781710198663363,
+   "rmse": 0.13425336088231726
+  },
+  {
+   "model": "ping",
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "seed_a": 4203,
+   "seed_b": 4204,
+   "r": 0.7154521226392526,
+   "rmse": 0.12712645029768355
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "seed_a": 5201,
+   "seed_b": 5202,
+   "r": 0.6203879767366727,
+   "rmse": 0.1338465617464376
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "seed_a": 5201,
+   "seed_b": 5203,
+   "r": 0.6254121969706483,
+   "rmse": 0.1353548710327672
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "seed_a": 5201,
+   "seed_b": 5204,
+   "r": 0.6491516576866124,
+   "rmse": 0.12924740112204022
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "seed_a": 5202,
+   "seed_b": 5203,
+   "r": 0.6300286116856513,
+   "rmse": 0.138405732199852
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "seed_a": 5202,
+   "seed_b": 5204,
+   "r": 0.6254663279192622,
+   "rmse": 0.13988399891246167
+  },
+  {
+   "model": "sl",
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "seed_a": 5203,
+   "seed_b": 5204,
+   "r": 0.6143997557769268,
+   "rmse": 0.14058328397439443
+  }
+ ],
+ "cross": [
+  {
+   "observable": "rate",
+   "window": 1,
+   "sl_seed": 5201,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.08497999661167285,
+   "rmse": 0.14487089711450582
+  },
+  {
+   "observable": "rate",
+   "window": 1,
+   "sl_seed": 5201,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.13541045201971674,
+   "rmse": 0.1459701971172
+  },
+  {
+   "observable": "rate",
+   "window": 1,
+   "sl_seed": 5201,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.09801058638392354,
+   "rmse": 0.14798400333568026
+  },
+  {
+   "observable": "rate",
+   "window": 1,
+   "sl_seed": 5201,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.13197330175146205,
+   "rmse": 0.14800793951666796
+  },
+  {
+   "observable": "rate",
+   "window": 1,
+   "sl_seed": 5202,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.11881852479036707,
+   "rmse": 0.14098562909262222
+  },
+  {
+   "observable": "rate",
+   "window": 1,
+   "sl_seed": 5202,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.03873591362245273,
+   "rmse": 0.15377688041180032
+  },
+  {
+   "observable": "rate",
+   "window": 1,
+   "sl_seed": 5202,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.08140043715294978,
+   "rmse": 0.14936872821635327
+  },
+  {
+   "observable": "rate",
+   "window": 1,
+   "sl_seed": 5202,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.09949815632762854,
+   "rmse": 0.15115055976505593
+  },
+  {
+   "observable": "rate",
+   "window": 1,
+   "sl_seed": 5203,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.06490096960845204,
+   "rmse": 0.1429370621445123
+  },
+  {
+   "observable": "rate",
+   "window": 1,
+   "sl_seed": 5203,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.07884251015240322,
+   "rmse": 0.14776706591410704
+  },
+  {
+   "observable": "rate",
+   "window": 1,
+   "sl_seed": 5203,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.06604746258659498,
+   "rmse": 0.147658224059452
+  },
+  {
+   "observable": "rate",
+   "window": 1,
+   "sl_seed": 5203,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.08063057672251323,
+   "rmse": 0.14958329844728593
+  },
+  {
+   "observable": "rate",
+   "window": 1,
+   "sl_seed": 5204,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.10508859943073008,
+   "rmse": 0.1398616151966546
+  },
+  {
+   "observable": "rate",
+   "window": 1,
+   "sl_seed": 5204,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.0995600833019901,
+   "rmse": 0.14797481159892925
+  },
+  {
+   "observable": "rate",
+   "window": 1,
+   "sl_seed": 5204,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.07996385908416948,
+   "rmse": 0.14838592562885386
+  },
+  {
+   "observable": "rate",
+   "window": 1,
+   "sl_seed": 5204,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.10340391553115381,
+   "rmse": 0.15018194890988082
+  },
+  {
+   "observable": "rate",
+   "window": 2,
+   "sl_seed": 5201,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.11334948072065584,
+   "rmse": 0.14501072392748832
+  },
+  {
+   "observable": "rate",
+   "window": 2,
+   "sl_seed": 5201,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.13717227193661993,
+   "rmse": 0.14516077019300797
+  },
+  {
+   "observable": "rate",
+   "window": 2,
+   "sl_seed": 5201,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.12341405515173719,
+   "rmse": 0.14505047015044614
+  },
+  {
+   "observable": "rate",
+   "window": 2,
+   "sl_seed": 5201,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.1338371013433387,
+   "rmse": 0.14408773747560216
+  },
+  {
+   "observable": "rate",
+   "window": 2,
+   "sl_seed": 5202,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.0993018050426968,
+   "rmse": 0.14566740897188893
+  },
+  {
+   "observable": "rate",
+   "window": 2,
+   "sl_seed": 5202,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.11950064957439871,
+   "rmse": 0.14644754464694473
+  },
+  {
+   "observable": "rate",
+   "window": 2,
+   "sl_seed": 5202,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.11695290584285278,
+   "rmse": 0.14549911326085305
+  },
+  {
+   "observable": "rate",
+   "window": 2,
+   "sl_seed": 5202,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.12117098679023297,
+   "rmse": 0.14475132308523347
+  },
+  {
+   "observable": "rate",
+   "window": 2,
+   "sl_seed": 5203,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.11885349462542348,
+   "rmse": 0.14668648451685576
+  },
+  {
+   "observable": "rate",
+   "window": 2,
+   "sl_seed": 5203,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.13347030550176592,
+   "rmse": 0.14737016106093076
+  },
+  {
+   "observable": "rate",
+   "window": 2,
+   "sl_seed": 5203,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.07973239000459877,
+   "rmse": 0.15044604893010244
+  },
+  {
+   "observable": "rate",
+   "window": 2,
+   "sl_seed": 5203,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.12454273506811846,
+   "rmse": 0.14689979571964074
+  },
+  {
+   "observable": "rate",
+   "window": 2,
+   "sl_seed": 5204,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.08152752227740878,
+   "rmse": 0.14786847460958003
+  },
+  {
+   "observable": "rate",
+   "window": 2,
+   "sl_seed": 5204,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.10255324924638973,
+   "rmse": 0.14772336719205004
+  },
+  {
+   "observable": "rate",
+   "window": 2,
+   "sl_seed": 5204,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.14903119609538185,
+   "rmse": 0.14258680581986904
+  },
+  {
+   "observable": "rate",
+   "window": 2,
+   "sl_seed": 5204,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.11898719820017532,
+   "rmse": 0.14543804793923046
+  },
+  {
+   "observable": "drive",
+   "window": 1,
+   "sl_seed": 5201,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.08896196637437377,
+   "rmse": 0.14467923031932162
+  },
+  {
+   "observable": "drive",
+   "window": 1,
+   "sl_seed": 5201,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.1315509950583805,
+   "rmse": 0.14595236891794747
+  },
+  {
+   "observable": "drive",
+   "window": 1,
+   "sl_seed": 5201,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.09904755925307188,
+   "rmse": 0.1471571618435946
+  },
+  {
+   "observable": "drive",
+   "window": 1,
+   "sl_seed": 5201,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.13212063295159235,
+   "rmse": 0.14847503158666922
+  },
+  {
+   "observable": "drive",
+   "window": 1,
+   "sl_seed": 5202,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.12663243583848424,
+   "rmse": 0.14065043542097594
+  },
+  {
+   "observable": "drive",
+   "window": 1,
+   "sl_seed": 5202,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.03750413783422147,
+   "rmse": 0.1535638057079697
+  },
+  {
+   "observable": "drive",
+   "window": 1,
+   "sl_seed": 5202,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.07912628353035321,
+   "rmse": 0.1486730982645362
+  },
+  {
+   "observable": "drive",
+   "window": 1,
+   "sl_seed": 5202,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.1063307166563979,
+   "rmse": 0.1510515013336726
+  },
+  {
+   "observable": "drive",
+   "window": 1,
+   "sl_seed": 5203,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.061554810276387956,
+   "rmse": 0.14338555364781505
+  },
+  {
+   "observable": "drive",
+   "window": 1,
+   "sl_seed": 5203,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.08997331400777227,
+   "rmse": 0.14654332799406952
+  },
+  {
+   "observable": "drive",
+   "window": 1,
+   "sl_seed": 5203,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.07579971583365647,
+   "rmse": 0.14607443666716832
+  },
+  {
+   "observable": "drive",
+   "window": 1,
+   "sl_seed": 5203,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.08491100352089921,
+   "rmse": 0.14972600810285727
+  },
+  {
+   "observable": "drive",
+   "window": 1,
+   "sl_seed": 5204,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.11547612786706819,
+   "rmse": 0.13945031964865445
+  },
+  {
+   "observable": "drive",
+   "window": 1,
+   "sl_seed": 5204,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.10193969432997645,
+   "rmse": 0.14745921946379642
+  },
+  {
+   "observable": "drive",
+   "window": 1,
+   "sl_seed": 5204,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.07544689693924707,
+   "rmse": 0.14766345918242854
+  },
+  {
+   "observable": "drive",
+   "window": 1,
+   "sl_seed": 5204,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.10351006886534382,
+   "rmse": 0.15051067088986125
+  },
+  {
+   "observable": "drive",
+   "window": 2,
+   "sl_seed": 5201,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.11768717942998616,
+   "rmse": 0.14520184579696427
+  },
+  {
+   "observable": "drive",
+   "window": 2,
+   "sl_seed": 5201,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.13822633347191923,
+   "rmse": 0.1448098359390046
+  },
+  {
+   "observable": "drive",
+   "window": 2,
+   "sl_seed": 5201,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.11827494557248396,
+   "rmse": 0.14568989979513852
+  },
+  {
+   "observable": "drive",
+   "window": 2,
+   "sl_seed": 5201,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.12664006188107846,
+   "rmse": 0.1455072600675837
+  },
+  {
+   "observable": "drive",
+   "window": 2,
+   "sl_seed": 5202,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.1122676472568723,
+   "rmse": 0.14517460078512448
+  },
+  {
+   "observable": "drive",
+   "window": 2,
+   "sl_seed": 5202,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.12570183797937706,
+   "rmse": 0.1456439849199641
+  },
+  {
+   "observable": "drive",
+   "window": 2,
+   "sl_seed": 5202,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.1185187910752798,
+   "rmse": 0.14558748151370846
+  },
+  {
+   "observable": "drive",
+   "window": 2,
+   "sl_seed": 5202,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.12610268861740365,
+   "rmse": 0.14522019565538902
+  },
+  {
+   "observable": "drive",
+   "window": 2,
+   "sl_seed": 5203,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.12589929318869655,
+   "rmse": 0.14659971650192566
+  },
+  {
+   "observable": "drive",
+   "window": 2,
+   "sl_seed": 5203,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.14116314013322934,
+   "rmse": 0.14645665662659815
+  },
+  {
+   "observable": "drive",
+   "window": 2,
+   "sl_seed": 5203,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.07497233575198523,
+   "rmse": 0.1510292175135509
+  },
+  {
+   "observable": "drive",
+   "window": 2,
+   "sl_seed": 5203,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.1303144052374788,
+   "rmse": 0.14719046095866054
+  },
+  {
+   "observable": "drive",
+   "window": 2,
+   "sl_seed": 5204,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.08898551991266812,
+   "rmse": 0.14779166441696726
+  },
+  {
+   "observable": "drive",
+   "window": 2,
+   "sl_seed": 5204,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.10605392803085123,
+   "rmse": 0.14720981918367476
+  },
+  {
+   "observable": "drive",
+   "window": 2,
+   "sl_seed": 5204,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.15536675542052944,
+   "rmse": 0.14228859252230958
+  },
+  {
+   "observable": "drive",
+   "window": 2,
+   "sl_seed": 5204,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.1224457025533371,
+   "rmse": 0.1459033943338336
+  },
+  {
+   "observable": "BOLD",
+   "window": 1,
+   "sl_seed": 5201,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.08299855430409558,
+   "rmse": 0.14553256862331287
+  },
+  {
+   "observable": "BOLD",
+   "window": 1,
+   "sl_seed": 5201,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.12790000384179537,
+   "rmse": 0.14672009341441286
+  },
+  {
+   "observable": "BOLD",
+   "window": 1,
+   "sl_seed": 5201,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.0980353783886265,
+   "rmse": 0.14793668217023623
+  },
+  {
+   "observable": "BOLD",
+   "window": 1,
+   "sl_seed": 5201,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.12976587527462288,
+   "rmse": 0.14929203275029349
+  },
+  {
+   "observable": "BOLD",
+   "window": 1,
+   "sl_seed": 5202,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.1260275504041832,
+   "rmse": 0.14142393180587967
+  },
+  {
+   "observable": "BOLD",
+   "window": 1,
+   "sl_seed": 5202,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.037534344313190145,
+   "rmse": 0.1544683282760765
+  },
+  {
+   "observable": "BOLD",
+   "window": 1,
+   "sl_seed": 5202,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.07541376590974007,
+   "rmse": 0.1500718909260504
+  },
+  {
+   "observable": "BOLD",
+   "window": 1,
+   "sl_seed": 5202,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.1081127914085182,
+   "rmse": 0.15183248138816166
+  },
+  {
+   "observable": "BOLD",
+   "window": 1,
+   "sl_seed": 5203,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.05821211428278058,
+   "rmse": 0.1445244615806905
+  },
+  {
+   "observable": "BOLD",
+   "window": 1,
+   "sl_seed": 5203,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.08999543964826857,
+   "rmse": 0.14751113028365362
+  },
+  {
+   "observable": "BOLD",
+   "window": 1,
+   "sl_seed": 5203,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.07509520281091826,
+   "rmse": 0.14733741408785486
+  },
+  {
+   "observable": "BOLD",
+   "window": 1,
+   "sl_seed": 5203,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.09027343019929578,
+   "rmse": 0.15038101722700187
+  },
+  {
+   "observable": "BOLD",
+   "window": 1,
+   "sl_seed": 5204,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.11166418189428469,
+   "rmse": 0.14054987893693216
+  },
+  {
+   "observable": "BOLD",
+   "window": 1,
+   "sl_seed": 5204,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.1010599327147383,
+   "rmse": 0.14857673076690714
+  },
+  {
+   "observable": "BOLD",
+   "window": 1,
+   "sl_seed": 5204,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.07437389647556966,
+   "rmse": 0.14898232603276015
+  },
+  {
+   "observable": "BOLD",
+   "window": 1,
+   "sl_seed": 5204,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.10163188695823962,
+   "rmse": 0.15163293515750875
+  },
+  {
+   "observable": "BOLD",
+   "window": 2,
+   "sl_seed": 5201,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.12263704816117363,
+   "rmse": 0.14526581368496352
+  },
+  {
+   "observable": "BOLD",
+   "window": 2,
+   "sl_seed": 5201,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.14475799095446407,
+   "rmse": 0.14536175674280458
+  },
+  {
+   "observable": "BOLD",
+   "window": 2,
+   "sl_seed": 5201,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.11814338795309412,
+   "rmse": 0.14634862171252191
+  },
+  {
+   "observable": "BOLD",
+   "window": 2,
+   "sl_seed": 5201,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.12216634877110073,
+   "rmse": 0.14610456448486006
+  },
+  {
+   "observable": "BOLD",
+   "window": 2,
+   "sl_seed": 5202,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.11123615497330058,
+   "rmse": 0.14577523176627558
+  },
+  {
+   "observable": "BOLD",
+   "window": 2,
+   "sl_seed": 5202,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.1242391439469552,
+   "rmse": 0.14703233162458773
+  },
+  {
+   "observable": "BOLD",
+   "window": 2,
+   "sl_seed": 5202,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.11653747649131908,
+   "rmse": 0.14648515485996202
+  },
+  {
+   "observable": "BOLD",
+   "window": 2,
+   "sl_seed": 5202,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.12043657382566118,
+   "rmse": 0.14597432455106915
+  },
+  {
+   "observable": "BOLD",
+   "window": 2,
+   "sl_seed": 5203,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.12265020230142487,
+   "rmse": 0.14764346133098483
+  },
+  {
+   "observable": "BOLD",
+   "window": 2,
+   "sl_seed": 5203,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.13896926793551642,
+   "rmse": 0.1479677859413303
+  },
+  {
+   "observable": "BOLD",
+   "window": 2,
+   "sl_seed": 5203,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.07311006018043535,
+   "rmse": 0.15216389932129964
+  },
+  {
+   "observable": "BOLD",
+   "window": 2,
+   "sl_seed": 5203,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.1263697470046384,
+   "rmse": 0.14805859210148634
+  },
+  {
+   "observable": "BOLD",
+   "window": 2,
+   "sl_seed": 5204,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.08408814667526317,
+   "rmse": 0.1486765617801272
+  },
+  {
+   "observable": "BOLD",
+   "window": 2,
+   "sl_seed": 5204,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.10791853658828741,
+   "rmse": 0.1480625317852059
+  },
+  {
+   "observable": "BOLD",
+   "window": 2,
+   "sl_seed": 5204,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.14843711633397977,
+   "rmse": 0.14355937019932302
+  },
+  {
+   "observable": "BOLD",
+   "window": 2,
+   "sl_seed": 5204,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.11951250458915537,
+   "rmse": 0.14640082938236143
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "sl_seed": 5201,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.6261879801108596,
+   "rmse": 0.13471193656447303
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "sl_seed": 5201,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.6733277622832546,
+   "rmse": 0.13850041398547708
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "sl_seed": 5201,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.6486893431115089,
+   "rmse": 0.13696446731554301
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "sl_seed": 5201,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.6824819861411039,
+   "rmse": 0.1410128640847666
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "sl_seed": 5202,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.6418689129268929,
+   "rmse": 0.1337716120641933
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "sl_seed": 5202,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.5907651483430997,
+   "rmse": 0.16443147358826987
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "sl_seed": 5202,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.6022591517964749,
+   "rmse": 0.1565044268294001
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "sl_seed": 5202,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.6339843044005797,
+   "rmse": 0.16420257026181573
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "sl_seed": 5203,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.600201043259302,
+   "rmse": 0.13628246300495148
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "sl_seed": 5203,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.6162565917199899,
+   "rmse": 0.15239778777538113
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "sl_seed": 5203,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.6099220894845712,
+   "rmse": 0.14657079963193148
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "sl_seed": 5203,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.6481208417908244,
+   "rmse": 0.15274564044442815
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "sl_seed": 5204,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.6458581946030189,
+   "rmse": 0.14264290910458013
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "sl_seed": 5204,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.6519565055802856,
+   "rmse": 0.1726016675707033
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "sl_seed": 5204,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.645700670081063,
+   "rmse": 0.16793436770717118
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "sl_seed": 5204,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.6422360458883563,
+   "rmse": 0.1822210703154383
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "sl_seed": 5201,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.6499482459016955,
+   "rmse": 0.1334525733040052
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "sl_seed": 5201,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.6679270205263318,
+   "rmse": 0.15010541494678983
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "sl_seed": 5201,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.6682693889800897,
+   "rmse": 0.15089906897939773
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "sl_seed": 5201,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.6669981701138257,
+   "rmse": 0.13852780104843196
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "sl_seed": 5202,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.6567782177505983,
+   "rmse": 0.1431025071700706
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "sl_seed": 5202,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.6564367986950242,
+   "rmse": 0.16786956094697572
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "sl_seed": 5202,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.6669001277944118,
+   "rmse": 0.16737049610914626
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "sl_seed": 5202,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.6561399157508263,
+   "rmse": 0.15214800274271514
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "sl_seed": 5203,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.6519514883052068,
+   "rmse": 0.137460607693264
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "sl_seed": 5203,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.6586521669059942,
+   "rmse": 0.1543226332557783
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "sl_seed": 5203,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.6196286846392651,
+   "rmse": 0.16146887656024622
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "sl_seed": 5203,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.6808507000990203,
+   "rmse": 0.13901327979082376
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "sl_seed": 5204,
+   "ping_seed": 4201,
+   "shared_path": false,
+   "r": 0.6621637760423026,
+   "rmse": 0.1300945553434058
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "sl_seed": 5204,
+   "ping_seed": 4202,
+   "shared_path": false,
+   "r": 0.6865480698749075,
+   "rmse": 0.14109875164907276
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "sl_seed": 5204,
+   "ping_seed": 4203,
+   "shared_path": false,
+   "r": 0.7085706432722512,
+   "rmse": 0.13791280013663398
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "sl_seed": 5204,
+   "ping_seed": 4204,
+   "shared_path": false,
+   "r": 0.6869296936116037,
+   "rmse": 0.13201538705469615
+  }
+ ],
+ "ensemble": [
+  {
+   "observable": "rate",
+   "window": 1,
+   "ping": {
+    "n": 4,
+    "mean_fc": {
+     "offdiag_mean": 0.06742563320722021,
+     "r_sc": 0.5306858127111121,
+     "r_to_cov_average_fc": 0.9973798899700961,
+     "rmse_to_cov_average_fc": 0.004661161874757948
+    },
+    "cov_average_fc_diagnostic": {
+     "offdiag_mean": 0.06772539819349811,
+     "r_sc": 0.5316528685548769
+    },
+    "empirical_fit": {
+     "z_pearson": 0.07363357238538962,
+     "z_rmse": 0.25134209512256456,
+     "convention": "mean per-seed Fisher z, then score"
+    },
+    "power_median_over_seeds_of_regional_medians": 3.094156377766049e-06,
+    "flags_total": 0,
+    "resolution": "flags counted"
+   },
+   "sl": {
+    "n": 4,
+    "mean_fc": {
+     "offdiag_mean": 0.04422396196424854,
+     "r_sc": 0.42568641194700507,
+     "r_to_cov_average_fc": 0.9967569190861432,
+     "rmse_to_cov_average_fc": 0.004781784851526625
+    },
+    "cov_average_fc_diagnostic": {
+     "offdiag_mean": 0.044740020109368936,
+     "r_sc": 0.42732892207506196
+    },
+    "empirical_fit": {
+     "z_pearson": 0.16074975498735922,
+     "z_rmse": 0.2589799620689177,
+     "convention": "mean per-seed Fisher z, then score"
+    },
+    "power_median_over_seeds_of_regional_medians": 2.203436279154885e-06,
+    "flags_total": 0,
+    "resolution": "flags counted"
+   },
+   "sl_vs_ping": {
+    "mean_fc_r": 0.2815696036848268,
+    "mean_fc_rmse": 0.07742359379909537,
+    "cov_average_fc_r_diagnostic": 0.2835849676119481,
+    "power_ratio": 0.7116368780331366,
+    "power_ratio_definition": "median over regions of [across-seed median of the regional band power, SL-] / [across-seed median of the regional band power, PING-]; unpaired"
+   }
+  },
+  {
+   "observable": "rate",
+   "window": 2,
+   "ping": {
+    "n": 4,
+    "mean_fc": {
+     "offdiag_mean": 0.06480517649303455,
+     "r_sc": 0.5351613400414981,
+     "r_to_cov_average_fc": 0.9981507746169997,
+     "rmse_to_cov_average_fc": 0.004005168357183754
+    },
+    "cov_average_fc_diagnostic": {
+     "offdiag_mean": 0.06499680244121693,
+     "r_sc": 0.5348477312339643
+    },
+    "empirical_fit": {
+     "z_pearson": 0.13094899189302028,
+     "z_rmse": 0.250674517657123,
+     "convention": "mean per-seed Fisher z, then score"
+    },
+    "power_median_over_seeds_of_regional_medians": 3.049120316554565e-06,
+    "flags_total": 0,
+    "resolution": "flags counted"
+   },
+   "sl": {
+    "n": 4,
+    "mean_fc": {
+     "offdiag_mean": 0.041586811345645604,
+     "r_sc": 0.4754087339042122,
+     "r_to_cov_average_fc": 0.9974087170993554,
+     "rmse_to_cov_average_fc": 0.0043635374727026485
+    },
+    "cov_average_fc_diagnostic": {
+     "offdiag_mean": 0.0418195503690288,
+     "r_sc": 0.47671078960197794
+    },
+    "empirical_fit": {
+     "z_pearson": 0.10875505935461395,
+     "z_rmse": 0.2615446485814131,
+     "convention": "mean per-seed Fisher z, then score"
+    },
+    "power_median_over_seeds_of_regional_medians": 2.160990011711636e-06,
+    "flags_total": 0,
+    "resolution": "flags counted"
+   },
+   "sl_vs_ping": {
+    "mean_fc_r": 0.3477578630287312,
+    "mean_fc_rmse": 0.07567064811439314,
+    "cov_average_fc_r_diagnostic": 0.34963781216926443,
+    "power_ratio": 0.7097106027182795,
+    "power_ratio_definition": "median over regions of [across-seed median of the regional band power, SL-] / [across-seed median of the regional band power, PING-]; unpaired"
+   }
+  },
+  {
+   "observable": "drive",
+   "window": 1,
+   "ping": {
+    "n": 4,
+    "mean_fc": {
+     "offdiag_mean": 0.06679673564057732,
+     "r_sc": 0.5332030947920473,
+     "r_to_cov_average_fc": 0.9973342243182121,
+     "rmse_to_cov_average_fc": 0.004726678960899993
+    },
+    "cov_average_fc_diagnostic": {
+     "offdiag_mean": 0.06690009710040798,
+     "r_sc": 0.5344768268256657
+    },
+    "empirical_fit": {
+     "z_pearson": 0.07337180449580556,
+     "z_rmse": 0.2517242115564101,
+     "convention": "mean per-seed Fisher z, then score"
+    },
+    "power_median_over_seeds_of_regional_medians": 2.5602247857792046,
+    "flags_total": 0,
+    "resolution": "flags counted"
+   },
+   "sl": {
+    "n": 4,
+    "mean_fc": {
+     "offdiag_mean": 0.04423304581626666,
+     "r_sc": 0.42561343762434783,
+     "r_to_cov_average_fc": 0.9967528032802339,
+     "rmse_to_cov_average_fc": 0.004785513031639063
+    },
+    "cov_average_fc_diagnostic": {
+     "offdiag_mean": 0.044745764432138985,
+     "r_sc": 0.427205481228207
+    },
+    "empirical_fit": {
+     "z_pearson": 0.16087190584961567,
+     "z_rmse": 0.2589698449461362,
+     "convention": "mean per-seed Fisher z, then score"
+    },
+    "power_median_over_seeds_of_regional_medians": 2.3434084095992347,
+    "flags_total": 0,
+    "resolution": "flags counted"
+   },
+   "sl_vs_ping": {
+    "mean_fc_r": 0.28768293188067967,
+    "mean_fc_rmse": 0.07723444590400737,
+    "cov_average_fc_r_diagnostic": 0.2881790474050689,
+    "power_ratio": 0.908695068355732,
+    "power_ratio_definition": "median over regions of [across-seed median of the regional band power, SL-] / [across-seed median of the regional band power, PING-]; unpaired"
+   }
+  },
+  {
+   "observable": "drive",
+   "window": 2,
+   "ping": {
+    "n": 4,
+    "mean_fc": {
+     "offdiag_mean": 0.06493684871472974,
+     "r_sc": 0.5355772462088843,
+     "r_to_cov_average_fc": 0.9981898489898073,
+     "rmse_to_cov_average_fc": 0.003998732642119123
+    },
+    "cov_average_fc_diagnostic": {
+     "offdiag_mean": 0.0650196478419066,
+     "r_sc": 0.5350080818414035
+    },
+    "empirical_fit": {
+     "z_pearson": 0.12191692463973516,
+     "z_rmse": 0.2508576211352134,
+     "convention": "mean per-seed Fisher z, then score"
+    },
+    "power_median_over_seeds_of_regional_medians": 2.535861071569597,
+    "flags_total": 0,
+    "resolution": "flags counted"
+   },
+   "sl": {
+    "n": 4,
+    "mean_fc": {
+     "offdiag_mean": 0.04161318826608547,
+     "r_sc": 0.47573275608424614,
+     "r_to_cov_average_fc": 0.9974072385306861,
+     "rmse_to_cov_average_fc": 0.004363854070896604
+    },
+    "cov_average_fc_diagnostic": {
+     "offdiag_mean": 0.0418402345686302,
+     "r_sc": 0.4770467131670878
+    },
+    "empirical_fit": {
+     "z_pearson": 0.10853063441422116,
+     "z_rmse": 0.26154826378818985,
+     "convention": "mean per-seed Fisher z, then score"
+    },
+    "power_median_over_seeds_of_regional_medians": 2.2971612651948212,
+    "flags_total": 0,
+    "resolution": "flags counted"
+   },
+   "sl_vs_ping": {
+    "mean_fc_r": 0.35585471590949164,
+    "mean_fc_rmse": 0.0756830324580337,
+    "cov_average_fc_r_diagnostic": 0.35645358623720275,
+    "power_ratio": 0.9086522769509874,
+    "power_ratio_definition": "median over regions of [across-seed median of the regional band power, SL-] / [across-seed median of the regional band power, PING-]; unpaired"
+   }
+  },
+  {
+   "observable": "BOLD",
+   "window": 1,
+   "ping": {
+    "n": 4,
+    "mean_fc": {
+     "offdiag_mean": 0.06736744734062311,
+     "r_sc": 0.5289544976624214,
+     "r_to_cov_average_fc": 0.9972794857839904,
+     "rmse_to_cov_average_fc": 0.004791842953445877
+    },
+    "cov_average_fc_diagnostic": {
+     "offdiag_mean": 0.06748313640001499,
+     "r_sc": 0.5301328830697883
+    },
+    "empirical_fit": {
+     "z_pearson": 0.07103432348877116,
+     "z_rmse": 0.2514318760733581,
+     "convention": "mean per-seed Fisher z, then score"
+    },
+    "power_median_over_seeds_of_regional_medians": 2.6725333512204494e-07,
+    "flags_total": 0,
+    "resolution": "flags counted"
+   },
+   "sl": {
+    "n": 4,
+    "mean_fc": {
+     "offdiag_mean": 0.04409230238641869,
+     "r_sc": 0.4225489887353772,
+     "r_to_cov_average_fc": 0.996728043531441,
+     "rmse_to_cov_average_fc": 0.004812533801381883
+    },
+    "cov_average_fc_diagnostic": {
+     "offdiag_mean": 0.044577941333361466,
+     "r_sc": 0.42422957643299164
+    },
+    "empirical_fit": {
+     "z_pearson": 0.1562755013280443,
+     "z_rmse": 0.2590499874343022,
+     "convention": "mean per-seed Fisher z, then score"
+    },
+    "power_median_over_seeds_of_regional_medians": 2.5224028204489063e-07,
+    "flags_total": 0,
+    "resolution": "flags counted"
+   },
+   "sl_vs_ping": {
+    "mean_fc_r": 0.28491319313585395,
+    "mean_fc_rmse": 0.07779024199320343,
+    "cov_average_fc_r_diagnostic": 0.28561167058852194,
+    "power_ratio": 0.9308196875954282,
+    "power_ratio_definition": "median over regions of [across-seed median of the regional band power, SL-] / [across-seed median of the regional band power, PING-]; unpaired"
+   }
+  },
+  {
+   "observable": "BOLD",
+   "window": 2,
+   "ping": {
+    "n": 4,
+    "mean_fc": {
+     "offdiag_mean": 0.06470134865449333,
+     "r_sc": 0.5347520212482453,
+     "r_to_cov_average_fc": 0.9981096488506115,
+     "rmse_to_cov_average_fc": 0.004103527120521894
+    },
+    "cov_average_fc_diagnostic": {
+     "offdiag_mean": 0.06485187276718468,
+     "r_sc": 0.5342978686939969
+    },
+    "empirical_fit": {
+     "z_pearson": 0.11836365366369664,
+     "z_rmse": 0.2509564772881337,
+     "convention": "mean per-seed Fisher z, then score"
+    },
+    "power_median_over_seeds_of_regional_medians": 2.653460817543886e-07,
+    "flags_total": 0,
+    "resolution": "flags counted"
+   },
+   "sl": {
+    "n": 4,
+    "mean_fc": {
+     "offdiag_mean": 0.0419307162401706,
+     "r_sc": 0.4721958617056818,
+     "r_to_cov_average_fc": 0.9973782732190684,
+     "rmse_to_cov_average_fc": 0.004403920235467746
+    },
+    "cov_average_fc_diagnostic": {
+     "offdiag_mean": 0.042160793505285614,
+     "r_sc": 0.4736261460613081
+    },
+    "empirical_fit": {
+     "z_pearson": 0.10454786709045627,
+     "z_rmse": 0.2614210587142795,
+     "convention": "mean per-seed Fisher z, then score"
+    },
+    "power_median_over_seeds_of_regional_medians": 2.4537217320772115e-07,
+    "flags_total": 0,
+    "resolution": "flags counted"
+   },
+   "sl_vs_ping": {
+    "mean_fc_r": 0.3522921537176762,
+    "mean_fc_rmse": 0.07592940698668363,
+    "cov_average_fc_r_diagnostic": 0.35305086994445334,
+    "power_ratio": 0.9323031774457462,
+    "power_ratio_definition": "median over regions of [across-seed median of the regional band power, SL-] / [across-seed median of the regional band power, PING-]; unpaired"
+   }
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 1,
+   "ping": {
+    "n": 4,
+    "mean_fc": {
+     "offdiag_mean": 0.3033035790053607,
+     "r_sc": 0.7319407378555858,
+     "r_to_cov_average_fc": 0.9994589654522649,
+     "rmse_to_cov_average_fc": 0.0047635856897565694
+    },
+    "cov_average_fc_diagnostic": {
+     "offdiag_mean": 0.30453739080979964,
+     "r_sc": 0.7323312172914794
+    },
+    "empirical_fit": {
+     "z_pearson": 0.11733089078115631,
+     "z_rmse": 0.24776713542612708,
+     "convention": "mean per-seed Fisher z, then score"
+    },
+    "power_median_over_seeds_of_regional_medians": 3.570474794788979e-08,
+    "flags_total": null,
+    "resolution": "unassessed (see records rows)"
+   },
+   "sl": {
+    "n": 4,
+    "mean_fc": {
+     "offdiag_mean": 0.23391411276507482,
+     "r_sc": 0.7645758079103553,
+     "r_to_cov_average_fc": 0.9992010198427421,
+     "rmse_to_cov_average_fc": 0.005099227138448098
+    },
+    "cov_average_fc_diagnostic": {
+     "offdiag_mean": 0.23524593471812433,
+     "r_sc": 0.7649284737863485
+    },
+    "empirical_fit": {
+     "z_pearson": 0.2335867959370546,
+     "z_rmse": 0.20611198194613486,
+     "convention": "mean per-seed Fisher z, then score"
+    },
+    "power_median_over_seeds_of_regional_medians": 2.268471318919228e-08,
+    "flags_total": null,
+    "resolution": "unassessed (see records rows)"
+   },
+   "sl_vs_ping": {
+    "mean_fc_r": 0.8648914754024074,
+    "mean_fc_rmse": 0.09857141320495044,
+    "cov_average_fc_r_diagnostic": 0.8659297853142472,
+    "power_ratio": 0.6600474146929558,
+    "power_ratio_definition": "median over regions of [across-seed median of the regional band power, SL-] / [across-seed median of the regional band power, PING-]; unpaired"
+   }
+  },
+  {
+   "observable": "BOLD_local_incoming",
+   "window": 2,
+   "ping": {
+    "n": 4,
+    "mean_fc": {
+     "offdiag_mean": 0.295190732297797,
+     "r_sc": 0.7326421651588999,
+     "r_to_cov_average_fc": 0.9996415627807466,
+     "rmse_to_cov_average_fc": 0.0038553867853738854
+    },
+    "cov_average_fc_diagnostic": {
+     "offdiag_mean": 0.295953936709741,
+     "r_sc": 0.7329359395952949
+    },
+    "empirical_fit": {
+     "z_pearson": 0.16184891064501344,
+     "z_rmse": 0.23930506971159754,
+     "convention": "mean per-seed Fisher z, then score"
+    },
+    "power_median_over_seeds_of_regional_medians": 3.4026256915725e-08,
+    "flags_total": null,
+    "resolution": "unassessed (see records rows)"
+   },
+   "sl": {
+    "n": 4,
+    "mean_fc": {
+     "offdiag_mean": 0.22979841566214906,
+     "r_sc": 0.7676754055171915,
+     "r_to_cov_average_fc": 0.9994528947179132,
+     "rmse_to_cov_average_fc": 0.004427015987902613
+    },
+    "cov_average_fc_diagnostic": {
+     "offdiag_mean": 0.23049145185600567,
+     "r_sc": 0.768216689828887
+    },
+    "empirical_fit": {
+     "z_pearson": 0.1884554275392457,
+     "z_rmse": 0.21537915974532165,
+     "convention": "mean per-seed Fisher z, then score"
+    },
+    "power_median_over_seeds_of_regional_medians": 2.348169541615633e-08,
+    "flags_total": null,
+    "resolution": "unassessed (see records rows)"
+   },
+   "sl_vs_ping": {
+    "mean_fc_r": 0.8912942479462578,
+    "mean_fc_rmse": 0.09144896274558993,
+    "cov_average_fc_r_diagnostic": 0.890338698849151,
+    "power_ratio": 0.6703110826146825,
+    "power_ratio_definition": "median over regions of [across-seed median of the regional band power, SL-] / [across-seed median of the regional band power, PING-]; unpaired"
+   }
+  }
+ ]
+}

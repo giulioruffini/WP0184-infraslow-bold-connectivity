@@ -1,0 +1,210 @@
+{
+  "reviewed_commit": "e423698",
+  "source_pins": 108,
+  "launch_problems": [],
+  "declared_cases": [
+    {
+      "id": "s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms",
+      "model": "ping",
+      "seed": 4201
+    },
+    {
+      "id": "slcal_minus_seed5201",
+      "model": "sl",
+      "seed": 5201
+    },
+    {
+      "id": "s3b_q2enative_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms",
+      "model": "ping",
+      "seed": 4202
+    },
+    {
+      "id": "slcal_minus_seed5202",
+      "model": "sl",
+      "seed": 5202
+    },
+    {
+      "id": "s3b_q2enative_a1_b0.5_ell0.6_c100_seed4203_dt0.25ms",
+      "model": "ping",
+      "seed": 4203
+    },
+    {
+      "id": "slcal_minus_seed5203",
+      "model": "sl",
+      "seed": 5203
+    },
+    {
+      "id": "s3b_q2enative_a1_b0.5_ell0.6_c100_seed4204_dt0.25ms",
+      "model": "ping",
+      "seed": 4204
+    },
+    {
+      "id": "slcal_minus_seed5204",
+      "model": "sl",
+      "seed": 5204
+    }
+  ],
+  "launch_refusals": {
+    "driver_sha256": [
+      "driver differs from the manifest"
+    ],
+    "queue_sha256": [
+      "queue file differs from the manifest"
+    ],
+    "source_pin": [
+      "pin changed: manuscript/code/ping/r1_slcal.py"
+    ]
+  },
+  "fixture_records": [
+    {
+      "id": "s3b_q2enative_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms",
+      "accepted": true,
+      "archive": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms.npz",
+      "refused": {
+        "release": [
+          "identity release: archived 'fixture', submitted 'audit-wrong-release'",
+          "archived case differs from the submitted case in ['release']"
+        ],
+        "windows": [
+          "archived case differs from the submitted case in ['windows']"
+        ],
+        "seed": [
+          "archived case differs from the submitted case in ['seed']",
+          "PING model, seed or arm differs"
+        ]
+      },
+      "scratch_left": []
+    },
+    {
+      "id": "slcal_minus_seed4102",
+      "accepted": true,
+      "archive": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_noiseens/records/slcal_minus_seed4102_X1.npz",
+      "refused": {
+        "release": [
+          "identity release: archived 'fixture', submitted 'audit-wrong-release'",
+          "archived case differs from the submitted case in ['release']"
+        ],
+        "windows": [
+          "archived case differs from the submitted case in ['windows']"
+        ],
+        "noise_seed": [
+          "archived case differs from the submitted case in ['noise_seed']",
+          "SL branch, seed or initial state differs"
+        ]
+      },
+      "scratch_left": []
+    },
+    {
+      "id": "s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms",
+      "accepted": true,
+      "archive": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_noiseens/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.npz",
+      "refused": {
+        "release": [
+          "identity release: archived 'fixture', submitted 'audit-wrong-release'",
+          "archived case differs from the submitted case in ['release']"
+        ],
+        "windows": [
+          "archived case differs from the submitted case in ['windows']"
+        ],
+        "seed": [
+          "archived case differs from the submitted case in ['seed']",
+          "PING model, seed or arm differs"
+        ]
+      },
+      "scratch_left": []
+    },
+    {
+      "id": "slcal_minus_seed5201",
+      "accepted": true,
+      "archive": "manuscript/code/ping/cache_noise_ensemble/r1_scratch/fixture_noiseens/records/slcal_minus_seed5201_X1.npz",
+      "refused": {
+        "release": [
+          "identity release: archived 'fixture', submitted 'audit-wrong-release'",
+          "archived case differs from the submitted case in ['release']"
+        ],
+        "windows": [
+          "archived case differs from the submitted case in ['windows']"
+        ],
+        "noise_seed": [
+          "archived case differs from the submitted case in ['noise_seed']",
+          "SL branch, seed or initial state differs"
+        ]
+      },
+      "scratch_left": []
+    }
+  ],
+  "report_refusal_witnesses": {
+    "created": "2026-10-23 12:40:44 CEST",
+    "review": "notes/2026-10-23_kaiti_synthesis/noise_implementation_review.md (fcf9b8e)",
+    "consistent_block_admitted": {
+      "admitted": true,
+      "message": "admitted 4/4"
+    },
+    "wrong_release_refused": {
+      "admitted": false,
+      "message": "report refused:\nslcal_minus_seed5201: archive identity slcal_minus_seed5201/other-release/fit_noiseens differs from slcal_minus_seed5201/fixture/fit_noiseens"
+    },
+    "undeclared_seed_refused": {
+      "admitted": false,
+      "message": "report refused:\nslcal_minus_seed4102: archived case seed/release/id/model differ"
+    },
+    "missing_completion_refused": {
+      "admitted": false,
+      "message": "report refused:\nblock fixture not closed (no block_done)"
+    },
+    "nonfinite_data_refused": {
+      "admitted": false,
+      "message": "nonfinite coefficients or power: manuscript/code/ping/cache_noise_ensemble/r1_scratch/noiseens_witness_932cypeq/nan/records/s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.npz"
+    },
+    "pass_all": true
+  },
+  "reviewed_dryrun_numeric_rows_exact": true,
+  "component_closure_max": 1.2029232078226855e-14,
+  "component_power_witness_max": 9.587804846170089e-15,
+  "independent_component_power_max_relative_error": 2.220446049250313e-16,
+  "total_bold_cross_ranges": {
+    "shared": [
+      0.9757643608493405,
+      0.9805357346547707
+    ],
+    "crossed": [
+      0.09141223492874252,
+      0.15308993138501775
+    ]
+  },
+  "free_gb": 34.038296576,
+  "requirements": {
+    "ping": {
+      "scratch_gb": 25.1904,
+      "archive_gb": 0.054555141,
+      "transient_gb": 25.1904,
+      "rss_gb": 37.483675648,
+      "wall_s": 595.4141449928284,
+      "free_gb_required": 60.0,
+      "est_s": 620.0
+    },
+    "sl": {
+      "scratch_gb": 40.9344,
+      "zdata_gb": 6.2976,
+      "transient_gb": 47.232,
+      "rss_gb": 24.559173632,
+      "wall_s": 799.7834730148315,
+      "free_gb_required": 60.0,
+      "est_s": 830.0
+    },
+    "block_est_s": 5800.0,
+    "block_ceiling_s": 7200.0,
+    "rss_ceiling_gb": 40.0
+  },
+  "new_trajectories": 0,
+  "release_pins": {
+    "manuscript/code/ping/r1_noise_ens.py": "ad3f840a95a064dfb7478713ed2bac31247b2447dcafe002c71ca31193052e91",
+    "manuscript/code/ping/r1_noise_ens_report.py": "f127a6175c5f8c98a9a619d3fd93591eabed3e9ece126c22f00064f35600388f",
+    "notes/2026-10-23_klaus_noiseens/manifest.json": "638e297e84d162d84e646cba6cbf393fb802dc7942703b6464d997eaaab41fd2",
+    "notes/2026-10-23_klaus_noiseens/queue.json": "2278a53b6fbb27a5ca7cdcf38a9711a5a93698b1df9a7507b81054682abae1bf",
+    "notes/2026-10-23_klaus_noiseens/checks.json": "eec110003943132df688cfbe8aa79b5783e91792ba2a9bd2bef4310a796c098f",
+    "notes/2026-10-23_klaus_noiseens/fixture.json": "2e5e7817f597e86b701f2eecf28ea9d5483af2c59f57667470e4922cbb83691c",
+    "notes/2026-10-23_klaus_noiseens/witnesses.json": "08b3d26f14b20a27677830a38ef14185cfca42cb47955f27ef49ee0f2816ba39",
+    "notes/2026-10-23_klaus_noiseens/report_witnesses.json": "9f5a59a9fdc8fa94b80d549c1fd96094aa352515acb08d608c87c946528b68da"
+  }
+}

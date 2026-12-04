@@ -1,0 +1,367 @@
+{
+ "created": "2026-11-29 14:10:49 CET",
+ "keys": [
+  1405,
+  1406,
+  1407,
+  1408,
+  1409,
+  1410,
+  1411,
+  1412
+ ],
+ "git_head": "50192f4f1302a49f2dccd31fa7248fe3ec269f61",
+ "script_sha256": "ee2885edddc14f9d1333b1d719f78bc45c662aeac42f7d05804ef13b93246514",
+ "patterns": {
+  "number": "(?<![0-9])(14(?:0[5-9]|1[0-2]))(?![0-9])",
+  "key_prefix": "(?i)(?<![0-9a-z])(?:ic|ics|seed|seeds|key|keys|draw|draws|realization|replica)[ _=:\\-]{0,3}(14(?:0[5-9]|1[0-2]))(?![0-9])",
+  "history_extended_regular_expression": "ic14(0[5-9]|1[0-2])",
+  "history_extensions_searched_by_path_only": [
+   ".npz",
+   ".npy",
+   ".gz",
+   ".png",
+   ".pdf",
+   ".sqlite",
+   ".zip",
+   ".mat",
+   ".h5",
+   ".bin"
+  ],
+  "key_fields": [
+   "ic",
+   "ics",
+   "ic_set",
+   "key",
+   "keys",
+   "seed",
+   "seeds",
+   "realization",
+   "realizations",
+   "replica",
+   "replicas",
+   "draw",
+   "draws",
+   "initial_condition",
+   "initial_conditions",
+   "initialization",
+   "initializations"
+  ],
+  "key_words_beside_a_token": "(?i)\\b(?:ic|ics|key|keys|seed|seeds|draw|draws|realization|realizations|replica|replicas|initiali[sz]ation|initiali[sz]ations|initial conditions?|initial vectors?|identifiers?)\\b",
+  "hash_run_characters": 16
+ },
+ "excluded_folders": [
+  ".git",
+  "manuscript/code/.venv"
+ ],
+ "files": {
+  "walked": 18981,
+  "folders": 3444,
+  "text": 10910,
+  "binary": 8070,
+  "unreadable": 0,
+  "own_output_not_searched": 1,
+  "json_parsed": 14,
+  "json_not_parsed": 0,
+  "json_without_a_token_or_prefixed_number": 7154,
+  "tables_parsed": 89,
+  "bytes_of_text_read": 1395406897,
+  "largest_text_file_bytes": 457666238,
+  "with_one_of_the_numbers": 476
+ },
+ "occurrences_by_class": {
+  "hash": 639,
+  "prefixed": 373,
+  "token": 335,
+  "decimal": 247,
+  "word": 26
+ },
+ "words_that_contain_a_number": {
+  "k1405T0pol050": 10,
+  "k1405T0neg050": 7,
+  "k1405T1pol050": 6,
+  "k1405T0native": 3
+ },
+ "integers_equal_to_an_identifier_under_other_json_fields": {
+  "bytes": 40,
+  "car_slips[]": 9,
+  "n_taylor_exceed[]": 1,
+  "n_range[]": 1
+ },
+ "names": {
+  "with_ic_key": [],
+  "with_the_number_as_a_token": []
+ },
+ "files_with_a_key_hit": 17,
+ "files_by_class": {
+  "declaration": 13,
+  "prose": 3,
+  "script": 1
+ },
+ "declaration": {
+  "manuscript/code/ping/r1_tdcslong_run.py": {
+   "structured_hits": 0,
+   "prefixed_lines_total": 0,
+   "token_lines_with_a_key_word_total": 8,
+   "token_lines_total": 0
+  },
+  "notes/2026-11-28_klaus_tdcslong/README.md": {
+   "structured_hits": 0,
+   "prefixed_lines_total": 1,
+   "token_lines_with_a_key_word_total": 3,
+   "token_lines_total": 0
+  },
+  "notes/2026-11-28_klaus_tdcslong/confirmation_config.json": {
+   "structured_hits": 200,
+   "prefixed_lines_total": 120,
+   "token_lines_with_a_key_word_total": 0,
+   "token_lines_total": 80
+  },
+  "notes/2026-11-28_klaus_tdcslong/key_search.py": {
+   "structured_hits": 0,
+   "prefixed_lines_total": 4,
+   "token_lines_with_a_key_word_total": 3,
+   "token_lines_total": 0
+  },
+  "notes/2026-11-28_klaus_tdcslong/report_witness.json": {
+   "structured_hits": 1,
+   "prefixed_lines_total": 1,
+   "token_lines_with_a_key_word_total": 0,
+   "token_lines_total": 2
+  },
+  "notes/2026-11-28_klaus_tdcslong/superseded_5e5220b/README.md": {
+   "structured_hits": 0,
+   "prefixed_lines_total": 1,
+   "token_lines_with_a_key_word_total": 3,
+   "token_lines_total": 0
+  },
+  "notes/2026-11-28_klaus_tdcslong/superseded_5e5220b/confirmation_config.json": {
+   "structured_hits": 200,
+   "prefixed_lines_total": 120,
+   "token_lines_with_a_key_word_total": 0,
+   "token_lines_total": 80
+  },
+  "notes/2026-11-28_klaus_tdcslong/superseded_5e5220b/report_witness.json": {
+   "structured_hits": 1,
+   "prefixed_lines_total": 1,
+   "token_lines_with_a_key_word_total": 0,
+   "token_lines_total": 2
+  },
+  "notes/2026-11-28_klaus_tdcslong/superseded_655ded6/README.md": {
+   "structured_hits": 0,
+   "prefixed_lines_total": 1,
+   "token_lines_with_a_key_word_total": 3,
+   "token_lines_total": 0
+  },
+  "notes/2026-11-28_klaus_tdcslong/superseded_655ded6/confirmation_config.json": {
+   "structured_hits": 200,
+   "prefixed_lines_total": 120,
+   "token_lines_with_a_key_word_total": 0,
+   "token_lines_total": 80
+  },
+  "notes/2026-11-28_klaus_tdcslong/superseded_655ded6/report_witness.json": {
+   "structured_hits": 1,
+   "prefixed_lines_total": 1,
+   "token_lines_with_a_key_word_total": 0,
+   "token_lines_total": 2
+  },
+  "notes/2026-11-28_klaus_tdcslong/superseded_fe87584/README.md": {
+   "structured_hits": 0,
+   "prefixed_lines_total": 2,
+   "token_lines_with_a_key_word_total": 2,
+   "token_lines_total": 0
+  },
+  "notes/2026-11-28_klaus_tdcslong/superseded_fe87584/report_witness.json": {
+   "structured_hits": 1,
+   "prefixed_lines_total": 1,
+   "token_lines_with_a_key_word_total": 0,
+   "token_lines_total": 1
+  }
+ },
+ "plan": {},
+ "prose": {
+  "notes/2026-11-28_kaiti_tdcslong_review/REVIEW.md": {
+   "structured_hits": 0,
+   "structured": [],
+   "prefixed_lines_total": 0,
+   "prefixed_lines": [],
+   "token_lines_with_a_key_word_total": 2,
+   "token_lines_with_a_key_word": [
+    {
+     "line": 31,
+     "text": "| State names and initialization keys | Keep T0/T1/T2 and 1405\u20131412 provisionally; recheck identifier use before the confirmation freeze. |"
+    },
+    {
+     "line": 31,
+     "text": "| State names and initialization keys | Keep T0/T1/T2 and 1405\u20131412 provisionally; recheck identifier use before the confirmation freeze. |"
+    }
+   ],
+   "token_lines_total": 1,
+   "token_lines": [
+    {
+     "line": 11,
+     "text": "| B1 | `r1_tdcslong.py:1409, 1420, 1516` | Publication resume accepts an old staged result for a changed same-ID case"
+    }
+   ]
+  },
+  "notes/2026-11-28_klaus_tdcs_design/README.md": {
+   "structured_hits": 0,
+   "structured": [],
+   "prefixed_lines_total": 0,
+   "prefixed_lines": [],
+   "token_lines_with_a_key_word_total": 2,
+   "token_lines_with_a_key_word": [
+    {
+     "line": 46,
+     "text": "1\u20134204 and 5201\u20135204; 9101\u20139108 are map permutations. Eight unused initial conditions are 1405\u20131412, and eight unused noise paths could be 4301\u20134308; the assignment is Kaiti's."
+    },
+    {
+     "line": 46,
+     "text": "4 and 5201\u20135204; 9101\u20139108 are map permutations. Eight unused initial conditions are 1405\u20131412, and eight unused noise paths could be 4301\u20134308; the assignment is Kaiti's."
+    }
+   ],
+   "token_lines_total": 1,
+   "token_lines": [
+    {
+     "line": 76,
+     "text": "5. It named 1403\u20131410 and noise paths 4201\u20134208 as fresh. 1403, 1404 and 4201\u20134204 are used."
+    }
+   ]
+  },
+  "notes/2026-11-29_kaiti_tdcslong_results/ACCEPTANCE.md": {
+   "structured_hits": 0,
+   "structured": [],
+   "prefixed_lines_total": 0,
+   "prefixed_lines": [],
+   "token_lines_with_a_key_word_total": 2,
+   "token_lines_with_a_key_word": [
+    {
+     "line": 25,
+     "text": "sted worker re-execution, not coordinator resume. Recheck that initialization identifiers 1405\u20131412 remain unused, then freeze the declared configuration and baseline cases. The curren"
+    },
+    {
+     "line": 25,
+     "text": "worker re-execution, not coordinator resume. Recheck that initialization identifiers 1405\u20131412 remain unused, then freeze the declared configuration and baseline cases. The current con"
+    }
+   ],
+   "token_lines_total": 0,
+   "token_lines": []
+  }
+ },
+ "script": {
+  "notes/2026-11-28_kaiti_tdcslong_review/repair/admission_checks.py": {
+   "structured_hits": 0,
+   "structured": [],
+   "prefixed_lines_total": 0,
+   "prefixed_lines": [],
+   "token_lines_with_a_key_word_total": 3,
+   "token_lines_with_a_key_word": [
+    {
+     "line": 106,
+     "text": "D=Path(tmp);release='synthetic';c={'id':'b','ic':1405,'x0_sha':'initial','field':{'tonic':{'state':'T0','mv_equivalent':0.,'dp_per_s':0.},'u_mv"
+    },
+    {
+     "line": 107,
+     "text": "cfg={'analysis':{'baseline_arm':'native','windows':10},'keys':[{'key':1405,'x0_sha256':'initial'}],'states':[{'label':'T0','mv_equivalent':0.,'dp_per_s':0.}],'arms'"
+    },
+    {
+     "line": 107,
+     "text": "lent':0.,'dp_per_s':0.}],'arms':[{'arm':'native','u_mv':0.}],'baselines':[{'id':'b','key':1405,'state':'T0','case_sha256_before_release':objsha(c)}]};cs='config';pn={WORKER:sha(ROOT/WO"
+    }
+   ],
+   "token_lines_total": 0,
+   "token_lines": []
+  }
+ },
+ "use": [],
+ "tokens_without_a_key_word": {
+  "files": 11,
+  "lines": 55,
+  "prose": {
+   "notes/2026-10-13_kaiti_replay/receiver_review.md": [
+    {
+     "line": 16,
+     "text": "| Signed power change / its coarse\u2013fine discrepancy | 2883 | 1405 |"
+    }
+   ],
+   "notes/2026-10-13_klaus_replay/README.md": [
+    {
+     "line": 61,
+     "text": "own coarse-fine discrepancies by factors of 2883 and 1405. Every secondary drive and BOLD check also passes."
+    }
+   ],
+   "notes/2026-11-28_kaiti_tdcslong_review/checkpoint_review.md": [
+    {
+     "line": 7,
+     "text": "un` directly to `publish_final`, without `prepare` or `open`. The journal written at line 1409 binds output file hashes but carries only the record ID as run identity. `publish_final`"
+    }
+   ]
+  },
+  "other_files": [
+   "notes/2026-10-13_klaus_sweep82/runs/sweep82_NMM1_Ghi_c030_coarse.json",
+   "notes/2026-10-13_klaus_sweep82/runs/sweep82_NMM1_Ghi_c100_fine.json",
+   "notes/2026-10-17_kaiti_campaign_review/R1_stage3_acceptance_v2.json",
+   "notes/2026-10-17_klaus_R1/R1_stage3_processing_ledger.json",
+   "notes/2026-10-17_klaus_R1/stage3_wrapper_receipt.json",
+   "notes/2026-11-27_klaus_tdcs/analysis_report.json",
+   "notes/2026-11-28_klaus_tdcslong/bench/logs/s3b_tdcslongBUnative_a1_b-1.5_ell0.45_ic1402_dt0.25ms.progress",
+   "review/2026-10-30/retention/cleanup_plan.json"
+  ]
+ },
+ "history": {
+  "refs": [
+   "refs/heads/fc-crossmodel",
+   "refs/heads/fc-enigma-fit",
+   "refs/heads/fc-enigma-spec",
+   "refs/heads/main",
+   "refs/local-recovery/sl-pre-large-blob-removal-20261023",
+   "refs/remotes/origin/HEAD",
+   "refs/remotes/origin/fc-enigma-fit",
+   "refs/remotes/origin/fc-enigma-spec",
+   "refs/remotes/origin/main"
+  ],
+  "commits_reachable": 1332,
+  "objects": 15853,
+  "paths_with_ic_key": [],
+  "commits_that_add_or_remove_ic_key": [
+   "83300cf 2026-11-29 Preserve the evidence of the long-record preparation frozen at 5e5220b before the confirmation preparation",
+   "c7aa8b6 2026-11-28 Preserve the evidence of the long-record preparation frozen at 655ded6 before its two further repairs",
+   "300a39c 2026-11-28 Add the long-record worker, its witnesses, launcher and report as new sources, before the evidence run"
+  ],
+  "files_with_a_key_prefix_in_those_commits": {
+   "300a39c": [
+    "notes/2026-11-28_klaus_tdcslong/confirmation_config.json"
+   ],
+   "83300cf": [
+    "notes/2026-11-28_klaus_tdcslong/superseded_5e5220b/README.md",
+    "notes/2026-11-28_klaus_tdcslong/superseded_5e5220b/confirmation_config.json",
+    "notes/2026-11-28_klaus_tdcslong/superseded_5e5220b/report_witness.json"
+   ],
+   "c7aa8b6": [
+    "notes/2026-11-28_klaus_tdcslong/superseded_655ded6/README.md",
+    "notes/2026-11-28_klaus_tdcslong/superseded_655ded6/confirmation_config.json",
+    "notes/2026-11-28_klaus_tdcslong/superseded_655ded6/report_witness.json"
+   ]
+  },
+  "files_of_the_class_use": []
+ },
+ "launcher": {
+  "configuration": "notes/2026-11-28_klaus_tdcslong/confirmation_config.json",
+  "configuration_sha256": "e6321338b5154f01998bfb1b1298afb6d76e0fbf36a1cbf9a713084a780a5b05",
+  "used_elsewhere": {
+   "1405": [],
+   "1406": [],
+   "1407": [],
+   "1408": [],
+   "1409": [],
+   "1410": [],
+   "1411": [],
+   "1412": []
+  },
+  "rule": "key_use of r1_tdcslong_run.py: file names under notes/ and under the scratch root with ic<key>, and frozen sources of the code folder that name the number, outside the folders of this block"
+ },
+ "uses": 0,
+ "names_outside_the_declarations_and_the_plan": [],
+ "pass_": true,
+ "wall_s": 30.730042934417725
+}

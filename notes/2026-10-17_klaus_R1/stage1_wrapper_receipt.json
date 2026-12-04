@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "error": null,
+  "approval_path": "./notes/2026-10-17_kaiti_campaign_review/R1_stage1_acceptance_v2.json",
+  "approval_sha256": "0bed9d7ffdfbb4579b2cb5f6fee788b6d9a36964baa3bd22295d0c4d45be5de3",
+  "wrapper_sha256": "b8884e1712e4a35bb689fd49d4827fab481ad2e6d37115b754301c9da5864dda",
+  "competition": {
+    "command": "ps -axo pid=,ppid=,command=",
+    "competing_launchers": [],
+    "own_pid": 50904,
+    "ancestor_pids": [
+      1,
+      764,
+      27000,
+      27001,
+      27086,
+      50901
+    ],
+    "excluded_matching_pids": [
+      50901,
+      50904
+    ]
+  },
+  "carry_forward": {
+    "processing_s": 600,
+    "active_elapsed_s": 600,
+    "output_bytes": 1000000,
+    "convention": "Conservative budget charges, not measured historical durations. Includes all earlier R1 preflights, failed attempts, synthetic audits, compilation/import overhead and this review. Human wait excluded."
+  },
+  "wall_before_closure_s": 11.525421857833862,
+  "cost_note": "The ledger also charges the receipt write and any uncharged stage-output bytes.",
+  "stage_result_count": 60,
+  "later_stages_released": false
+}

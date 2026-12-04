@@ -1,0 +1,105 @@
+{
+  "timestamp": "2026-10-23T19:47:45.854419+02:00",
+  "reviewed_commit": "d046459; README correction 2bcaedf",
+  "scope": "Confined source repair review and independently rerun launch, fixture admission, report key and refusal checks; forced-failure evidence and retained files verified. No new trajectories.",
+  "source_pins": 119,
+  "pin_mismatches": [],
+  "launch_problems": [],
+  "fixture_admission": {
+    "release": "fixture",
+    "declared": 2,
+    "admitted": 2,
+    "problems": [],
+    "partial": false,
+    "fixture": true
+  },
+  "report_witnesses_rerun": {
+    "created": "2026-10-23 19:47:45 CEST",
+    "dependence_2x2": {
+      "rows": 32,
+      "by_path_rows": 16,
+      "by_state_rows": 16,
+      "max_abs_corr_error_vs_independent": 2.220446049250313e-16,
+      "expected_rows": 32,
+      "pass_": true
+    },
+    "consistent_block_admitted": {
+      "refused": false,
+      "admitted": 1,
+      "pass_": true
+    },
+    "changed_release_refused": {
+      "refused": true,
+      "error": "report refused:\ns3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: submitted case differs from the queue case with release other-release",
+      "pass_": true
+    },
+    "mutated_archived_state_hash_refused": {
+      "refused": true,
+      "error": "report refused:\ns3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: archived case differs from the submitted case in ['initial_state']; PING model, seed, transmission arm or initial state differs",
+      "pass_": true
+    },
+    "mutated_archived_state_source_refused": {
+      "refused": true,
+      "error": "report refused:\ns3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: archived case differs from the submitted case in ['initial_state']; PING model, seed, transmission arm or initial state differs",
+      "pass_": true
+    },
+    "mutated_archived_windows_refused": {
+      "refused": true,
+      "error": "report refused:\ns3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: archived case differs from the submitted case in ['windows']",
+      "pass_": true
+    },
+    "retention_false_refused": {
+      "refused": true,
+      "error": "report refused:\ns3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: scratch not retired",
+      "pass_": true
+    },
+    "failed_startup_check_refused": {
+      "refused": true,
+      "error": "report refused:\ns3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: verify_record refuses: startup replay witness failed",
+      "pass_": true
+    },
+    "missing_completion_refused": {
+      "refused": true,
+      "error": "report refused:\ns3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms: no job_done row for release fixture",
+      "pass_": true
+    },
+    "nan_refused": {
+      "refused": true,
+      "error": "nonfinite coefficients or power: ../../../../../var/folders/1v/vw2pwln11hl2pz2h2kt7dgf40000gn/T/icrep_witness_xnylch2b/tmp6v4b5hm9/records/s3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms.npz",
+      "pass_": true
+    },
+    "pass_all": true
+  },
+  "original_integer_key_witness_rows": 32,
+  "fixture_600s_unavailable": true,
+  "modal_magnitude_diagnostic": true,
+  "forced_failure_evidence_and_scratch_verified": {
+    "startup_mismatch": {
+      "files": 6,
+      "bytes": 2519040000,
+      "retire_calls": 0,
+      "archive_written": false
+    },
+    "startup_nonfinite": {
+      "files": 6,
+      "bytes": 2519040000,
+      "retire_calls": 0,
+      "archive_written": false
+    }
+  },
+  "free_gb": 638.9952512,
+  "release_pins": {
+    "manuscript/code/ping/r1_ping_ic.py": "3d023012bc8cafd1d745b59eaae9fcdf915a68f9872760543dbc5c28fae39e75",
+    "manuscript/code/ping/r1_ping_ic_report.py": "45dc1c2a193d6f3669395c6079d62113d6673d5f83f58e3ef46d45c4b95c9262",
+    "notes/2026-10-23_klaus_pingic/manifest.json": "c714d139396c15c064e8588168b897c9ea241b54627d3e95ebfe24e160601bd4",
+    "notes/2026-10-23_klaus_pingic/queue.json": "4459735b8a4257f3c950f8ac83573f100fd809bc837d0673eeeccfe2fc716366",
+    "notes/2026-10-23_klaus_pingic/checks.json": "350d8f4e83ccb511d5f0f43c86d4fd6941ffb7e2ef43611af1798e827d8b9e3d",
+    "notes/2026-10-23_klaus_pingic/fixture.json": "a835d5ade4ba134076141721fc9788eefd3a0ab9106514dede6d5d68c83d8013",
+    "notes/2026-10-23_klaus_pingic/witnesses.json": "df211f375aea6252c53c43e8575f0c18ab1a044ffcc8bcff5c43e2cf9d9c5f90",
+    "notes/2026-10-23_klaus_pingic/report_witnesses.json": "6b78571cb3e4d8d40067ac6ab8b27ad66fb06d479f72b5f5a0365fbfeeacfe12",
+    "notes/2026-10-23_klaus_pingic/record_diff.txt": "f5d107c86854c465ea4f509242c2cdbee2b24992d3b96bd4c8502a8c986a7e43",
+    "notes/2026-10-23_klaus_pingic/wait_and_run.sh": "7d1a456737d3cac8ebb01ccc49d4ecc09735cd34211174d190f305de77a00a21"
+  },
+  "pass_all": true,
+  "interpretation": "Two physical states crossed with two fixed noise paths test initial-state sensitivity at this operating point. They are not four independent noise realizations, a basin search, or a contraction proof."
+}

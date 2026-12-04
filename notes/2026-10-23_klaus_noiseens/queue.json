@@ -1,0 +1,860 @@
+{
+ "queue": [
+  {
+   "stage": "3b",
+   "kind": "noisy_subcritical",
+   "mu": -4.0,
+   "alpha": 1,
+   "beta_over_H": 0.5,
+   "beta": 6.413985627944775,
+   "ell": 0.6,
+   "G": 427.93305437402654,
+   "ic": null,
+   "seed": 4201,
+   "dt": 0.00025,
+   "T": 2400.0,
+   "I": 335.609959226206,
+   "m": 0.47057436051246876,
+   "m_provenance": "T05 equilibrium rate (mu = -4)",
+   "windows": [
+    [
+     400.0,
+     1400.0
+    ],
+    [
+     1400.0,
+     2400.0
+    ]
+   ],
+   "norm": [
+    400.0,
+    2400.0
+   ],
+   "setting": "s2_mu-4_a1_b0.5_ell0.6",
+   "setting_npz_sha256": "de187385e8df16bd6a75b24532ad5748c4d86d9333ae7a6568b34628b895e85e",
+   "damping": 2.8126773514928467,
+   "eig_residual_max": 3.414814992618577e-18,
+   "I_phys_min": -22.442025214332887,
+   "I_phys_max": 307.3692226124351,
+   "I_phys_negative_nodes": 3,
+   "noise": {
+    "c": 100,
+    "sigma_input": 2.572448200177358,
+    "sigma0": 0.0286458157512,
+    "k": 1.2400212043695926,
+    "seed": 4201,
+    "increments": "dW ~ N(0, dt) per region and step, PCG64(seed), sequential rows",
+    "scheme": "w = sigma dW/dt added to the input port at all four RK4 stages; the same w filtered (5 Hz) into the direct-drive observation; fixed-step model"
+   },
+   "id": "s3b_q2enative_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms",
+   "x0_sha": "0dcdf0eafdd6efe68adbdec34fd3c4180bce76af0f3975eaec3da6a1db6083f3",
+   "p_sha": "abe706bf89437b3e51a46f2d7d32133e15232a354c3b4b19688628f749675ef4",
+   "release": null,
+   "status": "ok",
+   "u_range": [
+    315.05892845998125,
+    346.199242741116
+   ],
+   "r_range": [
+    0.441697047918049,
+    0.48540340659043013
+   ],
+   "leading_freq_hz": 33.83675487736621,
+   "variant": "q2enative",
+   "id_prefix": "q2e",
+   "block": "fit_noiseens",
+   "spec": "b1a7106",
+   "spec_notes": [
+    "notes/2026-10-23_kaiti_synthesis/noise_followup.md"
+   ],
+   "task": "independent-noise ensemble: native PING- at the reviewed seed-4102 setting, new noise path",
+   "block4_source": {
+    "id": "s3b_noisy_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms",
+    "archive": "notes/2026-10-18_klaus_fit/block4/records/s3b_noisy_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms.npz",
+    "npz_sha256": "86429d4a1246f356886d60fe21212869ad66745c9b1070a583345d89b348537f"
+   },
+   "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+   "filter": {
+    "arm": "native",
+    "kind": 0,
+    "n_states": 0,
+    "pole_hz": 5.0,
+    "wc_rad_s": 31.41592653589793,
+    "sections": "r1_q2fast kinds: 0 exact bypass; 1 four low-pass sections dq/dt = wc (v - q), output q4; 3 complement d - q4 + (b - m)",
+    "initialization": "every state at d(0)",
+    "clocks": "physical seconds",
+    "integration": "joint RK4 with the neural states at all four stages"
+   },
+   "onset": {
+    "shadow_end": 400.0,
+    "ramp_end": 600.0,
+    "t_total": 3000.0,
+    "t_retain0": 600.0,
+    "ramp": "a(t) = (1 - cos(pi (t - shadow_end)/(ramp_end - shadow_end)))/2 at every RK4 stage; 0 before, 1 after",
+    "delivered": "(1 - a) d + a F[d], d = r - m; native: d exactly",
+    "windows_abs": [
+     [
+      1000.0,
+      2000.0
+     ],
+     [
+      2000.0,
+      3000.0
+     ]
+    ],
+    "norm_abs": [
+     1000.0,
+     3000.0
+    ],
+    "time_convention": "T, windows and norm in this case are relative to t_retain0; absolute time = relative + t_retain0; the noise generator runs from absolute t = 0"
+   },
+   "fast_measurement": {
+    "record": "float64 post-step delivered deviation y over the retained interval",
+    "welch_s": 4.0,
+    "bands_hz": [
+     [
+      1.0,
+      10.0
+     ],
+     [
+      10.0,
+      25.0
+     ],
+     [
+      25.0,
+      60.0
+     ],
+     [
+      60.0,
+      120.0
+     ],
+     [
+      120.0,
+      200.0
+     ]
+    ],
+    "signals": [
+     "rate (raw P2 sender rate)",
+     "y",
+     "C = G W y"
+    ]
+   },
+   "observation": "X = 270 r_f + p + C_f + xi_f",
+   "frozen_from": {
+    "model": "ping",
+    "case": "s3b_q2mnative_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms",
+    "case_sha256": "d6f1d61eff0d37d4ecc3fa5b0639124ba155c409e56e0bca3e73cb6e8c653c5f",
+    "archive": "notes/2026-10-22_klaus_noisyf/records/s3b_q2mnative_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms.npz",
+    "npz_sha256": "9b038fbf9ce7c4e28536e5fdc80ce6752f6c02e336923583c3ca318f4f1b9969",
+    "release": "f914dbc"
+   },
+   "independent_factor": "noise path only: PCG64(seed) regional Wiener increments from absolute t = 0; initial state the reviewed equilibrium x0 (x0_sha), seed-independent",
+   "model": "ping"
+  },
+  {
+   "id": "slcal_minus_seed5201",
+   "branch": "minus",
+   "realization": 5201,
+   "kappa": 1.0,
+   "offset_hz": 0.0,
+   "G_ref": 427.93305437402654,
+   "lam_file": "notes/2026-10-22_klaus_slcal/inputs/lam_minus.npy",
+   "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+   "coeff_sha": "7b88bdc9feb483b0a9f6531e35c89ee366984cab49c4f21800a88e01a36b92b9",
+   "z0_sha": "d47a640e06c353c26809d8a30a4882dbe4759435b3d488c7d96da68b7bd83673",
+   "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+   "dt": 0.00025,
+   "T": 2400.0,
+   "windows": [
+    [
+     400.0,
+     1400.0
+    ],
+    [
+     1400.0,
+     2400.0
+    ]
+   ],
+   "norm": [
+    400.0,
+    2400.0
+   ],
+   "t_retain0": 600.0,
+   "calibration_realization": 4101,
+   "held_out": true,
+   "lineage": "r1_core.local_point at each parcel's tonic input p_i (block-4 PING- setting); Hopf-frozen c1/h11/h20 (approximation); P2 rate coefficients; z0 = p^H (x0 - x*)",
+   "sigma_input": 2.572448200177358,
+   "variant": "slcal_minus",
+   "spec": "b1a7106",
+   "spec_note": "notes/2026-10-23_kaiti_synthesis/noise_followup.md",
+   "spec_amendment": "notes/2026-10-22_kaiti_sl/spec.md (18105b0); notes/2026-10-22_kaiti_sl/release_decision.md (346d34e)",
+   "model_class": "calibrated signed-amplitude SL surrogate",
+   "release": null,
+   "status": "ok",
+   "noise_seed": 5201,
+   "initial_state_realization": 4102,
+   "block": "fit_noiseens",
+   "task": "independent-noise ensemble: primary first-order SL- comparator at the frozen calibration, new noise path",
+   "calibration_sha256": "ed9d434ad807e3af3c5411165045a099e0d7df014010d879049887a86e5ee1e8",
+   "frozen_from": {
+    "model": "sl",
+    "case": "slcal_minus_seed4102",
+    "case_sha256": "7a7c15b01ab35e05a2a4c05020ece9104c956d400160ca03e1279d735642fa6b",
+    "archive": "notes/2026-10-22_klaus_slcal/records/slcal_minus_seed4102_X1.npz",
+    "npz_sha256": "2b09bd6b3ce9f214c7e240a066422dc3943c6f83c3b19019b72de22e24c1887c",
+    "release": "7de3704"
+   },
+   "independent_factor": "noise path only: PCG64(realization) regional Wiener increments from absolute t = 0 through pb_i and the 5-Hz filtered direct drive; z0 = p^H (x0 - x*) of realization 4102 (z0_sha)",
+   "native_normalization_source": "reviewed block-M native seed4102 record for every SL seed (r1_slcal.native_mu adapted; no paired native record exists)",
+   "runtime_adaptations": [
+    "r1_slcal.branch_setup: z0 table extended with the new seeds mapped to z0[4102] (hash-verified)",
+    "r1_slcal.native_mu: M_NATIVE(4102) for the minus branch",
+    "r1_slcal.BLOCK = 'noiseens' (archive identity block fit_noiseens)"
+   ],
+   "zdata_exports": "verified bitwise against the scratch (acceptance), hashes recorded, then retired: no new long trajectory exports (spec)",
+   "model": "sl"
+  },
+  {
+   "stage": "3b",
+   "kind": "noisy_subcritical",
+   "mu": -4.0,
+   "alpha": 1,
+   "beta_over_H": 0.5,
+   "beta": 6.413985627944775,
+   "ell": 0.6,
+   "G": 427.93305437402654,
+   "ic": null,
+   "seed": 4202,
+   "dt": 0.00025,
+   "T": 2400.0,
+   "I": 335.609959226206,
+   "m": 0.47057436051246876,
+   "m_provenance": "T05 equilibrium rate (mu = -4)",
+   "windows": [
+    [
+     400.0,
+     1400.0
+    ],
+    [
+     1400.0,
+     2400.0
+    ]
+   ],
+   "norm": [
+    400.0,
+    2400.0
+   ],
+   "setting": "s2_mu-4_a1_b0.5_ell0.6",
+   "setting_npz_sha256": "de187385e8df16bd6a75b24532ad5748c4d86d9333ae7a6568b34628b895e85e",
+   "damping": 2.8126773514928467,
+   "eig_residual_max": 3.414814992618577e-18,
+   "I_phys_min": -22.442025214332887,
+   "I_phys_max": 307.3692226124351,
+   "I_phys_negative_nodes": 3,
+   "noise": {
+    "c": 100,
+    "sigma_input": 2.572448200177358,
+    "sigma0": 0.0286458157512,
+    "k": 1.2400212043695926,
+    "seed": 4202,
+    "increments": "dW ~ N(0, dt) per region and step, PCG64(seed), sequential rows",
+    "scheme": "w = sigma dW/dt added to the input port at all four RK4 stages; the same w filtered (5 Hz) into the direct-drive observation; fixed-step model"
+   },
+   "id": "s3b_q2enative_a1_b0.5_ell0.6_c100_seed4202_dt0.25ms",
+   "x0_sha": "0dcdf0eafdd6efe68adbdec34fd3c4180bce76af0f3975eaec3da6a1db6083f3",
+   "p_sha": "abe706bf89437b3e51a46f2d7d32133e15232a354c3b4b19688628f749675ef4",
+   "release": null,
+   "status": "ok",
+   "u_range": [
+    315.05892845998125,
+    346.199242741116
+   ],
+   "r_range": [
+    0.441697047918049,
+    0.48540340659043013
+   ],
+   "leading_freq_hz": 33.83675487736621,
+   "variant": "q2enative",
+   "id_prefix": "q2e",
+   "block": "fit_noiseens",
+   "spec": "b1a7106",
+   "spec_notes": [
+    "notes/2026-10-23_kaiti_synthesis/noise_followup.md"
+   ],
+   "task": "independent-noise ensemble: native PING- at the reviewed seed-4102 setting, new noise path",
+   "block4_source": {
+    "id": "s3b_noisy_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms",
+    "archive": "notes/2026-10-18_klaus_fit/block4/records/s3b_noisy_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms.npz",
+    "npz_sha256": "86429d4a1246f356886d60fe21212869ad66745c9b1070a583345d89b348537f"
+   },
+   "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+   "filter": {
+    "arm": "native",
+    "kind": 0,
+    "n_states": 0,
+    "pole_hz": 5.0,
+    "wc_rad_s": 31.41592653589793,
+    "sections": "r1_q2fast kinds: 0 exact bypass; 1 four low-pass sections dq/dt = wc (v - q), output q4; 3 complement d - q4 + (b - m)",
+    "initialization": "every state at d(0)",
+    "clocks": "physical seconds",
+    "integration": "joint RK4 with the neural states at all four stages"
+   },
+   "onset": {
+    "shadow_end": 400.0,
+    "ramp_end": 600.0,
+    "t_total": 3000.0,
+    "t_retain0": 600.0,
+    "ramp": "a(t) = (1 - cos(pi (t - shadow_end)/(ramp_end - shadow_end)))/2 at every RK4 stage; 0 before, 1 after",
+    "delivered": "(1 - a) d + a F[d], d = r - m; native: d exactly",
+    "windows_abs": [
+     [
+      1000.0,
+      2000.0
+     ],
+     [
+      2000.0,
+      3000.0
+     ]
+    ],
+    "norm_abs": [
+     1000.0,
+     3000.0
+    ],
+    "time_convention": "T, windows and norm in this case are relative to t_retain0; absolute time = relative + t_retain0; the noise generator runs from absolute t = 0"
+   },
+   "fast_measurement": {
+    "record": "float64 post-step delivered deviation y over the retained interval",
+    "welch_s": 4.0,
+    "bands_hz": [
+     [
+      1.0,
+      10.0
+     ],
+     [
+      10.0,
+      25.0
+     ],
+     [
+      25.0,
+      60.0
+     ],
+     [
+      60.0,
+      120.0
+     ],
+     [
+      120.0,
+      200.0
+     ]
+    ],
+    "signals": [
+     "rate (raw P2 sender rate)",
+     "y",
+     "C = G W y"
+    ]
+   },
+   "observation": "X = 270 r_f + p + C_f + xi_f",
+   "frozen_from": {
+    "model": "ping",
+    "case": "s3b_q2mnative_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms",
+    "case_sha256": "d6f1d61eff0d37d4ecc3fa5b0639124ba155c409e56e0bca3e73cb6e8c653c5f",
+    "archive": "notes/2026-10-22_klaus_noisyf/records/s3b_q2mnative_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms.npz",
+    "npz_sha256": "9b038fbf9ce7c4e28536e5fdc80ce6752f6c02e336923583c3ca318f4f1b9969",
+    "release": "f914dbc"
+   },
+   "independent_factor": "noise path only: PCG64(seed) regional Wiener increments from absolute t = 0; initial state the reviewed equilibrium x0 (x0_sha), seed-independent",
+   "model": "ping"
+  },
+  {
+   "id": "slcal_minus_seed5202",
+   "branch": "minus",
+   "realization": 5202,
+   "kappa": 1.0,
+   "offset_hz": 0.0,
+   "G_ref": 427.93305437402654,
+   "lam_file": "notes/2026-10-22_klaus_slcal/inputs/lam_minus.npy",
+   "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+   "coeff_sha": "7b88bdc9feb483b0a9f6531e35c89ee366984cab49c4f21800a88e01a36b92b9",
+   "z0_sha": "d47a640e06c353c26809d8a30a4882dbe4759435b3d488c7d96da68b7bd83673",
+   "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+   "dt": 0.00025,
+   "T": 2400.0,
+   "windows": [
+    [
+     400.0,
+     1400.0
+    ],
+    [
+     1400.0,
+     2400.0
+    ]
+   ],
+   "norm": [
+    400.0,
+    2400.0
+   ],
+   "t_retain0": 600.0,
+   "calibration_realization": 4101,
+   "held_out": true,
+   "lineage": "r1_core.local_point at each parcel's tonic input p_i (block-4 PING- setting); Hopf-frozen c1/h11/h20 (approximation); P2 rate coefficients; z0 = p^H (x0 - x*)",
+   "sigma_input": 2.572448200177358,
+   "variant": "slcal_minus",
+   "spec": "b1a7106",
+   "spec_note": "notes/2026-10-23_kaiti_synthesis/noise_followup.md",
+   "spec_amendment": "notes/2026-10-22_kaiti_sl/spec.md (18105b0); notes/2026-10-22_kaiti_sl/release_decision.md (346d34e)",
+   "model_class": "calibrated signed-amplitude SL surrogate",
+   "release": null,
+   "status": "ok",
+   "noise_seed": 5202,
+   "initial_state_realization": 4102,
+   "block": "fit_noiseens",
+   "task": "independent-noise ensemble: primary first-order SL- comparator at the frozen calibration, new noise path",
+   "calibration_sha256": "ed9d434ad807e3af3c5411165045a099e0d7df014010d879049887a86e5ee1e8",
+   "frozen_from": {
+    "model": "sl",
+    "case": "slcal_minus_seed4102",
+    "case_sha256": "7a7c15b01ab35e05a2a4c05020ece9104c956d400160ca03e1279d735642fa6b",
+    "archive": "notes/2026-10-22_klaus_slcal/records/slcal_minus_seed4102_X1.npz",
+    "npz_sha256": "2b09bd6b3ce9f214c7e240a066422dc3943c6f83c3b19019b72de22e24c1887c",
+    "release": "7de3704"
+   },
+   "independent_factor": "noise path only: PCG64(realization) regional Wiener increments from absolute t = 0 through pb_i and the 5-Hz filtered direct drive; z0 = p^H (x0 - x*) of realization 4102 (z0_sha)",
+   "native_normalization_source": "reviewed block-M native seed4102 record for every SL seed (r1_slcal.native_mu adapted; no paired native record exists)",
+   "runtime_adaptations": [
+    "r1_slcal.branch_setup: z0 table extended with the new seeds mapped to z0[4102] (hash-verified)",
+    "r1_slcal.native_mu: M_NATIVE(4102) for the minus branch",
+    "r1_slcal.BLOCK = 'noiseens' (archive identity block fit_noiseens)"
+   ],
+   "zdata_exports": "verified bitwise against the scratch (acceptance), hashes recorded, then retired: no new long trajectory exports (spec)",
+   "model": "sl"
+  },
+  {
+   "stage": "3b",
+   "kind": "noisy_subcritical",
+   "mu": -4.0,
+   "alpha": 1,
+   "beta_over_H": 0.5,
+   "beta": 6.413985627944775,
+   "ell": 0.6,
+   "G": 427.93305437402654,
+   "ic": null,
+   "seed": 4203,
+   "dt": 0.00025,
+   "T": 2400.0,
+   "I": 335.609959226206,
+   "m": 0.47057436051246876,
+   "m_provenance": "T05 equilibrium rate (mu = -4)",
+   "windows": [
+    [
+     400.0,
+     1400.0
+    ],
+    [
+     1400.0,
+     2400.0
+    ]
+   ],
+   "norm": [
+    400.0,
+    2400.0
+   ],
+   "setting": "s2_mu-4_a1_b0.5_ell0.6",
+   "setting_npz_sha256": "de187385e8df16bd6a75b24532ad5748c4d86d9333ae7a6568b34628b895e85e",
+   "damping": 2.8126773514928467,
+   "eig_residual_max": 3.414814992618577e-18,
+   "I_phys_min": -22.442025214332887,
+   "I_phys_max": 307.3692226124351,
+   "I_phys_negative_nodes": 3,
+   "noise": {
+    "c": 100,
+    "sigma_input": 2.572448200177358,
+    "sigma0": 0.0286458157512,
+    "k": 1.2400212043695926,
+    "seed": 4203,
+    "increments": "dW ~ N(0, dt) per region and step, PCG64(seed), sequential rows",
+    "scheme": "w = sigma dW/dt added to the input port at all four RK4 stages; the same w filtered (5 Hz) into the direct-drive observation; fixed-step model"
+   },
+   "id": "s3b_q2enative_a1_b0.5_ell0.6_c100_seed4203_dt0.25ms",
+   "x0_sha": "0dcdf0eafdd6efe68adbdec34fd3c4180bce76af0f3975eaec3da6a1db6083f3",
+   "p_sha": "abe706bf89437b3e51a46f2d7d32133e15232a354c3b4b19688628f749675ef4",
+   "release": null,
+   "status": "ok",
+   "u_range": [
+    315.05892845998125,
+    346.199242741116
+   ],
+   "r_range": [
+    0.441697047918049,
+    0.48540340659043013
+   ],
+   "leading_freq_hz": 33.83675487736621,
+   "variant": "q2enative",
+   "id_prefix": "q2e",
+   "block": "fit_noiseens",
+   "spec": "b1a7106",
+   "spec_notes": [
+    "notes/2026-10-23_kaiti_synthesis/noise_followup.md"
+   ],
+   "task": "independent-noise ensemble: native PING- at the reviewed seed-4102 setting, new noise path",
+   "block4_source": {
+    "id": "s3b_noisy_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms",
+    "archive": "notes/2026-10-18_klaus_fit/block4/records/s3b_noisy_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms.npz",
+    "npz_sha256": "86429d4a1246f356886d60fe21212869ad66745c9b1070a583345d89b348537f"
+   },
+   "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+   "filter": {
+    "arm": "native",
+    "kind": 0,
+    "n_states": 0,
+    "pole_hz": 5.0,
+    "wc_rad_s": 31.41592653589793,
+    "sections": "r1_q2fast kinds: 0 exact bypass; 1 four low-pass sections dq/dt = wc (v - q), output q4; 3 complement d - q4 + (b - m)",
+    "initialization": "every state at d(0)",
+    "clocks": "physical seconds",
+    "integration": "joint RK4 with the neural states at all four stages"
+   },
+   "onset": {
+    "shadow_end": 400.0,
+    "ramp_end": 600.0,
+    "t_total": 3000.0,
+    "t_retain0": 600.0,
+    "ramp": "a(t) = (1 - cos(pi (t - shadow_end)/(ramp_end - shadow_end)))/2 at every RK4 stage; 0 before, 1 after",
+    "delivered": "(1 - a) d + a F[d], d = r - m; native: d exactly",
+    "windows_abs": [
+     [
+      1000.0,
+      2000.0
+     ],
+     [
+      2000.0,
+      3000.0
+     ]
+    ],
+    "norm_abs": [
+     1000.0,
+     3000.0
+    ],
+    "time_convention": "T, windows and norm in this case are relative to t_retain0; absolute time = relative + t_retain0; the noise generator runs from absolute t = 0"
+   },
+   "fast_measurement": {
+    "record": "float64 post-step delivered deviation y over the retained interval",
+    "welch_s": 4.0,
+    "bands_hz": [
+     [
+      1.0,
+      10.0
+     ],
+     [
+      10.0,
+      25.0
+     ],
+     [
+      25.0,
+      60.0
+     ],
+     [
+      60.0,
+      120.0
+     ],
+     [
+      120.0,
+      200.0
+     ]
+    ],
+    "signals": [
+     "rate (raw P2 sender rate)",
+     "y",
+     "C = G W y"
+    ]
+   },
+   "observation": "X = 270 r_f + p + C_f + xi_f",
+   "frozen_from": {
+    "model": "ping",
+    "case": "s3b_q2mnative_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms",
+    "case_sha256": "d6f1d61eff0d37d4ecc3fa5b0639124ba155c409e56e0bca3e73cb6e8c653c5f",
+    "archive": "notes/2026-10-22_klaus_noisyf/records/s3b_q2mnative_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms.npz",
+    "npz_sha256": "9b038fbf9ce7c4e28536e5fdc80ce6752f6c02e336923583c3ca318f4f1b9969",
+    "release": "f914dbc"
+   },
+   "independent_factor": "noise path only: PCG64(seed) regional Wiener increments from absolute t = 0; initial state the reviewed equilibrium x0 (x0_sha), seed-independent",
+   "model": "ping"
+  },
+  {
+   "id": "slcal_minus_seed5203",
+   "branch": "minus",
+   "realization": 5203,
+   "kappa": 1.0,
+   "offset_hz": 0.0,
+   "G_ref": 427.93305437402654,
+   "lam_file": "notes/2026-10-22_klaus_slcal/inputs/lam_minus.npy",
+   "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+   "coeff_sha": "7b88bdc9feb483b0a9f6531e35c89ee366984cab49c4f21800a88e01a36b92b9",
+   "z0_sha": "d47a640e06c353c26809d8a30a4882dbe4759435b3d488c7d96da68b7bd83673",
+   "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+   "dt": 0.00025,
+   "T": 2400.0,
+   "windows": [
+    [
+     400.0,
+     1400.0
+    ],
+    [
+     1400.0,
+     2400.0
+    ]
+   ],
+   "norm": [
+    400.0,
+    2400.0
+   ],
+   "t_retain0": 600.0,
+   "calibration_realization": 4101,
+   "held_out": true,
+   "lineage": "r1_core.local_point at each parcel's tonic input p_i (block-4 PING- setting); Hopf-frozen c1/h11/h20 (approximation); P2 rate coefficients; z0 = p^H (x0 - x*)",
+   "sigma_input": 2.572448200177358,
+   "variant": "slcal_minus",
+   "spec": "b1a7106",
+   "spec_note": "notes/2026-10-23_kaiti_synthesis/noise_followup.md",
+   "spec_amendment": "notes/2026-10-22_kaiti_sl/spec.md (18105b0); notes/2026-10-22_kaiti_sl/release_decision.md (346d34e)",
+   "model_class": "calibrated signed-amplitude SL surrogate",
+   "release": null,
+   "status": "ok",
+   "noise_seed": 5203,
+   "initial_state_realization": 4102,
+   "block": "fit_noiseens",
+   "task": "independent-noise ensemble: primary first-order SL- comparator at the frozen calibration, new noise path",
+   "calibration_sha256": "ed9d434ad807e3af3c5411165045a099e0d7df014010d879049887a86e5ee1e8",
+   "frozen_from": {
+    "model": "sl",
+    "case": "slcal_minus_seed4102",
+    "case_sha256": "7a7c15b01ab35e05a2a4c05020ece9104c956d400160ca03e1279d735642fa6b",
+    "archive": "notes/2026-10-22_klaus_slcal/records/slcal_minus_seed4102_X1.npz",
+    "npz_sha256": "2b09bd6b3ce9f214c7e240a066422dc3943c6f83c3b19019b72de22e24c1887c",
+    "release": "7de3704"
+   },
+   "independent_factor": "noise path only: PCG64(realization) regional Wiener increments from absolute t = 0 through pb_i and the 5-Hz filtered direct drive; z0 = p^H (x0 - x*) of realization 4102 (z0_sha)",
+   "native_normalization_source": "reviewed block-M native seed4102 record for every SL seed (r1_slcal.native_mu adapted; no paired native record exists)",
+   "runtime_adaptations": [
+    "r1_slcal.branch_setup: z0 table extended with the new seeds mapped to z0[4102] (hash-verified)",
+    "r1_slcal.native_mu: M_NATIVE(4102) for the minus branch",
+    "r1_slcal.BLOCK = 'noiseens' (archive identity block fit_noiseens)"
+   ],
+   "zdata_exports": "verified bitwise against the scratch (acceptance), hashes recorded, then retired: no new long trajectory exports (spec)",
+   "model": "sl"
+  },
+  {
+   "stage": "3b",
+   "kind": "noisy_subcritical",
+   "mu": -4.0,
+   "alpha": 1,
+   "beta_over_H": 0.5,
+   "beta": 6.413985627944775,
+   "ell": 0.6,
+   "G": 427.93305437402654,
+   "ic": null,
+   "seed": 4204,
+   "dt": 0.00025,
+   "T": 2400.0,
+   "I": 335.609959226206,
+   "m": 0.47057436051246876,
+   "m_provenance": "T05 equilibrium rate (mu = -4)",
+   "windows": [
+    [
+     400.0,
+     1400.0
+    ],
+    [
+     1400.0,
+     2400.0
+    ]
+   ],
+   "norm": [
+    400.0,
+    2400.0
+   ],
+   "setting": "s2_mu-4_a1_b0.5_ell0.6",
+   "setting_npz_sha256": "de187385e8df16bd6a75b24532ad5748c4d86d9333ae7a6568b34628b895e85e",
+   "damping": 2.8126773514928467,
+   "eig_residual_max": 3.414814992618577e-18,
+   "I_phys_min": -22.442025214332887,
+   "I_phys_max": 307.3692226124351,
+   "I_phys_negative_nodes": 3,
+   "noise": {
+    "c": 100,
+    "sigma_input": 2.572448200177358,
+    "sigma0": 0.0286458157512,
+    "k": 1.2400212043695926,
+    "seed": 4204,
+    "increments": "dW ~ N(0, dt) per region and step, PCG64(seed), sequential rows",
+    "scheme": "w = sigma dW/dt added to the input port at all four RK4 stages; the same w filtered (5 Hz) into the direct-drive observation; fixed-step model"
+   },
+   "id": "s3b_q2enative_a1_b0.5_ell0.6_c100_seed4204_dt0.25ms",
+   "x0_sha": "0dcdf0eafdd6efe68adbdec34fd3c4180bce76af0f3975eaec3da6a1db6083f3",
+   "p_sha": "abe706bf89437b3e51a46f2d7d32133e15232a354c3b4b19688628f749675ef4",
+   "release": null,
+   "status": "ok",
+   "u_range": [
+    315.05892845998125,
+    346.199242741116
+   ],
+   "r_range": [
+    0.441697047918049,
+    0.48540340659043013
+   ],
+   "leading_freq_hz": 33.83675487736621,
+   "variant": "q2enative",
+   "id_prefix": "q2e",
+   "block": "fit_noiseens",
+   "spec": "b1a7106",
+   "spec_notes": [
+    "notes/2026-10-23_kaiti_synthesis/noise_followup.md"
+   ],
+   "task": "independent-noise ensemble: native PING- at the reviewed seed-4102 setting, new noise path",
+   "block4_source": {
+    "id": "s3b_noisy_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms",
+    "archive": "notes/2026-10-18_klaus_fit/block4/records/s3b_noisy_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms.npz",
+    "npz_sha256": "86429d4a1246f356886d60fe21212869ad66745c9b1070a583345d89b348537f"
+   },
+   "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+   "filter": {
+    "arm": "native",
+    "kind": 0,
+    "n_states": 0,
+    "pole_hz": 5.0,
+    "wc_rad_s": 31.41592653589793,
+    "sections": "r1_q2fast kinds: 0 exact bypass; 1 four low-pass sections dq/dt = wc (v - q), output q4; 3 complement d - q4 + (b - m)",
+    "initialization": "every state at d(0)",
+    "clocks": "physical seconds",
+    "integration": "joint RK4 with the neural states at all four stages"
+   },
+   "onset": {
+    "shadow_end": 400.0,
+    "ramp_end": 600.0,
+    "t_total": 3000.0,
+    "t_retain0": 600.0,
+    "ramp": "a(t) = (1 - cos(pi (t - shadow_end)/(ramp_end - shadow_end)))/2 at every RK4 stage; 0 before, 1 after",
+    "delivered": "(1 - a) d + a F[d], d = r - m; native: d exactly",
+    "windows_abs": [
+     [
+      1000.0,
+      2000.0
+     ],
+     [
+      2000.0,
+      3000.0
+     ]
+    ],
+    "norm_abs": [
+     1000.0,
+     3000.0
+    ],
+    "time_convention": "T, windows and norm in this case are relative to t_retain0; absolute time = relative + t_retain0; the noise generator runs from absolute t = 0"
+   },
+   "fast_measurement": {
+    "record": "float64 post-step delivered deviation y over the retained interval",
+    "welch_s": 4.0,
+    "bands_hz": [
+     [
+      1.0,
+      10.0
+     ],
+     [
+      10.0,
+      25.0
+     ],
+     [
+      25.0,
+      60.0
+     ],
+     [
+      60.0,
+      120.0
+     ],
+     [
+      120.0,
+      200.0
+     ]
+    ],
+    "signals": [
+     "rate (raw P2 sender rate)",
+     "y",
+     "C = G W y"
+    ]
+   },
+   "observation": "X = 270 r_f + p + C_f + xi_f",
+   "frozen_from": {
+    "model": "ping",
+    "case": "s3b_q2mnative_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms",
+    "case_sha256": "d6f1d61eff0d37d4ecc3fa5b0639124ba155c409e56e0bca3e73cb6e8c653c5f",
+    "archive": "notes/2026-10-22_klaus_noisyf/records/s3b_q2mnative_a1_b0.5_ell0.6_c100_seed4102_dt0.25ms.npz",
+    "npz_sha256": "9b038fbf9ce7c4e28536e5fdc80ce6752f6c02e336923583c3ca318f4f1b9969",
+    "release": "f914dbc"
+   },
+   "independent_factor": "noise path only: PCG64(seed) regional Wiener increments from absolute t = 0; initial state the reviewed equilibrium x0 (x0_sha), seed-independent",
+   "model": "ping"
+  },
+  {
+   "id": "slcal_minus_seed5204",
+   "branch": "minus",
+   "realization": 5204,
+   "kappa": 1.0,
+   "offset_hz": 0.0,
+   "G_ref": 427.93305437402654,
+   "lam_file": "notes/2026-10-22_klaus_slcal/inputs/lam_minus.npy",
+   "lam_sha": "5a0b76d7ea53fc16dccb15f47121fe7e42e03e9071ca67493f10dfac8d68b412",
+   "coeff_sha": "7b88bdc9feb483b0a9f6531e35c89ee366984cab49c4f21800a88e01a36b92b9",
+   "z0_sha": "d47a640e06c353c26809d8a30a4882dbe4759435b3d488c7d96da68b7bd83673",
+   "W_sha": "63d8d004db4cee69b435e415f6eabc8efee3a050ad75b792ac5b88f9aed3eaa7",
+   "dt": 0.00025,
+   "T": 2400.0,
+   "windows": [
+    [
+     400.0,
+     1400.0
+    ],
+    [
+     1400.0,
+     2400.0
+    ]
+   ],
+   "norm": [
+    400.0,
+    2400.0
+   ],
+   "t_retain0": 600.0,
+   "calibration_realization": 4101,
+   "held_out": true,
+   "lineage": "r1_core.local_point at each parcel's tonic input p_i (block-4 PING- setting); Hopf-frozen c1/h11/h20 (approximation); P2 rate coefficients; z0 = p^H (x0 - x*)",
+   "sigma_input": 2.572448200177358,
+   "variant": "slcal_minus",
+   "spec": "b1a7106",
+   "spec_note": "notes/2026-10-23_kaiti_synthesis/noise_followup.md",
+   "spec_amendment": "notes/2026-10-22_kaiti_sl/spec.md (18105b0); notes/2026-10-22_kaiti_sl/release_decision.md (346d34e)",
+   "model_class": "calibrated signed-amplitude SL surrogate",
+   "release": null,
+   "status": "ok",
+   "noise_seed": 5204,
+   "initial_state_realization": 4102,
+   "block": "fit_noiseens",
+   "task": "independent-noise ensemble: primary first-order SL- comparator at the frozen calibration, new noise path",
+   "calibration_sha256": "ed9d434ad807e3af3c5411165045a099e0d7df014010d879049887a86e5ee1e8",
+   "frozen_from": {
+    "model": "sl",
+    "case": "slcal_minus_seed4102",
+    "case_sha256": "7a7c15b01ab35e05a2a4c05020ece9104c956d400160ca03e1279d735642fa6b",
+    "archive": "notes/2026-10-22_klaus_slcal/records/slcal_minus_seed4102_X1.npz",
+    "npz_sha256": "2b09bd6b3ce9f214c7e240a066422dc3943c6f83c3b19019b72de22e24c1887c",
+    "release": "7de3704"
+   },
+   "independent_factor": "noise path only: PCG64(realization) regional Wiener increments from absolute t = 0 through pb_i and the 5-Hz filtered direct drive; z0 = p^H (x0 - x*) of realization 4102 (z0_sha)",
+   "native_normalization_source": "reviewed block-M native seed4102 record for every SL seed (r1_slcal.native_mu adapted; no paired native record exists)",
+   "runtime_adaptations": [
+    "r1_slcal.branch_setup: z0 table extended with the new seeds mapped to z0[4102] (hash-verified)",
+    "r1_slcal.native_mu: M_NATIVE(4102) for the minus branch",
+    "r1_slcal.BLOCK = 'noiseens' (archive identity block fit_noiseens)"
+   ],
+   "zdata_exports": "verified bitwise against the scratch (acceptance), hashes recorded, then retired: no new long trajectory exports (spec)",
+   "model": "sl"
+  }
+ ]
+}

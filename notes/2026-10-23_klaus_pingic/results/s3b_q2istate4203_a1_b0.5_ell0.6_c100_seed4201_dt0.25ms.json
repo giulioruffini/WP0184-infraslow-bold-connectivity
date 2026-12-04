@@ -1,0 +1,120 @@
+{
+ "status": "ok",
+ "id": "s3b_q2istate4203_a1_b0.5_ell0.6_c100_seed4201_dt0.25ms",
+ "arm": "native",
+ "initial_state_kind": "final_state",
+ "initial_state_check": {
+  "kind": "final_state",
+  "x_init_sha": "ace3d1cac46ccafcf2eda710f34e2e538b7c0fa16fbc7f04d28fec809f63037b",
+  "source_npz_sha256": "bc4edd134c2fa17184d368a2827f3a619eff93c88655a2649fc4335e334be1de",
+  "equals_equilibrium": false,
+  "pass_": true
+ },
+ "startup": {
+  "seconds": 60,
+  "replay_first10_rate_mean": 0.47997254432253883,
+  "archived_onset_rate_mean_first": 0.4799725443225388,
+  "witness_abs_diff": 5.551115123125783e-17,
+  "witness_tolerance": 1e-12,
+  "witness_finite": true,
+  "witness_equal": true,
+  "equilibrium_replay_first10_rate_mean": 0.4799028595668619
+ },
+ "retention": {
+  "retired": true
+ },
+ "run_s": 270.79175305366516,
+ "startup_s": 10.531497240066528,
+ "fast_s": 22.147557973861694,
+ "component_bold_s": 51.192113161087036,
+ "component_bold_closure": {
+  "waveform_max_rel": 2.89368817117527e-14,
+  "windows": [
+   {
+    "window": [
+     400.0,
+     1400.0
+    ],
+    "cov_rel_frobenius": 1.0735502424582388e-14,
+    "coef_max_abs_rel": 1.6213714621102873e-14
+   },
+   {
+    "window": [
+     1400.0,
+     2400.0
+    ],
+    "cov_rel_frobenius": 1.063899670948511e-14,
+    "coef_max_abs_rel": 1.7919725354125555e-14
+   }
+  ],
+  "nodes": 82,
+  "tol": 1e-09,
+  "pass": true
+ },
+ "onset_delivered_min": 0.02845662877155547,
+ "window_delivered_min": [
+  0.02870416219747407,
+  0.022397153767814704
+ ],
+ "analysis_s": 200.8720941543579,
+ "wall_s": 593.6723928451538,
+ "archive_bytes": 54723138,
+ "scratch_bytes": 25190400000,
+ "peak_rss_bytes": 37462474752,
+ "rss_after_phase_bytes": {
+  "integration": 25404375040,
+  "fast_spectra": 25953042432,
+  "analysis": 37462474752,
+  "export": 37462474752
+ },
+ "scratch_provenance": {
+  "y": {
+   "dtype": "float64",
+   "shape": [
+    82,
+    9600000
+   ],
+   "clock": "post-step values at the 0.25-ms integration step, sample k at retained time (k + 1) dt",
+   "bytes": 6297600000,
+   "content": "delivered deviation y_j = (1 - a) d_j + a F[d_j] (native: d_j), measurement only"
+  }
+ },
+ "n_steps": 12000000,
+ "npz_sha256": "385b3e29f383abbd3645d9f32f2e5b8a26dda4e0690698b5c77f139d2a833fdb",
+ "c_witness": {
+  "n_samples": 240,
+  "max_abs_err": 2.842170943040401e-14,
+  "max_abs_C": 99.20011592431379,
+  "bound_max": 0.0,
+  "within_bound": true,
+  "y_quant_max": 0.0,
+  "y_quant_median": 0.0
+ },
+ "bold_unassessed_nodes": 0,
+ "physical_ok_nodes": 82,
+ "carrier_assessed": 0,
+ "negative_delivered_rate_samples": {
+  "total": 0,
+  "onset_phase": 0,
+  "retained": 0,
+  "per_window": [
+   0,
+   0,
+   0
+  ]
+ },
+ "delivered_min": {
+  "min": 0.022397153767814704,
+  "median": 0.04049395066385947,
+  "n_negative_nodes": 0
+ },
+ "common_normalization": false,
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMBA_NUM_THREADS": "1",
+  "numba_get_num_threads": 1
+ }
+}

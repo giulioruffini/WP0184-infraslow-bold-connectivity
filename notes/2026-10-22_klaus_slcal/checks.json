@@ -1,0 +1,101 @@
+{
+ "created": "2026-10-22 21:06:19 CEST",
+ "spec": "18105b0",
+ "checks": {
+  "rk4_step_vs_dense": {
+   "plus": 2.3968592382689175e-17,
+   "minus": 0.0,
+   "pass_": true
+  },
+  "kappa1_bitwise_t14_kernel": {
+   "pass_": true
+  },
+  "isolated_analytic": {
+   "plus_radius_rel_err": 3.544276351431759e-07,
+   "plus_freq_err_hz": 4.934290551261711e-06,
+   "minus_decay_err": 5.0147169045680794e-08,
+   "minus_freq_err_hz": 4.844018434368991e-06,
+   "pass_": true
+  },
+  "noise_identity_and_segmentation": {
+   "x_equals_native_noisy_kernel": true,
+   "chunking_bitwise": true,
+   "restart_bitwise": true,
+   "pass_": true
+  },
+  "observation_pass": {
+   "plus": {
+    "z_unchanged": true,
+    "raw_r1_max_abs": 2.220446049250313e-16,
+    "filtered_witness_max_rel": {
+     "r1": 4.068580516438294e-13,
+     "r2": 3.67892956579822e-13,
+     "c1": 2.0301387153703692e-13,
+     "c2": 1.9480252582327842e-13,
+     "e": 4.305247824238758e-13
+    },
+    "zero_quadratic_light_equal": true,
+    "native_normalization_witness": {
+     "coef_equal": true,
+     "status_ok": true
+    },
+    "order2_zero_equals_order1": true,
+    "zp_equals_z": true,
+    "c_unfiltered_relation": 2.220446049250313e-15,
+    "pass": true
+   },
+   "minus": {
+    "z_unchanged": true,
+    "raw_r1_max_abs": 1.1102230246251565e-16,
+    "filtered_witness_max_rel": {
+     "r1": 4.0713060662372125e-13,
+     "r2": 6.116728881799089e-13,
+     "c1": 2.304569103724763e-13,
+     "c2": 3.0476608353277457e-13,
+     "e": 2.7073029972382964e-13
+    },
+    "zero_quadratic_light_equal": true,
+    "native_normalization_witness": {
+     "coef_equal": true,
+     "status_ok": true
+    },
+    "order2_zero_equals_order1": true,
+    "zp_equals_z": true,
+    "c_unfiltered_relation": 1.887379141862766e-15,
+    "pass": true
+   },
+   "pass_": true
+  },
+  "statistic_guards": {
+   "vanishing_reliable": false,
+   "zero_not_reliable": true,
+   "nan_not_reliable": true,
+   "vanishing_tone_frequency": NaN,
+   "tone_frequency_err": 0.0,
+   "kuramoto_reliable_ok": true,
+   "kuramoto_bad_mask_reason": "a mask node is invalid or has zero amplitude",
+   "select_skips_nan": true,
+   "select_none": true,
+   "pass": true
+  },
+  "surrogate_eligibility": {
+   "negative_rates_eligible": true,
+   "invalid_statistics_ineligible": true,
+   "nonfinite_objective_ineligible": true,
+   "blowup_ineligible": true,
+   "negative_r2_flag": true,
+   "pass": true
+  },
+  "targets_frozen": {
+   "plus": true,
+   "minus": true,
+   "source_problems": [],
+   "sha256": {
+    "plus": "a0cd12171333a288ee1a474b749e542d27373eec37f58ecccc261b4c34112c4f",
+    "minus": "0929aa053be7bd20104315a97980b1bf89e838d2b8d1496fe8d9f718a9e475e0"
+   },
+   "pass_": true
+  }
+ },
+ "pass_all": true
+}
