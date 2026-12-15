@@ -2,7 +2,7 @@
 
 Giulio Ruffini, Francesca Castaldo, Francisco Páscoa dos Santos and Borja Mercadal
 
-This repository accompanies the MICA-MICs revision of [WP0184](https://doi.org/10.5281/zenodo.24141602), v0.5.1. The DOI follows the paper across versions. The [v0.5.1 release](https://github.com/giulioruffini/WP0184-infraslow-bold-connectivity/releases/tag/v0.5.1) includes the same fit, intervention and mechanism files as the three directories below. The [earlier release](https://github.com/giulioruffini/WP0184-infraslow-bold-connectivity/tree/v0.5.0) accompanies the [ENIGMA preprint](https://doi.org/10.5281/zenodo.24835445). The data, model selection and fitted parameters changed between editions.
+This repository accompanies the [MICA-MICs preprint, WP0184 v0.5.1](https://doi.org/10.5281/zenodo.25253498). The [concept DOI](https://doi.org/10.5281/zenodo.24141602) links all versions. The [v0.5.1 release](https://github.com/giulioruffini/WP0184-infraslow-bold-connectivity/releases/tag/v0.5.1) includes the same fit, intervention and mechanism files as the three directories below. The [earlier release](https://github.com/giulioruffini/WP0184-infraslow-bold-connectivity/tree/v0.5.0) accompanies the [ENIGMA preprint](https://doi.org/10.5281/zenodo.24835445). The data, model selection and fitted parameters changed between editions.
 
 ## The comparison
 
