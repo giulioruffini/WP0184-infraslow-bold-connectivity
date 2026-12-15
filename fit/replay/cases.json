@@ -1,0 +1,305 @@
+{
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "numba": "0.68.0",
+    "python": "3.12.10"
+  },
+  "sources": {
+    "sampler_nb.py": "3dbe4ac97cbb4263f36b50f8c18f383b481c5faca87276594d140a04cceb185a",
+    "network_compare.py": "10e79c2ff80b78fc66d025ad74d2805da1987b3b2924edaba33cc9450a670eab",
+    "r1_q2onset.py": "3f5ac9b31aa11e01eddd4abdf12f8821d28ad54378f453f8add6396c57ca5a46",
+    "r1_tdcs.py": "89b53322263f29fd329474bda9824aec318a22c06568f9a00f16e272d4181c3b",
+    "noise_compare.py": "2852140d27edf147571254ff3e719382c6f7c9757ce36b4908116b49680716f0",
+    "r1_core.py": "34c43de637fa3a500ce758fc951d2efd0f13f6b843671c44a70a4bf5d7a4f2f0",
+    "dense.py": "473065afd8e7740a62a7307e26844aed684ab2297e1b06918b31de67e92f588e",
+    "r1_observe.py": "4680b6ddc675ae3c0a6ef68d2f13d51976b2f3057b080a60dee6361d418da40a",
+    "lean.py": "3aaf5f94091b4a10ee11e07c335b941afbea06a3a0f58884bed795c5b39d49fb",
+    "hemodynamics.py": "7cd0d1ff7c61baf6be2de8deebe5dd97629855e3200b11d2f4b1154dc129554f"
+  },
+  "short": {
+    "development": 0.9333333333333333,
+    "evaluation": 0.9,
+    "cohort": 0.92
+  },
+  "cases": {
+    "cycle_0": {
+      "m": 0.5031144731662168,
+      "direction": "LR",
+      "noise_key": 788458925,
+      "thalamic_indices": [
+        74,
+        81
+      ],
+      "setting": {
+        "id": "cycle_edd72e9d53e7",
+        "regime": "cycle",
+        "I": 357.69534120980137,
+        "G": 389.49611609477233,
+        "beta": -0.6361722769898877,
+        "sigma": 10.088713841026902,
+        "background": 0.08
+      },
+      "phase": 788428925,
+      "input_sha256": "8100aa540b3450d8479c794aef1cefeb8cb1ddc48d0bbce5ad6354e5de25be8a",
+      "bold_sha256": "92b40fa0351cc74b6b8e01d338ed06a1bdac1668cc42aef203fa5a87607c28b7",
+      "source_sha256": "9329c1bfaf1db011210cae076e9b9840708369862626e58bd0198262aba459cb",
+      "tonic_sha256": "af29cd01e83abb5943a4f8a4532de32ed4fbbfd861e63efb5dcd0046ddce7582"
+    },
+    "cycle_1": {
+      "m": 0.5031144731662168,
+      "direction": "RL",
+      "noise_key": 489710144,
+      "thalamic_indices": [
+        74,
+        81
+      ],
+      "setting": {
+        "id": "cycle_edd72e9d53e7",
+        "regime": "cycle",
+        "I": 357.69534120980137,
+        "G": 389.49611609477233,
+        "beta": -0.6361722769898877,
+        "sigma": 10.088713841026902,
+        "background": 0.08
+      },
+      "phase": 489680144,
+      "input_sha256": "3e7a8a16c549ab431470555952205e973eb187456503f6fb348f223104da5c3f",
+      "bold_sha256": "d036a7422215b71c70ca2014a00410bd2638cd0713695bf74dcb2a452b06965b",
+      "source_sha256": "d9660d9097f6449003828dc411dc9ad9736aaef71287d9b7773db6a35a0cb37b",
+      "tonic_sha256": "af29cd01e83abb5943a4f8a4532de32ed4fbbfd861e63efb5dcd0046ddce7582"
+    },
+    "cycle_2": {
+      "m": 0.5031144731662168,
+      "direction": "LR",
+      "noise_key": 322093603,
+      "thalamic_indices": [
+        74,
+        81
+      ],
+      "setting": {
+        "id": "cycle_edd72e9d53e7",
+        "regime": "cycle",
+        "I": 357.69534120980137,
+        "G": 389.49611609477233,
+        "beta": -0.6361722769898877,
+        "sigma": 10.088713841026902,
+        "background": 0.08
+      },
+      "phase": 322063603,
+      "input_sha256": "5a50bb75e84a6053f7398536eb159618f526f7b0789699aef8f9c34d2bc48e00",
+      "bold_sha256": "15f02ddd68ce2c6ae97117de7f0b43738c25940dd41e1610f979996433410258",
+      "source_sha256": "c96c2d9a629e97e4b0ccbd9fdfd5ebb3e1af024ec32965c07f90e17b41eec9a5",
+      "tonic_sha256": "af29cd01e83abb5943a4f8a4532de32ed4fbbfd861e63efb5dcd0046ddce7582"
+    },
+    "cycle_3": {
+      "m": 0.5031144731662168,
+      "direction": "RL",
+      "noise_key": 1481014908,
+      "thalamic_indices": [
+        74,
+        81
+      ],
+      "setting": {
+        "id": "cycle_edd72e9d53e7",
+        "regime": "cycle",
+        "I": 357.69534120980137,
+        "G": 389.49611609477233,
+        "beta": -0.6361722769898877,
+        "sigma": 10.088713841026902,
+        "background": 0.08
+      },
+      "phase": 1480984908,
+      "input_sha256": "5922090c329f1a7899a4c0c0515c423bb77c4f56ee62185e3cac71982d75ec08",
+      "bold_sha256": "d26551e34cf4a7855e517047330d16f85511d08d9cddf12183e4faabec88505e",
+      "source_sha256": "9da43d7302e4f748379a4ff984f0e73c36c5c1b8b1aeebc54a4208093946960a",
+      "tonic_sha256": "af29cd01e83abb5943a4f8a4532de32ed4fbbfd861e63efb5dcd0046ddce7582"
+    },
+    "cycle_4": {
+      "m": 0.5031144731662168,
+      "direction": "LR",
+      "noise_key": 1122904849,
+      "thalamic_indices": [
+        74,
+        81
+      ],
+      "setting": {
+        "id": "cycle_edd72e9d53e7",
+        "regime": "cycle",
+        "I": 357.69534120980137,
+        "G": 389.49611609477233,
+        "beta": -0.6361722769898877,
+        "sigma": 10.088713841026902,
+        "background": 0.08
+      },
+      "phase": 1122874849,
+      "input_sha256": "7af6d160aae452826e97e7f1580ac7929ff255848c91f2bcb3c745428827cb51",
+      "bold_sha256": "89c06c2c25b14e8b87abedf3f74f8f5a4087049933977e82a84c501d7d9e6859",
+      "source_sha256": "3df81881d251c09c21f51b529dc2d934a27ef443a7472de759ff1afd7ee37bd6",
+      "tonic_sha256": "af29cd01e83abb5943a4f8a4532de32ed4fbbfd861e63efb5dcd0046ddce7582"
+    },
+    "cycle_5": {
+      "m": 0.5031144731662168,
+      "direction": "RL",
+      "noise_key": 505038786,
+      "thalamic_indices": [
+        74,
+        81
+      ],
+      "setting": {
+        "id": "cycle_edd72e9d53e7",
+        "regime": "cycle",
+        "I": 357.69534120980137,
+        "G": 389.49611609477233,
+        "beta": -0.6361722769898877,
+        "sigma": 10.088713841026902,
+        "background": 0.08
+      },
+      "phase": 505008786,
+      "input_sha256": "3fa399b4f2c458d6ef2b039c2b75024347699b141a8961decbd957473b3b9c20",
+      "bold_sha256": "01c601af981c64fe7c890c40ef74ddff00fc3191295db7a434be3cc29962310d",
+      "source_sha256": "ea37a2816b983cdaab05a32ae5b7752738c9f8d0fbc9d97e32af62e5ea0ed2e3",
+      "tonic_sha256": "af29cd01e83abb5943a4f8a4532de32ed4fbbfd861e63efb5dcd0046ddce7582"
+    },
+    "damped_0": {
+      "m": 0.47794070386383025,
+      "direction": "LR",
+      "noise_key": 1786047445,
+      "thalamic_indices": [
+        74,
+        81
+      ],
+      "setting": {
+        "id": "damped_22b6014534eb",
+        "regime": "damped",
+        "I": 340.8669350350997,
+        "G": 551.839542481292,
+        "beta": 3.1450668406021505,
+        "sigma": 99.14876768445642,
+        "background": 1.4532580760136602
+      },
+      "phase": 1786017445,
+      "input_sha256": "2b468d1f1490b8cc31d4195a4603ef65ce6dc931cf522cff69356784900ae358",
+      "bold_sha256": "081359a868289d564f789efa54d4b95dca7db877a7b339bc6e1a2e45923c916a",
+      "source_sha256": "7d7b08bfb45c34094cb08a9c2bb7117cd84dac53fa91fed32d1823e48727cb2a",
+      "tonic_sha256": "e3d6038382c2ed20cbbebc35b18590f4a55688ad93445c2198a9e1721f35e377"
+    },
+    "damped_1": {
+      "m": 0.47794070386383025,
+      "direction": "RL",
+      "noise_key": 128276716,
+      "thalamic_indices": [
+        74,
+        81
+      ],
+      "setting": {
+        "id": "damped_22b6014534eb",
+        "regime": "damped",
+        "I": 340.8669350350997,
+        "G": 551.839542481292,
+        "beta": 3.1450668406021505,
+        "sigma": 99.14876768445642,
+        "background": 1.4532580760136602
+      },
+      "phase": 128246716,
+      "input_sha256": "92b1e7f30c448534afb2433ab7bf64859c1b41b1d74249b960d149c583f53718",
+      "bold_sha256": "e08305bed5d333e78342e9b8905b85a965a2af5b014e6d6a50a9690d9205416e",
+      "source_sha256": "9260e4b293d4d2949c6a479e29fbc0dc31bdf58d20d0ed189990e9e246dc9942",
+      "tonic_sha256": "e3d6038382c2ed20cbbebc35b18590f4a55688ad93445c2198a9e1721f35e377"
+    },
+    "damped_2": {
+      "m": 0.47794070386383025,
+      "direction": "LR",
+      "noise_key": 1158721571,
+      "thalamic_indices": [
+        74,
+        81
+      ],
+      "setting": {
+        "id": "damped_22b6014534eb",
+        "regime": "damped",
+        "I": 340.8669350350997,
+        "G": 551.839542481292,
+        "beta": 3.1450668406021505,
+        "sigma": 99.14876768445642,
+        "background": 1.4532580760136602
+      },
+      "phase": 1158691571,
+      "input_sha256": "a0b8fac147a9f058f47d5a158d08a4fa09149631e94de58787cef738f12ec880",
+      "bold_sha256": "e67698c5b2674743a86ccca922c75564b152f0dba5b5bcbfee0b56cb30b87536",
+      "source_sha256": "0a135b80561f8e998d55053f549736cd4bbf6b83f4c47e4b1d77784c9ef200db",
+      "tonic_sha256": "e3d6038382c2ed20cbbebc35b18590f4a55688ad93445c2198a9e1721f35e377"
+    },
+    "damped_3": {
+      "m": 0.47794070386383025,
+      "direction": "RL",
+      "noise_key": 63580126,
+      "thalamic_indices": [
+        74,
+        81
+      ],
+      "setting": {
+        "id": "damped_22b6014534eb",
+        "regime": "damped",
+        "I": 340.8669350350997,
+        "G": 551.839542481292,
+        "beta": 3.1450668406021505,
+        "sigma": 99.14876768445642,
+        "background": 1.4532580760136602
+      },
+      "phase": 63550126,
+      "input_sha256": "46a1a97483af162ebf7d70fbbfeaa96abb71cf5e3e0babfd776f57389428a097",
+      "bold_sha256": "0389176a8131af86aea97dd669e53c3525f9c465aa9bbcfc6166c578ac7af9b4",
+      "source_sha256": "7de691ff50bc0bb87c1db5fb820224cff74b7151f4cda8db365cc11d0e344063",
+      "tonic_sha256": "e3d6038382c2ed20cbbebc35b18590f4a55688ad93445c2198a9e1721f35e377"
+    },
+    "damped_4": {
+      "m": 0.47794070386383025,
+      "direction": "LR",
+      "noise_key": 33031395,
+      "thalamic_indices": [
+        74,
+        81
+      ],
+      "setting": {
+        "id": "damped_22b6014534eb",
+        "regime": "damped",
+        "I": 340.8669350350997,
+        "G": 551.839542481292,
+        "beta": 3.1450668406021505,
+        "sigma": 99.14876768445642,
+        "background": 1.4532580760136602
+      },
+      "phase": 33001395,
+      "input_sha256": "c53932e701d491b74932cee1b60521a954a9f0bffbff48e16d869e2988ff1356",
+      "bold_sha256": "3cd4ec0249222056eba4a1ac29c4f69beb874c9e4b6b9ac0feaf97a235ce98f6",
+      "source_sha256": "ca020127874d7f69b677915b52aa9e898ad79a89d49a362255abd37010730444",
+      "tonic_sha256": "e3d6038382c2ed20cbbebc35b18590f4a55688ad93445c2198a9e1721f35e377"
+    },
+    "damped_5": {
+      "m": 0.47794070386383025,
+      "direction": "RL",
+      "noise_key": 434379536,
+      "thalamic_indices": [
+        74,
+        81
+      ],
+      "setting": {
+        "id": "damped_22b6014534eb",
+        "regime": "damped",
+        "I": 340.8669350350997,
+        "G": 551.839542481292,
+        "beta": 3.1450668406021505,
+        "sigma": 99.14876768445642,
+        "background": 1.4532580760136602
+      },
+      "phase": 434349536,
+      "input_sha256": "73fc1903de62091266c345914af6c10682de52fa3da7f4f01146521dbae1c3dc",
+      "bold_sha256": "9730ac40319230fa788bb58ff1898e0f5042e1142af43c25fc5107edf7bd50c9",
+      "source_sha256": "b963614c17ec852a21441275d8eca76906179671a4e8f332d1e3a83a7be61956",
+      "tonic_sha256": "e3d6038382c2ed20cbbebc35b18590f4a55688ad93445c2198a9e1721f35e377"
+    }
+  },
+  "fixture": false,
+  "selection": "b8421abe4ea511ee2165777b501725b5efd62d63f2c2fcc6920ad8862bf33cb5"
+}
