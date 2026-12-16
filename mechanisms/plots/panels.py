@@ -100,7 +100,7 @@ def generation(out):
     ps.panel(a, "a", "Gamma attenuated, no noise")
     ps.panel(b, "b", "Fast thalamic input alone")
     labels = {"gamma_incoming": "Incoming\ngamma", "gamma_voltage": "Local\ngamma",
-              "slow_rate_power": "Slow\nfiring rate", "BOLD_power_native_normalizer": "Slow\nBOLD"}
+              "slow_rate_power": "Firing rate\nISFs", "BOLD_power_native_normalizer": "BOLD\nISFs"}
     a.set(xlim=(-.48, 3.48), ylim=(-8.8, 1.65), ylabel="Log power ratio (base 10)")
     a.set_xticks(range(4), list(labels.values()))
     a.set_yticks(range(-8, 1, 2))
@@ -117,7 +117,7 @@ def generation(out):
             label = f"{100 * 10**mean:.0f}%" if x == 1 else f"{100 * 10**mean:.3f}%"
             a.text(x, mean + .56 if x == 1 else mean - .64, label,
                    ha="center", va="bottom" if x == 1 else "top", color=PURPLE)
-    b.set(xlim=(-.5, 1.5), ylim=(0, 117), ylabel="Slow power (% of fitted value)")
+    b.set(xlim=(-.5, 1.5), ylim=(0, 117), ylabel="ISF power (% of fitted value)")
     b.set_yticks([0, 25, 50, 75, 100])
     b.set_xticks([0, 1], [m[0] for m in MODE.values()])
     for j, branch in enumerate(MODE):
@@ -136,6 +136,47 @@ def generation(out):
     for ax in (a, b):
         ax.tick_params(axis="x", length=0, pad=5)
     save(fig, "fast_drive", dict(noise_free=group, thalamic=ratios), __file__, out)
+
+
+def paired_inputs(out):
+    import input_effects as inputs
+    with np.load(HERE / "pooled.npz") as data:
+        d = {reg: inputs.summary(data, reg) for reg in inputs.REGIMES}
+    fig=plt.figure(figsize=ps.mm(WIDTH,79))
+    handles=[]
+    for j,title in enumerate(('Mean simulated BOLD FC','Pearson’s r for SC and simulated FC')):
+        ax=fig.add_axes((.078+.481*j,.18,.395,.585))
+        ps.panel(ax,'ab'[j],title,5.)
+        ax.set_ylim([(0.,.61),(.27,.65)][j])
+        ticks=([0.,.2,.4,.6],[.3,.4,.5,.6])[j]
+        ax.set_yticks(ticks,['%g'%k for k in ticks])
+        ax.set_xlim(-.45,2.45)
+        ax.set_xticks([0.,1.,2.],['No extra\ninput','Separate\nwaveforms','Shared\nwaveform'])
+        ax.spines[['right','top']].set_visible(False)
+        ax.tick_params(axis='x',length=0,pad=4)
+        for y in ticks:
+            ax.axhline(y,color=ps.GUIDE,lw=.5,zorder=1)
+        for i,k in enumerate(inputs.REGIMES):
+            shade=ROLE[k]
+            y=[d[k][arm]['value'][j] for arm in inputs.ORDER]
+            e=[d[k][arm]['se'][j] for arm in inputs.ORDER]
+            marker=['o','s'][i]
+            ax.errorbar([0.,1.,2.],y,yerr=e,color=shade,lw=1.55,elinewidth=1.,capsize=3.,
+                        marker=marker,ms=5.,zorder=3,markeredgewidth=.9)
+            if j==0:
+                handles.append(Line2D([],[],color=shade,lw=1.55,marker=marker,ms=5.,
+                                      label=['Self-sustaining PING','Damped PING'][i]))
+            for pos,v in enumerate(y):
+                lift=((-3.2 if i==0 else 3.2) if pos==0 and j==0 else 0.)
+                side=pos-1
+                if not side:
+                    lift=9. if i==1-j else -10.
+                ax.annotate(f'{v:.2f}',(pos,v),xytext=(side*5.,lift),
+                            textcoords='offset points',ha=['right','center','left'][pos],va='center',
+                            fontsize=8.1,color=ps.INK,bbox=dict(facecolor='white',edgecolor='none',pad=.3))
+    fig.legend(handles=handles,ncol=2,frameon=False,bbox_to_anchor=(.51,1.0),loc='upper center',
+               handlelength=2.2,handletextpad=.7,columnspacing=2.5)
+    save(fig, "paired_structure", d, __file__, out)
 
 
 def transmission(out):
@@ -199,6 +240,10 @@ if __name__ == "__main__":
         raise FileExistsError("Use a new output directory to preserve the existing panels.")
     ps.apply()
     draw(archived("two_tones"), out)
+    import power
+    rows = archived("power")
+    save(power.draw(rows), "sent_rate_power", rows, __file__, out)
+    paired_inputs(out)
     ps.apply(base=8.5, tick=8.25)
     generation(out)
     transmission(out)

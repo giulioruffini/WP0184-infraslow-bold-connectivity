@@ -2,7 +2,7 @@
 
 Giulio Ruffini, Francesca Castaldo, Francisco Páscoa dos Santos and Borja Mercadal
 
-This repository accompanies the [MICA-MICs preprint, WP0184 v0.5.1](https://doi.org/10.5281/zenodo.25253498). The [concept DOI](https://doi.org/10.5281/zenodo.24141602) links all versions. The [v0.5.1 release](https://github.com/giulioruffini/WP0184-infraslow-bold-connectivity/releases/tag/v0.5.1) includes the same fit, intervention and mechanism files as the three directories below. The [earlier release](https://github.com/giulioruffini/WP0184-infraslow-bold-connectivity/tree/v0.5.0) accompanies the [ENIGMA preprint](https://doi.org/10.5281/zenodo.24835445). The data, model selection and fitted parameters changed between editions.
+This repository accompanies [WP0184](https://doi.org/10.5281/zenodo.24141602). The [v0.5.2 release](https://github.com/giulioruffini/WP0184-infraslow-bold-connectivity/releases/tag/v0.5.2) includes the three archives described below. It retains the [v0.5.1](https://doi.org/10.5281/zenodo.25253498) model parameters, simulations and numerical results. The revised Figure 4 labels identify infraslow fluctuations. Figure 5 distinguishes filtering both inputs from switching off the independent background. The new [Figure 9 check](mechanisms/plots/README.md) relates changes in BOLD correlation to tract strength. The [earlier release](https://github.com/giulioruffini/WP0184-infraslow-bold-connectivity/tree/v0.5.0) accompanies the [ENIGMA preprint](https://doi.org/10.5281/zenodo.24835445).
 
 ## The comparison
 
@@ -41,7 +41,7 @@ python3 mechanisms/controls/finite_scans.py
 
 ## Figures and additional tests
 
-The [56 print files](figures/README.md) correspond to the figures of the article and the two supplements. The [plotting scripts](mechanisms/plots/README.md) regenerate the panels for gamma attenuation, FC patterns, the beat, slow transmission and target polarization. Install Matplotlib to run them.
+The [56 print files](figures/README.md) correspond to the figures of the article and the two supplements. The [plotting scripts](mechanisms/plots/README.md) regenerate the panels for gamma attenuation, power ratios, FC patterns, the beat, shared inputs, slow transmission and target polarization. Install Matplotlib to run them.
 
 ~~~sh
 python3 -m pip install matplotlib

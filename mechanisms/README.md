@@ -16,4 +16,4 @@ The programs start from the frequency-domain quantities, model states or aggrega
 - **controls** checks the common broadband calculation, bilateral correlations, voltage reconstructions and responses to polarization (Supplement S9, S11 and S14). [The control methods](controls/README.md) include the additional SciPy command for the finite scans.
 - **generation** compares [local and propagated slow activity](generation/README.md) under shared fast drive at fixed voltage products (Supplement S11).
 - **polarization** checks [changes at the frontal target](polarization/README.md), including the contributions of incoming activity and vascular filtering (Figure 11 and Supplement S14).
-- **plots** checks [leading eigenvectors and correlations across parcel pairs](plots/README.md). Optional Matplotlib scripts generate seven sets of panels.
+- **plots** checks [leading eigenvectors and correlations across parcel pairs](plots/README.md). Optional Matplotlib scripts generate nine sets of panels, including the power comparisons in Figure 5 and the input comparisons in Figure 9.
