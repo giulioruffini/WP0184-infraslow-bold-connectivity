@@ -2,6 +2,8 @@
 
 Giulio Ruffini, Francesca Castaldo, Francisco Páscoa dos Santos and Borja Mercadal
 
+[A reader’s guide to the evidence](README_AI.md) links the main findings to the data and code. Its worked example reproduces the 12° rotation of the leading pattern of BOLD correlations in Figure 6.
+
 This repository accompanies [WP0184 v0.5.2](https://doi.org/10.5281/zenodo.25297571). The [v0.5.2 release](https://github.com/giulioruffini/WP0184-infraslow-bold-connectivity/releases/tag/v0.5.2) includes the three archives described below. It retains the [v0.5.1](https://doi.org/10.5281/zenodo.25253498) model parameters, simulations and numerical results. The revised Figure 4 labels identify infraslow fluctuations. Figure 5 distinguishes filtering both inputs from switching off the independent background. The new [Figure 9 check](mechanisms/plots/README.md) relates changes in BOLD correlation to tract strength. The [earlier release](https://github.com/giulioruffini/WP0184-infraslow-bold-connectivity/tree/v0.5.0) accompanies the [ENIGMA preprint](https://doi.org/10.5281/zenodo.24835445).
 
 ## The comparison
